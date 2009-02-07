@@ -1,0 +1,788 @@
+<?xml version="1.0" encoding="UTF-8"?><html xmlns:doctest="http://docs.oasis-open.org/ns/doctest/wd-20090205">
+   <head>
+      <style>
+         		h1 { border-bottom: solid black };
+         		table { border: solid black 1px; 
+         				border-collapse: collapse; 
+         				width: 90%; };
+         		th { background-color: gray;
+         				border: solid black 1px; 
+         				padding: 3px; 
+         				width: 10% };
+         		td { border: solid black 1px; 
+         			padding: 3px; };
+         		
+      </style>
+   </head>
+   <body>
+      	
+      <h1>ODF Test Group</h1>
+      <h2>ID: odf.tg.fedict.1</h2>
+      <h3>Tests: 25</h3>
+      <table>
+         		
+         <tr>
+            <th>Author</th>
+            <td>
+               <a href="http://www.fedict.be">Bart Hanssens</a> (
+               <a href="mailto:bart.hanssens@fedict.be">bart.hanssens@fedict.be</a>)
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Scenario</th>
+            <td>
+               <p>A simple "Hello World" scenario</p>
+               <ol>
+                  <li>Open application</li>
+                  <li>Create a new document</li>
+                  <li>Enter the content "Hello World"</li>
+                  <li>Save document as an ODF package</li>
+               </ol>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.zip</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>The package must be a zip file</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Packages, Introduction
+                        <br></br>Usage optional (version 1.1, section 17.1)
+                     </td>
+                  </tr>
+                  <tr>
+                     <th>Other spec</th>
+                     <td>ZIP
+                        <br></br>Usage required ()
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.zip.manifest</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>The ZIP must contain a META-INF/manifest.xml</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Packages, Introduction
+                        <br></br>Usage required (version 1.1, section 17.1)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.zip.mime</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>The ZIP should contain a mimetype stream</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Packages, MIME stream
+                        <br></br>Usage encouraged (version 1.1, section 17.4)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.zip.mime.first</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>The MIME stream should be the first stream in the ZIP</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Packages, MIME stream
+                        <br></br>Usage recommended (version 1.1, section 17.4)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.zip.mime.uncompressed</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>The MIME stream shall not be compressed</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Packages, MIME stream
+                        <br></br>Usage required (version 1.1, section 17.4)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.zip.mime.noextra</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>The MIME stream should not use an extra header</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Packages, MIME stream
+                        <br></br>Usage required (version 1.1, section 17.4)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.zip.preview</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>The ZIP should contain a PNG preview image Thumbnails/thumbnail.png</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Preview image
+                        <br></br>Usage recommended (version 1.1, section 17.6)
+                     </td>
+                  </tr>
+                  <tr>
+                     <th>Other spec</th>
+                     <td>PNG
+                        <br></br>Usage required ()
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.zip.preview.24bit</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>The PNG must be 24 bit, non-interlaced, full alpha transparency</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Preview image
+                        <br></br>Usage required (version 1.1, section 17.6)
+                     </td>
+                  </tr>
+                  <tr>
+                     <th>Other spec</th>
+                     <td>Freedesktop TMS
+                        <br></br>Usage required ()
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>	
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.zip.preview.size</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>The PNG must be 128x128</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Preview image
+                        <br></br>Usage required (version 1.1, section 17.6)
+                     </td>
+                  </tr>
+                  <tr>
+                     <th>Other spec</th>
+                     <td>Freedesktop TMS
+                        <br></br>Usage required ()
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>	
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.zip.mime.text</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>text</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>For a text document, the MIME type in the MIME stream should be application/vnd.oasis.opendocument.text</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Introduction, MIME types and file name extensions
+                        <br></br>Usage encouraged (version 1.1, section 1.7)
+                     </td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Packages, MIME stream
+                        <br></br>Usage encouraged (version 1.1, section 17.4)
+                     </td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 MIME types and file name extensions
+                        <br></br>Usage encouraged (version 1.1, section Appendix C)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.zip.mime.spreadsheet</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>spreadsheet</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>For a spreadsheet, the MIME type in the MIME stream should be application/vnd.oasis.opendocument.spreadsheet</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Introduction, MIME types and file name extensions
+                        <br></br>Usage encouraged (version 1.1, section 1.7)
+                     </td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Packages, MIME stream
+                        <br></br>Usage encouraged (version 1.1, section 17.4)
+                     </td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 MIME types and file name extensions
+                        <br></br>Usage encouraged (version 1.1, section Appendix C)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.zip.mime.presentation</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>presentation</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>For a presentation, the MIME type in the MIME stream should be application/vnd.oasis.opendocument.presentation</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Introduction, MIME types and file name extensions
+                        <br></br>Usage encouraged (version 1.1, section 1.7)
+                     </td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Packages, MIME stream
+                        <br></br>Usage encouraged (version 1.1, section 17.4)
+                     </td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 MIME types and file name extensions
+                        <br></br>Usage encouraged (version 1.1, section Appendix C)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>					
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.ext.text</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>text</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>For a text document, the file extension should be .odt</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Introduction, MIME types and file name extensions
+                        <br></br>Usage encouraged (version 1.1, section 1.7)
+                     </td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 MIME types and file name extensions
+                        <br></br>Usage encouraged (version 1.1, section Appendix C)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.ext.spreadsheet</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>spreadsheet</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>For a spreadsheet, the file extension should be .ods</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Introduction, MIME types and file name extensions
+                        <br></br>Usage encouraged (version 1.1, section 1.7)
+                     </td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 MIME types and file name extensions
+                        <br></br>Usage encouraged (version 1.1, section Appendix C)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.ext.presentation</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>presentation</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>For a presentation, the MIME type in the MIME stream should be .odp</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Introduction, MIME types and file name extensions
+                        <br></br>Usage encouraged (version 1.1, section 1.7)
+                     </td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 MIME types and file name extensions
+                        <br></br>Usage encouraged (version 1.1, section Appendix C)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.zip.content</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>The ZIP should contain a content.xml</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Document roots
+                        <br></br>Usage required (version 1.1, section 2.1)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.zip.content.version</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>The office:document-content takes an office:version="1.1"</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Document roots
+                        <br></br>Usage recommended (version 1.1, section 2.1)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.zip.meta</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>The ZIP should contain a meta.xml</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Document roots
+                        <br></br>Usage required (version 1.1, section 2.1)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.zip.meta.version</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>The office:document-meta takes an office:version="1.1"</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Document roots
+                        <br></br>Usage recommended (version 1.1, section 2.1)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.meta.generator</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>meta:generator contains a string that identifies the application</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Predefined metadata, generator
+                        <br></br>Usage recommended (version 1.1, section 3.1.1)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.meta.initcreator</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>meta:initial-creator specifies the name of the person who created the document</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Predefined metadata, initial creator
+                        <br></br>Usage recommended (version 1.1, section 3.1.6)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.meta.creator</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>dc:creator specifies the name of the person who last modified the document</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Predefined metadata, creator
+                        <br></br>Usage recommended (version 1.1, section 3.1.7)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.meta.createdate</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>meta:creation-date specifies the date and time when the document was created in YYYY-MM-DDThh:mm:ss</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Predefined metadata, creation date and time
+                        <br></br>Usage recommended (version 1.1, section 3.1.9)
+                     </td>
+                  </tr>
+                  <tr>
+                     <th>Other spec</th>
+                     <td>XML Schema Part 2: data types
+                        <br></br>Usage required ()
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.meta.modified</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>dc:date specifies the date and time when the document was last modified in YYYY-MM-DDThh:mm:ss</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Predefined metadata, modification time and date
+                        <br></br>Usage recommended (version 1.1, section 3.1.10)
+                     </td>
+                  </tr>
+                  <tr>
+                     <th>Other spec</th>
+                     <td>XML Schema Part 2: data types
+                        <br></br>Usage required ()
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         		
+         <tr>
+            <th>Test</th>
+            <td>
+               <table>
+                  <tr>
+                     <th>ID</th>
+                     <td>odf.t.fedict.1.meta.cycles</td>
+                  </tr>
+                  <tr>
+                     <th>Application</th>
+                     <td>any</td>
+                  </tr>
+                  <tr>
+                     <th>Description</th>
+                     <td>meta:editing-cycles specifies the number of editing cycles (in this case: 1)</td>
+                  </tr>
+                  <tr>
+                     <th>Doc spec</th>
+                     <td>ODF 1.1 Predefined metadata, editing cycles
+                        <br></br>Usage recommended (version 1.1, section 3.1.16)
+                     </td>
+                  </tr>
+               </table>
+            </td>
+         </tr>
+         	
+      </table>
+      
+   </body>
+</html>

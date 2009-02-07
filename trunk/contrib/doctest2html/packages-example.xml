@@ -1,0 +1,221 @@
+<?xml version="1.0"?>
+<!-- version $Id$ -->
+<doctest xml:id="odf.dt.fedict.1"
+	xmlns="http://docs.oasis-open.org/ns/doctest/wd-20090205">
+	<test-group xml:id="odf.tg.fedict.1">
+		<author email="bart.hanssens@fedict.be" 
+				website="http://www.fedict.be">Bart Hanssens</author>
+		<scenario xml:id="odf.sc.fedict.1">
+			<description>A simple "Hello World" scenario</description>
+			<step>Open application</step>
+			<step>Create a new document</step>
+			<step>Enter the content "Hello World"</step>
+			<step>Save document as an ODF package</step>
+		</scenario>
+		<test xml:id="odf.t.fedict.1.zip" 
+				application="any"
+				aspect="data" processing="write">
+			<description>The package must be a zip file</description>
+			<doc-spec name="odf" version="1.1" section="17.1" 
+				use="optional">ODF 1.1 Packages, Introduction</doc-spec>
+			<other-spec name="zip"
+					use="required">ZIP</other-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.zip.manifest" 
+				application="any"
+				aspect="data" processing="write">
+			<description>The ZIP must contain a META-INF/manifest.xml</description>
+			<doc-spec name="odf" version="1.1" section="17.1" 
+				use="required">ODF 1.1 Packages, Introduction</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.zip.mime" 
+				application="any"
+				aspect="data" processing="write">
+			<description>The ZIP should contain a mimetype stream</description>
+			<doc-spec name="odf" version="1.1" section="17.4" 
+				use="encouraged">ODF 1.1 Packages, MIME stream</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.zip.mime.first" 
+				application="any"
+				aspect="data" processing="write">
+			<description>The MIME stream should be the first stream in the ZIP</description>
+			<doc-spec name="odf" version="1.1" section="17.4" 
+				use="recommended">ODF 1.1 Packages, MIME stream</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.zip.mime.uncompressed" 
+				application="any"
+				aspect="data" processing="write">
+			<description>The MIME stream shall not be compressed</description>
+			<doc-spec name="odf" version="1.1" section="17.4" 
+				use="required">ODF 1.1 Packages, MIME stream</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.zip.mime.noextra" 
+				application="any"
+				aspect="data" processing="write">
+			<description>The MIME stream should not use an extra header</description>
+			<doc-spec name="odf" version="1.1" section="17.4" 
+				use="required">ODF 1.1 Packages, MIME stream</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.zip.preview" 
+				application="any"
+				aspect="data" processing="write">
+			<description>The ZIP should contain a PNG preview image Thumbnails/thumbnail.png</description>
+			<doc-spec name="odf" version="1.1" section="17.6" 
+				use="recommended">ODF 1.1 Preview image</doc-spec>
+			<other-spec name="png"
+					use="required">PNG</other-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.zip.preview.24bit" 
+				application="any"
+				aspect="data" processing="write">
+			<description>The PNG must be 24 bit, non-interlaced, full alpha transparency</description>
+			<doc-spec name="odf" version="1.1" section="17.6" 
+				use="required">ODF 1.1 Preview image</doc-spec>
+			<other-spec name="freedesktop"
+					use="required">Freedesktop TMS</other-spec>
+		</test>	
+		<test xml:id="odf.t.fedict.1.zip.preview.size" 
+				application="any"
+				aspect="data" processing="write">
+			<description>The PNG must be 128x128</description>
+			<doc-spec name="odf" version="1.1" section="17.6" 
+				use="required">ODF 1.1 Preview image</doc-spec>
+			<other-spec name="freedesktop"
+					use="required">Freedesktop TMS</other-spec>
+		</test>	
+		<test xml:id="odf.t.fedict.1.zip.mime.text" 
+				application="text"
+				aspect="data" processing="write">
+			<description>For a text document, the MIME type in the MIME stream should be application/vnd.oasis.opendocument.text</description>
+			<doc-spec name="odf" version="1.1" section="1.7" 
+				use="encouraged">ODF 1.1 Introduction, MIME types and file name extensions</doc-spec>
+			<doc-spec name="odf" version="1.1" section="17.4" 
+				use="encouraged">ODF 1.1 Packages, MIME stream</doc-spec>
+			<doc-spec name="odf" version="1.1" section="Appendix C" 
+				use="encouraged">ODF 1.1 MIME types and file name extensions</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.zip.mime.spreadsheet" 
+				application="spreadsheet"
+				aspect="data" processing="write">
+			<description>For a spreadsheet, the MIME type in the MIME stream should be application/vnd.oasis.opendocument.spreadsheet</description>
+			<doc-spec name="odf" version="1.1" section="1.7" 
+				use="encouraged">ODF 1.1 Introduction, MIME types and file name extensions</doc-spec>
+			<doc-spec name="odf" version="1.1" section="17.4" 
+				use="encouraged">ODF 1.1 Packages, MIME stream</doc-spec>
+			<doc-spec name="odf" version="1.1" section="Appendix C" 
+				use="encouraged">ODF 1.1 MIME types and file name extensions</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.zip.mime.presentation" 
+				application="presentation"
+				aspect="data" processing="write">
+			<description>For a presentation, the MIME type in the MIME stream should be application/vnd.oasis.opendocument.presentation</description>
+			<doc-spec name="odf" version="1.1" section="1.7" 
+				use="encouraged">ODF 1.1 Introduction, MIME types and file name extensions</doc-spec>
+			<doc-spec name="odf" version="1.1" section="17.4" 
+				use="encouraged">ODF 1.1 Packages, MIME stream</doc-spec>
+			<doc-spec name="odf" version="1.1" section="Appendix C" 
+				use="encouraged">ODF 1.1 MIME types and file name extensions</doc-spec>
+		</test>					
+		<test xml:id="odf.t.fedict.1.ext.text" 
+				application="text"
+				aspect="data" processing="write">
+			<description>For a text document, the file extension should be .odt</description>
+			<doc-spec name="odf" version="1.1" section="1.7" 
+				use="encouraged">ODF 1.1 Introduction, MIME types and file name extensions</doc-spec>
+			<doc-spec name="odf" version="1.1" section="Appendix C" 
+				use="encouraged">ODF 1.1 MIME types and file name extensions</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.ext.spreadsheet" 
+				application="spreadsheet"
+				aspect="data" processing="write">
+			<description>For a spreadsheet, the file extension should be .ods</description>
+			<doc-spec name="odf" version="1.1" section="1.7" 
+				use="encouraged">ODF 1.1 Introduction, MIME types and file name extensions</doc-spec>
+			<doc-spec name="odf" version="1.1" section="Appendix C" 
+				use="encouraged">ODF 1.1 MIME types and file name extensions</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.ext.presentation" 
+				application="presentation"
+				aspect="data" processing="write">
+			<description>For a presentation, the MIME type in the MIME stream should be .odp</description>
+			<doc-spec name="odf" version="1.1" section="1.7" 
+				use="encouraged">ODF 1.1 Introduction, MIME types and file name extensions</doc-spec>
+			<doc-spec name="odf" version="1.1" section="Appendix C" 
+				use="encouraged">ODF 1.1 MIME types and file name extensions</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.zip.content" 
+				application="any"
+				aspect="data" processing="write">
+			<description>The ZIP should contain a content.xml</description>
+			<doc-spec name="odf" version="1.1" section="2.1" 
+				use="required">ODF 1.1 Document roots</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.zip.content.version" 
+				application="any"
+				aspect="data" processing="write">
+			<description>The office:document-content takes an office:version="1.1"</description>
+			<doc-spec name="odf" version="1.1" section="2.1" 
+				use="recommended">ODF 1.1 Document roots</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.zip.meta" 
+				application="any"
+				aspect="data" processing="write">
+			<description>The ZIP should contain a meta.xml</description>
+			<doc-spec name="odf" version="1.1" section="2.1" 
+				use="required">ODF 1.1 Document roots</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.zip.meta.version" 
+				application="any"
+				aspect="data" processing="write">
+			<description>The office:document-meta takes an office:version="1.1"</description>
+			<doc-spec name="odf" version="1.1" section="2.1" 
+				use="recommended">ODF 1.1 Document roots</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.meta.generator" 
+				application="any"
+				aspect="data" processing="write">
+			<description>meta:generator contains a string that identifies the application</description>
+			<doc-spec name="odf" version="1.1" section="3.1.1" 
+				use="recommended">ODF 1.1 Predefined metadata, generator</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.meta.initcreator" 
+				application="any"
+				aspect="data" processing="write">
+			<description>meta:initial-creator specifies the name of the person who created the document</description>
+			<doc-spec name="odf" version="1.1" section="3.1.6" 
+				use="recommended">ODF 1.1 Predefined metadata, initial creator</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.meta.creator" 
+				application="any"
+				aspect="data" processing="write">
+			<description>dc:creator specifies the name of the person who last modified the document</description>
+			<doc-spec name="odf" version="1.1" section="3.1.7" 
+				use="recommended">ODF 1.1 Predefined metadata, creator</doc-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.meta.createdate" 
+				application="any"
+				aspect="data" processing="write">
+			<description>meta:creation-date specifies the date and time when the document was created in YYYY-MM-DDThh:mm:ss</description>
+			<doc-spec name="odf" version="1.1" section="3.1.9" 
+				use="recommended">ODF 1.1 Predefined metadata, creation date and time</doc-spec>
+			<other-spec name="xmlschema" part="2"
+					use="required">XML Schema Part 2: data types</other-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.meta.modified" 
+				application="any"
+				aspect="data" processing="write">
+			<description>dc:date specifies the date and time when the document was last modified in YYYY-MM-DDThh:mm:ss</description>
+			<doc-spec name="odf" version="1.1" section="3.1.10" 
+				use="recommended">ODF 1.1 Predefined metadata, modification time and date</doc-spec>
+			<other-spec name="xmlschema" part="2"
+					use="required">XML Schema Part 2: data types</other-spec>
+		</test>
+		<test xml:id="odf.t.fedict.1.meta.cycles" 
+				application="any"
+				aspect="data" processing="write">
+			<description>meta:editing-cycles specifies the number of editing cycles (in this case: 1)</description>
+			<doc-spec name="odf" version="1.1" section="3.1.16" 
+				use="recommended">ODF 1.1 Predefined metadata, editing cycles</doc-spec>
+		</test>
+	</test-group>
+</doctest>
