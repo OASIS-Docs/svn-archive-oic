@@ -1,0 +1,11 @@
+# test.txt 1.00                                UTF-8                       dh:2009-02-17
+
+#                                      TEST DOCUMENT FOR SVN ACCESS
+#                                      ############################
+
+This is just a little test, using WebDAV directly from a Windows work station.  This is
+probably not enough to work through the SVN protocol.  I have not had to log on yet and
+that makes me suspicious immediately.
+
+# $Header:   $
+#                                      ### end of test.txt ###
