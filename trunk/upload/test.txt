@@ -1,4 +1,4 @@
-# test.txt 1.03                                 UTF-8                       dh:2009-02-19
+# test.txt 1.04                                 UTF-8                       dh:2009-02-19
 
 #                                      TEST DOCUMENT FOR SVN ACCESS
 #                                      ############################
@@ -6,6 +6,22 @@
 This is just a little test, using WebDAV directly from a Windows work station.  This is
 probably not enough to work through the SVN protocol.  I have not had to log on yet and
 that makes me suspicious immediately.
+
+    UPDATE #4: Setting MIME Types works great.  In particular, setting image/png for the
+image file I uploaded now has it open in browsers rather than offered up as a download.
+(You can still get it to download by doing whatever your browser needs to download instead
+of display.)  
+    The WebDAV without DeltaV access that works using FrontPage 2003 (and perhaps other
+Windows-based WebDAV functions) has a nice synchronization method that syncs bidirectionally,
+sort of like an update followed by a commit, I suppose.  But, since that won't work on 
+SourceForge SVN code projects (I tried), I installed TortoiseSVN and I've been using that
+to set properties, such as svn:mime-type, and manage a working folder.  
+    It looks like it is all right to have my working folder (a share on my SOHO server) 
+be configured as both an SVN working folder and a FrontPage extensions local web folder 
+that FrontPage knows how to manage as a working folder against a WebDAV server.  I don't
+think that is particulary useful, just not harmful.
+    I have extensive how-to notes on configuring TortoiseSVN to work with the oic SVN
+repository.  I will figure out what to do with those some other time.
 
     UPDATE #3: It looks like labels are not updated in the OASIS SVN.  That is the
 recommendation of many experts.  I have, however, set the svn:mimetype for this commit,
@@ -32,6 +48,7 @@ trying SVN keyword expansion, below, just to see if it is enabled.
   
 
 
+1.04 2009-02-19T22:25Z Reflect my now using TortoiseSVN to access the oic SVN repository.
 1.03 2009-02-19T19:31Z Set the svn:mime-type after doing a check-out via TortoiseSVN.
      This update is to establish that MIME type and also see an check-in via SVN rather
      than via WebDAV non-DeltaV
