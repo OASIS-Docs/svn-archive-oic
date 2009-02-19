@@ -1,4 +1,4 @@
-# test.txt 1.02                                 UTF-8                       dh:2009-02-17
+# test.txt 1.03                                 UTF-8                       dh:2009-02-19
 
 #                                      TEST DOCUMENT FOR SVN ACCESS
 #                                      ############################
@@ -6,6 +6,13 @@
 This is just a little test, using WebDAV directly from a Windows work station.  This is
 probably not enough to work through the SVN protocol.  I have not had to log on yet and
 that makes me suspicious immediately.
+
+    UPDATE #3: It looks like labels are not updated in the OASIS SVN.  That is the
+recommendation of many experts.  I have, however, set the svn:mimetype for this commit,
+so that my use of UTF-8 is recorded.  This can create a disconnect in DIF operations,
+but mainly it is just to have any special characters be displayed properly when this
+file is viewed directly from the repository, and possibly when saved to a local 
+computer.
 
     UPDATE #2: I am attempting to see if SVN will update the Id label on this file.  It
 might not without knowing the MIME type of the file.  I hadn't thought to see if I could
@@ -25,7 +32,10 @@ trying SVN keyword expansion, below, just to see if it is enabled.
   
 
 
-1.01 2009-02-19T02:58Z Attempted to have the Id label expand, but I may need to do more
+1.03 2009-02-19T19:31Z Set the svn:mime-type after doing a check-out via TortoiseSVN.
+     This update is to establish that MIME type and also see an check-in via SVN rather
+     than via WebDAV non-DeltaV
+1.02 2009-02-19T02:58Z Attempted to have the Id label expand, but I may need to do more
      to establish the MIME type of this file before SVN will touch it, if labels enabled.
 1.01 2009-02-18T03:46Z Updated the file to reflect the success in uploading it, so I
      can now see how the update synchronizes to the upload folder.
