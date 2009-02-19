@@ -1,4 +1,4 @@
-# test.txt 1.01                                UTF-8                       dh:2009-02-17
+# test.txt 1.02                                 UTF-8                       dh:2009-02-17
 
 #                                      TEST DOCUMENT FOR SVN ACCESS
 #                                      ############################
@@ -7,7 +7,12 @@ This is just a little test, using WebDAV directly from a Windows work station.  
 probably not enough to work through the SVN protocol.  I have not had to log on yet and
 that makes me suspicious immediately.
 
-    UPDATE: My initial WebDAV access was read-only and it wouldn't let me 
+    UPDATE #2: I am attempting to see if SVN will update the Id label on this file.  It
+might not without knowing the MIME type of the file.  I hadn't thought to see if I could
+add a Unix recognition "#!" in the first line.  Not sure what to use for plaintext.  I 
+will see what this does without that.
+
+    UPDATE #1: My initial WebDAV access was read-only and it wouldn't let me 
 copy anything to the site.  However, having added the site to my Network Neighborhood, 
 I was able to open it in FrontPage 2003, configuring FrontPage to use WebDAV.  That got
 me a local copy of the oic SVN site on my SOHO Windows Home Server.  I was able to put
@@ -20,10 +25,11 @@ trying SVN keyword expansion, below, just to see if it is enabled.
   
 
 
-
+1.01 2009-02-19T02:58Z Attempted to have the Id label expand, but I may need to do more
+     to establish the MIME type of this file before SVN will touch it, if labels enabled.
 1.01 2009-02-18T03:46Z Updated the file to reflect the success in uploading it, so I
      can now see how the update synchronizes to the upload folder.
 1.00 2009-02-18T02:18Z Created a small test file to attempt to upload to oic SVN.
 
-# $Id$
+# $Id: $
 #                                      ### end of test.txt ###
