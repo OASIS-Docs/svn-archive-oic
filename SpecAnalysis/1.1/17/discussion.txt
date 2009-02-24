@@ -1,21 +1,21 @@
- ## Discussion.txt 1.00              UTF-8                     dh:2009-02-23
- ##
- ##        DISCUSSION: SpecAnalysis of ODF 1.1 Chapter 17 Packages
- ##        #######################################################
- ##
- ## This is a wiki format page that was created as part of editing and
- ## reorganization of the OIC Wiki page that is found at
- ## <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/Discussion>.
- ##
- ## WARNING: This page is not synchronized with the Wiki.  Since this page
- ##    was created, there could have been independent modifications to the
- ##    wiki page.  There can be modifications here that are not (yet)
- ##    synchronized with the wiki page.  Preservation on the SVN is a side-
- ##    effect of backup to off-line editing for the wiki and need not be
- ##    current.
- ##
- ## As compensation, these pages are often easier to access and review to
- ## see how different aspects of the Wiki structure are handled.
+## Discussion.txt 1.01               UTF-8                     dh:2009-02-23
+##
+##        DISCUSSION: SpecAnalysis of ODF 1.1 Chapter 17 Packages
+##        #######################################################
+##
+## This is a wiki format page that was created as part of editing and
+## reorganization of the OIC Wiki page that is found at
+## <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/Discussion>.
+##
+## WARNING: This page is not synchronized with the Wiki.  Since this page
+##    was created, there could have been independent modifications to the
+##    wiki page.  There can be modifications here that are not (yet)
+##    synchronized with the wiki page.  Preservation on the SVN is a side-
+##    effect of backup to off-line editing for the wiki and need not be
+##    current.
+##
+## As compensation, these pages are often easier to access and review to
+## see how different aspects of the Wiki structure are handled.
 
  * [wiki:self:SpecAnalysis Specification Analysis]
    * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
@@ -29,7 +29,8 @@
          (discussed [wiki:self:SpecAnalysis/1.1/17/2/Discussion here])
        * [wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]
        * [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
-       * [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
+       * [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within
+         Packages]
        * [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
        * [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
        . [wiki:self:SpecAnalysis/1.1/17/sample Sample Manifest]
@@ -221,7 +222,8 @@ The current structure of this material is as follows:
    off-line and checked into the oic SVN repository at
    <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/>.
  * Bring the preserved page back into the Wiki to make sure that the re-
-   flowed content still works. @SIG@
+   flowed content still works. It didn't and a different approach is
+   needed. (The wiki-page update was cancelled, so no harm resulted.)
  * TO DO:
    * Discuss the problem of redirects and the selective combination of
      material on the same wiki page to avoid excessive fragmentation of the
@@ -258,10 +260,12 @@ The current structure of this material is as follows:
      this page under source control and then reorganizing it.
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+## 1.01 2009-02-23-20:07 Touched-up before moving to the Wiki.  This is
+##      unsuccessful because of indentations in the plaintext.
 ## 1.00 2009-02-23-20:03 Reflow the wikiText file into a plaintext file
 ##      that should produce exactly the same content, even though decorated
 ##      with comments, prettied up, and placed under source control.
-
-## $Id$
+##
+##      $Id$
 ##                ### end of discussion.txt ###
 
