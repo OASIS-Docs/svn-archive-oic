@@ -1,4 +1,4 @@
-# test.txt 1.05                      UTF-8                     dh:2009-02-24
+# test.txt 1.06                      UTF-8                     dh:2009-02-24
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                          TEST DOCUMENT FOR SVN ACCESS
@@ -7,12 +7,24 @@
 This is just a little test, using WebDAV directly from a Windows work
 station.  This is probably not enough to work through the SVN protocol.
 I have not had to log on yet and that makes me suspicious immediately.
+SVN (rather than WebDAV non-DeltaV) is now in use, using the TortoiseSVN
+client.  While not all features of SVN can be exercised, I haven't needed
+any of the missing ones so far (2009-02-24).
+
+
+    UPDATE #6: I have managed to turn on local expansion of SVN labels.
+The attempt to automatically add svn:mime-type=text/plain;charset=UTF-8
+failed because the config file processor does not recognize quoted strings
+and the embedded ";" derails it.  There's another possibility for automatic
+MIME-type detection that I may try later.  Until I have that working, I will
+set the property manually.
 
     UPDATE #5: Just some touch-ups.  I had my ruler wrong, so I am reflow-
 ing the text to fit my 76-column ruler, now shown above.  I am also seeing
 if I can turn on the Id label using svn:keywords.  I am also experimenting
 with automatic properties but there is a problem with MIME types also
 having ;-separated parameters.  I'm going to see if quotes work.
+
     UPDATE #4: Setting MIME Types works great.  In particular, setting
 image/png for the image file I uploaded now has it open in browsers rather
 than offered up as a download.  (You can still get it to download by doing
@@ -57,7 +69,9 @@ synchronize the two locations.  The synchronization worked.
     I am now using this modification to see what synchronizing will do.  I
 am also trying SVN keyword expansion, below, just to see if it is enabled.
 
-
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1.06 2009-02-24T01:19Z Report on current outcome of experiments.  Automatic
+     setting of *.txt charset as part of the svn:mime-type failed.
 1.05 2009-02-24T00:33Z Clean up text-file layout and try more svn: property
      settings and config options.
 1.04 2009-02-19T22:25Z Reflect my now using TortoiseSVN to access the oic
