@@ -1,4 +1,4 @@
-## Discussion.txt 1.02               UTF-8                     dh:2009-02-23
+## Discussion.txt 1.03               UTF-8                     dh:2009-02-23
 ##
 ##        DISCUSSION: SpecAnalysis of ODF 1.1 Chapter 17 Packages
 ##        #######################################################
@@ -19,18 +19,13 @@
 
  * [wiki:self:SpecAnalysis Specification Analysis]
    * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
-     * '''[wiki:self:SpecAnalysis/1.1/17 17 Packages]''' (discussed on this
-page)
-       . '''''[wiki:self:SpecAnalysis/1.1/17/Discussion Discuss this
-Chapter]''''' (this page)
-       * '''[wiki:self:SpecAnalysis/1.1/17#a17.1 17.1 Introduction]'''
-(also discussed on this page)
-       * [wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure]
-(discussed [wiki:self:SpecAnalysis/1.1/17/2/Discussion here])
+     * '''[wiki:self:SpecAnalysis/1.1/17 17 Packages]''' (discussed on this page)
+       . '''''[wiki:self:SpecAnalysis/1.1/17/Discussion Discuss this Chapter]''''' (this page)
+       * '''[wiki:self:SpecAnalysis/1.1/17#a17.1 17.1 Introduction]''' (also discussed on this page)
+       * [wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure] (discussed [wiki:self:SpecAnalysis/1.1/17/2/Discussion here])
        * [wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]
        * [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
-       * [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within
-Packages]
+       * [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
        * [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
        * [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
        . [wiki:self:SpecAnalysis/1.1/17/sample Sample Manifest]
@@ -46,43 +41,30 @@ Packages]
 [[Anchor(d17-s2)]][#d17-s2 §]
 == 2. Discussion Organization ==
 
- . [tbd] Explanation of where the other Discussion bits are and also what
-goes here, separate from the analysis pages and their links to
-information on conformance, interpretation, known practice, confirmation
-tests, conformance/support tests, and interoperability
-approaches/guidelines/profiles
+ . [tbd] Explanation of where the other Discussion bits are and also what goes here, separate from the analysis pages and their links to information on conformance, interpretation, known practice, confirmation tests, conformance/support tests, and interoperability approaches/guidelines/profiles
 
 [[Anchor(d17-s3)]][#d17-s3 §]
 == 3. Identification of Prerequisites ==
 
-Here are other sections that contain material on which analysis of Section
-17 will depend (and vice versa):
+Here are other sections that contain material on which analysis of Section 17 will depend (and vice versa):
 
  * In section [wiki:self:SpecAnalysis/1.1/1 1, Introduction]
    * [wiki:self:SpecAnalysis/1.1/1/3 1.3 Namespaces]
-   * [wiki:self:SpecAnalysis/1.1/1/5 1.5 Document Processing and
-     Conformance]
-   * [wiki:self:SpecAnalysis/1.1/1/7 1.7 MIME Types and File Name
-     Extensions]
+   * [wiki:self:SpecAnalysis/1.1/1/5 1.5 Document Processing and      Conformance]
+   * [wiki:self:SpecAnalysis/1.1/1/7 1.7 MIME Types and File Name      Extensions]
  * In section [wiki:self:SpecAnalysis/1.1/2 2, Document Structure]
    * [wiki:self:SpecAnalysis/1.1/2/1 2.1 Document Roots]
-     * [wiki:self:SpecAnalysis/1.1/2/1/1 2.1.1 Document Root Element Content
-       Model]
+     * [wiki:self:SpecAnalysis/1.1/2/1/1 2.1.1 Document Root Element Content        Model]
        . relationship to schema important here
      * [wiki:self:SpecAnalysis/1.1/2/1/2 2.1.2 Document Root Attributes]
    * [wiki:self:SpecAnalysis/1.1/2/2 2.2 Document Metadata]
    * [wiki:self:SpecAnalysis/1.1/2/3 2.3 Body Element and Document Types]
  * [wiki:self:SpecAnalysis/1.1/B Appendix B. References]
- * [wiki:self:SpecAnalysis/1.1/C Appendix C. MIME Types and File Name
-   Extensions (Non Normative)]
- * [wiki:self:SpecAnalysis/1.1/D Appendix D. Core Features Sets
-   (Non Normative)]
+ * [wiki:self:SpecAnalysis/1.1/C Appendix C. MIME Types and File Name    Extensions (Non Normative)]
+ * [wiki:self:SpecAnalysis/1.1/D Appendix D. Core Features Sets (Non Normative)]
    . tangentially relevant
 
-The analysis here may need to be checked against those materials (including
-references cited in Chapter 17) in order to establish the complete picture
-of the interdependency between the Packages chapter and other portions of
-the specification.
+The analysis here may need to be checked against those materials (including references cited in Chapter 17) in order to establish the complete picture of the interdependency between the Packages chapter and other portions of the specification.
 
 [[Anchor(d17-s4)]][#d17-s4 §]
 == 4. Discussion Topics ==
@@ -90,74 +72,38 @@ the specification.
 [[Anchor(d17-s4.1)]][#d17-s4.1 §]
 === 4.1 Requirement for Packages ===
 
- * Most (if not all) ODF-applications are using packages, although they are
- optional, maybe the spec should be changed so that ODF-applications SHALL
- support packages, but MAY support single-XML documents --
- [mailto:bart.hanssens@fedic.be bart.hanssens]
- [[DateTime(2009-01-21T08:29:55Z)]]
+ * Most (if not all) ODF-applications are using packages, although they are  optional, maybe the spec should be changed so that ODF-applications SHALL  support packages, but MAY support single-XML documents --  [mailto:bart.hanssens@fedic.be bart.hanssens]  [[DateTime(2009-01-21T08:29:55Z)]]
 
- * The optionality is provided descriptively (as is so much here), in the
-   [wiki:self:SpecAnalysis/1.1/17#a17-p1 first sentence] of the chapter.
-   Normative language is not used.  The current drafts for ODF 1.2 do have
-   the normative provision that Bart suggests.  For me, I think we want to
-   also verify exactly what the situation is for ODF 1.1 (-- ["orcmid"]
-   [[DateTime(2009-02-17T04:02:27Z)]]):
-   * What the normative situation is here, taking into account possible
-     inconsistency with other portions of the specification
+ * The optionality is provided descriptively (as is so much here), in the    [wiki:self:SpecAnalysis/1.1/17#a17-p1 first sentence] of the chapter.    Normative language is not used.  The current drafts for ODF 1.2 do have    the normative provision that Bart suggests.  For me, I think we want to    also verify exactly what the situation is for ODF 1.1 (-- ["orcmid"]    [[DateTime(2009-02-17T04:02:27Z)]]):
+   * What the normative situation is here, taking into account possible      inconsistency with other portions of the specification
    * What the practice is, as Bart observes
-   * How to confirm support for ODF packages and what tests might be used to
-     accomplish that
+   * How to confirm support for ODF packages and what tests might be used to      accomplish that
    * What recommendations there might be to the ODF TC
-   * What we might say in terms of a core profile that seems to lie at the
-     heart of ODF (1.1) support
+   * What we might say in terms of a core profile that seems to lie at the      heart of ODF (1.1) support
 
 [[Anchor(d17-s4.2)]][#d17-s4.2 §]
 === 4.2 Rationale for Packages ===
 
- * [tbd] There is some confusion in the first paragraph of 17.1 in
-   attempting to provide a rationale for packages.  It is merely
-   descriptive, but it would be nice to have a better explanation for
-   ourselves as part of the analysis. -- ["orcmid"]
-   [[DateTime(2009-02-17T04:57:37Z)]]
+ * [tbd] There is some confusion in the first paragraph of 17.1 in    attempting to provide a rationale for packages.  It is merely    descriptive, but it would be nice to have a better explanation for    ourselves as part of the analysis. -- ["orcmid"]    [[DateTime(2009-02-17T04:57:37Z)]]
 
 [[Anchor(d17-s4.3)]][#d17-s4.3 §]
 === 4.3 Normative Use of Zip, [ZIP], etc. ===
 
- * In the first paragraph of 17.1, the mention of "standard Zip" is
-   inappropriate although the descriptive use here is without normative
-   force in any case. -- ["orcmid"] [[DateTime(2009-02-17T05:03:15Z)]]
+ * In the first paragraph of 17.1, the mention of "standard Zip" is    inappropriate although the descriptive use here is without normative    force in any case. -- ["orcmid"] [[DateTime(2009-02-17T05:03:15Z)]]
 
 [[Anchor(d17-s4.4)]][#d17-s4.4 §]
 === 4.4 Use of File and Directory/Folder Nomenclature ===
 
- * The first and second paragraph of 17.1 mention files and, elsewhere,
-   there are mentions of streams and sometimes subfiles.  There is also
-   mention of folders.  None of these match the description of the Zip
-   format, which make reconciliation of dependencies with other
-   specifications used normatively (e.g., for IRIs, XML documents, and Zip
-   packages in particular) unclear.  In particular, there is no folder
-   structure within a Zip file and the content items are not refered to as
-   files.
+ * The first and second paragraph of 17.1 mention files and, elsewhere,   there are mentions of streams and sometimes subfiles.  There is also    mention of folders.  None of these match the description of the Zip    format, which make reconciliation of dependencies with other    specifications used normatively (e.g., for IRIs, XML documents, and Zip    packages in particular) unclear.  In particular, there is no folder    structure within a Zip file and the content items are not refered to as    files.
 
- * I am not clear how much clarification of this is needed to explain the
-   intepretation and normative characteristic of ODF packages, but we must
-   be on the alert about that.  -- ["orcmid"]
-   [[DateTime(2009-02-17T05:03:15Z)]]
+ * I am not clear how much clarification of this is needed to explain the    intepretation and normative characteristic of ODF packages, but we must    be on the alert about that.  -- ["orcmid"]    [[DateTime(2009-02-17T05:03:15Z)]]
 
 [[Anchor(d17-s4.5)]][#d17-s4.5 §]
 === 4.5 Oversimplifications and Imprecision ===
 
- * Account for the inaccuracies and oversimplifications in statements here.
-   We need a better explanation to ourselves so we can make sure we
-   understand the coverage of the subject and its elements, even though
-   there is weak normative reliance on them.  We will also need to reconcile
-   with statements that are made elsewhere in the specification that collide
-   with and/or reinforce the statements here. -- ["orcmid"]
-   [[DateTime(2009-02-17T05:18:24Z)]]
+ * Account for the inaccuracies and oversimplifications in statements here.    We need a better explanation to ourselves so we can make sure we    understand the coverage of the subject and its elements, even though    there is weak normative reliance on them.  We will also need to reconcile  with statements that are made elsewhere in the specification that collide   with and/or reinforce the statements here. -- ["orcmid"]    [[DateTime(2009-02-17T05:18:24Z)]]
 
- * Section 17.1 is merely descriptive and has no normative power.  Discuss
-   this and include in the analysis.  -- ["orcmid"]
-   [[DateTime(2009-02-16T16:44:43Z)]]
+ * Section 17.1 is merely descriptive and has no normative power.  Discuss   this and include in the analysis.  -- ["orcmid"]    [[DateTime(2009-02-16T16:44:43Z)]]
 
 [[Anchor(d17-s5)]][#d17-s5 §]
 == 5. Construction and Editing Notes ==
@@ -165,101 +111,50 @@ the specification.
 These are notes on the construction and editing going on at this level.
 
 The current structure of this material is as follows:
- * There is navigation information above the title, to help with context and
-   browsing
- * There is a page title that identifies the portion of specification that
-   has its top level here
+ * There is navigation information above the title, to help with context and browsing
+ * There is a page title that identifies the portion of specification that  has its top level here
  * There is the quoted material, ended with a horizontal bar
- * There is, at the bottom, further navigation information, especially to
-   children or siblings
- * Below the next horizontal bar is linkage to other things, if necessary.
-   There is nothing like that figured out at this point, and so that
-   material and the related horizontal bar is missing.
- * Below the final horizontal bar are notes by the editor of the page or a
-   linkage to a place where the editing history, additional work items, and
-   so on are found.
+ * There is, at the bottom, further navigation information, especially to    children or siblings
+ * Below the next horizontal bar is linkage to other things, if necessary.   There is nothing like that figured out at this point, and so that   material and the related horizontal bar is missing.
+ * Below the final horizontal bar are notes by the editor of the page or a    linkage to a place where the editing history, additional work items, and    so on are found.
  * The block below here is representative of such material.
 ----
 [[Anchor(d17-d)]][#d17-d §]
 = Editing Diary =
- * Experimenting with hierarchical up-links to preserve context, --
-   ["orcmid"] [[DateTime(2009-01-18T04:01:10Z)]]
- * Adding the initial text and experimenting with perma-link anchors --
-   ["orcmid"] [[DateTime(2009-01-18T04:48:56Z)]]
- * Complete the text and link to the continuing/subordinate sections, trying
-   ways to set off the transcluded material from the specification and the
-   annotative and navigational material -- ["orcmid"]
-   [[DateTime(2009-01-18T05:11:34Z)]]
- * Adjust slightly to be more consistent with the evolving structure of
-   other pages -- ["orcmid"] [[DateTime(2009-01-18T23:42:48Z)]]
- * Switched to the heavier bullets so that recognition as permalinks and
-   clicking is easier -- ["orcmid"] [[DateTime(2009-01-18T23:45:48Z)]]
- * The redirect for 17.1 works, but it comes back to 17 (fragment references
-   in the redirect are translated to URL-encodings and fail).  To edit the
-   17.1 page to have real content (not useful in this case), use the URL
-   . http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/1?action=edit  --
-   ["orcmid"] [[DateTime(2009-01-19T00:32:41Z)]]
- * Expanded the navigation information at the top to include the immediate
-   subsections (and 17.1) in this case.  Put 17.1 at the bottom just for
-   completeness, rather than have people wonder about the omission. --
-   ["orcmid"] [[DateTime(2009-01-19T00:46:07Z)]]
- * Style adjustment and corrections to the prologue navigation structure and
-   the links following the first paragraph -- ["orcmid"]
-   [[DateTime(2009-01-20T01:56:39Z)]]
- * Came up with links to references that look all right -- ["orcmid"]
-   [[DateTime(2009-02-13T05:03:28Z)]]
- * Moved the editing diary for the Chapter 17 page to here -- ["orcmid"]
-   [[DateTime(2009-02-17T04:46:56Z)]]
- * Adjusted style slightly and use the style on this discussion page also.
-   -- ["orcmid"] [[DateTime(2009-02-17T04:57:37Z)]]
- * Moved items from the TODO that are not about the construction of the
-   analysis but on analysis topics themselves to the discussion and off the
-   TODO list. -- ["orcmid"] [[DateTime(2009-02-17T05:18:24Z)]]
- * Added the Sample Manifest to the outline of this section on the top
-   context.  It is shown here as an un-numbered final section of Chapter 17
-   rather than tucked in as part of 17.7.6 Interation Count.
- * Preserve this page as a reflowed discussion.txt file that was updated
-   off-line and checked into the oic SVN repository at
-   <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/>.
- * Bring the preserved page back into the Wiki to make sure that the re-
-   flowed content still works. It didn't and a different approach is
-   needed. (The wiki-page update was cancelled, so no harm resulted.)
+ * Experimenting with hierarchical up-links to preserve context, --    ["orcmid"] [[DateTime(2009-01-18T04:01:10Z)]]
+ * Adding the initial text and experimenting with perma-link anchors --    ["orcmid"] [[DateTime(2009-01-18T04:48:56Z)]]
+ * Complete the text and link to the continuing/subordinate sections, trying    ways to set off the transcluded material from the specification and the    annotative and navigational material -- ["orcmid"]    [[DateTime(2009-01-18T05:11:34Z)]]
+ * Adjust slightly to be more consistent with the evolving structure of    other pages -- ["orcmid"] [[DateTime(2009-01-18T23:42:48Z)]]
+ * Switched to the heavier bullets so that recognition as permalinks and clicking is easier -- ["orcmid"] [[DateTime(2009-01-18T23:45:48Z)]]
+ * The redirect for 17.1 works, but it comes back to 17 (fragment references    in the redirect are translated to URL-encodings and fail).  To edit the    17.1 page to have real content (not useful in this case), use the URL
+   . http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/1?action=edit  --    ["orcmid"] [[DateTime(2009-01-19T00:32:41Z)]]
+ * Expanded the navigation information at the top to include the immediate    subsections (and 17.1) in this case.  Put 17.1 at the bottom just for    completeness, rather than have people wonder about the omission. --    ["orcmid"] [[DateTime(2009-01-19T00:46:07Z)]]
+ * Style adjustment and corrections to the prologue navigation structure and    the links following the first paragraph -- ["orcmid"]    [[DateTime(2009-01-20T01:56:39Z)]]
+ * Came up with links to references that look all right -- ["orcmid"]    [[DateTime(2009-02-13T05:03:28Z)]]
+ * Moved the editing diary for the Chapter 17 page to here -- ["orcmid"]    [[DateTime(2009-02-17T04:46:56Z)]]
+ * Adjusted style slightly and use the style on this discussion page also.    -- ["orcmid"] [[DateTime(2009-02-17T04:57:37Z)]]
+ * Moved items from the TODO that are not about the construction of the    analysis but on analysis topics themselves to the discussion and off the    TODO list. -- ["orcmid"] [[DateTime(2009-02-17T05:18:24Z)]]
+ * Added the Sample Manifest to the outline of this section on the top    context.  It is shown here as an un-numbered final section of Chapter 17    rather than tucked in as part of 17.7.6 Interation Count.
+ * Preserve this page as a reflowed discussion.txt file that was updated    off-line and checked into the oic SVN repository at    <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/>.
+ * Bring the preserved page back into the Wiki to make sure that the reflowed content still works. It didn't and a different approach is    needed. (The wiki-page update was cancelled, so no harm resulted.)
  * TO DO:
-   * Discuss the problem of redirects and the selective combination of
-     material on the same wiki page to avoid excessive fragmentation of the
-     treatment. -- ["orcmid"] [[DateTime(2009-02-16T16:46:22Z)]]
-   * Reflect the adjusted style and the use of discussion pages for the
-     subordinate sections of this chapter. -- ["orcmid"]
-     [[DateTime(2009-02-17T05:18:24Z)]]
-   * Fill in the Discussion Approach and Discussion Organization sections.
-     The context at the top of the page provides guidance as well --
-     ["orcmid"] [[DateTime(2009-02-17T05:18:24Z)]]
-   * Cross-reference the mentions of sections and paragraphs of 17 and 17.1
-     to those places.
-   * Cross-reference related discussions at lower levels from the discussion
-     items here.
-   * Some of the Discussion material on approach and organization might
-     belong at the top level (at least SpecAnalysis/1.1/Discussion) rather
-     than here, once the dust settles. -- ["orcmid"]
-     [[DateTime(2009-02-17T05:24:27Z)]]
-   * Also eflect information related to construction and how to make these
-     pages at a higher level at some point. -- ["orcmid"]
-     [[DateTime(2009-02-17T05:24:27Z)]]
-   * Add Sample Manifest to the navigation and contexts of all of the
-     subordinate files -- ["orcmid"] [[DateTime(2009-02-17T05:58:21Z)]]
-   * Make a note and link at the end of 17.7.6 Key Derivation, after the
-     Iteration Count, to indicate that the Sample Manifest is in a different
-     section.
-   * Find all of the places where packages are mentioned elsewhere in the
-     specification, to expand on the prerequisites/[inter]dependencies --
-     ["orcmid"] [[DateTime(2009-02-20T04:58:29Z)]]
-   * Reorganize this discussion page along the lines of the discussion for
-     17.2 and then continue that format in provision of additional
-     discussion pages. -- ["orcmid"] [[DateTime(2009-02-22T22:02:10Z)]]
-   * Experiment with off-line composition of larger wiki pages by placing
-     this page under source control and then reorganizing it.
+   * Discuss the problem of redirects and the selective combination of      material on the same wiki page to avoid excessive fragmentation of the      treatment. -- ["orcmid"] [[DateTime(2009-02-16T16:46:22Z)]]
+   * Reflect the adjusted style and the use of discussion pages for the      subordinate sections of this chapter. -- ["orcmid"]      [[DateTime(2009-02-17T05:18:24Z)]]
+   * Fill in the Discussion Approach and Discussion Organization sections.   The context at the top of the page provides guidance as well --      ["orcmid"] [[DateTime(2009-02-17T05:18:24Z)]]
+   * Cross-reference the mentions of sections and paragraphs of 17 and 17.1  to those places.
+   * Cross-reference related discussions at lower levels from the discussion items here.
+   * Some of the Discussion material on approach and organization might belong at the top level (at least SpecAnalysis/1.1/Discussion) rather    than here, once the dust settles. -- ["orcmid"]      [[DateTime(2009-02-17T05:24:27Z)]]
+   * Also eflect information related to construction and how to make these   pages at a higher level at some point. -- ["orcmid"]      [[DateTime(2009-02-17T05:24:27Z)]]
+   * Add Sample Manifest to the navigation and contexts of all of the      subordinate files -- ["orcmid"] [[DateTime(2009-02-17T05:58:21Z)]]
+   * Make a note and link at the end of 17.7.6 Key Derivation, after the     Iteration Count, to indicate that the Sample Manifest is in a different   section.
+   * Find all of the places where packages are mentioned elsewhere in the    specification, to expand on the prerequisites/[inter]dependencies --      ["orcmid"] [[DateTime(2009-02-20T04:58:29Z)]]
+   * Reorganize this discussion page along the lines of the discussion for   17.2 and then continue that format in provision of additional     discussion pages. -- ["orcmid"] [[DateTime(2009-02-22T22:02:10Z)]]
+   * Experiment with off-line composition of larger wiki pages by placing    this page under source control and then reorganizing it.
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+## 1.03 2009-02-23-20:39 Go back to soft word-wrapping with no hard line
+##      breaks inside of material that is part of the same unit, whether
+##      bullet, wikiLink, or text paragraph.
 ## 1.02 2009-02-23-20:16 Re-reflow the first 56 lines to see if that cleans-
 ##      up the spurious indentations and broken wiki links.  That didn't
 ##      work either.
