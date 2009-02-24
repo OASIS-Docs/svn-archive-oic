@@ -1,4 +1,4 @@
-## Discussion.txt 1.01               UTF-8                     dh:2009-02-23
+## Discussion.txt 1.02               UTF-8                     dh:2009-02-23
 ##
 ##        DISCUSSION: SpecAnalysis of ODF 1.1 Chapter 17 Packages
 ##        #######################################################
@@ -20,17 +20,17 @@
  * [wiki:self:SpecAnalysis Specification Analysis]
    * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
      * '''[wiki:self:SpecAnalysis/1.1/17 17 Packages]''' (discussed on this
-       page)
+page)
        . '''''[wiki:self:SpecAnalysis/1.1/17/Discussion Discuss this
-         Chapter]''''' (this page)
+Chapter]''''' (this page)
        * '''[wiki:self:SpecAnalysis/1.1/17#a17.1 17.1 Introduction]'''
-         (also discussed on this page)
+(also discussed on this page)
        * [wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure]
-         (discussed [wiki:self:SpecAnalysis/1.1/17/2/Discussion here])
+(discussed [wiki:self:SpecAnalysis/1.1/17/2/Discussion here])
        * [wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]
        * [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
        * [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within
-         Packages]
+Packages]
        * [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
        * [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
        . [wiki:self:SpecAnalysis/1.1/17/sample Sample Manifest]
@@ -47,10 +47,10 @@
 == 2. Discussion Organization ==
 
  . [tbd] Explanation of where the other Discussion bits are and also what
-   goes here, separate from the analysis pages and their links to
-   information on conformance, interpretation, known practice, confirmation
-   tests, conformance/support tests, and interoperability
-   approaches/guidelines/profiles
+goes here, separate from the analysis pages and their links to
+information on conformance, interpretation, known practice, confirmation
+tests, conformance/support tests, and interoperability
+approaches/guidelines/profiles
 
 [[Anchor(d17-s3)]][#d17-s3 §]
 == 3. Identification of Prerequisites ==
@@ -260,6 +260,9 @@ The current structure of this material is as follows:
      this page under source control and then reorganizing it.
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+## 1.02 2009-02-23-20:16 Re-reflow the first 56 lines to see if that cleans-
+##      up the spurious indentations and broken wiki links.  That didn't
+##      work either.
 ## 1.01 2009-02-23-20:07 Touched-up before moving to the Wiki.  This is
 ##      unsuccessful because of indentations in the plaintext.
 ## 1.00 2009-02-23-20:03 Reflow the wikiText file into a plaintext file
