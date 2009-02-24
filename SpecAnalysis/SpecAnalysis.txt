@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.00              UTF-8                     dh:2009-02-23
+# SpecAnalysis.txt 1.01              UTF-8                     dh:2009-02-23
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                          SPECANALYIS COLLATERAL TREE
@@ -6,6 +6,11 @@
 
 This tree provides collateral material to the OIC TC Wiki pages starting at
 <http://wiki.oasis-open.org/oic/SpecAnalysis>.
+
+  CONTENT
+
+    1.1/    Companion material corresponding to the Wiki Specification
+            Analysis for the OASIS ODF 1.1 Standard.
 
 Although the folder structure of the Wiki will be followed, this is not a
 mirror of the wiki content.  The idea is to provide companion materials and
@@ -20,7 +25,8 @@ the particular local structure, its usage, and the nature of any content.
 
 
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-1.00 2009-02-23-16:55 Created initial placeholder for the top level as part
+ 1.01 2009-02-23-17:49 Reflect addition of content subdirectory 1.1/
+ 1.00 2009-02-23-16:55 Created initial placeholder for the top level as part
      of setting up this tree.  I have switched to local (gmt-0800 now) time
      to keep myself sane.  This file also confirms whether the desired SVN
      autoprops settings are working on my client (orcmid).
