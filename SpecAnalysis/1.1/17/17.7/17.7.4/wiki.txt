@@ -1,0 +1,202 @@
+* [wiki:self:SpecAnalysis Specification Analysis]
+  * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+    * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
+      * [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
+        * [wiki:self:SpecAnalysis/1.1/17/7#a17.7.1 17.7.1 Relax-NG Schema]
+        * [wiki:self:SpecAnalysis/1.1/17/7#a17.7.2 17.7.2 Manifest Root Element]
+        * [wiki:self:SpecAnalysis/1.1/17/7/3 17.7.3 File Entry]
+        * '''[#a17.7.4 17.7.4 Encryption Data]''' (here)
+        * '''[#a17.7.5 17.7.5 Algorithm]''' (here)
+        * '''[#a17.7.6 17.7.6 Key Derivation]''' (here)
+        * [wiki:self:SpecAnalysis/1.1/17/7#a17.7.7 17.7.7 Relax-NG Schema Suffix]
+
+
+[[Anchor(a17.7.4)]][#a17.7.4 §]
+= 17.7.4 Encryption Data =
+
+[[Anchor(a17.7.4-p1)]][#a17.7.4-p1 ¶] The `<manifest:encryption-data>` element contains all of the information required to decrypt the file.
+
+ . [[Anchor(a17.7.4-p2)]][#a17.7.4-p2 ¶]{{{#!java start=57 numbering=on
+<define name="encryption-data">
+    <element name="manifest:encryption-data">
+        <ref name="encryption-data-attlist"/>
+        <ref name="algorithm"/>
+        <ref name="key-derivation"/>
+    </element>
+</define>
+}}}
+
+[[Anchor(a17.7.4-p3)]][#a17.7.4-p3 ¶] The `<encryption-data>` element contains the following elements:
+
+ . [[Anchor(a17.7.4-p4i1)]][#a17.7.4-p4i1 ●] [#a17.7.5 Algorithm]
+
+ . [[Anchor(a17.7.4-p4i2)]][#a17.7.4-p4i2 ●] [#a17.7.6 Key Derivation]
+
+[[Anchor(a17.7.4.1)]][#a17.7.4.1 §]
+== Checksum Type ==
+
+[[Anchor(a17.7.4.1-p1)]][#a17.7.4.1-p1 ¶] The `manifest:checksum-type` attribute specifies the name of digest algorithm that can be used to check password correctness. Currently, the only supported digest algorithm is SHA1.
+
+ . [[Anchor(a17.7.4.1-p2)]][#a17.7.4.1-p2 ¶]{{{#!java start=64 numbering=on
+<define name="encryption-data-attlist" combine="interleave">
+    <attribute name="manifest:checksum-type">
+        <data type="string"/>
+    </attribute>
+</define>
+}}}
+
+[[Anchor(a17.7.4.2)]][#a17.7.4.2 §]
+== Checksum ==
+
+[[Anchor(a17.7.4.2-p1)]][#a17.7.4.2-p1 ¶] The `manifest:checksum` attribute specifies the digest in BASE64 encoding  (as defined in [RFC2045]) that can be used to detect password correctness as specified within `manifest:checksum-type` attribute.
+
+ . [[Anchor(a17.7.4.2-p2)]][#a17.7.4.2-p2 ¶]{{{#!java start=69 numbering=on
+<define name="encryption-data-attlist" combine="interleave">
+    <attribute name="manifest:checksum">
+        <data type="base64Binary"/>
+    </attribute>
+</define>
+}}}
+
+[[Anchor(a17.7.5)]][#a17.7.5 §]
+= 17.7.5 Algorithm =
+
+[[Anchor(a17.7.5-p1)]][#a17.7.5-p1 ¶] The `<manifest:algorithm>` element contains information about the algorithm used to encrypt the data.
+
+ . [[Anchor(a17.7.5-p2)]][#a17.7.5-p2 ¶]{{{#!java start=74 numbering=on
+<define name="algorithm">
+    <element name="manifest:algorithm">
+        <ref name="algorithm-attlist"/>
+        <empty/>
+    </element>
+</define>
+}}}
+
+[[Anchor(a17.7.5-p3)]][#a17.7.5-p3 ¶] The attributes associated with `<manifest:algorithm>` are as follows:
+
+ . [[Anchor(a17.7.5-p4i1)]][#a17.7.5-p4i1 ●] [#a17.7.5.1 Algorithm name]
+
+ . [[Anchor(a17.7.5-p4i2)]][#a17.7.5-p4i2 ●] [#a17.7.5.2 Initialization vector]
+
+[[Anchor(a17.7.5.1)]][#a17.7.5.1 §]
+== Algorithm Name ==
+
+[[Anchor(a17.7.5.1-p1)]][#a17.7.5.1-p1 ¶] The `manifest:algorithm-name` attribute specifies the name of the algorithm used to encrypt the file, and also specifies in which mode this algorithm was used. Currently, the only supports algorithm is the `Blowfish` algorithm in `CFB` mode.
+
+ . [[Anchor(a17.7.5.1-p2)]][#a17.7.5.1-p2 ¶]{{{#!java start=80 numbering=on
+<define name="algorithm-attlist" combine="interleave">
+    <attribute name="manifest:algorithm-name">
+    <data type="string"/>
+    </attribute>
+</define>
+}}}
+
+[[Anchor(a17.7.5.2)]][#a17.7.5.2 §]
+== Initialization Vector ==
+
+[[Anchor(a17.7.5.2-p1)]][#a17.7.5.2-p1 ¶] The `manifest:initialisation-vector` attribute specifies the 8 bytes used as an initialization vector to the stream cipher. The initialization vector is an 8 byte binary sequence, and so is encoded in BASE64 (as defined in [RFC2045]) when written to the manifest file.
+
+ . [[Anchor(a17.7.5.2-p2)]][#a17.7.5.2-p2 ¶]{{{#!java start=85 numbering=on
+<define name="algorithm-attlist" combine="interleave">
+    <attribute name="manifest:initialisation-vector">
+        <data type="base64Binary"/>
+    </attribute>
+</define>
+}}}
+
+[[Anchor(a17.7.6)]][#a17.7.6 §]
+= 17.7.6 Key Derivation =
+
+[[Anchor(a17.7.6-p1)]][#a17.7.6-p1 ¶] The `<manifest:key-derivation>` element contains the information that was used to derive the encryption key for this file from the user specified password.
+
+ . [[Anchor(a17.7.6-p2)]][#a17.7.6-p2 ¶]{{{#!java start=90 numbering=on
+<define name="key-derivation">
+    <element name="manifest:key-derivation">
+        <ref name="key-derivation-attlist"/>
+        <empty/>
+    </element>
+</define>
+}}}
+
+[[Anchor(a17.7.6-p3)]][#a17.7.6-p3 ¶] The attributes associated with the `<manifest:key-derivation>` element are as follows:
+
+ . [[Anchor(a17.7.6-p4i1)]][#a17.7.6-p4i1 ●] [#a17.7.6.1 Key derivation name]
+
+ . [[Anchor(a17.7.6-p4i2)]][#a17.7.6-p4i2 ●] [#a17.7.6.2 Salt]
+
+ . [[Anchor(a17.7.6-p4i3)]][#a17.7.6-p4i3 ●] [#a17.7.6.3 Iteration count]
+
+[[Anchor(a17.7.6.1)]][#a17.7.6.1 §]
+== Key Derivation Name ==
+
+[[Anchor(a17.7.6.1-p1)]][#a17.7.6.1-p1 ¶] The `manifest:key-derivation-name` attribute specifies the name of the algorithm used to derive the name. At this time, the packages only supports the use of the PBKDF2 key derivation method. For  further details see [RFC2898].
+
+. [[Anchor(a17.7.6.1-p2)]][#a17.7.6.1-p2 ¶]{{{#!java start=96 numbering=on
+<define name="key-derivation-attlist" combine="interleave">
+    <attribute name="manifest:key-derivation-name">
+        <data type="string"/>
+    </attribute>
+</define>
+
+[[Anchor(a17.7.6.2)]][#a17.7.6.2 §]
+== Salt ==
+
+[[Anchor(a17.7.6.2-p1)]][#a17.7.6.2-p1 ¶] The `manifest:salt` attribute specifies the 16-byte sequence used as the 'salt' by the key derivation algorithm. The salt is a 16-byte binary sequence, and thus is encoded in BASE64 (as defined in [RFC2045]) before being written to the manifest file.
+
+. [[Anchor(a17.7.6.2-p2)]][#a17.7.6.2-p2 ¶]{{{#!java start=101 numbering=on
+<define name="key-derivation-attlist" combine="interleave">
+    <attribute name="manifest:salt">
+        <data type="base64Binary"/>
+    </attribute>
+</define>
+}}}
+
+[[Anchor(a17.7.6.3)]][#a17.7.6.3 §]
+== Iteration Count ==
+
+[[Anchor(a17.7.6.3-p1)]][#a17.7.6.3-p1 ¶] The manifest:iteration-count attribute specifies the number of iterations used by the key derivation algorithm to derive the key.
+
+. [[Anchor(a17.7.6.3-p2)]][#a17.7.6.3-p2 ¶]{{{#!java start=106 numbering=on
+<define name="key-derivation-attlist" combine="interleave">
+    <attribute name="manifest:iteration-count">
+            <data type="nonNegativeInteger"/>
+        </attribute>
+</define>
+}}}
+
+----
+Continue to
+ . [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
+   . [wiki:self:SpecAnalysis/1.1/17/7#a17.7.1 17.7.1 Relax-NG Schema]
+   . [wiki:self:SpecAnalysis/1.1/17/7#a17.7.2 17.7.2 Manifest Root Element]
+   . [wiki:self:SpecAnalysis/1.1/17/7/3 17.7.3 File Entry]
+   . '''[#a17.7.4 17.7.4 Encryption Data]''' (here)
+   . '''[#a17.7.5 17.7.5 Algorithm]''' (here)
+   . '''[#a17.7.6 17.7.6 Key Derivation]''' (here)
+   . [wiki:self:SpecAnalysis/1.1/17/7#a17.7.7 17.7.7 Relax-NG Schema Suffix]
+
+
+----
+{{{
+
+}}}
+----
+ * Provide all of the section 17.7.4 Encryption Data content -- ["orcmid"] [[DateTime(2009-02-16T02:55:05Z)]]
+ * Add section 17.7.5 Algorithm content -- ["orcmid"] [[DateTime(2009-02-16T06:27:01Z)]]
+ * Complete with section 17.7.6 Key Derivation -- ["orcmid"] [[DateTime(2009-02-16T06:29:17Z)]]
+ * TODO:
+   * Note omission of namespace prefix on `<encryption-data>` in [#a17.7.4-p3 17.7.4]
+   * The [#a17.7.4.1 17.7.4 Checksum Type] does not specify the value to be used in the string as identification of the SHA1 digest method to be used, nor is there any reference.  There is also no explicit normative language around what the Checksum Type attribute SHALL or SHOULD be.
+   * Treat the [#a17.7.4.2 17.7.4 Checksum] value as another bogus usage of password encryption.  Its presence here makes the encryption subject to a plaintext attack for the key.  The key cannot be made up, of course, if symmetric encryption is involved, which appears to be the case.  But key exchange should be accomplished without having a copy of the key's digest here, because of the vulnerability to plaintext attack on the key, much easier than attacking the data.  There are probably ways to tell if a bad key has been used without decrypting the entire file (if it is meant to be XML, for example).  The Sample Manifest at the end of the section does not show either the Checksum Type or Checksum attributes, although they are not optional according to the schema.  There are other possible defects in the Sample Manifest.
+   * There is another problem here in 17.7 with regard to the separate encryption of individual Zip items.  The likelihood is that the same key will be used, perhaps with some sort of mangling, because the user is not going to have any knowledge of the individual components of the ODF document representation within a package.  So there is more convention that has to be defined here in order for two instances of a software package to be able to decrypt the package with content encrypted by the other.
+   * The mojo level of underspecification and undefined methodology and terms in these subsections is awesome.
+   * Hook up the [RFC2045] reference in 17.7.4.
+   * Architecturally, the manifest:size attribute should be in 17.7.4 as part of `<mainfest:encryption-data>`, since it is required for this element and it is irrelevant when this element is not present.
+   * The [#a17.7.5.1 17.7.5 Algorithm Name] attribute value for Blowfish CFB is not specified.  There is no reference to the definition of the Blowfish algorithm and how it is applied in CFB mode.  Finally, there is no normative statement on what the Algorithm Value MUST or SHOULD be, and whether implementation-determined alternatives are tolereated. There is an use of value `Blowfish CFB` in the Sample Manifest, and that may be what we have to rely upon.
+   * The [#a17.7.5.2 17.7.5 Initialization Vector] section uses "initialisation" in the text and the schema.  The subsection title should probably do the same.
+   * Fix the [RFC2045] reference in [#a17.7.5.2 17.7.5 Initialization Vector] too.  (Interesting that this should be defined in conjunction with the data type, `base64Binary`, and we could spend some time defining or accurately-referencing some of the more-critical aspects of this section.)  The value given here is suspiciously short of 8 bytes (based on the padding with "=" on the end).  Check RFC2045 and determine whether the "=" is appropriate as the 12th character.
+   * The [#a17.7.6.1 17.7.6 Key Derivation Name] statement suggests that a name is being derived rather than the key.  It also doesn't explain much about this being a symmetric key technique involving an user-provided password (the known key) that is used to make the key that the encryption process uses for encryption and decryption.
+   * Hook up a reference to [RFC2898].
+   * Hook up a reference to [RFC2045] in the [#a17.7.6.2 17.7.6 Salt] explanation.
+   * Hook in the Sample Manifest
+   * Thread through the schema fragements

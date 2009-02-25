@@ -1,4 +1,4 @@
-# 17.2.txt 1.02                      UTF-8                     dh:2009-02-24
+# 17.2.txt 1.03                      UTF-8                     dh:2009-02-24
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                       SpecAnalysis/1.1/17/17.2 SUBTREE
@@ -45,8 +45,11 @@ TODO:
    * Put boilerplate on the wiki.txt so it connects back to here and to
      the wiki context.  Follow the model on the discussion.txt, with a
      template provided at the SpecAnalysis level.
+   * Clean up the wiki.txt page and tie to the discussion and here for more
+     information on maintenance, to-do items, etc.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1.03 2009-02-24-21:11 Add to the to-do list.
 1.02 2009-02-24-19:56 Incorporate the discussion.txt, image, and wiki.txt
      at this level.
 1.01 2009-02-24-18:03 Add the wiki.txt for 17.2, the image, and the

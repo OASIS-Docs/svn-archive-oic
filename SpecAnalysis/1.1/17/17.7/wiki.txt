@@ -1,0 +1,121 @@
+* [wiki:self:SpecAnalysis Specification Analysis]
+  * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+    * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
+     * [wiki:self:SpecAnalysis/1.1/17/1 17.1 Introduction]
+     * [wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure]
+     * [wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]
+     * [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
+
+     * [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
+     * [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
+     * '''[wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]''' (this section)
+       . [wiki:self:/Analysis Analysis for this section]
+       * '''[#a17.7.1 17.7.1 Relax-NG Schema]''' (here)
+       * '''[#a17.7.2 17.7.2 Manifest Root Element]''' (here)
+       * [wiki:self:/3 17.7.3 File Entry]
+       * [wiki:self:/4 17.7.4 Encryption Data]
+       * [wiki:self:SpecAnalysis/1.1/17/7/4#a17.7.5 17.7.5 Algorithm]
+       * [wiki:self:SpecAnalysis/1.1/17/7/4#a17.7.6 17.7.6 Key Derivation]
+       * '''[#a17.7.7 17.7.7 Relax-NG Schema Suffix]''' (here)
+
+[[Anchor(a17.7)]][#a17.7 §]
+= 17.7 Manifest File =
+
+[[Anchor(a17.7-p1)]][#a17.7-p1 ¶] The elements and attributes in the manifest file are in the namespace: urn:oasis:names:tc:opendocument:xmlns:manifest:1.0.
+
+[[Anchor(a17.7.1)]][#a17.7.1 §]
+== 17.7.1 Relax-NG Schema ==
+
+[[Anchor(a17.7.1-p1)]][#a17.7.1-p1 ¶] The normative XML Schema for Open''''''Document Manifest files is embedded within this specification. It can be obtained from the specification document by concatenating all schema fragments contained in this chapters. All schema fragments have a gray background color and line numbers.
+
+[[Anchor(a17.7.1-p2)]][#a17.7.1-p2 ¶] The schema language used within this specification is Relax-NG (see [RNG]).
+
+[[Anchor(a17.7.1-p3)]][#a17.7.1-p3 ¶] ''Prefix for the normative Relax-NG Manifest schema:''
+
+
+ . [[Anchor(a17.7.1-p4)]][#a17.7.1-p4 ¶]{{{#!java start=1 numbering=on
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    OASIS OpenDocument v1.1
+    OASIS Standard, 1 Feb 2007
+    Relax-NG Manifest Schema
+
+    $Id$
+
+    © 2002-2007 OASIS Open
+    © 1999-2007 Sun Microsystems, Inc.
+-->
+
+<grammar
+    xmlns="http://relaxng.org/ns/structure/1.0"
+
+    datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes"
+
+    xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0">
+}}}
+
+[[Anchor(a17.7.2)]][#a17.7.2 §]
+== 17.7.2 Manifest Root Element ==
+
+[[Anchor(a17.7.2-p1)]][#a17.7.2-p1 ¶] The root element is called manifest. The root element contains one fixed attribute which specifies the namespace as described above and multiple `<manifest:file-entry>` elements, each of which describes a single file in the package.
+
+ . [[Anchor(a17.7.2-p2)]][#a17.7.2-p2 ¶]{{{#!java start=19 numbering=on
+<define name="manifest">
+    <element name="manifest:manifest">
+        <oneOrMore>
+            <ref name="file-entry"/>
+        </oneOrMore>
+    </element>
+</define>
+
+<start>
+    <choice>
+        <ref name="manifest"/>
+    </choice>
+</start>
+}}}
+
+[[Anchor(a17.7.7)]][#a17.7.7 §]
+== 17.7.7 Relax-NG Schema Suffix ==
+
+[[Anchor(a17.7.7-p1)]][#a17.7.7-p1 ¶] ''Suffix for the normative Relax-NG Manifest schema:''
+
+ . [[Anchor(a17.7.7-p2)]][#a17.7.7-p2 ¶]{{{#!java start=111 numbering=on
+</grammar>
+}}}
+
+----
+Continue to
+ . [wiki:self:SpecAnalysis/1.1/17/1 17.1 Introduction]
+ . [wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure]
+ . [wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]
+ . [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
+ . [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
+ . [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]   (previous)
+ . '''[wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]'''   (here)
+   . '''[#a17.7.1 17.7.1 Relax-NG Schema]''' (here)
+   . '''[#a17.7.2 17.7.2 Manifest Root Element]''' (here)
+   . [wiki:self:/3 17.7.3 File Entry]
+   . [wiki:self:/4 17.7.4 Encryption Data]
+   . [wiki:self:SpecAnalysis/1.1/17/7/4#a17.7.5 17.7.5 Algorithm]
+   . [wiki:self:SpecAnalysis/1.1/17/7/4#a17.7.6 17.7.6 Key Derivation]
+   . '''[#a17.7.7 17.7.7 Relax-NG Schema Suffix]''' (here)
+
+
+----
+{{{
+
+}}}
+----
+ * Make initial placeholder to stitch into the neighboring structure, demonstrating autonumbering of the RNG-Schema lines -- ["orcmid"] [[DateTime(2009-02-14T05:58:52Z)]]
+ * Include the sections for the top-level part of the schema, with the next deeper layer on a separate drill-down page -- ["orcmid"] [[DateTime(2009-02-15T02:20:42Z)]]
+ * Verify agreement of the line numbering of the Schema fragments against the numbering in the specification.
+ * Make code blocks paragraphs and show the symbol for permalinking to the code.  We can now cross-link and thread through the code blocks, if we want, probably using arrow characters. -- ["orcmid"] [[DateTime(2009-02-15T03:48:32Z)]]
+ * Stitch in the subordinate sections -- ["orcmid"] [[DateTime(2009-02-16T06:37:20Z)]]
+ * TODO:
+   * Provide drill-down to File Entry, expanded in sections 17.7.3-17.7.6.
+   * The Sample looks like it belongs at the top level, not at the end of section 17.7.6.  Interesting.
+   * Make redirect pages for the subsections that are flattened into here, if it makes sense to still do that.
+   * Experiment with other colorizations and line numberings of the XML Schema lines
+   * Link [RNG] to the References
+   * Thread through the schema fragments so they can be navigated sequentially forward and backward through the entire schema.

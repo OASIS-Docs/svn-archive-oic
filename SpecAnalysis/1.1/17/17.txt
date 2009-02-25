@@ -1,4 +1,4 @@
-# 17.txt 1.02                        UTF-8                     dh:2009-02-24
+# 17.txt 1.03                        UTF-8                     dh:2009-02-24
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                          SpecAnalysis/1.1/17 SUBTREE
@@ -35,9 +35,14 @@ TODO:
     packages and how they are handled as media, data streams, etc.  What
     is appropriate for that, and should it be here or in a companion
     project structure?  Figure it out.
+  * Add subdirectory for 17.3, 17.4, 17.5, 17.6, and 17.7.
+  * Add a subdirectory for 17.1 and explain the redirection that is used.
+  * Correct the repository link and the "SpecAnalysis" wikiWord detection
+    down in the Editing Diary of the discussion page.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.03 2009-02-24-20:46 Add to the TODO list.
 1.02 2009-02-24-19:46 Add the wiki.text to the content and also add the
      job jar and related comments.
 1.01 2009-02-24-17:09 Update to reflect the introduction of the discussion

@@ -1,0 +1,47 @@
+* [wiki:self:SpecAnalysis Specification Analysis]
+  * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+    * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
+     * [wiki:self:SpecAnalysis/1.1/17/1 17.1 Introduction]
+     * [wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure]
+     * [wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]
+     * '''[wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]''' (this section)
+       . [wiki:self:/Analysis Analysis of this section]
+     * [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
+     * [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
+     * [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
+
+[[Anchor(a17.4)]][#a17.4 §]
+= 17.4 MIME Type Stream =
+
+[[Anchor(a17.4-p1)]][#a17.4-p1 ¶] If a MIME type for a document that makes use of packages is existing, then the package '''should''' contain a stream called "mimetype". This stream '''should''' be first stream of the package's zip file, it '''shall not''' be compressed, and it '''shall not''' use an 'extra field' in its header (see [ZIP]).
+
+[[Anchor(a17.4-p2)]][#a17.4-p2 ¶] The purpose is to allow packaged files to be identified through 'magic number' mechanisms, such as Unix's file/magic utility. If a ZIP file contains a stream at the beginning of the file that is uncompressed, and has no extra data in the header, then the stream name and the stream content can be found at fixed positions. More specifically, one will find:
+
+ . [[Anchor(a17.4-p3i1)]][#a17.4-p3i1 ●] a string 'PK' at position 0 of all zip files
+
+ . [[Anchor(a17.4-p3i2)]][#a17.4-p3i2 ●] a string 'mimetype' at position 30 of all such package files
+
+ . [[Anchor(a17.4-p3i3)]][#a17.4-p3i3 ●] the mimetype itself at position 38 of such a package.
+
+----
+Continue to
+ . [wiki:self:SpecAnalysis/1.1/17/1 17.1 Introduction]
+ . [wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure]
+ . [wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]  (previous)
+ . [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]  (here)
+ . [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
+ . [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
+ . [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
+
+----
+{{{
+
+}}}
+----
+ * Make initial placeholder to stitch into the neighboring structure, with a permalink form for the bulleted list.  We don't get hanging indentation this way and that needs to be experimented with and possibly reconsidered. -- ["orcmid"] [[DateTime(2009-02-14T03:36:11Z)]]
+
+ * TODO:
+   * Hook up the [ZIP] reference.
+   * There should be a discussion page as well as an analysis?
+   * Mention the omission of character-set and encoding in the description of the strings
+   * Mention the omission of a way to know how long the mimetype "stream" is

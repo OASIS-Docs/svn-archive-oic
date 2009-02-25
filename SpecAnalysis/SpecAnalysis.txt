@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.02              UTF-8                     dh:2009-02-24
+# SpecAnalysis.txt 1.03              UTF-8                     dh:2009-02-24
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                          SPECANALYIS COLLATERAL TREE
@@ -49,8 +49,11 @@ TODO:
     repaving and expanding that material, examples, etc.
   * Look at what would provide greater automated assitance in exploding
     sections out of the ODF versions of the ODF specifications.
+  * Find a way to obtain an automatic property of text/plain;charset=UTF-8
+    on new text files without having to provide it manually.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1.03 2009-02-25-20:30 Add to svn:mime-type setting to TODO list.
 1.02 2009-02-24-19:28 Add Content entry and reflect change-over to using
      this repository to version the off-line editing of wikiText.
 1.01 2009-02-23-17:49 Reflect addition of content subdirectory 1.1/

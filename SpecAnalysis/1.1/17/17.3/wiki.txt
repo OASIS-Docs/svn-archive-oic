@@ -1,0 +1,50 @@
+* [wiki:self:SpecAnalysis Specification Analysis]
+  * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+    * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
+     * [wiki:self:SpecAnalysis/1.1/17/1 17.1 Introduction]
+     * [wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure]
+     * '''[wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]''' (this section)
+       . [wiki:self:/Analysis Analysis of this section]
+     * [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
+     * [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
+     * [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
+     * [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
+
+[[Anchor(a17.3)]][#a17.3 §]
+= 17.3 Encryption =
+
+[[Anchor(a17.3-p1)]][#a17.3-p1 ¶] The encryption process takes place in the following multiple stages:
+
+ . '''[[Anchor(a17.3-p2i1)]][#a17.3-p2i1 1.]''' A 20-byte SHA1 digest of the user entered password is created and passed to the package component.
+
+ . '''[[Anchor(a17.3-p2i2)]][#a17.3-p2i2 2.]''' The package component initializes a random number generator with the current time.
+
+ . '''[[Anchor(a17.3-p2i3)]][#a17.3-p2i3 3.]''' The random number generator is used to generate a random 8-byte initialization vector and 16-byte salt for each file.
+
+ . '''[[Anchor(a17.3-p2i4)]][#a17.3-p2i4 4.]''' This salt is used together with the 20-byte SHA1 digest of the password to derive a unique 128-bit key for each file. The algorithm used to derive the key is PBKDF2 using HMAC-SHA-1 (see [''''''[wiki:self:SpecAnalysis/1.1/B#rRFC2898 RFC2898]'''''']) with an iteration count of 1024.
+
+ . '''[[Anchor(a17.3-p2i5)]][#a17.3-p2i5 5.]''' The derived key is used together with the initialization vector to encrypt the file using the Blowfish algorithm in cipher-feedback (CFB) mode.
+
+[[Anchor(a17.3-p3)]][#a17.3-p3 ¶] Each file that is encrypted is compressed before being encrypted. To allow the contents of the package file to be verified, it is necessary that encrypted files are flagged as 'STORED' rather than 'DEFLATED'. As entries which are 'STORED' must have their size equal to the compressed size, it is necessary to store the uncompressed size in the manifest. The compressed size is stored in both the local file header and central directory record of the Zip file.
+
+----
+Continue to
+ . [wiki:self:SpecAnalysis/1.1/17/1 17.1 Introduction]
+ . [wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure] (previous)
+ . [wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption] (here)
+ . [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
+ . [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
+ . [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
+ . [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
+
+----
+{{{
+
+}}}
+----
+ * Make initial placeholder to stitch into the neighboring structure, with a permalink form for numbered lists.  We don't get hanging indentation this way and that needs to be experimented with and possibly reconsidered. -- ["orcmid"] [[DateTime(2009-02-14T02:56:18Z)]]
+ * Hooked up [RFC2898] Reference -- ["orcmid"] [[DateTime(2009-02-14T03:07:57Z)]]
+ * TODO:
+   * Hook up the [RFC2898] reference.
+   * Add analysis and discussion at the [RFC2898 page] based on what is done for the [ZIP] citation
+   * There should be an analysis page, not just a discussion page.
