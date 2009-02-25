@@ -1,0 +1,20 @@
+= Specification Analysis =
+
+== Specification texts expanded into drill-down hypertexts for Interoperability and Conformance annotation ==
+
+ * '''[wiki:self:/1.1 OASIS ODF 1.1]'''
+  . '''OASIS Standard ''Open Document Format for Office Applications (Open''''''Document) v1.1'', 1 February 2007'''
+
+ * [wiki:self:/Discussion Discussion]
+  . the discussion page for this entire section
+ * [wiki:self:/Contributing Contributing]
+  . how to use and contribute to these hypertext specification replicas, their annotations, and their analysis
+ * [wiki:self:/Construction Construction]
+  . on how this material is constructed and maintained, with the wiki tips and tricks involved
+
+
+
+
+----
+ . Initial placeholder page created while waiting to provide more structure. -- ["orcmid"] [[DateTime(2009-01-17T04:14:07Z)]]
+ . Expansion to initial next-level where further development notes are attached. -- ["orcmid"] [[DateTime(2009-01-17T05:31:45Z)]]

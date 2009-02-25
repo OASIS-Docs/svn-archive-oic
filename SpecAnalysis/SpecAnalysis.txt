@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.01              UTF-8                     dh:2009-02-23
+# SpecAnalysis.txt 1.02              UTF-8                     dh:2009-02-24
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                          SPECANALYIS COLLATERAL TREE
@@ -7,26 +7,54 @@
 This tree provides collateral material to the OIC TC Wiki pages starting at
 <http://wiki.oasis-open.org/oic/SpecAnalysis>.
 
+This tree is located at
+<http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/>
+
   CONTENT
 
-    1.1/    Companion material corresponding to the Wiki Specification
-            Analysis for the OASIS ODF 1.1 Standard.
+         wiki.txt  a copy of the wiki page for off-line editing and
+                   development.  There is no automatic synchronization of
+                   this page with the wiki.  When using this page to make
+                   an update, be sure to avoid trampling edits that
+                   have been made directly to the wiki page.
 
-Although the folder structure of the Wiki will be followed, this is not a
-mirror of the wiki content.  The idea is to provide companion materials and
-also some content-supporting materials (such as images and diagrams).
+             1.1/  Companion material corresponding to the Specification
+                   Analysis OIC Wiki pages for the OASIS ODF 1.1 Standard.
 
-Sometimes, draft wikitext are created here because of the advantage that
-off-line editing has over using the online in-browser editor and coping with
-some of its limitations, including short-term locking.
+The main purpose of this SVN project is to retain companion materials of the
+content on the wiki.  There will also be content-supporting materials such
+as images and diagrams.
 
 As the structure is expanded, pages like this will contain explanations of
 the particular local structure, its usage, and the nature of any content.
 
+The folder structure of the wiki Specification Analysis section is mainly
+followed.  Draft wikitext are created here because of the advantage that
+off-line editing has over using the online in-browser editor and coping with
+some of its limitations, including short-term locking.
 
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
- 1.01 2009-02-23-17:49 Reflect addition of content subdirectory 1.1/
- 1.00 2009-02-23-16:55 Created initial placeholder for the top level as part
+It is important to make sure that the latest wiki content is used before
+making an offline update to be pasted into the wiki in place of an existing
+content page.
+
+XXX: At the moment, any merging between an off-line-developed draft wiki
+     page and a potentially-updated wiki page is a manual process.  It
+     will be interesting to see what sort of automation could remove the
+     potential for errors and lost updates from that approach.
+
+TODO:
+  * Add boilerplate to the wiki.txt page so that it is versioned, links
+    back to here, etc.
+  * Add the construction and contribution folders here and use in
+    repaving and expanding that material, examples, etc.
+  * Look at what would provide greater automated assitance in exploding
+    sections out of the ODF versions of the ODF specifications.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1.02 2009-02-24-19:28 Add Content entry and reflect change-over to using
+     this repository to version the off-line editing of wikiText.
+1.01 2009-02-23-17:49 Reflect addition of content subdirectory 1.1/
+1.00 2009-02-23-16:55 Created initial placeholder for the top level as part
      of setting up this tree.  I have switched to local (gmt-0800 now) time
      to keep myself sane.  This file also confirms whether the desired SVN
      autoprops settings are working on my client (orcmid).

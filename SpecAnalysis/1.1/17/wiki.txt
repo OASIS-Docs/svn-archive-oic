@@ -1,0 +1,47 @@
+ * [wiki:self:SpecAnalysis Specification Analysis]
+  * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+    * '''[wiki:self:SpecAnalysis/1.1/17 17 Packages]''' (this page)
+      . ''[wiki:self:/Discussion Discuss this Chapter]''
+      * '''[#a17.1 17.1 Introduction]''' (on this page)
+      * [wiki:self:/2 17.2 Zip File Structure]
+      * [wiki:self:/3 17.3 Encryption]
+      * [wiki:self:/4 17.4 MIME Type Stream]
+      * [wiki:self:/5 17.5 Usage of IRIs Within Packages]
+      * [wiki:self:/6 17.6 Preview Image]
+      * [wiki:self:/7 17.7 Manifest File]
+      . [wiki:self:/sample Sample Manifest]
+
+[[Anchor(a17)]][#a17 §]
+= 17 Packages =
+
+[[Anchor(a17-p1)]][#a17-p1 ¶] This Chapter describes the package format that optionally can be used in Open''''''Document.  It contains the following sections:
+
+ . [[Anchor(a17-p2i1)]][#a17-p2i1 ●] [#a17.1 Introduction]
+ . [[Anchor(a17-p2i2)]][#a17-p2i2 ●] [wiki:self:/2 Zip File Structure]
+ . [[Anchor(a17-p2i3)]][#a17-p2i3 ●] [wiki:self:/3 Encryption]
+ . [[Anchor(a17-p2i4)]][#a17-p2i4 ●] [wiki:self:/6 Preview Image]
+ . [[Anchor(a17-p2i5)]][#a17-p2i5 ●] [wiki:self:/7 Manifest File]
+
+[[Anchor(a17.1)]][#a17.1 §]
+== 17.1 Introduction ==
+
+[[Anchor(a17.1-p1)]][#a17.1-p1 ¶] As XML has no native support for binary objects such as images, [''''''[wiki:self:SpecAnalysis/1.1/B#rOLE OLE]''''''] objects, or other media types, and because uncompressed XML files can get very large, Open''''''Document uses a package file to store the XML content of a document together with its associated binary data, and to optionally compress the XML content.  This package is a standard Zip file, whose structure is discussed below.
+
+[[Anchor(a17.1-p2)]][#a17.1-p2 ¶] Information about the files contained in the package is stored in an XML file called the manifest file.  The manifest file is always stored at the pathname META-INF/manifest.xml.  The main pieces of information stored in the manifest are as follows:
+
+ . [[Anchor(a17.1-p3i1)]][#a17.1-p3i1 ●] A list of all the files in the package
+ . [[Anchor(a17.1-p3i2)]][#a17.1-p3i2 ●] The media type of each file in the package
+ . [[Anchor(a17.1-p3i3)]][#a17.1-p3i3 ●] If a file stored in the package is encrypted, the information required to decrypt the file is stored in the manifest.
+
+----
+Continue to
+ . [#a17.1 17.1 Introduction] (here)
+ . '''[wiki:self:/2 17.2 Zip File Structure]''' (next)
+ . [wiki:self:/3 17.3 Encryption]
+ . [wiki:self:/4 17.4 MIME Type Stream]
+ . [wiki:self:/5 17.5 Usage of IRIs Within Packages]
+ . [wiki:self:/6 17.6 Preview Image]
+ . [wiki:self:/7 17.7 Manifest File]
+ . [wiki:self:/sample Sample Manifest]
+----
+ * Notes on the construction of this page and related material, along with open work items, are found in the [wiki:self:/Discussion#d17-d Editing Diary] on the [wiki:self:/Discussion Discuss this Chapter] page -- ["orcmid"] [[DateTime(2009-02-17T04:27:52Z)]] page.

@@ -1,4 +1,4 @@
-# 17.txt 1.01                        UTF-8                     dh:2009-02-24
+# 17.txt 1.02                        UTF-8                     dh:2009-02-24
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                          SpecAnalysis/1.1/17 SUBTREE
@@ -9,11 +9,14 @@ the expansion for the OASIS OpenDocument 1.1 Standard Chapter 17, Packages.
 
   CONTENT
 
+          wiki.txt  a copy of the wiki page for off-line editing and
+                    development.  See the SpecAnalysis level for guidance.
+
     discussion.txt  page used for off-line development and backup of the
                     discussion page for this section.  This is a template
                     for the current (2009-02-24) approach to those pages.
 
-    17.2/           Companion material for Section 17.2, Zip File Format
+             17.2/  Companion material for Section 17.2, Zip File Format
 
 On the SVN repository, this SVN page can be found at web location
 <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/>.
@@ -22,8 +25,21 @@ On the wiki, there is no folder as such.  There is a Wiki page at
 <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/>.
 
 
+XXX: When making off-line edits to the wiki content via this structure, be
+     careful to follow the guidelines found via the SpecAnalysis folder.
+
+TODO:
+  * Add boilerplate to the wiki.txt so that the relationship to the wiki
+    page is part of the wiki page.
+  * This is probably the right level for expanding on the context of
+    packages and how they are handled as media, data streams, etc.  What
+    is appropriate for that, and should it be here or in a companion
+    project structure?  Figure it out.
+
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.02 2009-02-24-19:46 Add the wiki.text to the content and also add the
+     job jar and related comments.
 1.01 2009-02-24-17:09 Update to reflect the introduction of the discussion
      page. I am adding subsection 17.2 at this time also.  I discovered
      that it is much more efficient and reliable to develop the wiki pages

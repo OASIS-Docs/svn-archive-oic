@@ -1,4 +1,4 @@
-# 1.1.txt 1.01                       UTF-8                     dh:2009-02-23
+# 1.1.txt 1.02                       UTF-8                     dh:2009-02-23
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                            SpecAnalysis/1.1 SUBTREE
@@ -7,22 +7,31 @@
 This folder corresponds to the OIC Wiki SpecAnalysis/1.1 page, the top of
 the expansion for the OASIS OpenDocument 1.1 Standard text and analysis.
 
+This tree provides collateral material to the OIC TC Wiki pages starting at
+<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1>.
+
+This tree is located at
+<http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/>
+
   CONTENT
 
-    17/    Companion material for Chapter 17, Packages.
+         wiki.txt  a copy of the wiki page for off-line editing and
+                   development.  See the SpecAnalysis level for guidance.
 
-On the SVN repository, this SVN page can be found at web location
-<http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/>.
-
-On the wiki, there is no folder as such.  There is a Wiki page at
-<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/> but it is as if each
-page on the wiki is always a folder.  That is one technical way that this
-companion SVN structure is different than the Wiki structure.  Also, the
-wiki versioning of the wiki pages is independent of any activity on the OIC
-SVN repository.
+              17/  Companion material for Chapter 17, Packages.
 
 
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+XXX: When making off-line edits to the wiki content via this structure, be
+     careful to follow the guidelines found via the SpecAnalysis folder.
+
+TODO:
+  * Add boilerplate to the wiki.txt so that the relationship to the wiki
+    page is part of the wiki page.
+  * Expand with additional parts of the table of contents thar are (to be)
+    reflected on the wiki.
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1.02 2009-02-24-19:38 Add wiki.txt here and reflect in the Content list.
+     Refine the text to reflect the new practice of off-line wiki edits.
 1.01 2009-02-23-18:08 Add 17/ Content
 1.00 2009-02-23-17:54 Create as part of decorating the path from the top
      SpecAnalysis down to where there is collateral content for the wiki

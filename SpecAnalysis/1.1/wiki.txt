@@ -1,0 +1,47 @@
+= OASIS ODF 1.1 =
+== OASIS Standard Open Document Format for Office Documents (OpenDocument) v1.1, 1 Feb 2007 ==
+
+ * This is a hypertext replica of the OASIS ODF 1.1 specification.
+ * Although every attempt is made to maintain fidelity with the published specification, this is not an authoritative source of the specification.
+ * For the latest status of the ODF 1.1 specification, consult the [http://www.oasis-open.org/committees/office OASIS Open Document Format for Office Applications (OpenDocument) TC] web page.
+
+=== Original Sources ===
+
+{{{ add the three sources.  Also include the schema sources }}}
+{{{ figure out how to deal with the notices in the front matter too }}}
+
+=== Organization ===
+
+ . [wiki:self:/FrontMatter Front Matter]
+ . [wiki:self:/toc Table of Contents]
+
+ . [wiki:self:/1 1 Introduction]
+ . [wiki:self:/2 2 Document Structure]
+ . [wiki:self:/3 3 Metadata Elements]
+ . [wiki:self:/4 4 Text Content]
+ . [wiki:self:/5 5 Paragraph Elements Content]
+ . [wiki:self:/6 6 Text Fields]
+ . [wiki:self:/7 7 Text Indices]
+ . [wiki:self:/8 8 Tables]
+ . [wiki:self:/9 9 Graphic Content]
+ . [wiki:self:/10 10 Chart Content]
+ . [wiki:self:/11 11 Form Content]
+ . [wiki:self:/12 12 Common Content]
+ . [wiki:self:/13 13 SMIL Animations]
+ . [wiki:self:/14 14 Styles]
+ . [wiki:self:/15 15 Formatting Properties]
+ . [wiki:self:/16 16 Data Types and Schema Definitions]
+ . [wiki:self:/17 17 Packages]
+  . Appendices
+ . [wiki:self:/A A. Strict Relax-NG Schema Suffix]
+ . [wiki:self:/B B. References]
+ . [wiki:self:/C C. MIME Types and File Name Extensions (Non Normative)]
+ . [wiki:self:/D D. Core Feature Sets (Non Normative)]
+ . [wiki:self:/E E. Accessibility Guidelines (Non Normative)]
+ . [wiki:self:/F F. Bidirectional (BiDi) Scripts, Numeric Digits Presentation and Calendars (Non Normative)]
+ . [wiki:self:/G G. Changes From Previous Specification Versions (Non Normative)]
+ . [wiki:self:/H H. Acknowledgments (Non Normative)]
+
+
+----
+Initial Placeholder while I look at how quickly I can make a sparse, breadth-first expansion that gets to section 17 and and companion sections required to deal with ODF 1.1 Packaging. -- ["orcmid"] [[DateTime(2009-01-17T05:49:23Z)]]

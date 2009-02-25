@@ -1,4 +1,4 @@
-# 17.2.txt 1.00                      UTF-8                     dh:2009-02-24
+# 17.2.txt 1.02                      UTF-8                     dh:2009-02-24
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                       SpecAnalysis/1.1/17/17.2 SUBTREE
@@ -8,14 +8,50 @@ This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/2 page, the
 point of expansion for the OASIS OpenDocument 1.1 Standard Section 17.2,
 Zip File Structure.
 
+CONTENT
+
+          wiki.txt  A backup copy of the wikiText for the page that is
+                    useful for off-line editing and backup here before
+                    updating on the wiki.  Always be careful to avoid
+                    trampling on more-recent additions that have been made
+                    directly to the wiki page.
+
+      a17.2-f1.png  ODF 1.1 section 17.2 Figure 1 (uncaptioned) diagram of
+                    Zip file structure (from the specification)
+
+    discussion.txt  A backup copy of the wikiText for the discussion page
+                    that is carried beneath this section.
+
+
 On the SVN repository, this SVN page can be found at web location
 <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/>.
 
 On the wiki, there is no folder as such.  There is a Wiki page at
 <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/2/>.
 
+XXX: The discussion page is technically part of a subfolder, but the page
+     is kept here until a companion folder is needed because more-elaborate
+     structure is introduced.
 
- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+XXX: When making off-line edits to the wiki content via this structure, be
+     careful to follow the guidelines found via the SpecAnalysis folder.
+
+TODO:
+   * Add analysis around what the actual Zip file structure is, what needs
+     to be profiled around that, and also how one can inspect/verify the
+     use of proper structure.  Focus on the physical structure of the Zip
+     data stream, with other logical-level treatment dealt with in other
+     sections and the Chapter level discussion and analysis.
+   * Put boilerplate on the wiki.txt so it connects back to here and to
+     the wiki context.  Follow the model on the discussion.txt, with a
+     template provided at the SpecAnalysis level.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1.02 2009-02-24-19:56 Incorporate the discussion.txt, image, and wiki.txt
+     at this level.
+1.01 2009-02-24-18:03 Add the wiki.txt for 17.2, the image, and the
+     discussion.txt page (technically, from another wiki folder but here
+     for simplicity).
 1.00 2009-02-24-17:11 Create as part of decorating the path from the top
      SpecAnalysis down to where the treatment of Zip files is introduced.
      The image that is used for this will be moved here, along with an

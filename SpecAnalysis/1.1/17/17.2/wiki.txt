@@ -1,0 +1,40 @@
+ * [wiki:self:SpecAnalysis Specification Analysis]
+   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+     * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
+       * [wiki:self:SpecAnalysis/1.1/17/1 17.1 Introduction]
+       * '''[wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure]''' (this section)
+         . ''[wiki:self:/Discussion Discuss this Section]''
+       * [wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]
+       * [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
+       * [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
+       * [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
+       * [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
+       . [wiki:self:SpecAnalysis/1.1/17/sample Sample Manifest]
+
+[[Anchor(a17.2)]][#a17.2 §]
+= 17.2 Zip File Structure =
+
+[[Anchor(a17.2-p1)]][#a17.2-p1 ¶] A Zip file starts with a sequence of files, each of which can be compressed or stored in raw format. Each file has a local header immediately before its data, which contains most of the information about the file, including time-stamps, compression method and file name. The compressed file contents immediately follow, and are terminated by an optional data descriptor. The data descriptor contains the CRC and compressed size of the file, which are frequently not available when writing the local file header. If these details were included, the data descriptor can be skipped.
+
+[[Anchor(a17.2-p2)]][#a17.2-p2 ¶] Each file in the archive is laid down sequentially in this format, followed by a central directory at the end of the Zip archive. The central directory is a contiguous set of directory entries, each of which contains all the information in the local file header, plus extras such as file comments and attributes. Most importantly, the central directory contains pointers to the position of each file in the archive, which makes navigation of the Zip file quick and easy.
+
+ . [[Anchor(a17.2-f1)]][[ImageLink(http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/a17.2-f1.png,http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/2#a17.2-f1,alt=Figure 17.2-1 Zip File Structure)]]
+
+
+[[Anchor(a17.2-p3)]][#a17.2-p3 ¶] For more details about the Zip file format, see [''''''[wiki:self:SpecAnalysis/1.1/B#rZIP ZIP]''''''].
+
+
+
+----
+Continue to
+ . [wiki:self:SpecAnalysis/1.1/17/1 17.1 Introduction] (previous)
+ . [wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure] (here)
+ . '''[wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]''' (next)
+ . [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
+ . [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
+ . [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
+ . [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
+ . [wiki:self:SpecAnalysis/1.1/17/sample Sample Manifest]
+
+----
+ * Notes on the construction of this page and related material, along with open work items, are found in the [wiki:self:/Discussion#d17.2-d Editing Diary] on the [wiki:self:/Discussion Discuss this Section] page -- ["orcmid"] [[DateTime(2009-02-19T05:29:13Z)]]
