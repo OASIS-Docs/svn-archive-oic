@@ -1,0 +1,25 @@
+# 17.2.txt 1.00                      UTF-8                     dh:2009-02-24
+#---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+
+#                       SpecAnalysis/1.1/17/17.2 SUBTREE
+#                       ################################
+
+This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/2 page, the
+point of expansion for the OASIS OpenDocument 1.1 Standard Section 17.2,
+Zip File Structure.
+
+On the SVN repository, this SVN page can be found at web location
+<http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/>.
+
+On the wiki, there is no folder as such.  There is a Wiki page at
+<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/2/>.
+
+
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1.00 2009-02-24-17:11 Create as part of decorating the path from the top
+     SpecAnalysis down to where the treatment of Zip files is introduced.
+     The image that is used for this will be moved here, along with an
+     off-line edit of the discussion and a backup of the wikiText.
+
+#    $Id$
+#                        ### end of 17.2.txt ###
