@@ -1,4 +1,4 @@
-# 1.1.txt 1.02                       UTF-8                     dh:2009-02-23
+# 1.1.txt 1.03                       UTF-8                     dh:2009-02-25
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                            SpecAnalysis/1.1 SUBTREE
@@ -18,7 +18,9 @@ This tree is located at
          wiki.txt  a copy of the wiki page for off-line editing and
                    development.  See the SpecAnalysis level for guidance.
 
-              17/  Companion material for Chapter 17, Packages.
+              17/  Chapter 17, Packages
+
+               B/  Appendix B, References
 
 
 XXX: When making off-line edits to the wiki content via this structure, be
@@ -30,6 +32,7 @@ TODO:
   * Expand with additional parts of the table of contents thar are (to be)
     reflected on the wiki.
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1.03 2009-02-25-20:15 Add Appendix B
 1.02 2009-02-24-19:38 Add wiki.txt here and reflect in the Content list.
      Refine the text to reflect the new practice of off-line wiki edits.
 1.01 2009-02-23-18:08 Add 17/ Content

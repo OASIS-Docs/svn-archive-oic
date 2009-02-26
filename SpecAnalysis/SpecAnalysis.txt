@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.03              UTF-8                     dh:2009-02-24
+# SpecAnalysis.txt 1.04              UTF-8                     dh:2009-02-25
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                          SPECANALYIS COLLATERAL TREE
@@ -18,12 +18,12 @@ This tree is located at
                    an update, be sure to avoid trampling edits that
                    have been made directly to the wiki page.
 
-             1.1/  Companion material corresponding to the Specification
-                   Analysis OIC Wiki pages for the OASIS ODF 1.1 Standard.
+             1.1/  Specification Analysis for the OASIS ODF 1.1 Standard.
 
 The main purpose of this SVN project is to retain companion materials of the
 content on the wiki.  There will also be content-supporting materials such
-as images and diagrams.
+as images and diagrams.  Off-line versions of the wiki pages are also made
+here.
 
 As the structure is expanded, pages like this will contain explanations of
 the particular local structure, its usage, and the nature of any content.
@@ -53,6 +53,8 @@ TODO:
     on new text files without having to provide it manually.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1.04 2009-02-25-20:07 Introduce that the off-line drafts of wiki-page
+     versions are also managed here.
 1.03 2009-02-25-20:30 Add to svn:mime-type setting to TODO list.
 1.02 2009-02-24-19:28 Add Content entry and reflect change-over to using
      this repository to version the off-line editing of wikiText.

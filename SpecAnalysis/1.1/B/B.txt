@@ -1,0 +1,54 @@
+# B.txt 1.00                         UTF-8                     dh:2009-02-25
+#---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+
+#                            SpecAnalysis/B SUBTREE
+#                            ######################
+
+This folder corresponds to the OIC Wiki SpecAnalysis/1.1/B page, the top of
+the expansion for the OASIS OpenDocument 1.1 Appendix B, References.
+
+This tree provides collateral material to the OIC TC Wiki pages starting at
+<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B>.
+
+This tree is located at
+<http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/>
+
+  CONTENT
+
+         wiki.txt  a copy of the References wiki page for off-line editing
+                   and development.  See the SpecAnalysis level for
+                   guidance.
+
+This page is a complete replica of the References appendix of the ODF 1.1
+specification.
+
+The only modifications consist of
+
+  1. Adding permalinks in the citation label (e.g., [Zip], so that it is
+     easy to cross-reference to the reference entry from anywhere else in
+     the SpecAnalysis wiki and from beyond the wiki
+
+  2. Adding companion material with more details on the reference, linked
+     in a way that is obviously an annotation of the ODF 1.1 reference
+     entry
+
+XXX: When making off-line edits to the wiki content via this structure, be
+     careful to follow the guidelines found via the SpecAnalysis folder.
+
+TODO:
+  * Add boilerplate to the wiki.txt so that the connection to the SVN
+    version is accounted for in wiki page comments.
+  * Adjust all of the entries referenced from Chapter 17, Packages, to have
+    anchors and permalinks for easy reference from other pages of the
+    specification
+  * Add subordinate material for capture of references themselves and
+    analysis that supports the dependency of the ODF specification on those
+    references, especially the normative ones.
+  * Add a discussion page for the handling of references and the location
+    of the appropriate material.
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1.00 2009-02-25-20:30 Create for development of Appendix B, References.
+     SpecAnalysis
+
+#    $Id$
+#                         ### end of B.txt ###

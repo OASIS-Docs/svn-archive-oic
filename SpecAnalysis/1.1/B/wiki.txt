@@ -1,0 +1,107 @@
+ * [wiki:self:SpecAnalysis Specification Analysis]
+  * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+    * '''[wiki:self:SpecAnalysis/1.1/B Appendix B. References]''' (this page)
+      . [wiki:self:/Discussion Discussion of this section]
+
+[[Anchor(aB)]][#aB §]
+
+= Appendix B. References =
+
+[CSS2]	Bert Bos, Håkon Wium Lie, Chris Lilley, Ian Jacobs, Cascading Style Sheets, level 2, http://www.w3.org/TR/1998/REC-CSS2-19980512, W3C, 1998.
+
+[CSS3Text]	Michel Suignard, CSS3 Text Module, http://www.w3.org/TR/2003/CR-css3-text-20030514, W3C, 2003.
+
+[DAISY]	ANSI/NISO Z39.86-2005 Specifications for the Digital Talking Book, http://www.niso.org/standards/resources/Z39-86-2005.html, 2005
+
+[DCMI]	-, Dublin Core Metadata Element Set, Version 1.1: Reference Description, http://www.dublincore.org/documents/dces/, Dublin Core Metadata Initiative, 2003.
+
+[DOM2]	W3C, Document Object Model Level 2 Core Specification, http://www.w3.org/TR/2000/REC-DOM-Level-2-Core-20001113, W3C, 2000.
+
+[DOMEvents2]	Tom Pixley, Document Object Model (DOM) Level 2 Events Specification, http://www.w3.org/TR/2000/REC-DOM-Level-2-Events-20001113, W3C, 2000.
+
+[DOMEvents3]	Philippe Le Hégaret, Tom Pixley, Document Object Model (DOM) Level 3 Events Specification, http://www.w3.org/TR/DOM-Level-3-Events/, W3C, 2003.
+
+[HTML4]	Dave Raggett, Arnoud Le Hors, Ian Jacobs, HTML 4.01 Specification, http://www.w3.org/TR/1999/REC-html401-19991224, W3C, 1999.
+
+[ISO/IEC Directives]	ISO/IEC Directives, Part 2 Rules for the structure and drafting of International Standards, 2004
+
+[JDBC]	Jon Ellis, Linda Ho, Maydene Fisher, JDBC 3.0 Specification, http://java.sun.com/products/jdbc/, Sun Microsystems, Inc., 2001.
+
+[MathML]	David Carlisle, Patrick Ion, Robert Miner, Nico Poppelier, Mathematical Markup Language (MathML) Version 2.0 (Second Edition), http://www.w3.org/TR/2003/REC-MathML2-20031021/, W3C, 2003.
+
+[MIMETYPES]	, List of registered MIME types, ftp://ftp.isi.edu/in-notes/iana/assignments/media-types/, IANA, .
+
+ . '''[''''''[[Anchor(rOLE)]][#rOLE OLE]'''''']''' Kraig Brockschmidt, Inside OLE, Microsoft Press, 1995, ISBN: 1-55615-843-2
+
+[OOo]	, OpenOffice.org XML File Format 1.0 Technical Reference Manual, http://xml.openoffice.org/xml_specification.pdf, Sun Microsystems, Inc., 2002.
+
+[PNG]	Thomas Boutell, PNG (Portable Network Graphics) Specification, http://www.w3.org/TR/REC-png-multi.html, W3C, 1996.
+
+[RFC2045]	N. Freed and N. Borenstein, Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies, http://www.ietf.org/rfc/rfc2045.txt, IETF, 1996.
+
+[RFC2048]	N. Freed, J. Klensin, J. Postel, Multipurpose Internet Mail Extensions (MIME) Part Four: Registration Procedures, http://www.ietf.org/rfc/rfc2048.txt, IETF, 1996.
+
+[RFC2616]	IETF,  Hypertext Transfer Protocol -- HTTP/1.1, http://www.ietf.org/rfc/rfc2616.txt, IETF, 1999.
+
+ . '''[''''''[[Anchor(rRFC2898)]][#rRFC2898 RFC2898]'''''']''' B. Kaliski, PKCS #5: Password-Based Cryptography Specification Version 2.0, http://www.ietf.org/rfc/rfc2898, IETF, 2000.
+
+[RFC3066]	H. Alvestrand, Tags for the Identification of Languages, http://www.ietf.org/rfc/rfc3066.txt, IETF, 2001.
+
+[RFC3987]	M. Duerst, M. Suignard, Internationalized Resource Identifiers (IRIs), http://www.ietf.org/rfc/rfc3987.txt, IETF, 2005.
+
+[RNG]	ISO/IEC 19757-2 Document Schema Definition Language (DSDL) -- Part 2: Regular-grammar-based validation -- RELAX NG, 2003
+
+[RNG-Compat]	James Clark, MURATA Makoto, RELAX NG DTD Compatibility, http://www.oasis-open.org/committees/relax-ng/compatibility-20011203.html, OASIS, 2001.
+
+[SMIL20]	W3C, Synchronized Multimedia Integration Language 2.0 (SMIL 2.0), http://www.w3.org/TR/smil20/, W3C, 2001.
+
+[SVG]	Jon Ferraiolo, 藤沢 淳 (FUJISAWA Jun), Dean Jackson, Scalable Vector Graphics (SVG) 1.1, http://www.w3.org/TR/2003/REC-SVG11-20030114/, W3C, 2003.
+
+[UAX9]	Mark Davis, Unicode Standard Annex #9: The Bidirectional Algorithm, Version 15 or later, http://www.unicode.org/reports/tr9/tr9-15.html, 2005
+
+[UNICODE]	The Unicode Consortium. The Unicode Standard, Version 4.0.0, defined by: The Unicode Standard, Version 4.0 (Boston, MA, Addison-Wesley, 2003. ISBN 0-321-18578-1)
+
+[UTR20]	Martin Dürst and Asmus Freytag, Unicode Technical Report #20: Unicode in XML and other Markup Languages, http://www.unicode.org/reports/tr20/, 2003
+
+[XForms]	W3C, XForms, http://www.w3.org/TR/xforms/, W3C, 2004.
+
+[XLink]	Steve DeRose, Eve Maler, David Orchard, XML Linking Language, http://www.w3c.org/TR/xlink/, W3C, 2001.
+
+[xml-names]	Tim Bray, Dave Hollander, Andrew Layman, Namespaces in XML, http://www.w3.org/TR/REC-xml-names/, W3C, 1999.
+
+[XML1.0]	Tim Bray, Jean Paoli, C. M. Sperberg-McQueen, Eve Maler, François Yergeau , Extensible Markup Language (XML) 1.0 (Third Edition), http://www.w3.org/TR/2004/REC-xml-20040204, W3C, 2004.
+
+[xmlschema-2]	Paul V. Biron, Ashok Malhotra, XML Schema Part 2: Datatypes Second Edition, http://www.w3.org/TR/2004/REC-xmlschema-2-20041028/, W3C, 2004.
+
+[XSL]	W3C, Extensible Stylesheet Language (XSL), http://www.w3.org/TR/2001/REC-xsl-20011015/, W3C, 2001.
+
+[XSLT]	James Clark, XSL Transformations (XSLT) Version 1.0, http://www.w3.org/TR/1999/REC-xslt-19991116, W3C, 1999.
+
+[XSLT2]	Michael Kay, XSL Transformations (XSLT) Version 2.0, http://www.w3.org/TR/2003/WD-xslt20-20031112/, W3C, 2003.
+
+ . '''[''''''[[Anchor(rZIP)]][#rZIP ZIP]'''''']''' Info-ZIP Application Note 970311, [ftp://ftp.uu.net/pub/archiving/zip/doc/appnote-970311-iz.zip ftp://ftp.uu.net/pub/archiving/zip/doc/appnote-970311-iz.zip], 1997
+
+----
+Continue to
+ . [wiki:self:SpecAnalysis/1.1/A Appendix A. Strict Relax NG Schema] (previous)
+ . [wiki:self:SpecAnalysis/1.1/B Appendix B. References] (here)
+ . [wiki:self:SpecAnalysis/1.1/C Appendix C. MIME Types and File Name Extensions (Non Normative)]
+ . [wiki:self:SpecAnalysis/1.1/D Appendix D. Core Feture Sets (Non Normative)]
+ . [wiki:self:SpecAnalysis/1.1/E Appendix E. Accessibility Guidelines (Non Normative)]
+ . [wiki:self:SpecAnalysis/1.1/F Appendix F. Bidirectional (BiDi) Scripts, Numeric Digits Presentation and Calendars (Non Normative)]
+ . [wiki:self:SpecAnalysis/1.1/G Appendix G. Changes From Previous Specification Versions (Non Normative)]
+ . [wiki:self:SpecAnalysis/1/1/H Appendix H. Acknowledgments (Non Normative)]
+
+----
+{{{
+
+}}}
+----
+ * Make initial initial copy of the References, taking the material literally from the ODT file of ODF 1.1. -- ["orcmid"] [[DateTime(2009-02-13T04:41:37Z)]]
+ * Made permalinks at [OLE] and [ZIP] to try out the scheme.  -- ["orcmid"] [[DateTime(2009-02-13T04:52:36Z)]]
+ * Go to alternative scheme for the permalinks that matches the specification better -- ["orcmid"] [[DateTime(2009-02-13T05:17:35Z)]]
+ * TODO:
+   * Fix the hyperlinks in all of the entries to not have the special symbol.
+   * Provide anchors and permalinks in each of the reference [...] prefixes.
+   * Organize in lists such that we can easily add sublists under the entries for links to further analysis, conformance considerations, interoperability scenarios, and other information.
+   * Review all entries for suppression of accidental Wiki''''''Words.
