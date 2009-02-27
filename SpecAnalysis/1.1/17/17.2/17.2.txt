@@ -1,8 +1,8 @@
-# 17.2.txt 1.03                      UTF-8                     dh:2009-02-24
+# 17.2.txt 1.04                      UTF-8                     dh:2009-02-26
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
-#                       SpecAnalysis/1.1/17/17.2 SUBTREE
-#                       ################################
+#                      17.2 Zip File Structure ANALYSIS
+#                      ################################
 
 This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/2 page, the
 point of expansion for the OASIS OpenDocument 1.1 Standard Section 17.2,
@@ -49,6 +49,8 @@ TODO:
      information on maintenance, to-do items, etc.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+1.04 2009-02-26-08:55 Use better title for this section
 1.03 2009-02-24-21:11 Add to the to-do list.
 1.02 2009-02-24-19:56 Incorporate the discussion.txt, image, and wiki.txt
      at this level.
