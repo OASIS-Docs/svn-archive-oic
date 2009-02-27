@@ -1,8 +1,8 @@
-# B.txt 1.00                         UTF-8                     dh:2009-02-25
+# B.txt 1.01                         UTF-8                     dh:2009-02-26
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
-#                            SpecAnalysis/B SUBTREE
-#                            ######################
+#                       Appendix B: References ANALYSIS
+#                       ###############################
 
 This folder corresponds to the OIC Wiki SpecAnalysis/1.1/B page, the top of
 the expansion for the OASIS OpenDocument 1.1 Appendix B, References.
@@ -46,7 +46,12 @@ TODO:
     references, especially the normative ones.
   * Add a discussion page for the handling of references and the location
     of the appropriate material.
+  * There may need to be a companion/shadow bibliography for references
+    that surface and are used as part of the analysis.
+
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+1.01 2009-02-26-10:32 Clean up title, add to-do item.
 1.00 2009-02-25-20:30 Create for development of Appendix B, References.
      SpecAnalysis
 

@@ -1,8 +1,8 @@
-# 17.3.txt 1.00                      UTF-8                     dh:2009-02-24
+# 17.3.txt 1.01                      UTF-8                     dh:2009-02-26
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
-#                       SpecAnalysis/1.1/17/17.3 SUBTREE
-#                       ################################
+#                      17.3 Encryption PACKAGE ANALYSIS
+#                      ################################
 
 This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/3 page, the
 point of expansion for the OASIS OpenDocument 1.1 Standard Section 17.3,
@@ -34,8 +34,12 @@ TODO:
    * For analysis, first tie this material to the material in the manifest
      description and rationalize it between the two, the example, and what
      seems to actually happen when encryption is used.
+   * Also check out the just-published NIST Guidelines reported in XML
+     Daily Newslink 2009-02-25, with regard to hashing, etc.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+1.01 2009-02-26-10:30 Clean up the title, add to-do item
 1.00 2009-02-24-21:11 Create as part of decorating the path from the top
      SpecAnalysis down to where the treatment of encryption is introduced.
 

@@ -1,13 +1,20 @@
-# SpecAnalysis.txt 1.04              UTF-8                     dh:2009-02-25
+# SpecAnalysis.txt 1.05              UTF-8                     dh:2009-02-26
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
-#                          SPECANALYIS COLLATERAL TREE
-#                          ###########################
+#                          ODF SPECIFICATION ANALYSIS
+#                          ##########################
 
-This tree provides collateral material to the OIC TC Wiki pages starting at
-<http://wiki.oasis-open.org/oic/SpecAnalysis>.
+This tree provides material that parallels the OIC TC Wiki pages starting at
+<http://wiki.oasis-open.org/oic/SpecAnalysis>.  In addition to providing a
+place for off-line development (and limited backup) of the wiki content,
+this tree also carries collateral material such a images and files that are
+not directly storable on the wiki itself.
 
-This tree is located at
+There is also narrative material reflecting work in progress, revision
+activity, and the overall interconnection of the material.  This text
+document is an example of such material.
+
+This tree of resources is located in the Subversion repository project at
 <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/>
 
   CONTENT
@@ -51,8 +58,32 @@ TODO:
     sections out of the ODF versions of the ODF specifications.
   * Find a way to obtain an automatic property of text/plain;charset=UTF-8
     on new text files without having to provide it manually.
+  * Determine what kind of notice should be in the wiki texts and companion
+    materials, such as this tree, with regard to source, usage, and being
+    the work product of an OASIS Technical Committee.
+  * Add material to the top Wiki+SVN SpecAnalysis level for guidance on
+    using and referencing to the material.
+  * Add Wiki+SVN material around commenting and contributing on
+    the specification.
+  * Add Wiki+SVN material on commenting and contributing to the
+    SpecAnalysis.
+  * Add Wiki+SVN material on how this material is constructed for
+    reference by maintainers and editors.
+  * Evolve the relationship between this material and the artifacts and
+    resources associated with tests, test documents, and test results so
+    that they are related but are developed, evolved, and "released"
+    separately.
+  * Define a procedure for merging off-line wikiText with the possibly-
+    changed wiki page that the text was derived from.  Start with avoiding
+    collisions and then deal with how collisions can be resolved when they
+    happen.
+  * Identify resources for working with the wiki and also with SVN as they
+    are configured and used here.
+  * Add an Using this material as well as contributing, discussion, and
+    Construction information.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1.05 2009-02-26-20:00 Added To-Do items, changed the subtree titles.
 1.04 2009-02-25-20:07 Introduce that the off-line drafts of wiki-page
      versions are also managed here.
 1.03 2009-02-25-20:30 Add to svn:mime-type setting to TODO list.

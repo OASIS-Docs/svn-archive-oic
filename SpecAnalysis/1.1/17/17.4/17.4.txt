@@ -1,8 +1,8 @@
-# 17.4.txt 1.00                      UTF-8                     dh:2009-02-24
+# 17.4.txt 1.01                      UTF-8                     dh:2009-02-26
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
-#                       SpecAnalysis/1.1/17/17.4 SUBTREE
-#                       ################################
+#                        17.4 MIME Type Stream ANALYSIS
+#                        ##############################
 
 This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/4 page, the
 point of expansion for the OASIS OpenDocument 1.1 Standard Section 17.4,
@@ -34,8 +34,14 @@ TODO:
    * For analysis, tie this into a depiction of what the Zip item is like
      and what its binary appearance at the head of the Zip-file binary
      format is.
+   * Identify all of the places where MIME Type is used in an ODF Document.
+     So far there is the "mimetype" item, the office:mime-type attribute,
+     and the manifest:media-type attribute.  Search the document for further
+     mentions.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+1.01 2009-02-26-08:44 Expand TODO list, give page a human title.
 1.00 2009-02-24-21:12 Create as part of decorating the path from the top
      SpecAnalysis down to where the treatment of the mimetype item appears.
 

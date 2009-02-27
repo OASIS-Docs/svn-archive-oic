@@ -1,8 +1,8 @@
-# 17.7.txt 1.00                      UTF-8                     dh:2009-02-24
+# 17.7.txt 1.01                      UTF-8                     dh:2009-02-26
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
-#                       SpecAnalysis/1.1/17/17.7 SUBTREE
-#                       ################################
+#                         17.7 Manifest File ANALYSIS
+#                         ###########################
 
 This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/7 page, the
 point of expansion for the OASIS OpenDocument 1.1 Standard Section 17.7,
@@ -14,9 +14,13 @@ CONTENT
                     useful for off-line editing and backup here before
                     updating on the wiki.
 
-           17.7.3/  material for section 17.7.3 File Entry
-
-           17.7.4/  material for sectgions 17.7.4-17.7.6.
+           17.7.1   Relax-NG Schema (part of section 17 material)
+           17.7.2   Manifest Root Element (included at section 17 level)
+           17.7.3/  File Entry
+           17.7.4/  Encryption Data
+           17.7.5   Algorithm (included with section 17.7.4 material)
+           17.7.6   Key Derivation (included with section 17.7.4 material)
+           17.7.7   Relax-NG Schema Suffix (included at section 17 level)
 
 The wiki.txt page contains the material for section 17.7 and for subsections
 17.7.1, 17.7.2, and 17.7.7 so that the schema for the complete top-level of
@@ -42,10 +46,13 @@ TODO:
    * Tie in the sample as an illustration of this level.
    * For discussion/analysis, construct a complete data-model diagram for
      this simple document.
-   * Extend to 17.7.3 and explain the organization at that level and the
-     peer level with 17.7.4-17.7.6.
+   * Account for the difference between folders and sections here.
+   * Introduce redirects as a precaution
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+1.01 2009-02-26-16:04 Change the title, add TODO item, account for all of
+     the subsections
 1.00 2009-02-24-21:34 Create as part of decorating the path from the top
      SpecAnalysis down to where the treatment of manifest.xml appears.
 

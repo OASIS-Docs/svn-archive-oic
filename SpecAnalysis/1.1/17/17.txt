@@ -1,8 +1,8 @@
-# 17.txt 1.03                        UTF-8                     dh:2009-02-24
+# 17.txt 1.04                        UTF-8                     dh:2009-02-26
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
-#                          SpecAnalysis/1.1/17 SUBTREE
-#                          ###########################
+#                        Chapter 17, Packages ANALYSIS
+#                        #############################
 
 This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17 page, the top of
 the expansion for the OASIS OpenDocument 1.1 Standard Chapter 17, Packages.
@@ -16,7 +16,14 @@ the expansion for the OASIS OpenDocument 1.1 Standard Chapter 17, Packages.
                     discussion page for this section.  This is a template
                     for the current (2009-02-24) approach to those pages.
 
-             17.2/  Companion material for Section 17.2, Zip File Format
+             17.1   Section 17.1, Introduction, is included in the wiki.txt
+                    for this Chapter 17 level
+             17.2/  Section 17.2, Zip File Structure
+             17.3/  Section 17.3, Encryption
+             17.4/  Section 17.4, MIME Type Stream
+             17.5/  Section 17.5, Usage of IRIs Within Packages
+             17.6/  Section 17.6, Preview Image
+             17.7/  Section 17.7, Manifest File
 
 On the SVN repository, this SVN page can be found at web location
 <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/>.
@@ -39,9 +46,24 @@ TODO:
   * Add a subdirectory for 17.1 and explain the redirection that is used.
   * Correct the repository link and the "SpecAnalysis" wikiWord detection
     down in the Editing Diary of the discussion page.
+  * Add here and/or at 17.2 the importance of using common Zip utilities for
+    the custom creation of ODF packages (such as test documents), for the
+    inspection and extraction of material in ODF packages, and in the
+    document forensics -- analysis and trouble-shooting -- of ODF documents
+    represented in packages.
+  * The Sample Manifest should be at the 17.7 level.  Remove it from the
+    Chapter 17 level and put it below the 17.7 level.
+  * The wiki link to 17.7 is broken on the Sample Manifest Page.  Correct it
+    on the moved version.
+  * Remove links to the bogus Sample Manifest location after it has been
+    moved to the correct location.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.04 2009-02-26-16:08 Expand the TODO list and also update the list of
+     directories to reflect the current material, giving the pages beter
+     titles indicating the part of the specification these folders
+     correspond to.
 1.03 2009-02-24-20:46 Add to the TODO list.
 1.02 2009-02-24-19:46 Add the wiki.text to the content and also add the
      job jar and related comments.

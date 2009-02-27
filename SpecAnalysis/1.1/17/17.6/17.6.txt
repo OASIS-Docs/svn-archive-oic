@@ -1,8 +1,8 @@
-# 17.6.txt 1.00                      UTF-8                     dh:2009-02-24
+# 17.6.txt 1.01                      UTF-8                     dh:2009-02-26
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
-#                       SpecAnalysis/1.1/17/17.6 SUBTREE
-#                       ################################
+#                         17.6 Preview Image ANALYSIS
+#                         ###########################
 
 This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/6 page, the
 point of expansion for the OASIS OpenDocument 1.1 Standard Section 17.6,
@@ -38,6 +38,7 @@ TODO:
    * Find a better normative reference for PNG, alpha transparency, etc.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1.01 2009-02-26-09:05 Change the title
 1.00 2009-02-24-21:34 Create as part of decorating the path from the top
      SpecAnalysis down to where the treatment of preview images appears.
 
