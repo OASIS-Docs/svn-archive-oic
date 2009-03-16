@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.05              UTF-8                     dh:2009-02-26
+# SpecAnalysis.txt 1.06              UTF-8                     dh:2009-02-27
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                          ODF SPECIFICATION ANALYSIS
@@ -19,11 +19,16 @@ This tree of resources is located in the Subversion repository project at
 
   CONTENT
 
+
          wiki.txt  a copy of the wiki page for off-line editing and
                    development.  There is no automatic synchronization of
                    this page with the wiki.  When using this page to make
                    an update, be sure to avoid trampling edits that
                    have been made directly to the wiki page.
+
+   discussion.txt  "Discuss Specification Analysis" wikiText page:
+                   the last off-line version or a backup of later direct
+                   edits to the wiki page
 
              1.1/  Specification Analysis for the OASIS ODF 1.1 Standard.
 
@@ -81,8 +86,19 @@ TODO:
     are configured and used here.
   * Add an Using this material as well as contributing, discussion, and
     Construction information.
+  * In the wiki.txt and other material, make sure to refer to ODF 1.1
+    Analysis as the topic of the SpecAnalysis/1.1 level.
+  * Add information on the construction page that describes the procedure
+    for synchronizing between the wiki version of a wikiText page and the
+    SVN version of that page.
+  * Use the discussion.txt page as a model for the other pages of how-to
+    information about the Specification Analysis.
+  * Use the info material of the wiki page to synthesize a little history
+    for the wiki.txt off-line copy.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1.06 2009-02-29-21:09 Add To-Do items, reflect additions of discussion.txt,
+     construction.txt, usage.txt, and contribution.txt at this level.
 1.05 2009-02-26-20:00 Added To-Do items, changed the subtree titles.
 1.04 2009-02-25-20:07 Introduce that the off-line drafts of wiki-page
      versions are also managed here.

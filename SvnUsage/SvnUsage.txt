@@ -1,0 +1,64 @@
+# SvnUsage.txt 1.00                  UTF-8                     dh:2009-03-15
+#---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+
+#                         SVN USAGE INFORMATION ON SVN
+#                         ############################
+
+This tree provides material on the use of the OIC SVN Repositiory itself as
+an illustration of OASIS TC SVN Usage.
+
+This tree of material is located in the Subversion repository project at
+<http://tools.oasis-open.org/version-control/svn/oic/SvnUsage/>
+
+  CONTENT
+
+     SvnUsage.txt  This plain-text description of what is found here.
+
+This page is an initial place-holder and growing list of work items for
+experimentation using the SVN repository as a source of tutorials for the
+SVN usage practices of the OIC TC.
+
+The inital focus is on providing tutorial level in formation on how to find
+and use material on an OASIS SVN repository.
+
+  * There is the simple matter of finding it in the various ways that are
+    available to all visitors.
+
+  * Next, there is the matter of knowing what is being looked at and what
+    use can be made of it.
+
+  * For participants in a TC, there is the matter of how to create and
+    maintain materials here and having it be self-describing enough for
+    comfortable use by new TC members and the intended usability by non-TC
+    members.
+
+  * And, overall, there are the requirements that apply to how different
+    materials under the SVN repository are to be identified and controlled
+    in satisfaction of the OASIS Procedures for Technical Committees.
+
+XXX: At the moment, any merging between an off-line-developed draft wiki
+     page and a potentially-updated wiki page is a manual process.  It
+     will be interesting to see what sort of automation could remove the
+     potential for errors and lost updates from that approach.
+
+TODO:
+  * Capture images of the different ways to simply access the repository:
+    o via the plane web address (and the levels involved)
+    o via the special web interface
+    o via common WebDAV network-folders access
+    o via SVN clients
+  * Invite examples of specific ways for non-TC members to synchronize their
+    copies of material
+  * Discuss text-file narratives such as this one.
+  * Discuss web-page narratives of the form we are able to provide, if any.
+  * Build two web pages to see how they serve up and how their relative
+    links work to each other and content of the SVN.
+  * Capture some images to be used in web pages.
+  * Commit this minimum placeholder to try out what we have.
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+1.00 2009-03-15-19:51 Created initial placeholder for the top level as part
+     of setting up this SvnUsage tree for experimental population.
+
+#    $Id$
+#                         ### end of SvnUsage.txt ###

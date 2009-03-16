@@ -1,4 +1,4 @@
-# 1.1.txt 1.03                       UTF-8                     dh:2009-02-25
+# 1.1.txt 1.04                       UTF-8                     dh:2009-02-27
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                            SpecAnalysis/1.1 SUBTREE
@@ -31,7 +31,12 @@ TODO:
     page is part of the wiki page.
   * Expand with additional parts of the table of contents thar are (to be)
     reflected on the wiki.
+  * Add a discussion page for the organization, and include it in the
+    context of the Specification Analysis Discussion also.
+
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+1.04 2009-02-27-20:51 Add To-Do items
 1.03 2009-02-25-20:15 Add Appendix B
 1.02 2009-02-24-19:38 Add wiki.txt here and reflect in the Content list.
      Refine the text to reflect the new practice of off-line wiki edits.
