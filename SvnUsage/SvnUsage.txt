@@ -1,4 +1,4 @@
-# SvnUsage.txt 1.00                  UTF-8                     dh:2009-03-15
+# SvnUsage.txt 1.01                  UTF-8                     dh:2009-03-15
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                         SVN USAGE INFORMATION ON SVN
@@ -13,6 +13,16 @@ This tree of material is located in the Subversion repository project at
   CONTENT
 
      SvnUsage.txt  This plain-text description of what is found here.
+
+       index.html  Provisional index.html page as a demonstration of how
+                   the SVN server handles user-provided default pages.
+
+    SvnUsage.html  Second provisional HTML page as further demonstration of
+                   availability of web pages as a way to narrate SVN Usage
+                   information.
+
+            *.png  a series of screen-capture images that are being built up
+                   to support introductory tutorial presentations.
 
 This page is an initial place-holder and growing list of work items for
 experimentation using the SVN repository as a source of tutorials for the
@@ -51,12 +61,12 @@ TODO:
     copies of material
   * Discuss text-file narratives such as this one.
   * Discuss web-page narratives of the form we are able to provide, if any.
-  * Build two web pages to see how they serve up and how their relative
-    links work to each other and content of the SVN.
-  * Capture some images to be used in web pages.
-  * Commit this minimum placeholder to try out what we have.
+
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.01 2009-03-15-21:53 Add index.html, SvnUsage.html, and a set of screen-
+     capture images as confirmation that we can narrate SvnUsage using web
+     pages.
 1.00 2009-03-15-19:51 Created initial placeholder for the top level as part
      of setting up this SvnUsage tree for experimental population.
 
