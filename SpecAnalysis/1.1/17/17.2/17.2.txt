@@ -1,14 +1,16 @@
-# 17.2.txt 1.04                      UTF-8                     dh:2009-02-26
+# 17.2.txt 1.11                      UTF-8                     dh:2009-03-18
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                      17.2 Zip File Structure ANALYSIS
 #                      ################################
 
-This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/2 page, the
+This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/17.2 page, the
 point of expansion for the OASIS OpenDocument 1.1 Standard Section 17.2,
 Zip File Structure.
 
 CONTENT
+
+          17.2.txt  this description page
 
           wiki.txt  A backup copy of the wikiText for the page that is
                     useful for off-line editing and backup here before
@@ -27,7 +29,7 @@ On the SVN repository, this SVN page can be found at web location
 <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/>.
 
 On the wiki, there is no folder as such.  There is a Wiki page at
-<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/2/>.
+<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.2/>.
 
 XXX: The discussion page is technically part of a subfolder, but the page
      is kept here until a companion folder is needed because more-elaborate
@@ -42,25 +44,37 @@ TODO:
      use of proper structure.  Focus on the physical structure of the Zip
      data stream, with other logical-level treatment dealt with in other
      sections and the Chapter level discussion and analysis.
-   * Put boilerplate on the wiki.txt so it connects back to here and to
-     the wiki context.  Follow the model on the discussion.txt, with a
-     template provided at the SpecAnalysis level.
-   * Clean up the wiki.txt page and tie to the discussion and here for more
-     information on maintenance, to-do items, etc.
+   * Bring other items from 17.txt that belong here as 17.2.txt items.
+   * Move the discussion.txt construction note and image experimentation
+     from here to some other place where construction is accounted for.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-1.04 2009-02-26-08:55 Use better title for this section
-1.03 2009-02-24-21:11 Add to the to-do list.
-1.02 2009-02-24-19:56 Incorporate the discussion.txt, image, and wiki.txt
+1.11 2009-03-18-15:40 Customize the discussion.txt ready for new upload,
+     including boilerplate and adjustment to the latest style.
+1.10 2009-03-18-15:06 Clean up the wiki.txt to reflect the new location,
+     have boilerplate comments, and fit the current style.
+1.09 2009-03-18-14:42 Clean up this 17.2.txt description to reflect the new
+     wiki page location and to match the boilerplate used on other descript-
+     tion pages.
+1.08 2009-02-26-08:55 Use better title for this section
+1.07 2009-02-24-21:11 Add to the to-do list.
+1.06 2009-02-24-19:56 Incorporate the discussion.txt, image, and wiki.txt
      at this level.
-1.01 2009-02-24-18:03 Add the wiki.txt for 17.2, the image, and the
+1.05 2009-02-24-18:03 Add the wiki.txt for 17.2, the image, and the
      discussion.txt page (technically, from another wiki folder but here
      for simplicity).
-1.00 2009-02-24-17:11 Create as part of decorating the path from the top
+1.04 2009-02-24-17:11 Create as part of decorating the path from the top
      SpecAnalysis down to where the treatment of Zip files is introduced.
      The image that is used for this will be moved here, along with an
      off-line edit of the discussion and a backup of the wikiText.
+1.03 2009-02-22-13:58 Add discussion item about practical realities in use
+     of common Zip utilities to create and access into ODF packages.
+1.02 2009-02-19-22:20 Reorganize and expand the discussion topics.
+1.01 2009-02-18-20:51 Use the discussion page to experiment with having
+     images on the SVN repository come through all right.
+1.00 2009-02-12-19:43 Use the discussion page to experiment with ways to
+     have the image come through in a reasonable way.
 
 #    $Id$
 #                        ### end of 17.2.txt ###

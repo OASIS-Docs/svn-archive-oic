@@ -1,15 +1,33 @@
- * [wiki:self:SpecAnalysis Specification Analysis]
+## wiki.txt 1.04                     UTF-8                     dh:2009-03-18
+##
+##                  ODF 1.1 SECTION 17.2 ZIP FILE STRUCTURE
+##                  #######################################
+##
+## This wiki-format text file is the off-line source of content for the OIC
+## Wiki page found at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.2>.
+## This page is maintained in the OIC SubVersion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic
+##               /SpecAnalysis/1.1/17/17.2/>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+* [wiki:self:SpecAnalysis Specification Analysis]
    * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
      * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
-       * [wiki:self:SpecAnalysis/1.1/17/1 17.1 Introduction]
-       * '''[wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure]''' (this section)
-         . ''[wiki:self:/Discussion Discuss this Section]''
-       * [wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]
-       * [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
-       * [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
-       * [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
-       * [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
-       . [wiki:self:SpecAnalysis/1.1/17/sample Sample Manifest]
+       * [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction]
+       * '''[wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure]''' (this section)
+         . ''[wiki:self:/Discussion Discussion for this Section]''
+       * [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]
+       * [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]
+       * [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
+       * [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]
+       * [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
+
 
 [[Anchor(a17.2)]][#a17.2 §]
 = 17.2 Zip File Structure =
@@ -27,14 +45,29 @@
 
 ----
 Continue to
- . [wiki:self:SpecAnalysis/1.1/17/1 17.1 Introduction] (previous)
- . [wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure] (here)
- . '''[wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]''' (next)
- . [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
- . [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
- . [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
- . [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
- . [wiki:self:SpecAnalysis/1.1/17/sample Sample Manifest]
+ . [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction] (previous)
+ . [wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure] (here)
+ . '''[wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]''' (next)
+ . [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]
+ . [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
+ . [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]
+ . [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
+
+
 
 ----
- * Notes on the construction of this page and related material, along with open work items, are found in the [wiki:self:/Discussion#d17.2-d Editing Diary] on the [wiki:self:/Discussion Discuss this Section] page -- ["orcmid"] [[DateTime(2009-02-19T05:29:13Z)]]
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/wiki.txt wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/ SpecAnalysis/1.1/17/17.2/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 1.04 2009-03-18-15:05 Update for new location, styles, and content.
+## 1.03 2009-02-24-13:56 Switch to using image in this section of the
+##      SVN SpecAnalysis stree.
+## 1.02 2009-02-18 21:29 Use image on the SVN Trunk.
+## 1.01 2009-02-12-21:08 Touch up with link to the [ZIP] reference Link in
+##      an image uploaded to the OIC TC Documents area.
+## 1.00 2009-01-18-13:27 Create Initial Placeholder page with text but no
+##      image.
+##
+##      $Id$
+##                         ### end of wiki.txt ###

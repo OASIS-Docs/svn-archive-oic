@@ -1,3 +1,22 @@
+## discussion.txt 1.04               UTF-8                     dh:2009-03-18
+##
+##             DISCUSSION: ODF 1.1 SECTION 17.2 ZIP FILE STRUCTURE
+##             ###################################################
+##
+## This wiki-format text file is the off-line source of content for the OIC
+## Wiki page found at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.2/Discussion>.
+## This page is maintained in the OIC SubVersion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/
+##                                    SpecAnalysis/1.1/17/17.2/>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+
 [[Anchor(d17.2)]][#d17.2 §]
 = Discussion: 17.2 Zip File Structure =
 
@@ -6,15 +25,14 @@
  * [wiki:self:SpecAnalysis Specification Analysis]
    * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
      * [wiki:self:SpecAnalysis/1.1/17 17 Packages] (discussed [wiki:self:SpecAnalysis/1.1/17/Discussion here])
-       * [wiki:self:SpecAnalysis/1.1/17/1 17.1 Introduction] (discussed [wiki:self:SpecAnalysis/1.1/17/Discussion here])
-       * '''[wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure]'''
-         . '''''[wiki:self:SpecAnalysis/1.1/17/2/Discussion Discuss this Section]''''' (this page)
-       * [wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]
-       * [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
-       * [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
-       * [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
-       * [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
-       . [wiki:self:SpecAnalysis/1.1/17/sample Sample Manifest]
+       * [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction] (discussed [wiki:self:SpecAnalysis/1.1/17/Discussion here])
+       * '''[wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure]'''
+         . '''''[wiki:self:SpecAnalysis/1.1/17/17.2/Discussion Discussion of this section]'''''(this page)
+       * [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]
+       * [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]
+       * [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
+       * [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]
+       * [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
 
 [[Anchor(d17.2-depends)]][#d17.2-depends §]
 == Dependencies ==
@@ -22,25 +40,25 @@
 Here are other sections that contain material on which analysis of Section 17.2 will depend (and vice versa):
 
  * In section [wiki:self:SpecAnalysis/1.1/1 1, Introduction]
-   * [wiki:self:SpecAnalysis/1.1/1/7 1.7 MIME Types and File Name Extensions]
+   * [wiki:self:SpecAnalysis/1.1/1/1.7 1.7 MIME Types and File Name Extensions]
 
  * In section [wiki:self:SpecAnalysis/1.1/2 2, Document Structure]
-   * [wiki:self:SpecAnalysis/1.1/2/1 2.1 Document Roots]
-     * [wiki:self:SpecAnalysis/1.1/2/1/1 2.1.1 Document Root Element Content Model]
+   * [wiki:self:SpecAnalysis/1.1/2/2.1 2.1 Document Roots]
+     * [wiki:self:SpecAnalysis/1.1/2/2.1/2.1.1 2.1.1 Document Root Element Content Model]
        . relationship to required package components is applicable here
-     * [wiki:self:SpecAnalysis/1.1/2/1/2 2.1.2 Document Root Attributes]
+     * [wiki:self:SpecAnalysis/1.1/2/2.1/2.1.2 2.1.2 Document Root Attributes]
        . where determination of version may be significant for package conformance
-   * [wiki:self:SpecAnalysis/1.1/2/2 2.2 Document Metadata]
-   * [wiki:self:SpecAnalysis/1.1/2/3 2.3 Body Element and Document Types]
+   * [wiki:self:SpecAnalysis/1.1/2/2.2 2.2 Document Metadata]
+   * [wiki:self:SpecAnalysis/1.1/2/2.3 2.3 Body Element and Document Types]
 
  * In section [wiki:self:SpecAnalysis/1.1/17 17, Packages]
    * The overall section and its discussion including the companion subsections:
-   * [wiki:self:SpecAnalysis/1.1/17/1 17.1 Introduction]
-   * [wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]
-   * [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
-   * [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
-   * [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
-   * [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
+   * [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction]
+   * [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]
+   * [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]
+   * [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
+   * [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]
+   * [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
 
  * [wiki:self:SpecAnalysis/1.1/B Appendix B. References]
 
@@ -142,19 +160,19 @@ The image is in a folder of the oic SVN repository that corresponds to this Wiki
 
  . [[Anchor(a17.2-f1)]][[ImageLink(http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/a17.2-f1.png,http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/2#a17.2-f1,alt=Figure 17.2-1 Zip File Structure)]]
 
-[[Anchor(d17.2-diary)]][#d17.2-diary §]
-= Editing Diary =
- * Make initial placeholder to stitch into the neighboring structure -- ["orcmid"] [[DateTime(2009-01-19T00:03:11Z)]]
- * Started practice of having the discussion be subordinate but not bulleted, so it sets in farther -- ["orcmid"] [[DateTime(2009-01-19T00:58:49Z)]]
- * Included the image using the technique worked out in the [wiki:self:/Discussion Discussion for this section] -- ["orcmid"] [[DateTime(2009-02-13T03:49:29Z)]]
- * Touched up along with addition of link to the [ZIP] reference.  -- ["orcmid"] [[DateTime(2009-02-13T05:08:46Z)]]
- * Changed to use the image in the oic SVN trunk/images/ folder instead of in the document repository.  This seems to load much faster, too. -- ["orcmid"] [[DateTime(2009-02-19T04:55:54Z)]]
- * Added the Sample Manifest to the two context lists -- ["orcmid"] [[DateTime(2009-02-19T05:10:09Z)]]
- * Moved the editing notes and lists from the 17.2 page to this discussion page. -- ["orcmid"] [[DateTime(2009-02-19T05:37:23Z)]]
- * I am dissatisfied with the way I started laying out Discussion Pages.  Since I have been using permalinks already, I am not sure how to dig my way out of this.  I suspect that I am the only one using them for anything so far.  That means if I am going to make a change, I need to make it soon.  I plan to start using the oic SVN repository with a matching structure for collateral and supporting materials, maybe even feature-level tests, but certainly related resources.  I should have my concern about discussion format figured out before the weekend is over. -- ["orcmid"] [[DateTime(2009-02-20T04:37:44Z)]]
- * Reorganized the material to make common preamble and place for discussion topics in every discussion page -- ["orcmid"] [[DateTime(2009-02-20T05:28:23Z)]]
- * Moved the notes that are really on the subject matter and not the editing to the new Discussion Topics section.
- * Linked up to the new, preferable location of the image to ensure that it is properly fetched from there. -- ["orcmid"] [[DateTime(2009-02-25T01:52:42Z)]]
- * TODO:
-   * Create a backup site of the wiki texts for the structure so it can always be reconstructed.  It is also a good model for implementation analysis.  I would use it for that.  '''Added:''' technically, I could use the oic SVN for this.  I might also do it in reverse, since authoring pages here is more difficult than it should be. -- ["orcmid"] [[DateTime(2009-02-20T05:53:02Z)]]
-   * Make a note and link at the end of 17.7.6 Key Derivation, after the Iteration Count, to indicate that the Sample Manifest is in a different section.
+
+
+----
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/discussion.txt discussion.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/ SpecAnalysis/1.1/17/17.2/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 1.04 2009-03-18-15:37 Reorganize for new location, style, and content
+## 1.03 2009-02-24-17:52 Confirmed access to image in new SVN location
+## 1.02 2009-02-19-22:20 Complete reorganization and expansion of topics
+## 1.01 2009-02-18-20:51 Confirm access to images in the SVN repository
+## 1.00 2009-02-12-19:20 Create initial placeholder for Discussion on wiki
+##
+##      $Id$
+##                ### end of discussion.txt ###
+
