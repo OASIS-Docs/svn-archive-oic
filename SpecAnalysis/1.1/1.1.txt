@@ -1,4 +1,4 @@
-# 1.1.txt 1.04                       UTF-8                     dh:2009-02-27
+# 1.1.txt 1.05                       UTF-8                     dh:2009-03-17
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                            SpecAnalysis/1.1 SUBTREE
@@ -15,6 +15,8 @@ This tree is located at
 
   CONTENT
 
+          1.1.txt  this summary of material at this level of the SVN tree
+
          wiki.txt  a copy of the wiki page for off-line editing and
                    development.  See the SpecAnalysis level for guidance.
 
@@ -27,15 +29,19 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
-  * Add boilerplate to the wiki.txt so that the relationship to the wiki
-    page is part of the wiki page.
   * Expand with additional parts of the table of contents thar are (to be)
-    reflected on the wiki.
+    reflected on the wiki.  Figure out what to do with chapters that have
+    significant tables-of-content just for their material.
   * Add a discussion page for the organization, and include it in the
     context of the Specification Analysis Discussion also.
+  * Provide the Original Sources section content.
+  * Complete providing the basis on which this is an allowed usage of the
+    specification.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.05 2009-03-17-14:36 Update this page and the wiki.txt page to cross-
+     couple with this SVN folder.
 1.04 2009-02-27-20:51 Add To-Do items
 1.03 2009-02-25-20:15 Add Appendix B
 1.02 2009-02-24-19:38 Add wiki.txt here and reflect in the Content list.

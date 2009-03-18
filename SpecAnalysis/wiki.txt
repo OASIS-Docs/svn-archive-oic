@@ -1,20 +1,61 @@
+## wiki.txt 1.03                     UTF-8                     dh:2009-03-17
+##
+##                SPECIFICATION ANALYSIS ON THE OIC TC Wiki
+##                #########################################
+##
+## This wiki-format text file is the off-line source of content for the OIC
+## Wiki page found at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis>.
+## This page is maintained in the OIC SubVersion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
 = Specification Analysis =
 
 == Specification texts expanded into drill-down hypertexts for Interoperability and Conformance annotation ==
 
- * '''[wiki:self:/1.1 OASIS ODF 1.1]'''
+ .
+
+ * '''[wiki:self:/1.1 OASIS ODF 1.1 Specification Analysis]'''
   . '''OASIS Standard ''Open Document Format for Office Applications (Open''''''Document) v1.1'', 1 February 2007'''
 
- * [wiki:self:/Discussion Discussion]
-  . the discussion page for this entire section
- * [wiki:self:/Contributing Contributing]
-  . how to use and contribute to these hypertext specification replicas, their annotations, and their analysis
- * [wiki:self:/Construction Construction]
-  . on how this material is constructed and maintained, with the wiki tips and tricks involved
+ .
 
-
-
+ . '''Working with Specification Analysis'''
+   . [wiki:self:/Usage Use the Specification Analysis]
+     . what this material is, how to explore and find particular content, how to link to and reuse the material
+   . [wiki:self:/Commenting Comment on Specification Analysis]
+     . submitting comments and discussion about Specification Analysis, the extracts, their discussions, and the analysis based on them
+   . [wiki:self:/Standardization Comment on and Contribute to Standards for OpenDocument Format]
+     . submitting comments and contributions for the specifications themselves
+   . [wiki:self:/Participation Participate in Specification Analysis Discussions]
+     . OIC Member contribution to the discussion pages
+   . [wiki:self:/Contribution Contribute Specification Analysis Content]
+     . OIC Member contribution to these hypertext specification texts, their annotations, and analysis
+   . [wiki:self:/Construction Specification Analysis Wiki Construction]
+     . how this material is constructed and maintained, with the wiki tips and tricks involved
+   . [wiki:self:/Discussion Discussion of Specification Analysis]
+     . discussion page for overall Specification Analysis
+     . (separate discussion and analysis found at individual pages)
 
 ----
- . Initial placeholder page created while waiting to provide more structure. -- ["orcmid"] [[DateTime(2009-01-17T04:14:07Z)]]
- . Expansion to initial next-level where further development notes are attached. -- ["orcmid"] [[DateTime(2009-01-17T05:31:45Z)]]
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/wiki.txt wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/ SpecAnalysis] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 1.03 2009-03-17-14:48 Add common footer for linking to where this page
+##      is maintained.
+## 1.02 2009-03-17-11:13 Reorganize with placeholders for planned tutorial
+##      and documentation material.
+## 1.01 2009-01-16-21:31 Initial level for attaching further notes.
+##      the Wiki as the discussion page.
+## 1.00 2009-01-16-20:14 Create Initial Placeholder page as a hanger for
+##      more structure.
+##
+##      $Id$
+##                         ### end of wiki.txt ###

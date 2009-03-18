@@ -1,0 +1,46 @@
+# 17.1.txt 1.00                      UTF-8                     dh:2009-03-17
+#---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+
+#                     Section 17.1 Packages Introduction
+#                     ##################################
+
+This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/17.1 page, the
+redirectable location of section 17.1.  This small section is included at
+the Chapter 17 level and the page in this folder redirects to that page.
+
+
+  CONTENT
+
+          17.1.txt  this description file
+
+          wiki.txt  a copy of the wiki page for off-line editing and
+                    development.  See the SpecAnalysis level for guidance.
+                    NOTE: This is a redirect page.
+
+
+On the SVN repository, this SVN page can be found at web location
+<http://tools.oasis-open.org/version-control/svn/oic/
+                             SpecAnalysis/1.1/17/17.1/>.
+
+On the wiki, there is no folder as such.  There is a Wiki page at
+<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.1>.
+
+XXX: When making off-line edits to the wiki content via this structure, be
+     careful to follow the guidelines found via the SpecAnalysis folder.
+
+XXX: It is not possible to visit this page when viewing and navigating the
+     Wiki.  The page is accessed for editing, including removal or altera-
+     tion of the redirect, by using the following URL:
+     http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.1?action=edit
+
+TODO:
+  * Confirm that the moved redirect works.
+  * Experiment with other ways of having fragment references work.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+1.00 2009-03-17-16:53 Create as part of establishing an updated redirect
+     to the new wiki sub-folder structure that matches the SVN namings.
+
+#    $Id$
+#                       ### end of 17.1.txt ###

@@ -100,6 +100,7 @@ Continue to
    . [wiki:self:SpecAnalysis/1.1/17/7/4#a17.7.5 17.7.5 Algorithm]
    . [wiki:self:SpecAnalysis/1.1/17/7/4#a17.7.6 17.7.6 Key Derivation]
    . '''[#a17.7.7 17.7.7 Relax-NG Schema Suffix]''' (here)
+   . [wiki:self:/sample Sample Manifest]
 
 
 ----
@@ -119,3 +120,4 @@ Continue to
    * Experiment with other colorizations and line numberings of the XML Schema lines
    * Link [RNG] to the References
    * Thread through the schema fragments so they can be navigated sequentially forward and backward through the entire schema.
+   * Move the Sample Manifest to this page

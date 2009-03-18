@@ -1,15 +1,33 @@
+## wiki.txt 1.04                     UTF-8                     dh:2009-03-17
+##
+##                        ODF 1.1 CHAPTER 17 PACKAGES
+##                        ###########################
+##
+## This wiki-format text file is the off-line source of content for the OIC
+## Wiki page found at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17>.
+## This page is maintained in the OIC SubVersion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic
+##               /SpecAnalysis/1.1/17/>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
  * [wiki:self:SpecAnalysis Specification Analysis]
-  * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
-    * '''[wiki:self:SpecAnalysis/1.1/17 17 Packages]''' (this page)
-      . ''[wiki:self:/Discussion Discuss this Chapter]''
-      * '''[#a17.1 17.1 Introduction]''' (on this page)
-      * [wiki:self:/2 17.2 Zip File Structure]
-      * [wiki:self:/3 17.3 Encryption]
-      * [wiki:self:/4 17.4 MIME Type Stream]
-      * [wiki:self:/5 17.5 Usage of IRIs Within Packages]
-      * [wiki:self:/6 17.6 Preview Image]
-      * [wiki:self:/7 17.7 Manifest File]
-      . [wiki:self:/sample Sample Manifest]
+   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+     * '''[wiki:self:SpecAnalysis/1.1/17 17 Packages]''' (this page)
+       . ''[wiki:self:/Discussion Discussion of this Chapter]''
+       * '''[#a17.1 17.1 Introduction]''' (on this page)
+       * [wiki:self:/17.2 17.2 Zip File Structure]
+       * [wiki:self:/17.3 17.3 Encryption]
+       * [wiki:self:/17.4 17.4 MIME Type Stream]
+       * [wiki:self:/17.5 17.5 Usage of IRIs Within Packages]
+       * [wiki:self:/17.6 17.6 Preview Image]
+       * [wiki:self:/17.7 17.7 Manifest File]
+
 
 [[Anchor(a17)]][#a17 §]
 = 17 Packages =
@@ -37,11 +55,27 @@
 Continue to
  . [#a17.1 17.1 Introduction] (here)
  . '''[wiki:self:/2 17.2 Zip File Structure]''' (next)
- . [wiki:self:/3 17.3 Encryption]
- . [wiki:self:/4 17.4 MIME Type Stream]
- . [wiki:self:/5 17.5 Usage of IRIs Within Packages]
- . [wiki:self:/6 17.6 Preview Image]
- . [wiki:self:/7 17.7 Manifest File]
- . [wiki:self:/sample Sample Manifest]
+ . [wiki:self:/17.3 17.3 Encryption]
+ . [wiki:self:/17.4 17.4 MIME Type Stream]
+ . [wiki:self:/17.5 17.5 Usage of IRIs Within Packages]
+ . [wiki:self:/17.6 17.6 Preview Image]
+ . [wiki:self:/17.7 17.7 Manifest File]
+
 ----
- * Notes on the construction of this page and related material, along with open work items, are found in the [wiki:self:/Discussion#d17-d Editing Diary] on the [wiki:self:/Discussion Discuss this Chapter] page -- ["orcmid"] [[DateTime(2009-02-17T04:27:52Z)]] page.
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/wiki.txt wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/ SpecAnalysis/1.1/17/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 1.04 2009-03-17-15:18 Remove Sample Manifest from this level, and
+##      rename the sub-folders to match up with the SVN names.  Add standard
+##      boilerplate commentary for connecting this page and its maintenance.
+##      Rename the description of the discussion page too.
+## 1.03 2009-02-16-08:46 Develop more work items for this material
+## 1.02 2009-02-16-08:27 Move the developmental material to the discussion
+##      page that accompanies this Chapter level.
+## 1.01 2009-02-13-21:03 Develop format for links to references.
+## 1.00 2009-01-18-21:11 Create Initial Placeholder page with demonstrated
+##      use of anchors.
+##
+##      $Id$
+##                         ### end of wiki.txt ###

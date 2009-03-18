@@ -1,0 +1,79 @@
+## discussion.txt 1.04               UTF-8                     dh:2009-03-17
+##
+##         DISCUSSION: Specification Analysis on the OIC TC Wiki
+##         #####################################################
+##
+## This wiki-format text file is the off-line source of content for the OIC
+## Wiki page found at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/Discussion>.
+## This page is maintained in the OIC SubVersion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+[[Anchor(dSpecAnalysis)]][#dSpecAnalysis §]
+= Discussion: OIC TC Specification Analysis =
+
+== Context ==
+
+ * '''[wiki:self:SpecAnalysis Specification Analysis]''' (discussed on this page)
+   . [wiki:self:SpecAnalysis/Usage Use the Specification Analysis]
+   . [wiki:self:SpecAnalysis/Commenting Comment on Specification Analysis]
+   . [wiki:self:SpecAnalysis/Standardization Comment on and Contribute to Standards for OpenDocument Format]
+   . [wiki:self:SpecAnalysis/Participation Participate in Specification Analysis Discussions]
+   . [wiki:self:SpecAnalysis/Contribution Contribute Specification Analysis Content]
+   . [wiki:self:SpecAnalysis/Construction Specification Analysis Wiki Construction]
+   . '''''[wiki:self:SpecAnalysis/Discussion Specification Analysis Discussion]''''' (this page)
+   .
+ * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Specification Analysis]
+
+[[Anchor(dSpecAnalysis-depends)]][#dSpecAnalysis-depends §]
+== Dependencies ==
+
+ * There are currently no identified dependencies between this material and
+   other activities and materials.  -- ["orcmid"] [[DateTime(2009-03-17T18:23:06Z)]]
+
+[[Anchor(dSpecAnalysis-topics)]][#dSpecAnalysis-topics §]
+= Discussion Topics =
+
+This page is a placeholder for discussions that will be introduced over time.
+
+[[Anchor(dSpecAnalysis-t1)]][#dSpecAnalysis-t1 §]
+== 1. [tbd] ==
+
+ * There are no Discussion Topics on the overall Specification Analysis at this time.  -- ["orcmid"] [[DateTime(2009-03-17T18:23:06Z)]]
+ ----
+
+= Construction and Editing Notes =
+
+ * Descriptive information about the organization and construction of these Specification Analysis materials is found on this wiki's [wiki:self:SpecAnalysis/Construction Specification Analysis Construction] page.  That page provides access to further details on how these analyses are constructed and maintained.
+
+[[Anchor(dSpecAnalysis-d)]][#dSpecAnalysis-d §]
+= Editing Diary =
+
+ * Complete the basic layout as the template for other discussion pages, to be expanded here as more experience building specification analysis unfolds.  -- ["orcmid"] [[DateTime(2009-03-17T21:50:09Z)]]
+
+ * Create this page as a representative Discussion page. -- ["orcmid"] [[DateTime(2009-03-17T18:23:06Z)]]
+
+----
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/discussion.txt discussion.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis SpecAnalysis] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 1.04 2009-03-17-14:48 Add common footer at the bottom of the page.
+## 1.03 2009-03-17-11:20 Change Discussion title to reflect that it is
+##      descriptive for all visitors.  Contribution is handled as a
+##      different topic.
+## 1.02 2009-03-17-10:22 Make corrections for errors in wiki page display.
+## 1.01 2009-03-17-10:04 Review and touch up in preparation to addition to
+##      the Wiki as the discussion page.
+## 1.00 2009-02-27-20:58 Create Discussion page wikiText for the top level
+##      of the OIC TC Wiki Specification Analysis page, SpecAnalysis.
+##
+##      $Id$
+##                       ### end of discussion.txt ###

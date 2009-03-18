@@ -1,21 +1,20 @@
-## Discussion.txt 1.04               UTF-8                     dh:2009-02-23
+## discussion.txt 1.05               UTF-8                     dh:2009-03-17
 ##
 ##        DISCUSSION: SpecAnalysis of ODF 1.1 Chapter 17 Packages
 ##        #######################################################
 ##
-## This is a wiki format page that was created as part of editing and
-## reorganization of the OIC Wiki page that is found at
-## <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/Discussion>.
+## This wiki-format text file is the off-line source of content for the OIC
+## Wiki page found at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/Discussion>.
+## This page is maintained in the OIC SubVersion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/
+##                                    SpecAnalysis/1.1/17/>
 ##
-## WARNING: This page is not synchronized with the Wiki.  Since this page
-##    was created, there could have been independent modifications to the
-##    wiki page.  There can be modifications here that are not (yet)
-##    synchronized with the wiki page.  Preservation on the SVN is a side-
-##    effect of backup to off-line editing for the wiki and need not be
-##    current.
-##
-## As compensation, these pages are often easier to access and review to
-## see how different aspects of the Wiki structure are handled.
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
 [[Anchor(d17)]][#d17 §]
 = Discussion: ODF 1.1 Chapter 17, Packages =
@@ -25,15 +24,15 @@
  * [wiki:self:SpecAnalysis Specification Analysis]
    * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
      * '''[wiki:self:SpecAnalysis/1.1/17 17 Packages]''' (discussed on this page)
-       . '''''[wiki:self:SpecAnalysis/1.1/17/Discussion Discuss this Chapter]''''' (this page)
+       . '''''[wiki:self:SpecAnalysis/1.1/17/Discussion Discussion of this Chapter]''''' (this page)
        * '''[wiki:self:SpecAnalysis/1.1/17#a17.1 17.1 Introduction]''' (also discussed on this page)
-       * [wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure] (discussed [wiki:self:SpecAnalysis/1.1/17/2/Discussion here])
-       * [wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]
-       * [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
-       * [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
-       * [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
-       * [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
-       . [wiki:self:SpecAnalysis/1.1/17/sample Sample Manifest]
+       * [wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure] (discussed [wiki:self:SpecAnalysis/1.1/17/17.2/Discussion here])
+       * [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]
+       * [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]
+       * [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
+       * [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]
+       * [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
+
 
 [[Anchor(d17-depends)]][#d17-depends §]
 == Dependencies ==
@@ -41,16 +40,16 @@
 Here are other sections that contain material on which analysis of Chapter 17 will depend (and vice versa):
 
  * In section [wiki:self:SpecAnalysis/1.1/1 1, Introduction]
-   * [wiki:self:SpecAnalysis/1.1/1/3 1.3 Namespaces]
-   * [wiki:self:SpecAnalysis/1.1/1/5 1.5 Document Processing and      Conformance]
-   * [wiki:self:SpecAnalysis/1.1/1/7 1.7 MIME Types and File Name      Extensions]
+   * [wiki:self:SpecAnalysis/1.1/1/1.3 1.3 Namespaces]
+   * [wiki:self:SpecAnalysis/1.1/1/1.5 1.5 Document Processing and      Conformance]
+   * [wiki:self:SpecAnalysis/1.1/1/1.7 1.7 MIME Types and File Name      Extensions]
  * In section [wiki:self:SpecAnalysis/1.1/2 2, Document Structure]
-   * [wiki:self:SpecAnalysis/1.1/2/1 2.1 Document Roots]
-     * [wiki:self:SpecAnalysis/1.1/2/1/1 2.1.1 Document Root Element Content        Model]
+   * [wiki:self:SpecAnalysis/1.1/2/2.1 2.1 Document Roots]
+     * [wiki:self:SpecAnalysis/1.1/2/2.1/2.1.1 2.1.1 Document Root Element Content Model]
        . relationship to schema important here
-     * [wiki:self:SpecAnalysis/1.1/2/1/2 2.1.2 Document Root Attributes]
-   * [wiki:self:SpecAnalysis/1.1/2/2 2.2 Document Metadata]
-   * [wiki:self:SpecAnalysis/1.1/2/3 2.3 Body Element and Document Types]
+     * [wiki:self:SpecAnalysis/1.1/2/2.1/2.1.2 2.1.2 Document Root Attributes]
+   * [wiki:self:SpecAnalysis/1.1/2/2.2 2.2 Document Metadata]
+   * [wiki:self:SpecAnalysis/1.1/2/2.3 2.3 Body Element and Document Types]
  * [wiki:self:SpecAnalysis/1.1/B Appendix B. References]
  * [wiki:self:SpecAnalysis/1.1/C Appendix C. MIME Types and File Name    Extensions (Non Normative)]
  * [wiki:self:SpecAnalysis/1.1/D Appendix D. Core Features Sets (Non Normative)]
@@ -98,53 +97,18 @@ The analysis here may need to be checked against those materials (including refe
 
  * Section 17.1 is merely descriptive and has no normative power.  Discuss   this and include in the analysis.  -- ["orcmid"]    [[DateTime(2009-02-16T16:44:43Z)]]
 
- ----
 
-= Construction and Editing Notes =
 
-These are notes on the construction and editing going on at this level.
-
-The current structure of this material is as follows:
- * There is navigation information above the title, to help with context and browsing
- * There is a page title that identifies the portion of specification that  has its top level here
- * There is the quoted material, ended with a horizontal bar
- * There is, at the bottom, further navigation information, especially to    children or siblings
- * Below the next horizontal bar is linkage to other things, if necessary.   There is nothing like that figured out at this point, and so that   material and the related horizontal bar is missing.
- * Below the final horizontal bar are notes by the editor of the page or a    linkage to a place where the editing history, additional work items, and    so on are found.
- * The block below here is representative of such material.
-
-[[Anchor(d17-d)]][#d17-d §]
-= Editing Diary =
- * Experimenting with hierarchical up-links to preserve context, --    ["orcmid"] [[DateTime(2009-01-18T04:01:10Z)]]
- * Adding the initial text and experimenting with perma-link anchors --    ["orcmid"] [[DateTime(2009-01-18T04:48:56Z)]]
- * Complete the text and link to the continuing/subordinate sections, trying    ways to set off the transcluded material from the specification and the    annotative and navigational material -- ["orcmid"]    [[DateTime(2009-01-18T05:11:34Z)]]
- * Adjust slightly to be more consistent with the evolving structure of    other pages -- ["orcmid"] [[DateTime(2009-01-18T23:42:48Z)]]
- * Switched to the heavier bullets so that recognition as permalinks and clicking is easier -- ["orcmid"] [[DateTime(2009-01-18T23:45:48Z)]]
- * The redirect for 17.1 works, but it comes back to 17 (fragment references    in the redirect are translated to URL-encodings and fail).  To edit the    17.1 page to have real content (not useful in this case), use the URL
-   . http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/1?action=edit  --    ["orcmid"] [[DateTime(2009-01-19T00:32:41Z)]]
- * Expanded the navigation information at the top to include the immediate    subsections (and 17.1) in this case.  Put 17.1 at the bottom just for    completeness, rather than have people wonder about the omission. --    ["orcmid"] [[DateTime(2009-01-19T00:46:07Z)]]
- * Style adjustment and corrections to the prologue navigation structure and    the links following the first paragraph -- ["orcmid"]    [[DateTime(2009-01-20T01:56:39Z)]]
- * Came up with links to references that look all right -- ["orcmid"]    [[DateTime(2009-02-13T05:03:28Z)]]
- * Moved the editing diary for the Chapter 17 page to here -- ["orcmid"]    [[DateTime(2009-02-17T04:46:56Z)]]
- * Adjusted style slightly and use the style on this discussion page also.    -- ["orcmid"] [[DateTime(2009-02-17T04:57:37Z)]]
- * Moved items from the TODO that are not about the construction of the    analysis but on analysis topics themselves to the discussion and off the    TODO list. -- ["orcmid"] [[DateTime(2009-02-17T05:18:24Z)]]
- * Added the Sample Manifest to the outline of this section on the top    context.  It is shown here as an un-numbered final section of Chapter 17    rather than tucked in as part of 17.7.6 Interation Count.
- * Preserve this page as a reflowed discussion.txt file that was updated    off-line and checked into the oic SVN repository at    <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/>.
- * Bring the preserved page back into the Wiki to make sure that the reflowed content still works.
- * Re-organize the page off-line and replace the wiki page from this.
- * TO DO:
-   * Discuss the problem of redirects and the selective combination of      material on the same wiki page to avoid excessive fragmentation of the      treatment. -- ["orcmid"] [[DateTime(2009-02-16T16:46:22Z)]]
-   * Reflect the adjusted style and the use of discussion pages for the      subordinate sections of this chapter. -- ["orcmid"]      [[DateTime(2009-02-17T05:18:24Z)]]
-   * Fill in the Discussion Approach and Discussion Organization sections.   The context at the top of the page provides guidance as well --      ["orcmid"] [[DateTime(2009-02-17T05:18:24Z)]]
-   * Cross-reference the mentions of sections and paragraphs of 17 and 17.1  to those places.
-   * Cross-reference related discussions at lower levels from the discussion items here.
-   * Some of the Discussion material on approach and organization might belong at the top level (at least SpecAnalysis/1.1/Discussion) rather    than here, once the dust settles. -- ["orcmid"]      [[DateTime(2009-02-17T05:24:27Z)]]
-   * Also eflect information related to construction and how to make these   pages at a higher level at some point. -- ["orcmid"]      [[DateTime(2009-02-17T05:24:27Z)]]
-   * Add Sample Manifest to the navigation and contexts of all of the      subordinate files -- ["orcmid"] [[DateTime(2009-02-17T05:58:21Z)]]
-   * Make a note and link at the end of 17.7.6 Key Derivation, after the     Iteration Count, to indicate that the Sample Manifest is in a different   section.
-   * Find all of the places where packages are mentioned elsewhere in the    specification, to expand on the prerequisites/[inter]dependencies --      ["orcmid"] [[DateTime(2009-02-20T04:58:29Z)]]
+----
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/discussion.txt discussion.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/ SpecAnalysis/1.1/17/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 1.05 2009-03-17-17:34 Simplify further to separate construction material
+##      from the discussions.  Remove the incorrect appearance of the sample
+##      manifest from this level.  Change all cross-references to use the
+##      new sub-page naming conventions.  Move construction-related notes
+##      to the SVN 17.txt file.
 ## 1.04 2009-02-23-21:08 Rearranged to match the preferable format of the
 ##      section 17.2 Discussion page.
 ## 1.03 2009-02-23-20:39 Go back to soft word-wrapping with no hard line

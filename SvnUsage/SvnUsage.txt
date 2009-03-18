@@ -1,4 +1,4 @@
-# SvnUsage.txt 1.01                  UTF-8                     dh:2009-03-15
+# SvnUsage.txt 1.02                  UTF-8                     dh:2009-03-15
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                         SVN USAGE INFORMATION ON SVN
@@ -46,10 +46,9 @@ and use material on an OASIS SVN repository.
     materials under the SVN repository are to be identified and controlled
     in satisfaction of the OASIS Procedures for Technical Committees.
 
-XXX: At the moment, any merging between an off-line-developed draft wiki
-     page and a potentially-updated wiki page is a manual process.  It
-     will be interesting to see what sort of automation could remove the
-     potential for errors and lost updates from that approach.
+XXX: I forgot that SVN does not expand keywords on the site, but only in
+    working copies and their updates.  This leads to unexpanded keywords
+    as if keyword processing is turned off, which is not the case.
 
 TODO:
   * Capture images of the different ways to simply access the repository:
@@ -61,9 +60,15 @@ TODO:
     copies of material
   * Discuss text-file narratives such as this one.
   * Discuss web-page narratives of the form we are able to provide, if any.
+  * Suppress the keywords used on the HTML pages.  They may as well be in
+    comments, since they are not expanded when served directly from the
+    repository.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.02 1009-03-15-22:07 Replace the XXX paragraph accidently preserved from
+     a boiler-plate document with one that reports on the use of unexpanded
+     SVN keywords in the repository itself.
 1.01 2009-03-15-21:53 Add index.html, SvnUsage.html, and a set of screen-
      capture images as confirmation that we can narrate SvnUsage using web
      pages.

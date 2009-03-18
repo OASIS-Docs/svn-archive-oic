@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.06              UTF-8                     dh:2009-02-27
+# SpecAnalysis.txt 1.07              UTF-8                     dh:2009-03-17
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                          ODF SPECIFICATION ANALYSIS
@@ -19,6 +19,8 @@ This tree of resources is located in the Subversion repository project at
 
   CONTENT
 
+ SpecAnalysis.txt  this summary of the content for this portion of the OIC
+                   SVN tree
 
          wiki.txt  a copy of the wiki page for off-line editing and
                    development.  There is no automatic synchronization of
@@ -54,12 +56,23 @@ XXX: At the moment, any merging between an off-line-developed draft wiki
      will be interesting to see what sort of automation could remove the
      potential for errors and lost updates from that approach.
 
+XXX: An important case of synchronization involves bringing the expansions
+     of @SIG@ macros back to the text version here, and taking the values
+     of svn:keywords back to the wiki page.
+
 TODO:
+  * Do more experimentation on redirects to see if we can redirect to an
+    anchor.
+  * Put in the needed redirects either way.
+  * Redo the substructure to use the same labeling as the corresponding
+    SVN folders.
+  * Add discussion item on how labor-intensive this work is and why that
+    is the case.
   * Add boilerplate to the wiki.txt page so that it is versioned, links
     back to here, etc.
   * Add the construction and contribution folders here and use in
     repaving and expanding that material, examples, etc.
-  * Look at what would provide greater automated assitance in exploding
+  * Look at what would provide greater automated assistance in exploding
     sections out of the ODF versions of the ODF specifications.
   * Find a way to obtain an automatic property of text/plain;charset=UTF-8
     on new text files without having to provide it manually.
@@ -84,10 +97,6 @@ TODO:
     happen.
   * Identify resources for working with the wiki and also with SVN as they
     are configured and used here.
-  * Add an Using this material as well as contributing, discussion, and
-    Construction information.
-  * In the wiki.txt and other material, make sure to refer to ODF 1.1
-    Analysis as the topic of the SpecAnalysis/1.1 level.
   * Add information on the construction page that describes the procedure
     for synchronizing between the wiki version of a wikiText page and the
     SVN version of that page.
@@ -97,8 +106,11 @@ TODO:
     for the wiki.txt off-line copy.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-1.06 2009-02-29-21:09 Add To-Do items, reflect additions of discussion.txt,
-     construction.txt, usage.txt, and contribution.txt at this level.
+
+1.07 2009-03-17-14:50 Stabilize this level and start working on stabilizing
+     the tree down through the package section and its collateral sections.
+1.06 2009-02-29-21:09 Add To-Do items, reflect additions of discussion.txt
+     wiki.txt at this level.
 1.05 2009-02-26-20:00 Added To-Do items, changed the subtree titles.
 1.04 2009-02-25-20:07 Introduce that the off-line drafts of wiki-page
      versions are also managed here.

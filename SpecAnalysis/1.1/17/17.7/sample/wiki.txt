@@ -1,0 +1,69 @@
+* [wiki:self:SpecAnalysis Specification Analysis]
+  * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+    * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
+      * [wiki:self:SpecAnalysis/1.1/17#a17.1 17.1 Introduction]
+      * [wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure]
+      * [wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]
+      * [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
+      * [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
+      * [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
+      * [wiki:self:/7 17.7 Manifest File]
+      . '''[wiki:self:SpecAnalysis/1.1/17/sample Sample Manifest]''' (here)
+        . '''''[wiki:self:Discussion Discuss this Sample]'''''
+
+[[Anchor(a17s)]][#a17s §]
+= Sample Manifest =
+
+ . [[Anchor(a17s-p1)]][#a17s-p1 ¶]{{{#!java
+<manifest:manifest
+    xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0">
+    <manifest:file-entry
+        manifest:media-type="application/vnd.oasis.opendocument.text"
+        manifest:full-path="/"/>
+    <manifest:file-entry manifest:media-type="image/jpeg"
+        manifest:full-path="Pictures/100000000000032000000258912EB1C3.jpg"
+          manifest:size="66704">
+        <manifest:encryption-data>
+            <manifest:algorithm manifest:algorithm-name="Blowfish CFB"
+                manifest:initialisation-vector="T+miu403484="/>
+            <manifest:key-derivation manifest:key-derivation-name="PBKDF2"
+                manifest:iteration-count="1024"
+                manifest:salt="aNYdmqv4cObAJSJjm4RzqA=="/>
+        </manifest:encryption-data>
+    </manifest:file-entry>
+    <manifest:file-entry
+        manifest:media-type="text/xml" manifest:full-path="content.xml"
+        manifest:size="3143">
+        <manifest:encryption-data>
+            <manifest:algorithm manifest:algorithm-name="Blowfish CFB"
+                manifest:initialisation-vector="T+miu403484="/>
+            <manifest:key-derivation manifest:key-derivation-name="PBKDF2"
+                manifest:iteration-count="1024"
+                manifest:salt="aNYdmqv4cObAJSJjm4RzqA=="/>
+        </manifest:encryption-data>
+    </manifest:file-entry>
+    <manifest:file-entry manifest:media-type="text/xml"
+        manifest:full-path="styles.xml" manifest:size="5159">
+        <manifest:encryption-data>
+            <manifest:algorithm manifest:algorithm-name="Blowfish CFB"
+                manifest:initialisation-vector="bChL2No5I+A="/>
+            <manifest:key-derivation manifest:key-derivation-name="PBKDF2"
+                manifest:iteration-count="1024"
+                manifest:salt="/kfasyu7X0Ae+1uopdeCtA=="/>
+        </manifest:encryption-data>
+    </manifest:file-entry>
+    <manifest:file-entry
+        manifest:media-type="text/xml" manifest:full-path="meta.xml"/>
+    <manifest:file-entry
+        manifest:media-type="text/xml"
+        manifest:full-path="settings.xml" manifest:size="5317">
+        <manifest:encryption-data>
+            <manifest:algorithm manifest:algorithm-name="Blowfish CFB"
+                manifest:initialisation-vector="JQxEm6rD+4c="/>
+            <manifest:key-derivation manifest:key-derivation-name="PBKDF2"
+                manifest:iteration-count="1024"
+                manifest:salt="PlpDaxloh4KUKx+v1g4V9g=="/>
+        </manifest:encryption-data>
+    </manifest:file-entry>
+</manifest:manifest>
+}}}

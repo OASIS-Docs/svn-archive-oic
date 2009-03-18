@@ -1,4 +1,25 @@
-= OASIS ODF 1.1 =
+## wiki.txt 1.02                     UTF-8                     dh:2009-03-17
+##
+##                  ODF 1.1 SPECIFICATION ANALYSIS OIC WIKI
+##                  #######################################
+##
+## This wiki-format text file is the off-line source of content for the OIC
+## Wiki page found at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1>.
+## This page is maintained in the OIC SubVersion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic
+##               /SpecAnalysis/1.1/>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+ * [wiki:self:SpecAnalysis Specification Analysis]
+   * '''[wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Specification Analysis]''' (this page)
+
+= OASIS ODF 1.1 Specification Analysis =
 == OASIS Standard Open Document Format for Office Documents (OpenDocument) v1.1, 1 Feb 2007 ==
 
  * This is a hypertext replica of the OASIS ODF 1.1 specification.
@@ -32,7 +53,8 @@
  . [wiki:self:/15 15 Formatting Properties]
  . [wiki:self:/16 16 Data Types and Schema Definitions]
  . [wiki:self:/17 17 Packages]
-  . Appendices
+ .
+   . '''Appendices'''
  . [wiki:self:/A A. Strict Relax-NG Schema Suffix]
  . [wiki:self:/B B. References]
  . [wiki:self:/C C. MIME Types and File Name Extensions (Non Normative)]
@@ -44,4 +66,14 @@
 
 
 ----
-Initial Placeholder while I look at how quickly I can make a sparse, breadth-first expansion that gets to section 17 and and companion sections required to deal with ODF 1.1 Packaging. -- ["orcmid"] [[DateTime(2009-01-17T05:49:23Z)]]
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/wiki.txt wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/ SpecAnalysis/1.1] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 1.02 2009-03-17-14:41 Add Context top-of-page matching other pages.
+## 1.01 2009-03-17-14:06 Create synchronized Wiki and SVN structure.
+## 1.00 2009-01-16-21:49 Create Initial Placeholder page with top-level
+##      sub-structure defined.
+##
+##      $Id$
+##                         ### end of wiki.txt ###

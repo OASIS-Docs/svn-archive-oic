@@ -1,0 +1,40 @@
+#REDIRECT SpecAnalysis/1.1/17/
+## wiki.txt 1.00                     UTF-8                     dh:2009-03-17
+##
+##                    SECTION 17.1 PACKAGES INTRODUCTION
+##                    ##################################
+##
+## This wiki-format text file is the off-line source of content for the OIC
+## Wiki page found at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.1>.
+## This page is maintained in the OIC SubVersion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic
+##               /SpecAnalysis/1.1/17/17.1/>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+##
+## XXX: This is a redirect page.  Section 17.1 is included in-line in the
+##      body page for section 17 in order to avoid trivial linking.  The
+##      redirect page can not be accessed directly.  The way to edit this
+##      page and eliminate or change the redirect is by using the URL
+##      http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.1?action=edit
+##
+
+
+  ----
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.1/wiki.txt wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.1/ SpecAnalysis/1.1/17/17.1/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 1.01 2009-03-17-17:05 Move to the 17.1 page and reconfirm the redirection
+##      from that new page location.
+## 1.00 2009-01-18-16:23 Confirm redirection and its recovery from the web
+##      site.
+##
+##      $Id$
+##                         ### end of wiki.txt ###
+
