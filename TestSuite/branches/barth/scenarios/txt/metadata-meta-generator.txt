@@ -1,0 +1,36 @@
+=contact
+Bart Hanssens, bart.hanssens@fedict.be
+
+=input
+metadata-barth.odt
+metadata-barth.ods
+metadata-barth.odp
+
+=desc
+This is a test for the meta:generator
+
+=read
+open the test document
+the UI must show generator string "Hand Crafted/1.0"
+
+=write
+open a new document
+insert "test" into the document
+save the document
+meta:generator must contain the implementation's generator string
+the string must match the pattern defined in rfc2616
+
+=update
+open the document
+insert "test" into the document
+save the document
+meta:generator must contain the updated generator string
+the string must match the pattern defined in rfc2616
+
+=spec
+odf, 1.1, 3.1.1, Generator
+rfc2616, , 14.43
+rfc2616, , 3.8
+
+=eav
+meta:generator

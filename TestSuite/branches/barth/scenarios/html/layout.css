@@ -1,0 +1,19 @@
+h1 {
+	text-align: center;
+	border: 1px solid black;
+	background-color: purple;
+	color: gold;
+}
+
+h2 {
+	text-align: center;
+	border: 1px solid black;
+	background-color: wheat;
+}
+
+h3 {
+}
+
+table {
+	border-collapse: collapse;
+}
