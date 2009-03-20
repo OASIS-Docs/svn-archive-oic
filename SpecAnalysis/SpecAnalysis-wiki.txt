@@ -1,4 +1,4 @@
-## wiki.txt 1.03                     UTF-8                     dh:2009-03-17
+## SpecAnalysis-wiki.txt 1.04        UTF-8                     dh:2009-03-20
 ##
 ##                SPECIFICATION ANALYSIS ON THE OIC TC Wiki
 ##                #########################################
@@ -44,10 +44,12 @@
      . (separate discussion and analysis found at individual pages)
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/wiki.txt wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/ SpecAnalysis] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/SpecAnalysis-wiki.txt SpecAnalysis-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/ SpecAnalysis] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.04 2009-03-20-08:30 Rename to SpecAnalysis-wiki.txt so that we can
+##      tell which one we are looking at when several are open for editing.
 ## 1.03 2009-03-17-14:48 Add common footer for linking to where this page
 ##      is maintained.
 ## 1.02 2009-03-17-11:13 Reorganize with placeholders for planned tutorial
@@ -58,4 +60,4 @@
 ##      more structure.
 ##
 ##      $Id$
-##                         ### end of wiki.txt ###
+##                  ### end of SpecAnalysis-wiki.txt ###

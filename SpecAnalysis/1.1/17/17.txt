@@ -99,6 +99,8 @@ TODO:
     for management of those sections, as they are created and populated.
   * Change the wiki subpages to match the names used on the SVN for the
     corresponding material (e.g., 1.1/17/17.4 rather than 1.1/17/4).
+  * RENUMBER the wiki.txt and discussion.txt files so we know what we are
+    working on.  Experiment with the renaming to make sure it takes.
   * Refresh 17.5 material to follow the new styles and locations of
     material.
   * Refresh 17.6 material to follow the new styles and locations of

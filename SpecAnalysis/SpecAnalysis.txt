@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.07              UTF-8                     dh:2009-03-17
+# SpecAnalysis.txt 1.08              UTF-8                     dh:2009-03-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                          ODF SPECIFICATION ANALYSIS
@@ -22,29 +22,32 @@ This tree of resources is located in the Subversion repository project at
  SpecAnalysis.txt  this summary of the content for this portion of the OIC
                    SVN tree
 
-         wiki.txt  a copy of the wiki page for off-line editing and
+ SpecAnalyis-wiki.txt
+                   a copy of the wiki page for off-line editing and
                    development.  There is no automatic synchronization of
                    this page with the wiki.  When using this page to make
                    an update, be sure to avoid trampling edits that
                    have been made directly to the wiki page.
+                   [Further details will be provided in the additional
+                   information thta will be added to this section.]
 
-   discussion.txt  "Discuss Specification Analysis" wikiText page:
-                   the last off-line version or a backup of later direct
-                   edits to the wiki page
+ SpecAnalysis-discussion.txt
+                   "Discuss Specification Analysis" wikiText page: the last
+                   off-line version or a backup of later direct edits to the
+                   discussion wiki page
 
              1.1/  Specification Analysis for the OASIS ODF 1.1 Standard.
 
-The main purpose of this SVN project is to retain companion materials of the
-content on the wiki.  There will also be content-supporting materials such
-as images and diagrams.  Off-line versions of the wiki pages are also made
-here.
+The main purpose of this SVN project is to retain "master" versions of the
+wiki content as well as companion materials of that content.  Content-
+supporting materials include images, diagrams, and sources.
 
 As the structure is expanded, pages like this will contain explanations of
 the particular local structure, its usage, and the nature of any content.
 
-The folder structure of the wiki Specification Analysis section is mainly
-followed.  Draft wikitext are created here because of the advantage that
-off-line editing has over using the online in-browser editor and coping with
+The folder structure of the wiki Specification Analysis section is mirrored.
+Draft wikitext are created here because of the advantage that off-line
+editing has over using the online in-browser editor and coping with
 some of its limitations, including short-term locking.
 
 It is important to make sure that the latest wiki content is used before
@@ -107,6 +110,9 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.08 2009-03-20-08:39 Rename the files here to be prefixed "SpecAnalysis-"
+     so there is no confusion with having same-named files being examined
+     and edited together.  Touch up some of the text.
 1.07 2009-03-17-14:50 Stabilize this level and start working on stabilizing
      the tree down through the package section and its collateral sections.
 1.06 2009-02-29-21:09 Add To-Do items, reflect additions of discussion.txt
