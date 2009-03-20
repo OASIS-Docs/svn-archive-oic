@@ -1,4 +1,4 @@
-# 17.txt 1.30                        UTF-8                     dh:2009-03-19
+# 17.txt 1.33                        UTF-8                     dh:2009-03-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                        Chapter 17, Packages ANALYSIS
@@ -11,12 +11,13 @@ the expansion for OASIS OpenDocument 1.1 Standard Chapter 17, Packages.
 
             17.txt  this description file
 
-          wiki.txt  a copy of the wiki page for off-line editing and
+   1.1-17-wiki.txt  a copy of the wiki page for off-line editing and
                     development.  See the SpecAnalysis level for guidance.
                     This page includes the Chapter 17 glue material and the
                     Section 17.1 Introduction content.
 
-    discussion.txt  page used for off-line development and backup of the
+  1.1-17-discussion.txt
+                    page used for off-line development and backup of the
                     discussion page for this section.  This is a template
                     for the current (2009-03-17) approach to those pages.
 
@@ -61,10 +62,10 @@ TODO:
   * Discuss the problem of redirects and the selective combination of
     material on the same wiki page to avoid excessive fragmentation of the
     treatment.
-  * Reflect the adjusted style and the use of discussion pages for the
-    subordinate sections of this chapter.
   * Fill in the Discussion Approach and Discussion Organization sections.
     The context at the top of the page provides guidance as well.
+    [dh:2009-03-20-15:05 Now not in the discussion page, but needed
+    somewhere.]
   * Cross-reference the mentions of sections and paragraphs of 17 and 17.1
     to those places.
   * Cross-reference related discussions at lower levels from the discussion
@@ -85,7 +86,6 @@ TODO:
     packages and how they are handled as media, data streams, etc.  What
     is appropriate for that, and should it be here or in a companion
     project structure?  Figure it out.
-  * Add a subdirectory for 17.1 and explain the redirection that is used.
   * Correct the repository link and the "SpecAnalysis" wikiWord detection
     down in the Editing Diary of the discussion page.
   * Add here and/or at 17.2 the importance of using common Zip utilities for
@@ -97,27 +97,21 @@ TODO:
     on the moved version.
   * Move items that apply to lower level sections to the description pages
     for management of those sections, as they are created and populated.
-  * Change the wiki subpages to match the names used on the SVN for the
-    corresponding material (e.g., 1.1/17/17.4 rather than 1.1/17/4).
-  * RENUMBER the wiki.txt and discussion.txt files so we know what we are
-    working on.  Experiment with the renaming to make sure it takes.
-  * Refresh 17.5 material to follow the new styles and locations of
-    material.
-  * Refresh 17.6 material to follow the new styles and locations of
-    material.
-  * Refresh 17.7 material to follow the new styles and locations of
-    material.
-  * When the SVN materials are all ready and have been updated, work through
-    the Wiki starting at Chapter 17, updating and confirming the wiki pages
-    in their new locations.
   * Once there is a clean chapter on the wiki, start reviewing these
-    description pages for additional TODO items to implement next.
+    description pages for TODO items to implement next.
   * Before switching the Chapter 17 page to index into the 17.x folders,
     review all of the to-be-obsoleted pages and make sure they do not have
     any edits that need to be merged.  Mark each of them as obsolete and link/redirect to the new location.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.33 2009-03-20-15:11 Synchronize all changes to the wiki so that cross-
+     references from the refactored pages will land on the correct material.
+1.32 2009-03-20-14:59 Refresh all of 17.5, 17.6, and 17.7 material to follow
+     the new styles and locations of materials.  Review for readiness to
+     switch over the top (Chapter 17) level to use the new material.
+1.31 2009-03-20-10:53 Rename the discussion.txt and wiki.txt pages here to
+     be prefixed by 1.1-17- to reflect the connection to the specification.
 1.30 2009-03-19-18:07 Refresh 17.4 material to follow the new styles and
      locations for the material.  Post the material to the new 17.4 folder.
 1.29 2009-03-19-17:38 Refresh 17.3 material to follow the new styles and

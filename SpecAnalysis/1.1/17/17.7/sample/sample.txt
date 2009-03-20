@@ -1,0 +1,42 @@
+# sample.txt 1.00                    UTF-8                     dh:2009-03-20
+#---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+
+#                     ODF 1.1 Section 17.7 Sample Manifest
+#                     ####################################
+
+This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/17.7/sample
+page, the point of expansion for the OASIS OpenDocument 1.1 Standard
+Sections 17.7 Sample Manifest for documents represented via ODF Packages.
+
+CONTENT
+
+          sample.txt  this description file
+
+ 1.1-17.7.sample-wiki.txt
+                      A backup copy of the wikiText for the page that is
+                      useful for off-line editing and backup here before
+                      updating on the wiki.
+
+On the SVN repository, this text page can be found at web location
+<http://tools.oasis-open.org/version-control/svn/oic/
+                                SpecAnalysis/1.1/17/17.7/sample/>.
+
+On the wiki, there is no folder as such.  There is a Wiki page at
+<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.7/sample/>.
+
+XXX: When making off-line edits to the wiki content via this structure, be
+     careful to follow the guidelines found via the SpecAnalysis folder.
+
+TODO:
+  * Add continuation material at the bottom of the Sample Manifest code
+    just to be consistent with how other pages are organized.
+  * Compare this manifest with actual manifests.
+  * Point out the defects in this manifest.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+1.00 2009-03-20-14:57 Create description page to accompany the sample
+     manifest material.
+
+#    $Id$
+#                       ### end of sample.txt ###

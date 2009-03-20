@@ -1,4 +1,4 @@
-## wiki.txt 1.04                     UTF-8                     dh:2009-03-17
+## 1.1-17-wiki.txt 1.05              UTF-8                     dh:2009-03-20
 ##
 ##                        ODF 1.1 CHAPTER 17 PACKAGES
 ##                        ###########################
@@ -62,10 +62,11 @@ Continue to
  . [wiki:self:/17.7 17.7 Manifest File]
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/wiki.txt wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/ SpecAnalysis/1.1/17/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/1.1-17-wiki.txt 1.1-17-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/ SpecAnalysis/1.1/17/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.05 2009-03-20-10:49 Rename from wiki.txt to 1.1-17-wiki.txt
 ## 1.04 2009-03-17-15:18 Remove Sample Manifest from this level, and
 ##      rename the sub-folders to match up with the SVN names.  Add standard
 ##      boilerplate commentary for connecting this page and its maintenance.
@@ -78,4 +79,4 @@ Continue to
 ##      use of anchors.
 ##
 ##      $Id$
-##                         ### end of wiki.txt ###
+##                     ### end of 1.1-17-wiki.txt ###

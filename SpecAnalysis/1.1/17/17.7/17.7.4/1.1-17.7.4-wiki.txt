@@ -1,14 +1,34 @@
-* [wiki:self:SpecAnalysis Specification Analysis]
-  * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
-    * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
-      * [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
-        * [wiki:self:SpecAnalysis/1.1/17/7#a17.7.1 17.7.1 Relax-NG Schema]
-        * [wiki:self:SpecAnalysis/1.1/17/7#a17.7.2 17.7.2 Manifest Root Element]
-        * [wiki:self:SpecAnalysis/1.1/17/7/3 17.7.3 File Entry]
-        * '''[#a17.7.4 17.7.4 Encryption Data]''' (here)
-        * '''[#a17.7.5 17.7.5 Algorithm]''' (here)
-        * '''[#a17.7.6 17.7.6 Key Derivation]''' (here)
-        * [wiki:self:SpecAnalysis/1.1/17/7#a17.7.7 17.7.7 Relax-NG Schema Suffix]
+## 1.1-17.7.4-wiki.txt 1.03          UTF-8                     dh:2009-03-20
+##
+##                     ODF 1.1 SECTION 17.7.4 ENCRYPTION
+##                     #################################
+##
+## This wiki-format text file is the off-line source of content for the OIC
+## Wiki page found at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.7/17.7.4>.
+## This page is maintained in the OIC SubVersion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic
+##               /SpecAnalysis/1.1/17/17.7/17.7.4/>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+ * [wiki:self:SpecAnalysis Specification Analysis]
+   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+     * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
+       * [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
+         * [wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.1 17.7.1 Relax-NG Schema]
+         * [wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.2 17.7.2 Manifest Root Element]
+         * [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.3 17.7.3 File Entry]
+         * '''[#a17.7.4 17.7.4 Encryption Data]''' (here)
+           . ''[wiki:self:/Discussion Discussion of these Sections]''
+         * '''[#a17.7.5 17.7.5 Algorithm]''' (here)
+         * '''[#a17.7.6 17.7.6 Key Derivation]''' (here)
+         * [wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.7 17.7.7 Relax-NG Schema Suffix]
+         * [wiki:self:SpecAnalysis/1.1/17/17.7/sample Sample Manifest]
 
 
 [[Anchor(a17.7.4)]][#a17.7.4 §]
@@ -166,37 +186,28 @@
 
 ----
 Continue to
- . [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
-   . [wiki:self:SpecAnalysis/1.1/17/7#a17.7.1 17.7.1 Relax-NG Schema]
-   . [wiki:self:SpecAnalysis/1.1/17/7#a17.7.2 17.7.2 Manifest Root Element]
-   . [wiki:self:SpecAnalysis/1.1/17/7/3 17.7.3 File Entry]
-   . '''[#a17.7.4 17.7.4 Encryption Data]''' (here)
-   . '''[#a17.7.5 17.7.5 Algorithm]''' (here)
-   . '''[#a17.7.6 17.7.6 Key Derivation]''' (here)
+ . [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
+   . [wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.1 17.7.1 Relax-NG Schema]
+   . [wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.2 17.7.2 Manifest Root Element]
+   . [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.3 17.7.3 File Entry]
+   . [#a17.7.4 17.7.4 Encryption Data] (here)
+   . [#a17.7.5 17.7.5 Algorithm] (here)
+   . [#a17.7.6 17.7.6 Key Derivation] (here)
    . [wiki:self:SpecAnalysis/1.1/17/7#a17.7.7 17.7.7 Relax-NG Schema Suffix]
+   . '''[wiki:self"SpecAnalysis/1.1/17/17.7/sample Sample Schema]''' (next)
 
 
 ----
-{{{
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/17.7.4/1.1-17.7.4-wiki.txt 1.1-17.7.4-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/17.7.4/ SpecAnalysis/1.1/17/17.7/17.7.4/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
 
-}}}
-----
- * Provide all of the section 17.7.4 Encryption Data content -- ["orcmid"] [[DateTime(2009-02-16T02:55:05Z)]]
- * Add section 17.7.5 Algorithm content -- ["orcmid"] [[DateTime(2009-02-16T06:27:01Z)]]
- * Complete with section 17.7.6 Key Derivation -- ["orcmid"] [[DateTime(2009-02-16T06:29:17Z)]]
- * TODO:
-   * Note omission of namespace prefix on `<encryption-data>` in [#a17.7.4-p3 17.7.4]
-   * The [#a17.7.4.1 17.7.4 Checksum Type] does not specify the value to be used in the string as identification of the SHA1 digest method to be used, nor is there any reference.  There is also no explicit normative language around what the Checksum Type attribute SHALL or SHOULD be.
-   * Treat the [#a17.7.4.2 17.7.4 Checksum] value as another bogus usage of password encryption.  Its presence here makes the encryption subject to a plaintext attack for the key.  The key cannot be made up, of course, if symmetric encryption is involved, which appears to be the case.  But key exchange should be accomplished without having a copy of the key's digest here, because of the vulnerability to plaintext attack on the key, much easier than attacking the data.  There are probably ways to tell if a bad key has been used without decrypting the entire file (if it is meant to be XML, for example).  The Sample Manifest at the end of the section does not show either the Checksum Type or Checksum attributes, although they are not optional according to the schema.  There are other possible defects in the Sample Manifest.
-   * There is another problem here in 17.7 with regard to the separate encryption of individual Zip items.  The likelihood is that the same key will be used, perhaps with some sort of mangling, because the user is not going to have any knowledge of the individual components of the ODF document representation within a package.  So there is more convention that has to be defined here in order for two instances of a software package to be able to decrypt the package with content encrypted by the other.
-   * The mojo level of underspecification and undefined methodology and terms in these subsections is awesome.
-   * Hook up the [RFC2045] reference in 17.7.4.
-   * Architecturally, the manifest:size attribute should be in 17.7.4 as part of `<mainfest:encryption-data>`, since it is required for this element and it is irrelevant when this element is not present.
-   * The [#a17.7.5.1 17.7.5 Algorithm Name] attribute value for Blowfish CFB is not specified.  There is no reference to the definition of the Blowfish algorithm and how it is applied in CFB mode.  Finally, there is no normative statement on what the Algorithm Value MUST or SHOULD be, and whether implementation-determined alternatives are tolereated. There is an use of value `Blowfish CFB` in the Sample Manifest, and that may be what we have to rely upon.
-   * The [#a17.7.5.2 17.7.5 Initialization Vector] section uses "initialisation" in the text and the schema.  The subsection title should probably do the same.
-   * Fix the [RFC2045] reference in [#a17.7.5.2 17.7.5 Initialization Vector] too.  (Interesting that this should be defined in conjunction with the data type, `base64Binary`, and we could spend some time defining or accurately-referencing some of the more-critical aspects of this section.)  The value given here is suspiciously short of 8 bytes (based on the padding with "=" on the end).  Check RFC2045 and determine whether the "=" is appropriate as the 12th character.
-   * The [#a17.7.6.1 17.7.6 Key Derivation Name] statement suggests that a name is being derived rather than the key.  It also doesn't explain much about this being a symmetric key technique involving an user-provided password (the known key) that is used to make the key that the encryption process uses for encryption and decryption.
-   * Hook up a reference to [RFC2898].
-   * Hook up a reference to [RFC2045] in the [#a17.7.6.2 17.7.6 Salt] explanation.
-   * Hook in the Sample Manifest
-   * Thread through the schema fragements
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 1.03 2009-03-20-14:11 Restructure for new location, file name, and with
+##      the current style and organization.
+## 1.02 2009-02-15-22:29 Complete with section 17.7.6 Key Derivation
+## 1.01 2009-02-15-22:27 Add section 17.7.5 Algorithm content
+## 1.00 2009-02-15-18:55 Provide all of the section 17.7.4 Encryption Data
+##      content.
+##
+##      $Id$
+##                   ### end of 1.1-17.7.4-wiki.txt ###

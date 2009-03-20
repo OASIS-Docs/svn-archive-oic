@@ -1,4 +1,4 @@
-## discussion.txt 1.05               UTF-8                     dh:2009-03-17
+## 1.1-17-discussion.txt 1.06        UTF-8                     dh:2009-03-20
 ##
 ##        DISCUSSION: SpecAnalysis of ODF 1.1 Chapter 17 Packages
 ##        #######################################################
@@ -100,10 +100,11 @@ The analysis here may need to be checked against those materials (including refe
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/discussion.txt discussion.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/ SpecAnalysis/1.1/17/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/1.1-17-discussion.txt 1.1-17-discussion.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/ SpecAnalysis/1.1/17/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.06 2009-03-20-10:48 Rename from discussion.txt to 1.1-17-discussion.txt
 ## 1.05 2009-03-17-17:34 Simplify further to separate construction material
 ##      from the discussions.  Remove the incorrect appearance of the sample
 ##      manifest from this level.  Change all cross-references to use the
@@ -124,5 +125,5 @@ The analysis here may need to be checked against those materials (including refe
 ##      with comments, prettied up, and placed under source control.
 ##
 ##      $Id$
-##                ### end of discussion.txt ###
+##             ### end of 1.1-17-discussion.txt ###
 

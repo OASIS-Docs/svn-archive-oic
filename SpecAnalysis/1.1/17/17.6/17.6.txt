@@ -1,4 +1,4 @@
-# 17.6.txt 1.01                      UTF-8                     dh:2009-02-26
+# 17.6.txt 1.02                      UTF-8                     dh:2009-03-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                         17.6 Preview Image ANALYSIS
@@ -10,15 +10,17 @@ Preview Image, for documents represented in ODF Packages.
 
 CONTENT
 
-          wiki.txt  A backup copy of the wikiText for the page that is
-                    useful for off-line editing and backup here before
+          17.6.txt  this description file
+
+ 1.1-17.6-wiki.txt  A backup copy of the wikiText for the page that is
+                    useful for off-line editing and backup on SVN before
                     updating on the wiki.
 
 On the SVN repository, this SVN page can be found at web location
 <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.6/>.
 
 On the wiki, there is no folder as such.  There is a Wiki page at
-<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/6/>.
+<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.6/>.
 
 XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
@@ -36,8 +38,13 @@ TODO:
      encryption.
    * Report the embedded link and the errata against this section.
    * Find a better normative reference for PNG, alpha transparency, etc.
+   * There may be an errata item against the reference and the incorrect
+     normative language (must instead of shall)
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+1.02 2009-03-20-12:20 Update the renamed wiki.txt file to follow the current
+     styles, linkage, and locations.
 1.01 2009-02-26-09:05 Change the title
 1.00 2009-02-24-21:34 Create as part of decorating the path from the top
      SpecAnalysis down to where the treatment of preview images appears.

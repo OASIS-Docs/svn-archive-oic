@@ -1,26 +1,29 @@
-# 17.7.txt 1.01                      UTF-8                     dh:2009-02-26
+# 17.7.txt 1.02                      UTF-8                     dh:2009-03-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                         17.7 Manifest File ANALYSIS
 #                         ###########################
 
-This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/7 page, the
+This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/17.7 page, the
 point of expansion for the OASIS OpenDocument 1.1 Standard Section 17.7,
 Manifest File, for documents represented in ODF Packages.
 
 CONTENT
 
-          wiki.txt  A backup copy of the wikiText for the page that is
+          17.7.txt  this description file
+
+ 1.1-17.7-wiki.txt  A backup copy of the wikiText for the page that is
                     useful for off-line editing and backup here before
                     updating on the wiki.
 
-           17.7.1   Relax-NG Schema (part of section 17 material)
-           17.7.2   Manifest Root Element (included at section 17 level)
+           17.7.1/  Relax-NG Schema (part of section 17 material)
+           17.7.2/  Manifest Root Element (included at section 17 level)
            17.7.3/  File Entry
            17.7.4/  Encryption Data
-           17.7.5   Algorithm (included with section 17.7.4 material)
-           17.7.6   Key Derivation (included with section 17.7.4 material)
-           17.7.7   Relax-NG Schema Suffix (included at section 17 level)
+           17.7.5/  Algorithm (included with section 17.7.4 material)
+           17.7.6/  Key Derivation (included with section 17.7.4 material)
+           17.7.7/  Relax-NG Schema Suffix (included at section 17 level)
+           sample/  The sample manifest file from the specification
 
 The wiki.txt page contains the material for section 17.7 and for subsections
 17.7.1, 17.7.2, and 17.7.7 so that the schema for the complete top-level of
@@ -30,7 +33,7 @@ On the SVN repository, this SVN page can be found at web location
 <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/>.
 
 On the wiki, there is no folder as such.  There is a Wiki page at
-<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/7/>.
+<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.7>.
 
 XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
@@ -47,10 +50,19 @@ TODO:
    * For discussion/analysis, construct a complete data-model diagram for
      this simple document.
    * Account for the difference between folders and sections here.
-   * Introduce redirects as a precaution
+   * Introduce redirects as a precaution for sections 17.7.1-.2 and 17.7.5-
+     .7.
+   * Incorporate sample as a subordinate section to this SVN folder.
+   * Link [RNG] to the References
+   * Thread through the schema fragments so they can be navigated
+     sequentially forward and backward through the entire schema.
+   * Add a bridge to the lower-level sections in the middle between 17.7.2
+     and 17.7.7 elements.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.02 2009-03-20-13:04 Customize for consistent style and organization, using
+     wiki subfolder 17.7 and renamed files.
 1.01 2009-02-26-16:04 Change the title, add TODO item, account for all of
      the subsections
 1.00 2009-02-24-21:34 Create as part of decorating the path from the top

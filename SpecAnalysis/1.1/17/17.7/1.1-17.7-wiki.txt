@@ -1,0 +1,144 @@
+## 1.1-17.7-wiki.txt 1.04            UTF-8                     dh:2009-03-20
+##
+##                    ODF 1.1 SECTION 17.7 MANIFEST FILE
+##                    ##################################
+##
+## This wiki-format text file is the off-line source of content for the OIC
+## Wiki page found at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.7>.
+## This page is maintained in the OIC SubVersion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic
+##               /SpecAnalysis/1.1/17/17.7/>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+ * [wiki:self:SpecAnalysis Specification Analysis]
+   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+     * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
+       * [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction]
+       * [wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure]
+       * [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]
+       * [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]
+       * [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
+       * [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]
+       * '''[wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]''' (this section)
+           . ''[wiki:self:/Discussion Discussion of this Section]''
+         * '''[#a17.7.1 17.7.1 Relax-NG Schema]''' (here)
+         * '''[#a17.7.2 17.7.2 Manifest Root Element]''' (here)
+         * [wiki:self:/17.7.3 17.7.3 File Entry]
+         * [wiki:self:/17.7.4 17.7.4 Encryption Data]
+         * [wiki:self:SpecAnalysis/1.1/17/7/17.7.4#a17.7.5 17.7.5 Algorithm]
+         * [wiki:self:SpecAnalysis/1.1/17/7/17.7.4#a17.7.6 17.7.6 Key Derivation]
+         * '''[#a17.7.7 17.7.7 Relax-NG Schema Suffix]''' (here)
+         * [wiki:self:/sample Sample Manifest]
+
+[[Anchor(a17.7)]][#a17.7 §]
+= 17.7 Manifest File =
+
+[[Anchor(a17.7-p1)]][#a17.7-p1 ¶] The elements and attributes in the manifest file are in the namespace: urn:oasis:names:tc:opendocument:xmlns:manifest:1.0.
+
+[[Anchor(a17.7.1)]][#a17.7.1 §]
+== 17.7.1 Relax-NG Schema ==
+
+[[Anchor(a17.7.1-p1)]][#a17.7.1-p1 ¶] The normative XML Schema for Open''''''Document Manifest files is embedded within this specification. It can be obtained from the specification document by concatenating all schema fragments contained in this chapters. All schema fragments have a gray background color and line numbers.
+
+[[Anchor(a17.7.1-p2)]][#a17.7.1-p2 ¶] The schema language used within this specification is Relax-NG (see [RNG]).
+
+[[Anchor(a17.7.1-p3)]][#a17.7.1-p3 ¶] ''Prefix for the normative Relax-NG Manifest schema:''
+
+
+ . [[Anchor(a17.7.1-p4)]][#a17.7.1-p4 ¶]{{{#!java start=1 numbering=on
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    OASIS OpenDocument v1.1
+    OASIS Standard, 1 Feb 2007
+    Relax-NG Manifest Schema
+
+    $Id$
+
+    © 2002-2007 OASIS Open
+    © 1999-2007 Sun Microsystems, Inc.
+-->
+
+<grammar
+    xmlns="http://relaxng.org/ns/structure/1.0"
+
+    datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes"
+
+    xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0">
+}}}
+
+[[Anchor(a17.7.2)]][#a17.7.2 §]
+== 17.7.2 Manifest Root Element ==
+
+[[Anchor(a17.7.2-p1)]][#a17.7.2-p1 ¶] The root element is called manifest. The root element contains one fixed attribute which specifies the namespace as described above and multiple `<manifest:file-entry>` elements, each of which describes a single file in the package.
+
+ . [[Anchor(a17.7.2-p2)]][#a17.7.2-p2 ¶]{{{#!java start=19 numbering=on
+<define name="manifest">
+    <element name="manifest:manifest">
+        <oneOrMore>
+            <ref name="file-entry"/>
+        </oneOrMore>
+    </element>
+</define>
+
+<start>
+    <choice>
+        <ref name="manifest"/>
+    </choice>
+</start>
+}}}
+
+[[Anchor(a17.7.7)]][#a17.7.7 §]
+== 17.7.7 Relax-NG Schema Suffix ==
+
+[[Anchor(a17.7.7-p1)]][#a17.7.7-p1 ¶] ''Suffix for the normative Relax-NG Manifest schema:''
+
+ . [[Anchor(a17.7.7-p2)]][#a17.7.7-p2 ¶]{{{#!java start=111 numbering=on
+</grammar>
+}}}
+
+----
+Continue to
+ . [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction]
+ . [wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure]
+ . [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]
+ . [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]
+ . [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
+ . [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]   (previous)
+ . [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]   (here)
+   . [#a17.7.1 17.7.1 Relax-NG Schema] (here)
+   . [#a17.7.2 17.7.2 Manifest Root Element] (here)
+   . '''[wiki:self:/17.7.3 17.7.3 File Entry]''' (next)
+   . [wiki:self:/17.7.4 17.7.4 Encryption Data]
+   . [wiki:self:SpecAnalysis/1.1/17/7/17.7.4#a17.7.5 17.7.5 Algorithm]
+   . [wiki:self:SpecAnalysis/1.1/17/7/17.7.4#a17.7.6 17.7.6 Key Derivation]
+   . [#a17.7.7 17.7.7 Relax-NG Schema Suffix] (here)
+   . [wiki:self:/sample Sample Manifest]
+
+
+
+----
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/1.1-17.7-wiki.txt 1.1-17.7-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/ SpecAnalysis/1.1/17/17.7/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 1.04 2009-03-20-13:11 Adjust to new 17.7 wiki subfolder and clean up to
+##      follow the current style and organization of the wiki pages.
+## 1.03 2009-02-15-22:37 Stitch in the subordinate sections
+## 1.02 2009-02-14-19:48 Verify agreement of line numbering of schema
+##      fragmeents with lines of the specification.  Introduce symbol for
+##      permalinking to code blocks so that we can cross-link and thread
+##      through them, probably using arrow characters.
+## 1.01 2009-02-14-16:20 Include the sections for the top-level part of the
+##      schema, with the next deeer layer on a separate drill-down page.
+## 1.00 2009-02-13-21:58 Make initial placeholder to stitch into the
+##      neighboring structure and demonstrating auto-numbering of the
+##      RNG-Schema lines.
+##
+##      $Id$
+##                    ### end of 1.1-17.7-wiki.txt ###

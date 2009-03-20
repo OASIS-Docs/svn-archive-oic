@@ -1,0 +1,70 @@
+## 1.1-17.5-wiki.txt 1.01            UTF-8                     dh:2009-03-20
+##
+##              ODF 1.1 SECTION 17.5 USAGE OF IRIS IN PACKAGES
+##              ##############################################
+##
+## This wiki-format text file is the off-line source of content for the OIC
+## Wiki page found at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.5>.
+## This page is maintained in the OIC SubVersion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic
+##               /SpecAnalysis/1.1/17/17.5/>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+
+ * [wiki:self:SpecAnalysis Specification Analysis]
+   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+     * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
+       * [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction]
+       * [wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure]
+       * [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]
+       * [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]
+       * '''[wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]''' (this section)
+         . ''[wiki:self:/Discussion Discussion of this Section]''
+         . [wiki:self:/Errata Defects & Errata applicable to this section]
+       * [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]
+       * [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
+
+[[Anchor(a17.5)]][#a17.5 §]
+= 17.5 Usage of IRIs Within Packages =
+
+[[Anchor(a17.5-p1)]][#a17.5-p1 ¶] Within a file that is contained in a package, relative IRIs are used to reference other sub files of the package, but can also be used to reference files within the file system.
+
+[[Anchor(a17.5-p2)]][#a17.5-p2 ¶] The following restrictions exist for IRIs that are used within a package:
+
+ . [[Anchor(a17.5-p3i1)]][#a17.5-p3i1 ●] only sub files within the same package and files outside the package can be referenced.
+
+ . [[Anchor(a17.5-p3i2)]][#a17.5-p3i2 ●] IRIs that reference a sub file of a package '''shall''' be relative, and they '''shall not''' contain paths that are not within the package. This especially means that sub files of a package '''shall not''' be referenced by an absolute IRI.
+
+ . [[Anchor(a17.5-p3i3)]][#a17.5-p3i3 ●] sub file of a package can not be referenced from outside the package, for instance from the file system or another package.
+
+[[Anchor(a17.5-p4)]][#a17.5-p4 ¶] A relative-path reference (as described in §6.5 of [RFC3987]) that occurs in a file that is contained in a package has to be resolved exactly as it would be resolved if the whole package gets unzipped into a directory at its current location. The base IRI for resolving relative-path references is the one that has to be used to retrieve the (unzipped) file that contains the relative-path reference.
+
+[[Anchor(a17.5-p5)]][#a17.5-p5 ¶] All other kinds of IRI references, namely the ones that start with a protocol (like http:), an authority (i.e., //) or an absolute-path (i.e., /) do not need any special processing. This especially means that absolute-paths do not reference files inside the package, but within the hierarchy the package is contained in, for instance the file system. IRI references inside a package may leave the package, but once they have left the package, they never can return into the package or another one.
+
+----
+Continue to
+ . [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction]
+ . [wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure]
+ . [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]
+ . [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]  (previous)
+ . [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]  (here)
+ . '''[wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]''' (next)
+ . [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
+
+----
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.5/1.1-17.5-wiki.txt 1.1-17.5-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.5/ SpecAnalysis/1.1/17/17.5/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 1.01 2009-03-20-12:03 Correct the indentation of context list above the
+##      title of this section
+## 1.00 2009-03-20-11:54 Derive as new 17.5 page in the new 17.5 subfolder.
+##
+##      $Id$
+##                    ### end of 1.1-17.5-wiki.txt ###

@@ -1,4 +1,4 @@
-## wiki.txt 1.01                     UTF-8                     dh:2009-03-19
+## 1.1-17.4-wiki.txt 1.02            UTF-8                     dh:2009-03-20
 ##
 ##                   ODF 1.1 SECTION 17.4 MIME TYPE STREAM
 ##                   #####################################
@@ -52,10 +52,11 @@ Continue to
  . [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.4/wiki.txt wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.4/ SpecAnalysis/1.1/17/17.4/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.4/1.1-17.4-wiki.txt 1.1-17.4-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.4/ SpecAnalysis/1.1/17/17.4/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.02 2009-03-20-11:24 Rename from wiki.txt to 1.1-17.4-wiki.txt
 ## 1.01 2009-03-19-17:59 Repave for the latest style, organization, and
 ##      location in the 17.4 subfolder.
 ## 1.00 2009-02-13-19:36 Make initial placeholder to stitch into the
@@ -64,4 +65,4 @@ Continue to
 ##      experimented with and possibly reconsidered.
 ##
 ##      $Id$
-##                         ### end of wiki.txt ###
+##                    ### end of 1.1-17.4-wiki.txt ###

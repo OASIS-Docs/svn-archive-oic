@@ -1,4 +1,4 @@
-## wiki.txt 1.02                     UTF-8                     dh:2009-03-17
+## wiki.txt 1.03                     UTF-8                     dh:2009-03-20
 ##
 ##                  ODF 1.1 SPECIFICATION ANALYSIS OIC WIKI
 ##                  #######################################
@@ -66,14 +66,16 @@
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/wiki.txt wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/ SpecAnalysis/1.1] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1.1-wiki.txt 1.1-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/ SpecAnalysis/1.1] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.03 2009-03-20-09:29 Rename to 1.1-wiki.txt as part of having more
+##      context in the names of these files while working on them.
 ## 1.02 2009-03-17-14:41 Add Context top-of-page matching other pages.
 ## 1.01 2009-03-17-14:06 Create synchronized Wiki and SVN structure.
 ## 1.00 2009-01-16-21:49 Create Initial Placeholder page with top-level
 ##      sub-structure defined.
 ##
 ##      $Id$
-##                         ### end of wiki.txt ###
+##                       ### end of 1.1-wiki.txt ###

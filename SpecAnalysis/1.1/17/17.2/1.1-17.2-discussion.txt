@@ -1,4 +1,4 @@
-## discussion.txt 1.05               UTF-8                     dh:2009-03-19
+## 1.1-17.2-discussion.txt 1.05      UTF-8                     dh:2009-03-20
 ##
 ##             DISCUSSION: ODF 1.1 SECTION 17.2 ZIP FILE STRUCTURE
 ##             ###################################################
@@ -163,10 +163,11 @@ The image is in a folder of the oic SVN repository that corresponds to this Wiki
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/discussion.txt discussion.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/ SpecAnalysis/1.1/17/17.2/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/1.1-17.2-discussion.txt 1.1-17.2-discussion.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/ SpecAnalysis/1.1/17/17.2/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.06 2009-03-20-11:03 Rename discussion.txt to 1.1-17.2-discussion.txt
 ## 1.05 2009-03-19-17:10 Review and adjust while adding to the new section
 ##      17.2 location on the wiki
 ## 1.04 2009-03-18-15:37 Reorganize for new location, style, and content
@@ -176,4 +177,4 @@ The image is in a folder of the oic SVN repository that corresponds to this Wiki
 ## 1.00 2009-02-12-19:20 Create initial placeholder for Discussion on wiki
 ##
 ##      $Id$
-##                ### end of discussion.txt ###
+##           ### end of 1.1-17.2-discussion.txt ###

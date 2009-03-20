@@ -1,4 +1,4 @@
-# 17.4.txt 1.02                      UTF-8                     dh:2009-03-19
+# 17.4.txt 1.03                      UTF-8                     dh:2009-03-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                        17.4 MIME Type Stream ANALYSIS
@@ -12,7 +12,7 @@ CONTENT
 
           17.4.txt  this description file
 
-          wiki.txt  A backup copy of the wikiText for the page that is
+ 1.1-17.4-wiki.txt  A backup copy of the wikiText for the page that is
                     useful for off-line editing and backup here before
                     updating on the wiki.
 
@@ -26,9 +26,6 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
-   * Put boilerplate on the wiki.txt so it connects back to here and to
-     the wiki context.  Follow the model on the discussion.txt, with a
-     template provided at the SpecAnalysis level.
    * Add a discussion.txt page on the model used for 17.2.  Tie it to the
      wiki page.
    * Clean up the wiki.txt page and tie to the discussion and here for more
@@ -49,6 +46,7 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.03 2009-03-20-11:29 renamed wiki.txt to 1.1-17.4-wiki.txt
 1.02 2009-03-19-18:06 Adjust the wiki.txt to follow the new format and style
      and introduce it in the new 17.4 subfolder location.
 1.01 2009-02-26-08:44 Expand TODO list, give page a human title.

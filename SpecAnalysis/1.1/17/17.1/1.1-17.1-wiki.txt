@@ -1,5 +1,5 @@
 #REDIRECT SpecAnalysis/1.1/17
-## wiki.txt 1.00                     UTF-8                     dh:2009-03-17
+## 1.1-17.1-wiki.txt 1.01            UTF-8                     dh:2009-03-20
 ##
 ##                    SECTION 17.1 PACKAGES INTRODUCTION
 ##                    ##################################
@@ -26,10 +26,11 @@
 
 
   ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.1/wiki.txt wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.1/ SpecAnalysis/1.1/17/17.1/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.1/1.1-17.1-wiki.txt 1.1-17.1-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.1/ SpecAnalysis/1.1/17/17.1/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.03 2009-03-20-10:57 rename from wiki.txt to 1.1-17.1-wiki.txt
 ## 1.02 2009-03-19-16:25 Trailing "/" not needed on the redirect.  Adding
 ##      a fragment identifier doesn't work and doesn't find right page.
 ## 1.01 2009-03-17-17:05 Move to the 17.1 page and reconfirm the redirection
@@ -38,5 +39,5 @@
 ##      site.
 ##
 ##      $Id$
-##                         ### end of wiki.txt ###
+##                    ### end of 1.1-17.1-wiki.txt ###
 

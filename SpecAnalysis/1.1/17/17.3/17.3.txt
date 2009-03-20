@@ -1,4 +1,4 @@
-# 17.3.txt 1.02                      UTF-8                     dh:2009-03-19
+# 17.3.txt 1.03                      UTF-8                     dh:2009-03-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                      17.3 Encryption PACKAGE ANALYSIS
@@ -12,7 +12,7 @@ CONTENT
 
           17.3.txt  this description for the material of Section 17.3
 
-          wiki.txt  A backup copy of the wikiText for the page that is
+ 1.1-17.3-wiki.txt  A backup copy of the wikiText for the page that is
                     useful for off-line editing and backup here before
                     updating on the wiki.
 
@@ -41,6 +41,7 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.03 2009-03-20-11:18 renamed wiki.txt to 1.1-17.3-wiki.txt
 1.02 2009-03-19-17:37 Put boilerplate on the wiki.txt to connect back to
      here using the current model.  Adjust the material for the new location
      and titles of pages.

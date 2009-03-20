@@ -64,11 +64,13 @@ XXX: An important case of synchronization involves bringing the expansions
      of svn:keywords back to the wiki page.
 
 TODO:
-  * Do more experimentation on redirects to see if we can redirect to an
-    anchor.
-  * Put in the needed redirects either way.
   * Redo the substructure to use the same labeling as the corresponding
     SVN folders.
+  * Expand names of files like discussion.txt and wiki.txt to reflect the
+    section they apply to, so there is no confusion when looking at more
+    than one of them for editing together.
+  * Remove the Editing material on the SpecAnalysis-discussion.txt page,
+    leaving just context, dependencies, and discussion.
   * Add discussion item on how labor-intensive this work is and why that
     is the case.
   * Add boilerplate to the wiki.txt page so that it is versioned, links

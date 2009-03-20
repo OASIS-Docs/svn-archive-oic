@@ -1,4 +1,4 @@
-## wiki.txt 1.06                     UTF-8                     dh:2009-03-19
+## 1.1-17.2-wiki.txt 1.07            UTF-8                     dh:2009-03-20
 ##
 ##                  ODF 1.1 SECTION 17.2 ZIP FILE STRUCTURE
 ##                  #######################################
@@ -56,10 +56,11 @@ Continue to
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/wiki.txt wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/ SpecAnalysis/1.1/17/17.2/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/1.1-17.2-wiki.txt 1.1-17.2-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/ SpecAnalysis/1.1/17/17.2/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.07 2009-03-20-11:06 Rename wiki.txt to 1.1-17.2-wiki.txt
 ## 1.06 2009-03-19-16:50 Correct the link in the image to permalink to this
 ##      page, not the previous location.
 ## 1.05 2009-03-19-16:46 Correct top-level list so that Specification
@@ -74,4 +75,4 @@ Continue to
 ##      image.
 ##
 ##      $Id$
-##                         ### end of wiki.txt ###
+##                    ### end of 1.1-17.2-wiki.txt ###

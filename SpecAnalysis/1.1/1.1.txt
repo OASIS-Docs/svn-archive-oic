@@ -1,4 +1,4 @@
-# 1.1.txt 1.05                       UTF-8                     dh:2009-03-17
+# 1.1.txt 1.06                       UTF-8                     dh:2009-03-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                            SpecAnalysis/1.1 SUBTREE
@@ -17,7 +17,7 @@ This tree is located at
 
           1.1.txt  this summary of material at this level of the SVN tree
 
-         wiki.txt  a copy of the wiki page for off-line editing and
+     1.1-wiki.txt  a copy of the wiki page for off-line editing and
                    development.  See the SpecAnalysis level for guidance.
 
               17/  Chapter 17, Packages
@@ -40,6 +40,7 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.06 2009-03-20-09:31 Rename wiki.txt to 1.1-wiki.txt
 1.05 2009-03-17-14:36 Update this page and the wiki.txt page to cross-
      couple with this SVN folder.
 1.04 2009-02-27-20:51 Add To-Do items

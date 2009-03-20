@@ -1,4 +1,4 @@
-## wiki.txt 1.02                     UTF-8                     dh:2009-03-19
+## 1.1-17.3-wiki.txt 1.03            UTF-8                     dh:2009-03-20
 ##
 ##                      ODF 1.1 SECTION 17.3 ENCRYPTION
 ##                      ###############################
@@ -56,10 +56,11 @@ Continue to
  . [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.3/wiki.txt wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.3/ SpecAnalysis/1.1/17/17.3/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.3/1.1-17.3-wiki.txt 1.1-17.3-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.3/ SpecAnalysis/1.1/17/17.3/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.03 2009-03-20-11:16 Rename from wiki.txt to 1.1-17.3-wiki.txt
 ## 1.02 2009-03-19-17:31 Clean up for insertion in the 17.3 folder location
 ## 1.01 2009-02-13-19:07 Hook up [RFC2898] reference.
 ## 1.00 2009-02-13-18:56 Create Initial Placeholder page for stitching into
@@ -68,4 +69,4 @@ Continue to
 ##      better later on.
 ##
 ##      $Id$
-##                         ### end of wiki.txt ###
+##                    ### end of 1.1-17.3-wiki.txt ###

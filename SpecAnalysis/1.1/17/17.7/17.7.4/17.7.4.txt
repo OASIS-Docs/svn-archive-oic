@@ -1,25 +1,28 @@
-# 17.7.4.txt 1.00                    UTF-8                     dh:2009-02-24
+# 17.7.4.txt 1.02                    UTF-8                     dh:2009-03-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
-#                      SpecAnalysis/1.1/17/17.7.4 SUBTREE
-#                      #################################
+#                      SpecAnalysis/1.1-17.7.4 ENCRYPTION
+#                      ##################################
 
-This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/7/4 page, the
-point of expansion for the OASIS OpenDocument 1.1 Standard Sections 17.7.4-
-17.7.6 on the manifest elements for encryption of file items in documents
-represented via ODF Packages.
+This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/17.7/17.7.4
+page, the point of expansion for the OASIS OpenDocument 1.1 Standard
+Sections 17.7.4-17.7.6 on the manifest elements for encryption of file items
+in documents represented via ODF Packages.
 
 CONTENT
 
-          wiki.txt  A backup copy of the wikiText for the page that is
-                    useful for off-line editing and backup here before
-                    updating on the wiki.
+          17.7.4.txt  this description file
+
+ 1.1-17.7.4-wiki.txt  A backup copy of the wikiText for the page that is
+                      useful for off-line editing and backup here before
+                      updating on the wiki.
 
 On the SVN repository, this SVN page can be found at web location
-<http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/17.7.4>.
+<http://tools.oasis-open.org/version-control/svn/oic/
+                                SpecAnalysis/1.1/17/17.7/17.7.4/>.
 
 On the wiki, there is no folder as such.  There is a Wiki page at
-<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/7/4/>.
+<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.7/17.7.4/>.
 
 XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
@@ -38,8 +41,74 @@ TODO:
    * Deal with essential information being provided only in the sample.
    * Find out what happens with actual encryptions by existing ODF
      producers.
+   * Note omission of namespace prefix on `<encryption-data>` in
+     [#a17.7.4-p3 17.7.4]
+   * The [#a17.7.4.1 17.7.4 Checksum Type] does not specify the value to be
+     used in the string as identification of the SHA1 digest method to be
+     used, nor is there any reference.  There is also no explicit normative
+     language around what the Checksum Type attribute SHALL or SHOULD be.
+   * Inspection of files encrypted by OO.o 3.0.1 reveals that the ODF 1.1
+     specification does not correspond to what is actually being done.  It
+     is still unclear why there are all of the different values and how they
+     are generated.
+   * Treat the [#a17.7.4.2 17.7.4 Checksum] value as another bogus usage of
+     password encryption.  Its presence here makes the encryption subject to
+     a plaintext attack for the key.  The key cannot be made up, of course,
+     if symmetric encryption is involved, which appears to be the case.  But
+     key exchange should be accomplished without having a copy of the key's
+     digest here, because of the vulnerability to plaintext attack on the
+     key, much easier than attacking the data.  There are probably ways to
+     tell if a bad key has been used without decrypting the entire file (if
+     it is meant to be XML, for example).  The Sample Manifest at the end of
+     the section does not show either the Checksum Type or Checksum
+     attributes, although they are not optional according to the schema.
+     There are other possible defects in the Sample Manifest.
+   * There is another problem here in 17.7 with regard to the separate
+     encryption of individual Zip items.  The likelihood is that the same
+     key will be used, perhaps with some sort of mangling, because the user
+     is not going to have any knowledge of the individual components of the
+     ODF document representation within a package.  So there is more
+     convention that has to be defined here in order for two instances of a
+     software package to be able to decrypt the package with content
+     encrypted by the other.
+   * The mojo level of underspecification and undefined methodology and
+     terms in these subsections is awesome.
+   * Hook up the [RFC2045] reference in 17.7.4.
+   * Architecturally, the manifest:size attribute should be in 17.7.4 as
+     part of `<mainfest:encryption-data>`, since it is required for this
+     element and it is irrelevant when this element is not present.
+   * The [#a17.7.5.1 17.7.5 Algorithm Name] attribute value for Blowfish CFB
+     is not specified.  There is no reference to the definition of the
+     Blowfish algorithm and how it is applied in CFB mode.  Finally, there
+     is no normative statement on what the Algorithm Value MUST or SHOULD
+     be, and whether implementation-determined alternatives are tolereated.
+     There is an use of value `Blowfish CFB` in the Sample Manifest, and
+     that may be what we have to rely upon.
+   * The [#a17.7.5.2 17.7.5 Initialization Vector] section uses
+     "initialisation" in the text and the schema.  The subsection title
+     should probably do the same.
+   * Fix the [RFC2045] reference in [#a17.7.5.2 17.7.5 Initialization
+     Vector] too.  (Interesting that this should be defined in conjunction
+     with the data type, `base64Binary`, and we could spend some time
+     defining or accurately-referencing some of the more-critical aspects of
+     this section.)  The value given here is suspiciously short of 8 bytes
+     (based on the padding with "=" on the end).  Check RFC2045 and
+     determine whether the "=" is appropriate as the 12th character.
+   * The [#a17.7.6.1 17.7.6 Key Derivation Name] statement suggests that a
+     name is being derived rather than the key.  It also doesn't explain
+     much about this being a symmetric key technique involving an
+     user-provided password (the known key) that is used to make the key
+     that the encryption process uses for encryption and decryption.
+   * Hook up a reference to [RFC2898].
+   * Hook up a reference to [RFC2045] in the [#a17.7.6.2 17.7.6 Salt]
+     explanation.
+   * Thread through the schema fragments
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1.01 2009-03-20-14:28 Rename the wiki.txt to 1.1-17.7.4-wiki.txt, clean up
+     up with maintenance header and trailer, and update the style and
+     organization to match the current approach.  The extensive job jar
+     is moved here for consideratin in creation of discussion content.
 1.00 2009-02-24-21:42 Create as part of decorating the path from the top
      SpecAnalysis down to where the treatment of manifest file-item
      encryption information appears.

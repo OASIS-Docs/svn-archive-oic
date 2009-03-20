@@ -1,15 +1,35 @@
-* [wiki:self:SpecAnalysis Specification Analysis]
-  * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
-    * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
-      * [wiki:self:SpecAnalysis/1.1/17#a17.1 17.1 Introduction]
-      * [wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure]
-      * [wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]
-      * [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
-      * [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
-      * [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
-      * [wiki:self:/7 17.7 Manifest File]
-      . '''[wiki:self:SpecAnalysis/1.1/17/sample Sample Manifest]''' (here)
-        . '''''[wiki:self:Discussion Discuss this Sample]'''''
+## 1.1-17.7.sample-wiki.txt 1.01     UTF-8                     dh:2009-03-20
+##
+##                   ODF 1.1 SECTION 17.7.SAMPLE MANIFEST
+##                   ####################################
+##
+## This wiki-format text file is the off-line source of content for the OIC
+## Wiki page found at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.7/sample>.
+## This page is maintained in the OIC SubVersion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic
+##               /SpecAnalysis/1.1/17/17.7/sample/>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+ * [wiki:self:SpecAnalysis Specification Analysis]
+   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+     * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
+       * [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
+         * [wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.1 17.7.1 Relax-NG Schema]
+         * [wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.2 17.7.2 Manifest Root Element]
+         * [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.3 17.7.3 File Entry]
+         * [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4 17.7.5 Encryption Data]
+         * [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.5 17.7.5 Algorithm]
+         * [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6 17.7.6 Key Derivation]
+         * [wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.7 17.7.7 Relax-NG Schema Suffix]
+         * '''[wiki:self:SpecAnalysis/1.1/17/17.7/sample Sample Manifest]''' (here)
+           . ''[wiki:self:/Discussion Discussion of this Section]''
+
 
 [[Anchor(a17s)]][#a17s §]
 = Sample Manifest =
@@ -67,3 +87,15 @@
     </manifest:file-entry>
 </manifest:manifest>
 }}}
+
+----
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/sample/1.1-17.7.sample-wiki.txt 1.1-17.7.sample-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/sample/ SpecAnalysis/1.1/17/17.7/sample/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 1.01 2009-03-20-14:51 Add header and footer that tie in to the SVN and
+##      the location where this material is published on the wiki.
+## 1.00 2009-02-16-22:25 Provide listing of the Sample Manifest
+##
+##      $Id$
+##                 ### end of 1.1-17.7.sample-wiki.txt ###
