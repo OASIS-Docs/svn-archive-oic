@@ -1,10 +1,20 @@
 <?xml version="1.0"?>
-<xsl:stylesheet version="2.0"
+
+<!-- 
+   Converts an XML test case scenario to an (X)HTML file
+
+	2009-03-20, Bart Hanssens, Fedict
+	For the OASIS OIC TC
+	EUPL v1.1
+-->
+
+<xsl:stylesheet version="1.0"
 		xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
-		xmlns="http;//www.w3.org/1999/xhtml">
+		xmlns="http://www.w3.org/1999/xhtml">
 	<xsl:strip-space elements="*"/>
-	<xsl:output method="xhtml" indent="yes" standalone="yes"/>
-	
+	<xsl:output method="html" indent="yes" standalone="yes"/>
+
+
 <xsl:template match="doctest">
 	<html>
 		<head>
@@ -13,6 +23,7 @@
 		</head>
 		<body>
 			<h1><xsl:value-of select="@name"/></h1>
+			
 			<h2>Contact</h2>
 			<p>
 			<xsl:value-of select="author"/>
@@ -73,6 +84,10 @@
 				<li><xsl:value-of select="@name"/>, section <xsl:value-of select="@section"/></li>
 			</xsl:for-each>
 			</ul>
+			
+			<h2>Element-attribute-value</h2>
+			<xsl:for-each select="eals/@eal">
+			</xsl:for-each>
 			<hr/>
 			2009 Copyright OASIS OIC TC
 		</body>

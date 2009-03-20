@@ -1,0 +1,34 @@
+=contact
+Bart Hanssens, bart.hanssens@fedict.be
+
+=input
+metadata-barth.odt
+metadata-barth.ods
+metadata-barth.odp
+
+=desc
+This is a test for the dc:subject element
+
+=read
+open the test document
+the implementation must be able to show the subject string "This is the subject. This document is part of the OASIS OIC TC test document set. It's purpose is to test implementations of the OpenDocument Format for Applications"
+
+=write
+open a new document
+use the implementation to set the document title to "New subject string"
+save the document
+dc:subject element must contain the string "New subject string"
+
+=update
+open the test document
+use the implementation to set the document title to "Updated subject string"
+save the document
+dc:subject element must contain the string "Updated subject string"
+
+=spec
+odf, 1.1, 3.1.4, Subject
+odf, 1.2, 3.3.2.4, <dc:subject>
+dc, 1.1, elements, subject
+
+=eav
+dc:subject

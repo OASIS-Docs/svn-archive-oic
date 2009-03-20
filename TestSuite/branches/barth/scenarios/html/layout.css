@@ -1,5 +1,8 @@
+
 h1 {
 	text-align: center;
+	font-variant: small-caps;
+	font-family: arial;
 	border: 1px solid black;
 	background-color: purple;
 	color: gold;
@@ -7,11 +10,17 @@ h1 {
 
 h2 {
 	text-align: center;
+	font-size: medium;
+	font-family: arial;
 	border: 1px solid black;
 	background-color: wheat;
 }
 
 h3 {
+	font-size: medium;
+	font-family: arial;
+	font-weight: normal;
+	border-bottom: 1px solid gray; 
 }
 
 table {

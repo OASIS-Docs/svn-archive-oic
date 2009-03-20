@@ -4,10 +4,15 @@
  * Requires Groovy 1.6 and Java SE 6
  *
  * 2009-03-19 Bart Hanssens, Fedict
- * EUPL 1.1
+ * For the OASIS OIC TC
+ * EUPL v1.1
  */
 
 import groovy.xml.MarkupBuilder;
+
+import javax.xml.transform.*;
+import javax.xml.transform.stream.*;
+
 
 
 /* contact: full name and email */
@@ -82,19 +87,30 @@ def processFile(f, xml) {
 
 def txtdir = new File("txt");
 def xmldir = new File("xml");
+def htmldir = new File("html");
+
+def factory = TransformerFactory.newInstance();
+def xslt = factory.newTransformer(new StreamSource("doctest2html.xslt"));
 
 txtdir.eachFileMatch(~/.*.txt$/) { f ->
 	(fname, fext) = f.name.tokenize(".");
 	println "Found " + fname;
 	
-	def fxmlname = fname + ".xml";
-	def fxml = new FileWriter(new File(xmldir, fxmlname));
-	def xml = new MarkupBuilder(fxml);
+	def fxml = new File(xmldir, fname + ".xml");
+	def fw = new FileWriter(fxml);
+	def xml = new MarkupBuilder(fw);
 	
 	xml.doctest(name:fname) {
 		processFile(f, xml);
 	}
-	fxml.close();
+	fw.close();
 	
-	println "Wrote " + fxmlname;
+	println "\tWrote " + fxml.name;
+	println "\tRun transformation";
+	
+	def fhtml = new File(htmldir, fname + ".html");
+	xslt.transform(new StreamSource(fxml), 
+		new StreamResult(fhtml));
+
+	println "\tWrote " + fhtml.name;
 }

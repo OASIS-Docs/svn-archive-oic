@@ -1,0 +1,34 @@
+=contact
+Bart Hanssens, bart.hanssens@fedict.be
+
+=input
+metadata-barth.odt
+metadata-barth.ods
+metadata-barth.odp
+
+=desc
+This is a test for the meta:keyword element
+
+=read
+open the test document
+the implementation must be able to show the 4 keywords "ODF", "OASIS", "OIC TC", "test"
+
+=write
+open a new document
+use the implementation to add a new keyword "New keyword"
+save the document
+meta:keyword must contain the string "New keyword"
+
+=update
+open the test document
+use the implementation to change the keyword "test" to "Updated keyword"
+use the implementation to add a new keyword "New keyword"
+save the document
+5 meta:keyword must be present and contain the strings "ODF", "OASIS", "OIC TC", "Updated keyword", "New keyword" respectively
+
+=spec
+odf, 1.1, 3.1.5, Keywords
+odf, 1.2, 3.3.2.4, <meta:keyword>
+
+=eav
+meta:keyword

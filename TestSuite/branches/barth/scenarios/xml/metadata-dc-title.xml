@@ -1,0 +1,30 @@
+<doctest name='metadata-dc-title'>
+  <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
+  <input>
+    <file location='metadata-barth.odt' />
+    <file location='metadata-barth.ods' />
+    <file location='metadata-barth.odp' />
+  </input>
+  <description>This is a test for the dc:title element</description>
+  <scenario type='read'>
+    <step>open the test document</step>
+    <step>the implementation must be able to show the title string "Test document title"</step>
+  </scenario>
+  <scenario type='write'>
+    <step>open a new document</step>
+    <step>use the implementation to set the document title to "New document title"</step>
+    <step>save the document</step>
+    <step>dc:title element must contain the string "New document title"</step>
+  </scenario>
+  <scenario type='update'>
+    <step>open the test document</step>
+    <step>use the implementation to set the document title to "Updated document title"</step>
+    <step>save the document</step>
+    <step>dc:title element must contain the string "New document title"</step>
+  </scenario>
+  <specs>
+    <docspec name='odf' version='1.1' section='3.1.2'>Title</docspec>
+    <docspec name='odf' version='1.2' section='3.3.2.2'>&lt;dc:title&gt;</docspec>
+    <otherspec name='dc' version='1.1' section='elements'>title</otherspec>
+  </specs>
+</doctest>
