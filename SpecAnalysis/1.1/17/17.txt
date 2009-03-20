@@ -1,4 +1,4 @@
-# 17.txt 1.24                        UTF-8                     dh:2009-03-18
+# 17.txt 1.30                        UTF-8                     dh:2009-03-19
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                        Chapter 17, Packages ANALYSIS
@@ -99,10 +99,6 @@ TODO:
     for management of those sections, as they are created and populated.
   * Change the wiki subpages to match the names used on the SVN for the
     corresponding material (e.g., 1.1/17/17.4 rather than 1.1/17/4).
-  * Refresh 17.3 material to follow the new styles and locations of
-    material.
-  * Refresh 17.4 material to follow the new styles and locations of
-    material.
   * Refresh 17.5 material to follow the new styles and locations of
     material.
   * Refresh 17.6 material to follow the new styles and locations of
@@ -114,9 +110,23 @@ TODO:
     in their new locations.
   * Once there is a clean chapter on the wiki, start reviewing these
     description pages for additional TODO items to implement next.
+  * Before switching the Chapter 17 page to index into the 17.x folders,
+    review all of the to-be-obsoleted pages and make sure they do not have
+    any edits that need to be merged.  Mark each of them as obsolete and link/redirect to the new location.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.30 2009-03-19-18:07 Refresh 17.4 material to follow the new styles and
+     locations for the material.  Post the material to the new 17.4 folder.
+1.29 2009-03-19-17:38 Refresh 17.3 material to follow the new styles and
+     locations for the material.  Post the material to the new 17.3 folder.
+1.28 2009-03-19-17:13 Insert the 17.2 wiki.txt and discussion, reviewed and
+     verified as operating in the new location.
+1.27 2009-03-19-16:36 Insert the 17.1 wiki.txt and verify that the redirect
+     is functioning at this new location.
+1.26 2009-03-19-16:13 Merge the discussion.txt into the Wiki.  This will
+     create the 17.n subtree that we can add material into without first
+     disturbing the 17 level.
 1.25 2009-03-18-15:40 The 17.2.txt, wiki.txt, and discussion.txt in sub-
      section 17.2 are current for updating the wiki.
 1.24 2009-03-18-14:45 Simplify the Content summary here by not having a

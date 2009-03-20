@@ -1,14 +1,16 @@
-# 17.4.txt 1.01                      UTF-8                     dh:2009-02-26
+# 17.4.txt 1.02                      UTF-8                     dh:2009-03-19
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                        17.4 MIME Type Stream ANALYSIS
 #                        ##############################
 
-This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/4 page, the
+This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/17.4 page, the
 point of expansion for the OASIS OpenDocument 1.1 Standard Section 17.4,
 MIME Type Stream, for documents represented in ODF Packages.
 
 CONTENT
+
+          17.4.txt  this description file
 
           wiki.txt  A backup copy of the wikiText for the page that is
                     useful for off-line editing and backup here before
@@ -18,7 +20,7 @@ On the SVN repository, this SVN page can be found at web location
 <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.4/>.
 
 On the wiki, there is no folder as such.  There is a Wiki page at
-<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/4/>.
+<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.4/>.
 
 XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
@@ -38,9 +40,17 @@ TODO:
      So far there is the "mimetype" item, the office:mime-type attribute,
      and the manifest:media-type attribute.  Search the document for further
      mentions.
+   * Hook up the [ZIP] Reference
+   * There should be an Analysis page as well as Discussion
+   * Mention the omission of character-set and encoding in the description
+     of the strings and of the octet values in the Zip file structure
+   * Describe how the end of the mimetype stream is recognized and verify
+     the octet-sequence layout of the beginning of a Zip file.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.02 2009-03-19-18:06 Adjust the wiki.txt to follow the new format and style
+     and introduce it in the new 17.4 subfolder location.
 1.01 2009-02-26-08:44 Expand TODO list, give page a human title.
 1.00 2009-02-24-21:12 Create as part of decorating the path from the top
      SpecAnalysis down to where the treatment of the mimetype item appears.

@@ -1,4 +1,4 @@
-# 17.2.txt 1.11                      UTF-8                     dh:2009-03-18
+# 17.2.txt 1.12                      UTF-8                     dh:2009-03-19
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                      17.2 Zip File Structure ANALYSIS
@@ -50,6 +50,8 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.12 2009-03-19-17:11 Move the wiki.txt and discussion.txt files to the new
+     17.2 location, reviewing and correcting of material, especially links.
 1.11 2009-03-18-15:40 Customize the discussion.txt ready for new upload,
      including boilerplate and adjustment to the latest style.
 1.10 2009-03-18-15:06 Clean up the wiki.txt to reflect the new location,

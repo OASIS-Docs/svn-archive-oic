@@ -1,4 +1,4 @@
-## discussion.txt 1.04               UTF-8                     dh:2009-03-18
+## discussion.txt 1.05               UTF-8                     dh:2009-03-19
 ##
 ##             DISCUSSION: ODF 1.1 SECTION 17.2 ZIP FILE STRUCTURE
 ##             ###################################################
@@ -27,7 +27,7 @@
      * [wiki:self:SpecAnalysis/1.1/17 17 Packages] (discussed [wiki:self:SpecAnalysis/1.1/17/Discussion here])
        * [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction] (discussed [wiki:self:SpecAnalysis/1.1/17/Discussion here])
        * '''[wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure]'''
-         . '''''[wiki:self:SpecAnalysis/1.1/17/17.2/Discussion Discussion of this section]'''''(this page)
+         . '''''[wiki:self:SpecAnalysis/1.1/17/17.2/Discussion Discussion of this section]''''' (this page)
        * [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]
        * [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]
        * [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
@@ -124,7 +124,7 @@ There are a number of considerations around how Zip files show up in media, what
 [[Anchor(d17.2t5)]][#d17.2t5 §]
 == 5. Headers, Data Descriptors, and Central Directory ==
 
- * The last sentence in the [#a17.2-p1 first paragraph] makes no sense: "If these details were included, the data descriptor can be skipped."  Skipped ''by whom'' comes to mind.
+ * The last sentence in the [wiki:self:SpecAnalysis/1.1/17/17.2#a17.2-p1 first paragraph] makes no sense: "If these details were included, the data descriptor can be skipped."  Skipped ''by whom'' comes to mind.
 
  * It would be useful to leave out these incomplete characterizations and use of different nomenclature than in the Zip format documentation, such as it is.  It would be better to rely on the Zip specification and its terminology, indicating any customization of thta terminology and specification for the ODF package format.
   * The specific placement of the mimetype item is one such specialization
@@ -155,10 +155,10 @@ The method I settled on is to use an Image''''''Link macro and fetch the image o
 
 The image is in a folder of the oic SVN repository that corresponds to this Wiki "folder."  The image works fine from that location:
 
-{{{ . [[Anchor(a17.2-f1)]][[ImageLink(http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/a17.2-f1.png,http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/2#a17.2-f1,alt=Figure 17.2-1 Zip File Structure)]]
+{{{ . [[Anchor(a17.2-f1)]][[ImageLink(http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/a17.2-f1.png,http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.2#a17.2-f1,alt=Figure 17.2-1 Zip File Structure)]]
 }}}
 
- . [[Anchor(a17.2-f1)]][[ImageLink(http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/a17.2-f1.png,http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/2#a17.2-f1,alt=Figure 17.2-1 Zip File Structure)]]
+ . [[Anchor(a17.2-f1)]][[ImageLink(http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/a17.2-f1.png,http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.2#a17.2-f1,alt=Figure 17.2-1 Zip File Structure)]]
 
 
 
@@ -167,6 +167,8 @@ The image is in a folder of the oic SVN repository that corresponds to this Wiki
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.05 2009-03-19-17:10 Review and adjust while adding to the new section
+##      17.2 location on the wiki
 ## 1.04 2009-03-18-15:37 Reorganize for new location, style, and content
 ## 1.03 2009-02-24-17:52 Confirmed access to image in new SVN location
 ## 1.02 2009-02-19-22:20 Complete reorganization and expansion of topics
@@ -175,4 +177,3 @@ The image is in a folder of the oic SVN repository that corresponds to this Wiki
 ##
 ##      $Id$
 ##                ### end of discussion.txt ###
-

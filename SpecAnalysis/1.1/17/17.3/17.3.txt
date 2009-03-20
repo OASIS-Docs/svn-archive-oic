@@ -1,14 +1,16 @@
-# 17.3.txt 1.01                      UTF-8                     dh:2009-02-26
+# 17.3.txt 1.02                      UTF-8                     dh:2009-03-19
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                      17.3 Encryption PACKAGE ANALYSIS
 #                      ################################
 
-This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/3 page, the
+This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/17.3 page, the
 point of expansion for the OASIS OpenDocument 1.1 Standard Section 17.3,
 Encryption, for documents represented in ODF Packages.
 
 CONTENT
+
+          17.3.txt  this description for the material of Section 17.3
 
           wiki.txt  A backup copy of the wikiText for the page that is
                     useful for off-line editing and backup here before
@@ -18,15 +20,12 @@ On the SVN repository, this SVN page can be found at web location
 <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.3/>.
 
 On the wiki, there is no folder as such.  There is a Wiki page at
-<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/3/>.
+<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.3/>.
 
 XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
-   * Put boilerplate on the wiki.txt so it connects back to here and to
-     the wiki context.  Follow the model on the discussion.txt, with a
-     template provided at the SpecAnalysis level.
    * Add a discussion.txt page on the model used for 17.2.  Tie it to the
      wiki page.
    * Clean up the wiki.txt page and tie to the discussion and here for more
@@ -36,9 +35,15 @@ TODO:
      seems to actually happen when encryption is used.
    * Also check out the just-published NIST Guidelines reported in XML
      Daily Newslink 2009-02-25, with regard to hashing, etc.
+   * Add analysis and discussion at the [RFC2898 page] based on what is done
+     for the [ZIP] citation
+   * There should be an analysis page, not just a discussion page.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.02 2009-03-19-17:37 Put boilerplate on the wiki.txt to connect back to
+     here using the current model.  Adjust the material for the new location
+     and titles of pages.
 1.01 2009-02-26-10:30 Clean up the title, add to-do item
 1.00 2009-02-24-21:11 Create as part of decorating the path from the top
      SpecAnalysis down to where the treatment of encryption is introduced.

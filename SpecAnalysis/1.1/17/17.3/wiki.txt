@@ -1,14 +1,32 @@
-* [wiki:self:SpecAnalysis Specification Analysis]
-  * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
-    * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
-     * [wiki:self:SpecAnalysis/1.1/17/1 17.1 Introduction]
-     * [wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure]
-     * '''[wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption]''' (this section)
-       . [wiki:self:/Analysis Analysis of this section]
-     * [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
-     * [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
-     * [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
-     * [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
+## wiki.txt 1.02                     UTF-8                     dh:2009-03-19
+##
+##                      ODF 1.1 SECTION 17.3 ENCRYPTION
+##                      ###############################
+##
+## This wiki-format text file is the off-line source of content for the OIC
+## Wiki page found at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.3>.
+## This page is maintained in the OIC SubVersion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic
+##               /SpecAnalysis/1.1/17/17.3/>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+ * [wiki:self:SpecAnalysis Specification Analysis]
+   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+     * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
+       * [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction]
+       * [wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure]
+       * '''[wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]''' (this section)
+         . ''[wiki:self:/Discussion Discussion for this Section]''
+       * [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]
+       * [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
+       * [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]
+       * [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
 
 [[Anchor(a17.3)]][#a17.3 §]
 = 17.3 Encryption =
@@ -29,22 +47,25 @@
 
 ----
 Continue to
- . [wiki:self:SpecAnalysis/1.1/17/1 17.1 Introduction]
- . [wiki:self:SpecAnalysis/1.1/17/2 17.2 Zip File Structure] (previous)
- . [wiki:self:SpecAnalysis/1.1/17/3 17.3 Encryption] (here)
- . [wiki:self:SpecAnalysis/1.1/17/4 17.4 MIME Type Stream]
- . [wiki:self:SpecAnalysis/1.1/17/5 17.5 Usage of IRIs Within Packages]
- . [wiki:self:SpecAnalysis/1.1/17/6 17.6 Preview Image]
- . [wiki:self:SpecAnalysis/1.1/17/7 17.7 Manifest File]
+ . [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction]
+ . [wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure] (previous)
+ . [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption] (here)
+ . '''[wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]''' (next)
+ . [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
+ . [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]
+ . [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
 
 ----
-{{{
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.3/wiki.txt wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.3/ SpecAnalysis/1.1/17/17.3/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
 
-}}}
-----
- * Make initial placeholder to stitch into the neighboring structure, with a permalink form for numbered lists.  We don't get hanging indentation this way and that needs to be experimented with and possibly reconsidered. -- ["orcmid"] [[DateTime(2009-02-14T02:56:18Z)]]
- * Hooked up [RFC2898] Reference -- ["orcmid"] [[DateTime(2009-02-14T03:07:57Z)]]
- * TODO:
-   * Hook up the [RFC2898] reference.
-   * Add analysis and discussion at the [RFC2898 page] based on what is done for the [ZIP] citation
-   * There should be an analysis page, not just a discussion page.
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 1.02 2009-03-19-17:31 Clean up for insertion in the 17.3 folder location
+## 1.01 2009-02-13-19:07 Hook up [RFC2898] reference.
+## 1.00 2009-02-13-18:56 Create Initial Placeholder page for stitching into
+##      neighboring material.  Introduce permalink form for numbered lists.
+##      This does not achieve hanging indentation, so may need something
+##      better later on.
+##
+##      $Id$
+##                         ### end of wiki.txt ###

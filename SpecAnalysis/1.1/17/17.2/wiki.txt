@@ -1,4 +1,4 @@
-## wiki.txt 1.04                     UTF-8                     dh:2009-03-18
+## wiki.txt 1.06                     UTF-8                     dh:2009-03-19
 ##
 ##                  ODF 1.1 SECTION 17.2 ZIP FILE STRUCTURE
 ##                  #######################################
@@ -16,7 +16,7 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
-* [wiki:self:SpecAnalysis Specification Analysis]
+ * [wiki:self:SpecAnalysis Specification Analysis]
    * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
      * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
        * [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction]
@@ -36,7 +36,7 @@
 
 [[Anchor(a17.2-p2)]][#a17.2-p2 ¶] Each file in the archive is laid down sequentially in this format, followed by a central directory at the end of the Zip archive. The central directory is a contiguous set of directory entries, each of which contains all the information in the local file header, plus extras such as file comments and attributes. Most importantly, the central directory contains pointers to the position of each file in the archive, which makes navigation of the Zip file quick and easy.
 
- . [[Anchor(a17.2-f1)]][[ImageLink(http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/a17.2-f1.png,http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/2#a17.2-f1,alt=Figure 17.2-1 Zip File Structure)]]
+ . [[Anchor(a17.2-f1)]][[ImageLink(http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/a17.2-f1.png,http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.2#a17.2-f1,alt=Figure 17.2-1 Zip File Structure)]]
 
 
 [[Anchor(a17.2-p3)]][#a17.2-p3 ¶] For more details about the Zip file format, see [''''''[wiki:self:SpecAnalysis/1.1/B#rZIP ZIP]''''''].
@@ -60,6 +60,10 @@ Continue to
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.06 2009-03-19-16:50 Correct the link in the image to permalink to this
+##      page, not the previous location.
+## 1.05 2009-03-19-16:46 Correct top-level list so that Specification
+##      Analysis is shown as a bullet, not an "*".
 ## 1.04 2009-03-18-15:05 Update for new location, styles, and content.
 ## 1.03 2009-02-24-13:56 Switch to using image in this section of the
 ##      SVN SpecAnalysis stree.
