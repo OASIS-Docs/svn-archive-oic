@@ -1,0 +1,35 @@
+=contact
+Bart Hanssens, bart.hanssens@fedict.be
+
+=input
+metadata-barth.odt
+metadata-barth.ods
+metadata-barth.odp
+
+=desc
+This is a test for the meta:printed-by element
+
+=read
+open the test document
+the implementation must be able to show the string "Bart Hanssens (print)"
+
+=write
+open a new document
+insert a sample string "test" into the document
+print the document
+save the document
+meta:printed-by must contain your name
+
+=update
+open the test document
+insert a sample string "test" into the document
+print the document
+save the document
+meta:printed-by must contain your name
+
+=spec
+odf, 1.1, 3.1.8, Printed By
+odf, 1.2, 3.3.2.8, <meta:printed-by>
+
+=eav
+meta:printed-by

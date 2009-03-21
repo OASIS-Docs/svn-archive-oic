@@ -1,0 +1,29 @@
+<doctest name='metadata-meta-initial-creator'>
+  <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
+  <input>
+    <file location='metadata-barth.odt' />
+    <file location='metadata-barth.ods' />
+    <file location='metadata-barth.odp' />
+  </input>
+  <description>This is a test for the meta:initial-creator element</description>
+  <scenario type='read'>
+    <step>open the test document</step>
+    <step>the implementation must be able to show the string "Bart Hanssens (init)"</step>
+  </scenario>
+  <scenario type='write'>
+    <step>open a new document</step>
+    <step>insert a sample string "test" into the document</step>
+    <step>save the document</step>
+    <step>meta:initial-creator must contain your name</step>
+  </scenario>
+  <scenario type='update'>
+    <step>open the test document</step>
+    <step>insert a sample string "test" into the document</step>
+    <step>save the document</step>
+    <step>meta:initial-creator must still contain the string "Bart Hanssens (init)"</step>
+  </scenario>
+  <specs>
+    <docspec name='odf' version='1.1' section='3.1.6'>Initial Creator</docspec>
+    <docspec name='odf' version='1.2' section='3.3.2.6'>&lt;meta:initial-creator&gt;</docspec>
+  </specs>
+</doctest>

@@ -1,0 +1,64 @@
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>OASIS OIC TC Test Case</title>
+<link rel="stylesheet" type="text/css" href="layout.css">
+</head>
+<body>
+<h1>metadata-meta-initial-creator</h1>
+<h2>Contact</h2>
+<p>Bart Hanssens
+			(bart.hanssens@fedict.be)
+			</p>
+<h2>Description</h2>
+<p>This is a test for the meta:initial-creator element</p>
+<h2>Files</h2>
+<ul>
+<li>
+<a href="../../documents/ODF11/metadata-barth.odt">metadata-barth.odt</a>
+</li>
+<li>
+<a href="../../documents/ODF11/metadata-barth.ods">metadata-barth.ods</a>
+</li>
+<li>
+<a href="../../documents/ODF11/metadata-barth.odp">metadata-barth.odp</a>
+</li>
+</ul>
+<h2>Scenario for reading</h2>
+<h3>Reading</h3>
+<ol>
+<li>open the test document</li>
+<li>the implementation must be able to show the string "Bart Hanssens (init)"</li>
+</ol>
+<h3>Writing</h3>
+<ol>
+<li>open a new document</li>
+<li>insert a sample string "test" into the document</li>
+<li>save the document</li>
+<li>meta:initial-creator must contain your name</li>
+</ol>
+<h3>Updating</h3>
+<ol>
+<li>open the test document</li>
+<li>insert a sample string "test" into the document</li>
+<li>save the document</li>
+<li>meta:initial-creator must still contain the string "Bart Hanssens (init)"</li>
+</ol>
+<h2>Specification details</h2>
+<h3>ODF 1.1</h3>
+<ul>
+<li>Section 3.1.6: 
+					Initial Creator</li>
+</ul>
+<h3>ODF 1.2</h3>
+<ul>
+<li>Section 3.3.2.6: 
+					&lt;meta:initial-creator&gt;</li>
+</ul>
+<h3>Other</h3>
+<ul></ul>
+<h2>Element-attribute-value</h2>
+<hr>
+			2009 Copyright OASIS OIC TC
+		</body>
+</html>

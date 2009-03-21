@@ -1,9 +1,10 @@
 /* 
  * Converts text templates containing ODF test scenarios to an XML file
+ * and an HTML file
  * 
  * Requires Groovy 1.6 and Java SE 6
  *
- * 2009-03-19 Bart Hanssens, Fedict
+ * 2009-03-20 Bart Hanssens, Fedict
  * For the OASIS OIC TC
  * EUPL v1.1
  */

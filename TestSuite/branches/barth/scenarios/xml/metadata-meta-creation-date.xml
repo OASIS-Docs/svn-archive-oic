@@ -1,0 +1,30 @@
+<doctest name='metadata-meta-creation-date'>
+  <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
+  <input>
+    <file location='metadata-barth.odt' />
+    <file location='metadata-barth.ods' />
+    <file location='metadata-barth.odp' />
+  </input>
+  <description>This is a test for the meta:creation-date element</description>
+  <scenario type='read'>
+    <step>open the test document</step>
+    <step>the implementation must be able to show the timestamp 2008-12-26T20:57:01 (or a string representation of it)</step>
+  </scenario>
+  <scenario type='write'>
+    <step>open a new document</step>
+    <step>insert a sample string "test" into the document</step>
+    <step>save the document</step>
+    <step>meta:creation-date must contain the (local) timestamp in YYYY-MM-DDThh:mm:ss format</step>
+  </scenario>
+  <scenario type='update'>
+    <step>open the test document</step>
+    <step>insert a sample string "test" into the document</step>
+    <step>save the document</step>
+    <step>meta:creation-date must still contain the timestamp 2008-12-26T20:57:01</step>
+  </scenario>
+  <specs>
+    <docspec name='odf' version='1.1' section='3.1.9'>Creation Date and Time</docspec>
+    <docspec name='odf' version='1.2' section='3.3.2.9'>&lt;meta:creation-date&gt;</docspec>
+    <otherspec name='xmlschema' version='1.0 Ed.2' section='part 2 - 3.2.7'>dateTime</otherspec>
+  </specs>
+</doctest>
