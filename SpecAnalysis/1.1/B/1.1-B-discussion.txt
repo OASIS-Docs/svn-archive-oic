@@ -1,0 +1,121 @@
+## 1.1-B-discussion.txt 1.02         UTF-8                     dh:2009-03-21
+##
+##                 DISCUSSION: ODF 1.1 APPENDIX B, REFERENCES
+##                 ##########################################
+##
+## This wiki-format text file is the off-line source of content for the OIC
+## Wiki page found at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B/Discussion>.
+## This page is maintained in the OIC SubVersion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/
+##                                    SpecAnalysis/1.1/B/>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+[[Anchor(dB)]][#dB §]
+= Discussion: ODF 1.1 Appendix B, References =
+
+== Context ==
+
+ * [wiki:self:SpecAnalysis Specification Analysis] (discussed [wiki:self:SpecAnalysis/Discussion here])
+   * [wiki:self:SpecAnalysis/1.1 ODF 1.1 Organization]
+       . '''Appendices'''
+     * '''[wiki:self:SpecAnalysis/1.1/B B. References]''' (discussed on this page)
+       . '''''[wiki:self:SpecAnalysis/1.1/B/Discussion Discussion of this Appendix]''''' (this page)
+
+
+
+[[Anchor(dB-depends)]][#dB-depends §]
+== Dependencies ==
+
+ * Specific dependencies on individual reference citations are expressed throughout the specification.
+   * The references often appear in the form of bracketted links (e.g., [''''''[wiki:self:SpecAnalysis/1.1/B#rZIP ZIP]'''''']).
+   * There are occassional implicit references in the specification narrative (e.g., mention of "Zip files" and "Zip packages").  These may be directed toward the same reference or to sections of the specification where the referenced material is relied upon in some way.
+ .
+ * Some citations are made directly in the specification text without use of a citation in the References appendix.
+   * The citation may be accomplished by a web link, such as the reference to the "Thumbnail Managing Standard at www.freedesktop.org" in [wiki:self:SpecAnalysis/1.1/17/17.6#a17.6-p5 section 17.6].
+   * There may be no specific citation, with appeal to external knowledge by off-hand mentions in the narrative, as when mentioning "Blowfish algorithm in cipher-feedback (CFB) mode" in [wiki:self:SpecAnalysis/1.1/17/17.3#a17.3-p2i5 section 17.3] and in [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.5.1-p1 section 17.7.5 (Algorithm Name)].
+
+ * In order to establish the interdependencies on implicitly-cited and explicitly-cited material, both kinds of dependencies will be captured in the Specification Analysis.
+   * The dependencies on each cited source will be identified throughout the specification and attached with other supporting material to the entries in the References appendix.
+   * Material that is relied upon implicitly is identified in a companion Implicit Dependencies page where the location of authoritative material and the specific dependency can be analyzed in the same way as citations in the References appendix.
+
+[[Anchor(dB-topics)]][#dB-topics §]
+= Discussion Topics =
+
+
+[[Anchor(dB-t1)]][#dB-t1 §]
+== 1. Creating Citation Permalinks ==
+
+Because brackets are used in the labels for citations, there is a special layout for the creation of citations for references:
+
+{{{
+ . '''[''''''[[Anchor(rREF)]][#rREF REF]'''''']''' von Clueless, H. Citation
+ Permalinks in ODF 1.1 Specification Analysis.  Discussion: ODF 1.1 Appendix
+ B, References.  Available at
+ <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B/Discussion#dB-t1>.
+ }}}
+
+is the wikiText formatting for this citation entry:
+
+   . '''[''''''[[Anchor(rREF)]][#rREF REF]'''''']''' von Clueless, H. Citation Permalinks in ODF 1.1 Specification Analysis.  Discussion: ODF 1.1 Appendix B, References.  Available at <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B/Discussion#dB-t1>.
+ .
+ * For a citation with label '''[''''''REF'''''']''', an anchor with name "rREF" is established.  The prefix "r" is used to distinguish a reference-citation anchor from other uses of anchors in the Specification Analysis.  The anchor can be used as a fragment identifier (#rREF) in references to the citation from any web pages, including pages of the Specification Analysis in the OIC TC wiki.
+ * The label on the citation itself is made into a permalink, '''[''''''[#rREF REF]'''''']'''.  The permalink refers to the citation itself via the anchoring fragment identifier.  Selecting this link while browsing the page having the citation will show the URL required to reference the citation from any other web page link.
+ * All of the extra '-s prevent the surrounding '''[''' ... ''']''' from being interpreted as special wikiText macro notation.
+
+[[Anchor(dB-t2)]][#dB-t2 §]
+== 2. Linking to Citations ==
+
+References to citations from within the same page or a separate page is accomplished with a wikiText link to the citation, using the anchor-established fragment identifier.  For example, the link text
+
+ . {{{[''''''[wiki:self:SpecAnalysis/1.1/B#rZIP ZIP]'''''']}}}
+ .
+is for the reference [''''''[wiki:self:SpecAnalysis/1.1/B#rZIP ZIP]''''''], and
+
+ . {{{[''''''[[#rREF REF]'''''']}}}
+ .
+
+is for the reference  [''''''[#rREF REF]''''''].
+
+These special forms work for reference to anchors on the same wiki page and on different pages of the OIC Wiki.
+
+When making reference to the Specification Analysis citations (and other permalinked content), it is necessary to employ the web URL of the destination, as with
+
+ . {{{[''''''[http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B#rZIP ZIP]'''''']}}}
+ .
+
+also a reference to  [''''''[http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B#rZIP ZIP]''''''].
+
+In this case, the easiest way to obtain the correct URL is by following the permalink in a browser.
+
+The special use of '-s shown here is only relevant when there are references in wikiText of the kind employed for the OIC wiki.  When incorporated in HTML or other special link notations, the requirements of those formats for creating links apply.
+
+[[Anchor(dB-t3)]][#dB-t3 §]
+== 3. Ambiguous Citations ==
+
+ * There are ambiguous citations, where a specific specification is identified, but the accompanying link is the one used to access the latest edition of the specification.  This needs to be resolved on an individual-case basis, although the tendency is to rely on the most-specific citation as the one that is intended.
+
+ * There are other citations where the material or its location is not an authoritative source (e.g., [''''''[wiki:self:SpecAnalysis/1.1/B#rOLE OLE]'''''']).  When the referenced material is not being relied upon as a normative source, there may be little harm.  These cases need to be resolved on an individual basis.
+
+ ----
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/1.1-B-discussion.txt 1.1-B-discussion.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/ SpecAnalysis/1.1/B/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 1.02 2009-03-21-18:18 Clean up the material for correct posting on the
+##      wiki.
+## 1.01 2009-03-21-18:02 Provide provisional description of how citation
+##      labels are formed and how references to those citations by their
+##      labels can be made.  A note on ambiguous citations is added.
+## 1.00 2009-03-21-16:58 Create initial Discussion page for the overall
+##      Appendix B, References, material.  Establish the basics and also
+##      include the information on making cross-references and permalinks
+##      for use in the on-going development of the material.
+##      $Id$
+##                   ### end of 1.1-B-discussion.txt ###

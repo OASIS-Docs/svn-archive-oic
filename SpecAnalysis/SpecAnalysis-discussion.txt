@@ -1,4 +1,4 @@
-## SpecAnalysis-discussion.txt 1.05  UTF-8                     dh:2009-03-20
+## SpecAnalysis-discussion.txt 1.06  UTF-8                     dh:2009-03-20
 ##
 ##         DISCUSSION: Specification Analysis on the OIC TC Wiki
 ##         #####################################################
@@ -46,18 +46,6 @@ This page is a placeholder for discussions that will be introduced over time.
 == 1. [tbd] ==
 
  * There are no Discussion Topics on the overall Specification Analysis at this time.  -- ["orcmid"] [[DateTime(2009-03-17T18:23:06Z)]]
- ----
-
-= Construction and Editing Notes =
-
- * Descriptive information about the organization and construction of these Specification Analysis materials is found on this wiki's [wiki:self:SpecAnalysis/Construction Specification Analysis Construction] page.  That page provides access to further details on how these analyses are constructed and maintained.
-
-[[Anchor(dSpecAnalysis-d)]][#dSpecAnalysis-d §]
-= Editing Diary =
-
- * Complete the basic layout as the template for other discussion pages, to be expanded here as more experience building specification analysis unfolds.  -- ["orcmid"] [[DateTime(2009-03-17T21:50:09Z)]]
-
- * Create this page as a representative Discussion page. -- ["orcmid"] [[DateTime(2009-03-17T18:23:06Z)]]
 
 ----
      . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/SpecAnalysis-discussion.txt SpecAnalysis-discussion.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis SpecAnalysis] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
@@ -65,6 +53,8 @@ This page is a placeholder for discussions that will be introduced over time.
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.06 2009-03-20-16:32 Remove the construction and editing notes,
+##      keeping the page for pure context, dependencies, and discussion.
 ## 1.05 2009-03-20-08:25 Rename this file SpecAnalysis-discussion.txt
 ##      So we can tell which one we are looking at when having multiple
 ##      files open for editing together.

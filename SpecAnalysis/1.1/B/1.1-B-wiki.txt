@@ -1,7 +1,25 @@
- * [wiki:self:SpecAnalysis Specification Analysis]
+## 1.1-B-wiki.txt 1.03               UTF-8                     dh:2009-03-20
+##
+##                        ODF 1.1 CHAPTER 17 PACKAGES
+##                        ###########################
+##
+## This wiki-format text file is the off-line source of content for the OIC
+## Wiki page found at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B>.
+## This page is maintained in the OIC SubVersion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic
+##               /SpecAnalysis/1.1/B/>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+* [wiki:self:SpecAnalysis Specification Analysis]
   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
     * '''[wiki:self:SpecAnalysis/1.1/B Appendix B. References]''' (this page)
-      . [wiki:self:/Discussion Discussion of this section]
+      . [wiki:self:/Discussion Discussion of this Appendix]
 
 [[Anchor(aB)]][#aB §]
 
@@ -92,16 +110,20 @@ Continue to
  . [wiki:self:SpecAnalysis/1.1/G Appendix G. Changes From Previous Specification Versions (Non Normative)]
  . [wiki:self:SpecAnalysis/1/1/H Appendix H. Acknowledgments (Non Normative)]
 
-----
-{{{
 
-}}}
 ----
- * Make initial initial copy of the References, taking the material literally from the ODT file of ODF 1.1. -- ["orcmid"] [[DateTime(2009-02-13T04:41:37Z)]]
- * Made permalinks at [OLE] and [ZIP] to try out the scheme.  -- ["orcmid"] [[DateTime(2009-02-13T04:52:36Z)]]
- * Go to alternative scheme for the permalinks that matches the specification better -- ["orcmid"] [[DateTime(2009-02-13T05:17:35Z)]]
- * TODO:
-   * Fix the hyperlinks in all of the entries to not have the special symbol.
-   * Provide anchors and permalinks in each of the reference [...] prefixes.
-   * Organize in lists such that we can easily add sublists under the entries for links to further analysis, conformance considerations, interoperability scenarios, and other information.
-   * Review all entries for suppression of accidental Wiki''''''Words.
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/1.1-B-wiki.txt 1.1-B-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/ SpecAnalysis/1.1/B/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 1.03 2009-03-20-17:06 Clean up to match the style and organization under
+##      the refactoring just applied to the rest of SpecAnalysis.
+## 1.02 2009-02-12-21:17 Go to alternative scheme for the permalinks that
+##      matches the specification better.
+## 1.01 2009-02-12-20:52 Made permalinks of [OLE] and [ZIP] to try out
+##      the scheme.
+## 1.00 2009-02-12-20:41 Make initial copy of the References, taking the
+##      material literally from the ODT file of ODF 1.1.
+##
+##      $Id$
+##                     ### end of 1.1-B-wiki.txt ###

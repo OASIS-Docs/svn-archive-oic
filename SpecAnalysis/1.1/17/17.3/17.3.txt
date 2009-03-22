@@ -38,9 +38,16 @@ TODO:
    * Add analysis and discussion at the [RFC2898 page] based on what is done
      for the [ZIP] citation
    * There should be an analysis page, not just a discussion page.
+   * It is probably valuable to grab the CRC of the compressed but un-
+     encrypted content item and keep it, along with the size of the
+     uncompressed file.
+   * Is an encrypted file necessarily of the same size as the unencrypted
+     file?  That might be a reasonable assumption but I don't know if it
+     is a reliable one.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.04 2009-03-20-17:26 Review and update ToDo list.
 1.03 2009-03-20-11:18 renamed wiki.txt to 1.1-17.3-wiki.txt
 1.02 2009-03-19-17:37 Put boilerplate on the wiki.txt to connect back to
      here using the current model.  Adjust the material for the new location

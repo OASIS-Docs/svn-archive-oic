@@ -1,4 +1,4 @@
-## 1.1-17.7.4-wiki.txt 1.03          UTF-8                     dh:2009-03-20
+## 1.1-17.7.4-wiki.txt 1.05          UTF-8                     dh:2009-03-20
 ##
 ##                     ODF 1.1 SECTION 17.7.4 ENCRYPTION
 ##                     #################################
@@ -157,6 +157,7 @@
         <data type="string"/>
     </attribute>
 </define>
+}}}
 
 [[Anchor(a17.7.6.2)]][#a17.7.6.2 §]
 == Salt ==
@@ -193,8 +194,8 @@ Continue to
    . [#a17.7.4 17.7.4 Encryption Data] (here)
    . [#a17.7.5 17.7.5 Algorithm] (here)
    . [#a17.7.6 17.7.6 Key Derivation] (here)
-   . [wiki:self:SpecAnalysis/1.1/17/7#a17.7.7 17.7.7 Relax-NG Schema Suffix]
-   . '''[wiki:self"SpecAnalysis/1.1/17/17.7/sample Sample Schema]''' (next)
+   . [wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.7 17.7.7 Relax-NG Schema Suffix]
+   . '''[wiki:self:SpecAnalysis/1.1/17/17.7/sample Sample Manifest]''' (next)
 
 
 ----
@@ -202,6 +203,9 @@ Continue to
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.05 2009-03-20-17:43 Correct schema and text of Key Derivation Name
+##      and Salt.
+## 1.04 2009-03-20-17:39 Correct broken links in the Continue section
 ## 1.03 2009-03-20-14:11 Restructure for new location, file name, and with
 ##      the current style and organization.
 ## 1.02 2009-02-15-22:29 Complete with section 17.7.6 Key Derivation
