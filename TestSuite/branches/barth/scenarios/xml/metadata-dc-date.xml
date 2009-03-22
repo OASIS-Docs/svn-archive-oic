@@ -1,0 +1,31 @@
+<doctest name='metadata-dc-date'>
+  <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
+  <input>
+    <file location='metadata-barth.odt' />
+    <file location='metadata-barth.ods' />
+    <file location='metadata-barth.odp' />
+  </input>
+  <description>This is a test for the dc:date element</description>
+  <scenario type='read'>
+    <step>open the test document</step>
+    <step>the implementation must be able to show the timestamp 2009-01-07T21:59:12 (or a string representation of it)</step>
+  </scenario>
+  <scenario type='write'>
+    <step>open a new document</step>
+    <step>insert a sample string "test" into the document</step>
+    <step>save the document</step>
+    <step>dc:date must contain the current (local) timestamp in YYYY-MM-DDThh:mm:ss format</step>
+  </scenario>
+  <scenario type='update'>
+    <step>open the test document</step>
+    <step>insert a sample string "test" into the document</step>
+    <step>save the document</step>
+    <step>dc:date must contain the current (local) timestamp in YYYY-MM-DDThh:mm:ss format</step>
+  </scenario>
+  <specs>
+    <docspec name='odf' version='1.1' section='3.1.10'>Modification Date and Time</docspec>
+    <docspec name='odf' version='1.2' section='3.3.2.10'>&lt;dc:date&gt;</docspec>
+    <otherspec name='dc' version='1.1' section='elements'>date</otherspec>
+    <otherspec name='xmlschema' version='1.0 Ed.2' section='part 2 - 3.2.7'>dateTime</otherspec>
+  </specs>
+</doctest>

@@ -14,13 +14,13 @@
     <step>open a new document</step>
     <step>insert a sample string "test" into the document</step>
     <step>save the document</step>
-    <step>meta:creation-date must contain the (local) timestamp in YYYY-MM-DDThh:mm:ss format</step>
+    <step>meta:creation-date must contain the current (local) timestamp in YYYY-MM-DDThh:mm:ss format</step>
   </scenario>
   <scenario type='update'>
     <step>open the test document</step>
     <step>insert a sample string "test" into the document</step>
     <step>save the document</step>
-    <step>meta:creation-date must still contain the timestamp 2008-12-26T20:57:01</step>
+    <step>meta:creation-date must still contain the original timestamp 2008-12-26T20:57:01</step>
   </scenario>
   <specs>
     <docspec name='odf' version='1.1' section='3.1.9'>Creation Date and Time</docspec>
