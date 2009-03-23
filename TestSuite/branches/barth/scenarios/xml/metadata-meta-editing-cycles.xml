@@ -1,0 +1,29 @@
+<doctest name='metadata-meta-editing-cycles'>
+  <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
+  <input>
+    <file location='metadata-barth.odt' />
+    <file location='metadata-barth.ods' />
+    <file location='metadata-barth.odp' />
+  </input>
+  <description>This is a test for the meta:editing-cycles element</description>
+  <scenario type='read'>
+    <step>open the test document</step>
+    <step>the implementation must be able to show the number 4</step>
+  </scenario>
+  <scenario type='write'>
+    <step>open a new document</step>
+    <step>insert a sample string "test" into the document</step>
+    <step>save the document</step>
+    <step>meta:editing-cycles must contain the number 1 as text</step>
+  </scenario>
+  <scenario type='update'>
+    <step>open the test document</step>
+    <step>insert a sample string "test" into the document</step>
+    <step>save the document</step>
+    <step>meta:editing-cycles must contain the number 5 as text</step>
+  </scenario>
+  <specs>
+    <docspec name='odf' version='1.1' section='3.1.16'>Editing Cycles</docspec>
+    <docspec name='odf' version='1.2' section='3.3.2.16'>&lt;meta:editing-cycles&gt;</docspec>
+  </specs>
+</doctest>
