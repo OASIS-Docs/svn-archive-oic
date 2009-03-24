@@ -8,7 +8,7 @@
   <description>This is a test for the dc:creator element</description>
   <scenario type='read'>
     <step>open the test document</step>
-    <step>the implementation must be able to show the string "Bart Hanssens (create)"</step>
+    <step>the implementation must be able to show the string "John Doe (create)"</step>
   </scenario>
   <scenario type='write'>
     <step>open a new document</step>

@@ -8,7 +8,7 @@
   <description>This is a test for the meta:printed-by element</description>
   <scenario type='read'>
     <step>open the test document</step>
-    <step>the implementation must be able to show the string "Bart Hanssens (print)"</step>
+    <step>the implementation must be able to show the string "John Doe (print)"</step>
   </scenario>
   <scenario type='write'>
     <step>open a new document</step>

@@ -11,7 +11,7 @@ This is a test for the meta:printed-by element
 
 =read
 open the test document
-the implementation must be able to show the string "Bart Hanssens (print)"
+the implementation must be able to show the string "John Doe (print)"
 
 =write
 open a new document
