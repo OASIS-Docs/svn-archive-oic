@@ -3,7 +3,7 @@
 <!-- 
    Converts an XML test case scenario to an (X)HTML file
 
-	2009-03-20, Bart Hanssens, Fedict
+	2009-03-25, Bart Hanssens, Fedict
 	For the OASIS OIC TC
 	EUPL v1.1
 -->
@@ -14,7 +14,37 @@
 	<xsl:strip-space elements="*"/>
 	<xsl:output method="html" indent="yes" standalone="yes"/>
 
+	
+<!-- step-by-step scenario -->
+<xsl:template name="scenario">
+	<xsl:param name="title"/>
+	<xsl:param name="steps"/>
+	
+	<h3><xsl:value-of select="$title"/></h3>
+	<ol>
+	<xsl:for-each select="$steps/step">
+		<li><xsl:value-of select="."/></li>
+	</xsl:for-each>
+	</ol>	
+</xsl:template>
 
+
+<!-- details per spec -->
+<xsl:template name="odfspecdetails">
+	<xsl:param name="version"/>
+	<xsl:param name="sections"/>
+	
+	<h3>ODF <xsl:value-of select="$version"/></h3>
+	<ul>
+	<xsl:for-each select="$sections">
+		<li>Section <xsl:value-of select="@section"/>: 
+			<xsl:value-of select="."/></li>
+	</xsl:for-each>
+	</ul>
+</xsl:template>
+
+
+<!-- "main" -->
 <xsl:template match="doctest">
 	<html>
 		<head>
@@ -26,8 +56,7 @@
 			
 			<h2>Contact</h2>
 			<p>
-			<xsl:value-of select="author"/>
-			(<xsl:value-of select="author/@email"/>)
+			<xsl:value-of select="author"/> (<xsl:value-of select="author/@email"/>)
 			</p>
 			
 			<h2>Description</h2>
@@ -36,52 +65,53 @@
 			</p>
 			
 			<h2>Files</h2>
-			<ul>
+			<table>
+			<tr><th>ODF 1.1</th><th>ODF 1.2 </th></tr>
 			<xsl:for-each select="input/file">
-				<li><a href="../../documents/ODF11/{@location}">
-					<xsl:value-of select="@location"/></a></li>
+				<tr>
+				<td><a href="../../documents/ODF11/{@location}">
+					<xsl:value-of select="@location"/></a></td>
+				<td><a href="../../documents/ODF12/{@location}">
+					<xsl:value-of select="@location"/></a></td>	
+				</tr>
 			</xsl:for-each>
-			</ul>
+			</table>
 			
-			<h2>Scenario for reading</h2>
-			<h3>Reading</h3>
-			<ol>
-			<xsl:for-each select="scenario[@type='read']/step">
-				<li><xsl:value-of select="."/></li>
-			</xsl:for-each>
-			</ol>
-			<h3>Writing</h3>
-			<ol>
-			<xsl:for-each select="scenario[@type='write']/step">
-				<li><xsl:value-of select="."/></li>
-			</xsl:for-each>
-			</ol>
-			<h3>Updating</h3>
-			<ol>
-			<xsl:for-each select="scenario[@type='update']/step">
-				<li><xsl:value-of select="."/></li>
-			</xsl:for-each>
-			</ol>
+			<h2>Scenarios</h2>
+			<xsl:call-template name="scenario">
+				<xsl:with-param name="title">Reading</xsl:with-param>
+				<xsl:with-param name="steps" select="scenario[@type='read']"/>
+			</xsl:call-template>
+			
+			<xsl:call-template name="scenario">
+				<xsl:with-param name="title">Writing</xsl:with-param>
+				<xsl:with-param name="steps" select="scenario[@type='write']"/>
+			</xsl:call-template>
+			
+			<xsl:call-template name="scenario">
+				<xsl:with-param name="title">Updating</xsl:with-param>
+				<xsl:with-param name="steps" select="scenario[@type='update']"/>
+			</xsl:call-template>
+
 			
 			<h2>Specification details</h2>
-			<h3>ODF 1.1</h3>
-			<ul>
-			<xsl:for-each select="specs/docspec[@name='odf' and @version='1.1']">
-				<li>Section <xsl:value-of select="@section"/>: 
-					<xsl:value-of select="."/></li>
-			</xsl:for-each>
-			</ul>
-			<h3>ODF 1.2</h3>
-			<ul>
-			<xsl:for-each select="specs/docspec[@name='odf' and @version='1.2']">
-				<li>Section <xsl:value-of select="@section"/>: 
-					<xsl:value-of select="."/></li>
-			</xsl:for-each>
-			</ul>
+			<xsl:call-template name="odfspecdetails">
+				<xsl:with-param name="version">1.1</xsl:with-param>
+				<xsl:with-param name="sections" select="specs/docspec[@name='odf' and @version='1.1']"/>
+			</xsl:call-template>
+			
+			<xsl:call-template name="odfspecdetails">
+				<xsl:with-param name="version">1.2</xsl:with-param>
+				<xsl:with-param name="sections" select="specs/docspec[@name='odf' and @version='1.2']"/>
+			</xsl:call-template>
+			
+			
 			<h3>Other</h3>
 			<ul>
 			<xsl:for-each select="specs/otherspec">
-				<li><xsl:value-of select="@name"/>, section <xsl:value-of select="@section"/></li>
+				<li><xsl:value-of select="@name"/>, 
+					<xsl:value-of select="@version"/>, 
+					<xsl:value-of select="@section"/></li>
 			</xsl:for-each>
 			</ul>
 			

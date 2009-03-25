@@ -1,9 +1,9 @@
 <doctest name='metadata-dc-title'>
   <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
   <input>
-    <file location='metadata-barth.odt' />
-    <file location='metadata-barth.ods' />
-    <file location='metadata-barth.odp' />
+    <file location='metadata-test.odt' />
+    <file location='metadata-test.ods' />
+    <file location='metadata-test.odp' />
   </input>
   <description>This is a test for the dc:title element</description>
   <scenario type='read'>

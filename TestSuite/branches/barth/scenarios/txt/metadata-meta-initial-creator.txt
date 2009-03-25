@@ -2,9 +2,9 @@
 Bart Hanssens, bart.hanssens@fedict.be
 
 =input
-metadata-barth.odt
-metadata-barth.ods
-metadata-barth.odp
+metadata-test.odt
+metadata-test.ods
+metadata-test.odp
 
 =desc
 This is a test for the meta:initial-creator element
