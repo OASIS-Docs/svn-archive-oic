@@ -4,7 +4,7 @@
  * 
  * Requires Groovy 1.6 and Java SE 6
  *
- * 2009-03-20 Bart Hanssens, Fedict
+ * 2009-03-28 Bart Hanssens, Fedict
  * For the OASIS OIC TC
  * EUPL v1.1
  */
@@ -29,7 +29,7 @@ def processdesc(xml, name, block) {
 }
 
 
-/* an input or output (reference) file */
+/* an input or output / reference file */
 def processfile(xml, inout, name, block) {
 	xml.input() {
 		block.eachLine { f -> file(location:f?.trim()); }
@@ -50,6 +50,17 @@ def processwrite(xml, name, block) { processio(xml, "write", name, block); }
 def processupdate(xml, name, block) { processio(xml, "update", name, block); }
 
 
+/* element-attribute-value*/
+def processeav(xml, name, block) {
+	xml.eavs() {
+		block.eachLine { line -> 
+			(odfver, odfeav) = line.tokenize(",");
+			eav(version:odfver?.trim(), eav:odfeav?.trim());
+		}
+	}
+}
+
+
 /* a specification */
 def processspec(xml, name, block) {
 	xml.specs() {
@@ -68,12 +79,12 @@ def processspec(xml, name, block) {
 }
 
 
-/* process a file */
+/* process a template file */
 def processFile(f, xml) {
 	def str = f.text;
 
 	["contact", "input", "desc", "read", "write", "update", 
-											"spec"].each { block ->
+												"spec", "eav"].each { block ->
 		def match = str =~ "(?is)= *" + block + "([^=]*)";
 
 		if (match.size()) {

@@ -31,4 +31,5 @@ odf, 1.2, 3.3.2.9, <meta:creation-date>
 xmlschema, 1.0 Ed.2, part 2 - 3.2.7, dateTime
 
 =eav
-meta:creation-date
+1.1, meta:creation-date
+1.2, meta:creation-date

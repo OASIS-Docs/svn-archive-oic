@@ -31,4 +31,5 @@ odf, 1.2, 3.3.2.2, <dc:title>
 dc, 1.1, elements, title
 
 =eav
-dc:title
+1.1, dc:title
+1.2, dc:title

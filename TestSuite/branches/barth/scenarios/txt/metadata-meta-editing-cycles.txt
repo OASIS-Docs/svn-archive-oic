@@ -30,4 +30,5 @@ odf, 1.1, 3.1.16, Editing Cycles
 odf, 1.2, 3.3.2.16, <meta:editing-cycles>
 
 =eav
-meta:editing-cycles
+1.1, meta:editing-cycles
+1.2, meta:editing-cycles

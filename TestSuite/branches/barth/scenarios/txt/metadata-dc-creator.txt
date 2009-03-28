@@ -31,4 +31,5 @@ odf, 1.2, 3.3.2.7, <dc:creator>
 dc, 1.1, elements, creator
 
 =eav
-dc:creator
+1.1, dc:creator
+1.2, dc:creator

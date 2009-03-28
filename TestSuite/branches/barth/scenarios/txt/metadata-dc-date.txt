@@ -32,4 +32,5 @@ dc, 1.1, elements, date
 xmlschema, 1.0 Ed.2, part 2 - 3.2.7, dateTime
 
 =eav
-dc:date
+1.1, dc:date
+1.2, dc:date

@@ -31,4 +31,5 @@ odf, 1.2, 3.3.2.4, <dc:subject>
 dc, 1.1, elements, subject
 
 =eav
-dc:subject
+1.1, dc:subject
+1.2, dc:subject

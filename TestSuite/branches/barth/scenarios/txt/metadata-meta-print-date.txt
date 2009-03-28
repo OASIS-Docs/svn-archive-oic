@@ -33,4 +33,5 @@ odf, 1.2, 3.3.2.11, <meta:print-date>
 xmlschema, 1.0 Ed.2, part 2 - 3.2.7, dateTime
 
 =eav
-meta:print-date 
+1.1, meta:print-date 
+1.2, meta:print-date

@@ -33,4 +33,5 @@ odf, 1.2, 3.3.2.17, <meta:editing-duration>
 xmlschema, 1.0 Ed.2, part 2 - 3.2.6, duration
 
 =eav
-meta:editing-cycles
+1.1, meta:editing-cycles
+1.2, meta:editing-cycles

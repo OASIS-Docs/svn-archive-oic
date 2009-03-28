@@ -26,4 +26,8 @@
     <docspec name='odf' version='1.1' section='3.1.16'>Editing Cycles</docspec>
     <docspec name='odf' version='1.2' section='3.3.2.16'>&lt;meta:editing-cycles&gt;</docspec>
   </specs>
+  <eavs>
+    <eav version='1.1' eav='meta:editing-cycles' />
+    <eav version='1.2' eav='meta:editing-cycles' />
+  </eavs>
 </doctest>

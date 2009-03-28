@@ -31,4 +31,5 @@ odf, 1.2, 3.3.2.3, <dc:description>
 dc, 1.1, elements, description
 
 =eav
-dc:description
+1.1, dc:description
+1.2, dc:description

@@ -12,7 +12,7 @@
 		xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
 		xmlns="http://www.w3.org/1999/xhtml">
 	<xsl:strip-space elements="*"/>
-	<xsl:output method="html" indent="yes" standalone="yes"/>
+	<xsl:output method="xml" indent="yes" standalone="yes"/>
 
 	
 <!-- step-by-step scenario -->
@@ -28,6 +28,9 @@
 	</ol>	
 </xsl:template>
 
+<xsl:variable name="odf11">
+	<xsl:text>http://docs.oasis-open.org/office/v1.1/OS/OpenDocument-v1.1-html/OpenDocument-v1.1.html</xsl:text>
+</xsl:variable>
 
 <!-- details per spec -->
 <xsl:template name="odfspecdetails">
@@ -38,7 +41,12 @@
 	<ul>
 	<xsl:for-each select="$sections">
 		<li>Section <xsl:value-of select="@section"/>: 
-			<xsl:value-of select="."/></li>
+			<xsl:value-of select="."/>
+			<xsl:if test="$version='1.1'">
+				<xsl:text> </xsl:text>
+				<a href="{$odf11}#outline:{@section}.{.}">(Link)</a>
+			</xsl:if>
+		</li>
 	</xsl:for-each>
 	</ul>
 </xsl:template>
@@ -66,7 +74,7 @@
 			
 			<h2>Files</h2>
 			<table>
-			<tr><th>ODF 1.1</th><th>ODF 1.2 </th></tr>
+			<tr><th>ODF 1.1</th><th>ODF 1.2</th></tr>
 			<xsl:for-each select="input/file">
 				<tr>
 				<td><a href="../../documents/ODF11/{@location}">
@@ -115,11 +123,21 @@
 			</xsl:for-each>
 			</ul>
 			
+			<!-- TODO
 			<h2>Element-attribute-value</h2>
-			<xsl:for-each select="eals/@eal">
+			<table>
+			<tr><th>ODF 1.1</th><th>ODF 1.2</th></tr>
+			<xsl:for-each select="eavs">
 			</xsl:for-each>
+			</table>
+			-->
+			
+			<!-- copyright and subversion id tag -->
 			<hr/>
-			2009 Copyright OASIS OIC TC
+			<hr/>
+			<xsl:text>2009 Copyright OASIS OIC TC</xsl:text>
+			<br/>
+			<xsl:text>SVN $Id$</xsl:text>
 		</body>
 	</html>
 </xsl:template>

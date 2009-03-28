@@ -28,4 +28,8 @@
     <otherspec name='dc' version='1.1' section='elements'>date</otherspec>
     <otherspec name='xmlschema' version='1.0 Ed.2' section='part 2 - 3.2.7'>dateTime</otherspec>
   </specs>
+  <eavs>
+    <eav version='1.1' eav='dc:date' />
+    <eav version='1.2' eav='dc:date' />
+  </eavs>
 </doctest>
