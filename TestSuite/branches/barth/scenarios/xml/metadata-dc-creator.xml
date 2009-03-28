@@ -27,8 +27,4 @@
     <docspec name='odf' version='1.2' section='3.3.2.7'>&lt;dc:creator&gt;</docspec>
     <otherspec name='dc' version='1.1' section='elements'>creator</otherspec>
   </specs>
-  <eavs>
-    <eav version='1.1' eav='dc:creator' />
-    <eav version='1.2' eav='dc:creator' />
-  </eavs>
 </doctest>

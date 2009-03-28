@@ -40,12 +40,20 @@
 	<h3>ODF <xsl:value-of select="$version"/></h3>
 	<ul>
 	<xsl:for-each select="$sections">
-		<li>Section <xsl:value-of select="@section"/>: 
+		<li>
+			<xsl:choose>
+				<xsl:when test="$version='1.1'">
+					Section
+					<a href="{$odf11}#outline:{@section}.{.}">
+						<xsl:value-of select="@section"/>
+					</a>
+					:
+				</xsl:when>
+				<xsl:otherwise>
+					Section <xsl:value-of select="@section"/>:
+				</xsl:otherwise>
+			</xsl:choose>
 			<xsl:value-of select="."/>
-			<xsl:if test="$version='1.1'">
-				<xsl:text> </xsl:text>
-				<a href="{$odf11}#outline:{@section}.{.}">(Link)</a>
-			</xsl:if>
 		</li>
 	</xsl:for-each>
 	</ul>

@@ -1,0 +1,41 @@
+=contact
+Bart Hanssens, bart.hanssens@fedict.be
+
+=input
+metadata-test.odt
+metadata-test.ods
+metadata-test.odp
+
+=desc
+This is a test for the meta:user-defined element with attribute string
+
+=read
+open the test document
+the implementation must be able to show the user defined variable "user-string" with (string) value "A string value"
+
+=write
+open a new document
+use the implementation to create a user defined variable "user-string" 
+set the variable to "A string value"
+save the document
+meta:user-defined[@meta:name="user-string"] must contain the (string) value "A string value"
+meta:user-defined[@meta:value-type] must be set to "string"
+
+=update
+open the test document
+use the implementation to set the user defined variable "user-string" to "A new string value"
+save the document
+meta:user-defined[@meta:name="user-time"] must contain the (duration) value "A new string value"
+meta:user-defined[@meta:value-type] must still be set to "string"
+
+=spec
+odf, 1.1, 3.2, User-defined Metadata
+odf, 1.1, 16.1, Data types
+odf, 1.2, 3.3.3, <meta:user-defined>
+odf, 1.2, 17.2, W3C Schema Datatypes
+
+=eav
+1.1, meta:user-defined, @meta:name
+1.1, meta:user-defined, @meta:value-type="string"
+1.2, meta:user-defined, @meta:name
+1.2, meta:user-defined, @meta:value-type="string"

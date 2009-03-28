@@ -31,8 +31,4 @@
     <otherspec name='rfc2616' version='' section='3.8' />
     <otherspec name='rfc2616' version='' section='14.43' />
   </specs>
-  <eavs>
-    <eav version='1.1' eav='meta:generator' />
-    <eav version='1.2' eav='meta:generator' />
-  </eavs>
 </doctest>

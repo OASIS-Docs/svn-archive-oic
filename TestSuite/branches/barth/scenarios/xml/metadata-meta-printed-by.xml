@@ -28,8 +28,4 @@
     <docspec name='odf' version='1.1' section='3.1.8'>Printed By</docspec>
     <docspec name='odf' version='1.2' section='3.3.2.8'>&lt;meta:printed-by&gt;</docspec>
   </specs>
-  <eavs>
-    <eav version='1.1' eav='meta:printed-by' />
-    <eav version='1.2' eav='meta:printed-by' />
-  </eavs>
 </doctest>

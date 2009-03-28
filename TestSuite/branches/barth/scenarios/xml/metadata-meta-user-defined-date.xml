@@ -1,0 +1,42 @@
+<doctest name='metadata-meta-user-defined-date'>
+  <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
+  <input>
+    <file location='metadata-test.odt' />
+    <file location='metadata-test.ods' />
+    <file location='metadata-test.odp' />
+  </input>
+  <description>This is a test for the meta:user-defined element with attribute date</description>
+  <scenario type='read'>
+    <step>open the test document</step>
+    <step>the implementation must be able to show the user defined variable "user-date" with (date) value 1977-05-01 or a localized string</step>
+    <step>the implementation must be able to show the user defined variable "user-date2" with (date) value 1977-05-01T05:40:00 or a localized string</step>
+  </scenario>
+  <scenario type='write'>
+    <step>open a new document</step>
+    <step>use the implementation to create a user defined variable "user-date" </step>
+    <step>set the variable to 1977-05-01</step>
+    <step>use the implementation to create a user defined variable "user-date2" </step>
+    <step>set the variable to 1977-05-01T05:40:00</step>
+    <step>save the document</step>
+    <step>meta:user-defined[@meta:name="user-date"] must contain the (date) value 1977-05-01</step>
+    <step>meta:user-defined[@meta:value-type] must be set to "date"</step>
+    <step>meta:user-defined[@meta:name="user-date2"] must contain the (date) value 1977-05-01T:05:40:00</step>
+    <step>meta:user-defined[@meta:value-type] must be set to "date"</step>
+  </scenario>
+  <scenario type='update'>
+    <step>open the test document</step>
+    <step>use the implementation to set the user defined variable "user-date" to 2009-12-31</step>
+    <step>use the implementation to set the user defined variable "user-date" to 2009-12-31T11:22:33</step>
+    <step>save the document</step>
+    <step>meta:user-defined[@meta:name="user-date"] must contain the (date) value 2009-12-31</step>
+    <step>meta:user-defined[@meta:value-type] must still be set to "date"</step>
+    <step>meta:user-defined[@meta:name="user-date2"] must contain the (date) value 2009-12-31T11:22:33</step>
+    <step>meta:user-defined[@meta:value-type] must still be set to "date"</step>
+  </scenario>
+  <specs>
+    <docspec name='odf' version='1.1' section='3.2'>User-defined Metadata</docspec>
+    <docspec name='odf' version='1.2' section='3.3.3'>&lt;meta:user-defined&gt;</docspec>
+    <otherspec name='xmlschema' version='1.0 Ed.2' section='part 2 - 3.2.7'>dateTime</otherspec>
+    <otherspec name='iso8601' version='' section='' />
+  </specs>
+</doctest>

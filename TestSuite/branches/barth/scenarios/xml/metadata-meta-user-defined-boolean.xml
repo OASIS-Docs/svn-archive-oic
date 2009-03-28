@@ -1,0 +1,32 @@
+<doctest name='metadata-meta-user-defined-boolean'>
+  <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
+  <input>
+    <file location='metadata-test.odt' />
+    <file location='metadata-test.ods' />
+    <file location='metadata-test.odp' />
+  </input>
+  <description>This is a test for the meta:user-defined element with attribute boolean</description>
+  <scenario type='read'>
+    <step>open the test document</step>
+    <step>the implementation must be able to show the user defined variable "user-boolean" with (boolean) value "true"</step>
+  </scenario>
+  <scenario type='write'>
+    <step>open a new document</step>
+    <step>use the implementation to create a user defined variable "user-boolean" </step>
+    <step>set the variable to "true"</step>
+    <step>save the document</step>
+    <step>meta:user-defined[@meta:name="user-boolean"] must contain the (boolean) value "true"</step>
+    <step>meta:user-defined[@meta:value-type] must be set to "boolean"</step>
+  </scenario>
+  <scenario type='update'>
+    <step>open the test document</step>
+    <step>use the implementation to set the user defined variable "user-boolean" to "false"</step>
+    <step>save the document</step>
+    <step>meta:user-defined[@meta:name="user-time"] must contain the (boolean) value "false"</step>
+    <step>meta:user-defined[@meta:value-type] must still be set to "boolean"</step>
+  </scenario>
+  <specs>
+    <docspec name='odf' version='1.1' section='3.2'>User-defined Metadata</docspec>
+    <docspec name='odf' version='1.2' section='3.3.3'>&lt;meta:user-defined&gt;</docspec>
+  </specs>
+</doctest>
