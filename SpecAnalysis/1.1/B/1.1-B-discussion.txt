@@ -1,4 +1,4 @@
-## 1.1-B-discussion.txt 1.02         UTF-8                     dh:2009-03-21
+## 1.1-B-discussion.txt 1.04         UTF-8                     dh:2009-03-30
 ##
 ##                 DISCUSSION: ODF 1.1 APPENDIX B, REFERENCES
 ##                 ##########################################
@@ -47,9 +47,21 @@
 [[Anchor(dB-topics)]][#dB-topics §]
 = Discussion Topics =
 
+[[Anchor(dB-t3)]][[Anchor(db-t1a)]][#dB-t1a §]
+== 1. Ambiguous Citations ==
 
-[[Anchor(dB-t1)]][#dB-t1 §]
-== 1. Creating Citation Permalinks ==
+ * There are ambiguous citations, where a specific specification is identified, but the accompanying link is the one used to access the latest edition of the specification.  This needs to be resolved on an individual-case basis, although the tendency is to rely on the most-specific citation as the one that is intended.
+
+ * There are other citations where the material or its location is not an authoritative source (e.g., [''''''[wiki:self:SpecAnalysis/1.1/B#rOLE OLE]'''''']).  When the referenced material is not being relied upon as a normative source, there may be little harm.  These cases need to be resolved on an individual basis.
+
+[[Anchor(dB-construction)]][#dB-construction §]
+= Construction Notes: About Permalink Citation and Creation =
+
+Because there is a special practice around creation and use of permalinks to the [reference] items, this information is provided here for now.  It may
+be consolidated with the overall construction and usage material at a later date. -- ["orcmid"] [[DateTime(2009-03-30T04:46:22Z)]]
+
+[[Anchor(dB-t1)]][[Anchor(dB-c1)]][#dB-c1 §]
+== c1. Creating Citation Permalinks ==
 
 Because brackets are used in the labels for citations, there is a special layout for the creation of citations for references:
 
@@ -68,8 +80,8 @@ is the wikiText formatting for this citation entry:
  * The label on the citation itself is made into a permalink, '''[''''''[#rREF REF]'''''']'''.  The permalink refers to the citation itself via the anchoring fragment identifier.  Selecting this link while browsing the page having the citation will show the URL required to reference the citation from any other web page link.
  * All of the extra '-s prevent the surrounding '''[''' ... ''']''' from being interpreted as special wikiText macro notation.
 
-[[Anchor(dB-t2)]][#dB-t2 §]
-== 2. Linking to Citations ==
+[[Anchor(dB-t2)]][[Anchor(dB-c2)]][#dB-c2 §]
+== c2. Linking to Citations ==
 
 References to citations from within the same page or a separate page is accomplished with a wikiText link to the citation, using the anchor-established fragment identifier.  For example, the link text
 
@@ -84,23 +96,46 @@ is for the reference  [''''''[#rREF REF]''''''].
 
 These special forms work for reference to anchors on the same wiki page and on different pages of the OIC Wiki.
 
-When making reference to the Specification Analysis citations (and other permalinked content), it is necessary to employ the web URL of the destination, as with
+When making reference to the Specification Analysis citations (and other permalinked content) from different sites, it is necessary to employ the web URL of the destination, as with
 
  . {{{[''''''[http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B#rZIP ZIP]'''''']}}}
  .
 
 also a reference to  [''''''[http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B#rZIP ZIP]''''''].
 
-In this case, the easiest way to obtain the correct URL is by following the permalink in a browser.
+The special use of '-s shown here is only relevant when there are cross-references from wikiText of the kind employed for the OIC wiki.  When incorporated in HTML or other special link notations, the requirements of those formats for creating links apply.
 
-The special use of '-s shown here is only relevant when there are references in wikiText of the kind employed for the OIC wiki.  When incorporated in HTML or other special link notations, the requirements of those formats for creating links apply.
+To find the proper cross-reference URL, the easiest way to obtain it is by navigating through the permalink during browser access to the wiki page.  After the permalink is followed, use the browser-displayed URL for the "address" to incorporate in a cross-referencing web page.
 
-[[Anchor(dB-t3)]][#dB-t3 §]
-== 3. Ambiguous Citations ==
 
- * There are ambiguous citations, where a specific specification is identified, but the accompanying link is the one used to access the latest edition of the specification.  This needs to be resolved on an individual-case basis, although the tendency is to rely on the most-specific citation as the one that is intended.
 
- * There are other citations where the material or its location is not an authoritative source (e.g., [''''''[wiki:self:SpecAnalysis/1.1/B#rOLE OLE]'''''']).  When the referenced material is not being relied upon as a normative source, there may be little harm.  These cases need to be resolved on an individual basis.
+[[Anchor(dB-c3)]][#dB-c3 §]
+== c3. Updating Permalinks ==
+
+On accasion, it may be necessary to revise permalinks.  This will be rare for [reference] entries, but it is possible, especially if the reference label is changed.  (In fact, there is a URL reference to [#dB-c2 section c1] within that section using its original {{{#dB-t1}}} fragment.)
+
+Revised permalinks are more likely in pages such as this one where sections may be rearranged.  In either case, the original anchor stays with the material (or the most-appropriate portion if there is a split).  However, a second anchor is created and the permalink is changed to refer to the new anchor's fragment ID.  If the new anchor would conflict with one that already exists, a suffix is used to differentiate the new one from the existing one.
+
+For example, the first topic in the discussion notes was previously the third topic.  The anchors and permalink preceding the title are now provided by the wikiText
+
+{{{
+ [[Anchor(dB-t3)]][[Anchor(dB-t1a)]][#dB-t1a §]
+ == 1. Ambiguous Citations ==
+ }}}
+
+
+Notice that the anchor reflecting the new position is {{{dB-t1a}}} because {{{dB-t1}}} is still in use.  The current [#dB-c1 section c1] was originally [#dB-t1 topic 1], and its anchors and permalink preceding the title are now provided by the wikiText
+
+{{{
+ [[Anchor(dB-t1)]][[Anchor(db-c1)]][#dB-c1 §]
+ == c1. Creating Citation Permalinks ==
+ }}}
+
+
+Although it is extremely unlikely that there have been bookmarks to these sections prior to the rearrangement (except for the one originally included as part of the example in [#dB-c1 section c1]), it serves as an useful opportunity to demonstrate the default permalink updating procedure.
+
+Because, in general, we do not know whether a bookmark to an existing permalink has ever been created, this procedure is a valuable practice for never unnecessarily breaking links that people may have already created.
+
 
  ----
      . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/1.1-B-discussion.txt 1.1-B-discussion.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/ SpecAnalysis/1.1/B/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
@@ -108,6 +143,12 @@ The special use of '-s shown here is only relevant when there are references in 
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.04 2009-03-30-21:46 Expand section c2 a little to clarify how the
+##      permalinks are used to find URLs.
+## 1.03 2009-03-30-21:30 Move the information about the creation of anchors
+##      and permalinks to the end in a separate section for now.  Make new
+##      permalinks but also keep the old anchors on the off chance someone
+##      may have bookmarked any of them.
 ## 1.02 2009-03-21-18:18 Clean up the material for correct posting on the
 ##      wiki.
 ## 1.01 2009-03-21-18:02 Provide provisional description of how citation
