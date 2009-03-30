@@ -14,7 +14,7 @@ import java.util.zip.*;
 class RepoFilter implements FileFilter {
 	// allowed files, by extension
 	def fexts = [".htm", ".html", ".xml", ".css", ".js", ".txt",
-					".odp", ".ods", ".odt", ".otp", ".ots", ".otp",
+					".odp", ".ods", ".odt", ".otp", ".ots", ".ott",
 					".odg", ".otg", ".off", ".odm", ".oth",
 					".jpg", ".jpeg", ".gif", ".png"];
 			

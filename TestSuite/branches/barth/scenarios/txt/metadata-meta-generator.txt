@@ -5,6 +5,7 @@ Bart Hanssens, bart.hanssens@fedict.be
 metadata-test.odt
 metadata-test.ods
 metadata-test.odp
+metadata-test.odg
 
 =desc
 This is a test for the meta:generator element

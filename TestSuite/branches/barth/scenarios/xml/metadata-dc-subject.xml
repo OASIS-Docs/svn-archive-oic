@@ -4,6 +4,7 @@
     <file location='metadata-test.odt' />
     <file location='metadata-test.ods' />
     <file location='metadata-test.odp' />
+    <file location='metadata-test.odg' />
   </input>
   <description>This is a test for the dc:subject element</description>
   <scenario type='read'>
