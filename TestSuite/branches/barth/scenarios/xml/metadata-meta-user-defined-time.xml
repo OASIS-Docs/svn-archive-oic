@@ -34,4 +34,10 @@
     <otherspec name='xmlschema' version='1.0 Ed.2' section='part 2 - 3.2.6'>duration</otherspec>
     <otherspec name='iso8601' version='' section='' />
   </specs>
+  <eavs>
+    <eav version='1.1' eav='meta:user-defined' />
+    <eav version='1.1' eav='meta:user-defined' />
+    <eav version='1.2' eav='meta:user-defined' />
+    <eav version='1.2' eav='meta:user-defined' />
+  </eavs>
 </doctest>

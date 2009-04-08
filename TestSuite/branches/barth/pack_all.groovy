@@ -4,7 +4,7 @@
  *
  * Requires Groovy 1.6 and Java SE 6
  *
- * 2009-03-28 Bart Hanssens, Fedict
+ * 2009-03-31 Bart Hanssens, Fedict
  * For the OASIS OIC TC
  * EUPL v1.1
  */
@@ -68,7 +68,7 @@ def htmldir = new File("results");
 
 // (over)write zip into current directory
 def today = new Date().format("yyyy-MM-dd");
-def zip = new File("svn-conformance-" + today + ".zip");
+def zip = new File("svn-testsuite-" + today + ".zip");
 println "Writing " + zip;
 
 def zipout = new ZipOutputStream(

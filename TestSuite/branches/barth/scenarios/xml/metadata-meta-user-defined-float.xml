@@ -33,4 +33,10 @@
     <docspec name='odf' version='1.2' section='17.2'>W3C Schema Datatypes</docspec>
     <otherspec name='xmlschema' version='1.0 Ed.2' section='part 2 - 3.2.5'>double</otherspec>
   </specs>
+  <eavs>
+    <eav version='1.1' eav='meta:user-defined' />
+    <eav version='1.1' eav='meta:user-defined' />
+    <eav version='1.2' eav='meta:user-defined' />
+    <eav version='1.2' eav='meta:user-defined' />
+  </eavs>
 </doctest>

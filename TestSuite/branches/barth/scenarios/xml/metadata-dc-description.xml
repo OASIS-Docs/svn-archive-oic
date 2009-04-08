@@ -28,4 +28,8 @@
     <docspec name='odf' version='1.2' section='3.3.2.3'>&lt;dc:description&gt;</docspec>
     <otherspec name='dc' version='1.1' section='elements'>description</otherspec>
   </specs>
+  <eavs>
+    <eav version='1.1' eav='dc:description' />
+    <eav version='1.2' eav='dc:description' />
+  </eavs>
 </doctest>

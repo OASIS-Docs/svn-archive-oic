@@ -85,7 +85,7 @@ def processFile(f, xml) {
 
 	["contact", "input", "desc", "read", "write", "update", 
 												"spec", "eav"].each { block ->
-		def match = str =~ "(?is)= *" + block + "\r\n(.*?)(\r\n=)";
+		def match = str =~ "(?is)= *" + block + "[\r\n](.*?)([\r\n]= *|\$)";
 
 		if (match.size()) {
 			def content = match[0][1].trim();

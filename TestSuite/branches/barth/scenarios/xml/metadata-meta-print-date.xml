@@ -31,4 +31,8 @@
     <otherspec name='xmlschema' version='1.0 Ed.2' section='part 2 - 3.2.7'>dateTime</otherspec>
     <otherspec name='iso8601' version='' section='' />
   </specs>
+  <eavs>
+    <eav version='1.1' eav='meta:print-date' />
+    <eav version='1.2' eav='meta:print-date' />
+  </eavs>
 </doctest>
