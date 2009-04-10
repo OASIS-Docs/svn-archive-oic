@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestAssertionSet>
+	<TestAssertionSetHeader>
+		<ID>odf11-dc-creator</ID>
+		<Name>dc-creator Assertion</Name>
+		<Description>Test assertions for the dc:creator element</Description>
+		<Shared>
+			<TestAssertionParts>
+				<Target>ODF11</Target>
+				<NormativeSource>
+					<NormativeSourceReference>odf, 1.1, 3.1.7, Creator</NormativeSourceReference>
+				</NormativeSource>
+				<Prerequisite>The implementation supports this element</Prerequisite>
+			</TestAssertionParts>
+		</Shared>
+	</TestAssertionSetHeader>
+	<TestAssertion>
+		<TestAssertionID>odf11-dc-creator-read</TestAssertionID>
+		<Predicate>String</Predicate>
+		<PrescriptionLevel>permitted</PrescriptionLevel>
+	</TestAssertion>
+	<TestAssertion>
+		<TestAssertionID>odf11-dc-creator-write</TestAssertionID>
+		<Prerequisite>The implementation supports this element</Prerequisite>
+		<Predicate>The element contains the name of the person who last modified the document.</Predicate>
+		<PrescriptionLevel>required</PrescriptionLevel>
+	</TestAssertion>
+	<TestAssertion>
+		<TestAssertionID>odf11-dc-creator-update</TestAssertionID>
+		<PrescriptionLevel>required</PrescriptionLevel>
+	</TestAssertion>
+</TestAssertionSet>
