@@ -1,4 +1,4 @@
-## SpecAnalysis-discussion.txt 1.06  UTF-8                     dh:2009-03-20
+## SpecAnalysis-discussion.txt 1.07  UTF-8                     dh:2009-04-20
 ##
 ##         DISCUSSION: Specification Analysis on the OIC TC Wiki
 ##         #####################################################
@@ -27,6 +27,8 @@
    . [wiki:self:SpecAnalysis/Participation Participate in Specification Analysis Discussions]
    . [wiki:self:SpecAnalysis/Contribution Contribute Specification Analysis Content]
    . [wiki:self:SpecAnalysis/Construction Specification Analysis Wiki Construction]
+     . [wiki:self:SpecAnalysis/Construction/templates Construction Templates]
+       . [wiki:self:SpecAnalysis/Construction/templates/bare-wiki Bare Wiki-Page Template]
    . '''''[wiki:self:SpecAnalysis/Discussion Specification Analysis Discussion]''''' (this page)
    .
  * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Specification Analysis]
@@ -53,6 +55,8 @@ This page is a placeholder for discussions that will be introduced over time.
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.07 2009-04-10-12:52 Experimental Confirmation of "-" in subfolder
+##      names.
 ## 1.06 2009-03-20-16:32 Remove the construction and editing notes,
 ##      keeping the page for pure context, dependencies, and discussion.
 ## 1.05 2009-03-20-08:25 Rename this file SpecAnalysis-discussion.txt

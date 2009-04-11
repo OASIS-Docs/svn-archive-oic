@@ -1,0 +1,67 @@
+## bare-wiki-template.txt 0.03       UTF-8                     dh:2009-04-10
+##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+##
+##                 BARE TEMPLATE FOR SPECANALYSIS WIKI PAGES
+##                 #########################################
+##
+## This wiki-format text file is the template for the standard wrapper of
+## OIC Specification Analysis wikiText pages.  The template covers the
+## prologue and epilogue that are at the top and bottom of each wikiText
+## page that is dually-maintained on the OIC SVN repository and the wiki.
+##
+## The latest wiki page based on this wikiText is at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction/templates/bare-wiki>.
+## This page is maintained in the OIC Subversion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/>
+## This page was created by customizing text-file template version 0.03 at
+## <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/bare-wiki-template.txt>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+############################################################################
+####                                                                    ####
+#### TO USE THIS TEMPLATE,                                              ####
+####    1. Make a copy in the location where the derived file is to be  ####
+####       maintained (usually by addition to an SVN Working Copy).     ####
+####    2. Customize the text above this block of ####-preceded comment ####
+####       lines.                                                       ####
+####    3. Customize the text below this block of ####-preceded comment ####
+####       lines.                                                       ####
+####    4. Replace this block of ####-preceded comment lines with the   ####
+####       desired wikiText content, whether for a template page or a   ####
+####       SpecAnalysis wiki content page.                              ####
+####    5. Add to the wiki by following a link to the not-yet-provided  ####
+####       page and pasting the created page in place of the blank wiki ####
+####       page that is opened for making a new page.                   ####
+####                                                                    ####
+#### FOR FURTHER DETAILS: Visit the Construction description at         ####
+####       <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.  ####
+####                                                                    ####
+############################################################################
+
+----
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/bare-wiki-template.text bare-wiki-template.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates SpecAnalysis/construction/templates] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 0.03 2009-04-10-17:13 Add self-referential link to the template on which
+##      this template is based (that is, this version of itself).  Include
+##      a ruler and tidy up the explanatory text.
+## 0.02 2009-04-10-13:50 Adjust to New Location
+##      This page is moved from SpecAnalysis/templates to the more-logical
+##      SpecAnalysis/construction/templates location, even though it makes
+##      for much-longer URIs.
+## 0.01 2009-04-10-12:38 Revamped, simplified skeleton.
+##      The skeleton is unsatisfactory.  A new skeleton that is a place-
+##      holder for simply describing the prologue and epilogue of the page
+##      This one has minimum documentation but it is usable as a bootstrap.
+## 0.00 2009-04-03-18:34 Initial Skeleton
+##      Provide a provisional skeleton to refine by applying it in develop-
+##      a few templates and in providing documentation for its use.
+##
+##      $Id$
+##                    ### end of bare-wiki-template.txt ###

@@ -1,0 +1,81 @@
+## construction-wiki.txt 0.04        UTF-8                     dh:2009-04-10
+##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+##
+##                  SPECIFICATION ANALYSIS CONSTRUCTION PAGE
+##                  ########################################
+##
+## This is the main narrative page for the Specification Analysis Construc-
+## tion description on the OIC Wiki.
+##
+## The latest wiki page based on this wikiText is at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+## This page is maintained in the OIC Subversion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/>
+## This page was brought under SVN management by incorporating a comment
+## wrapper based on Bare Wiki Template 0.03, at the time at
+## <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/bare-wiki-template.txt>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+
+
+ * [wiki:self:SpecAnalysis Specification Analysis]
+
+   . '''Working with Specification Analysis'''
+     . [wiki:self:SpecAnalysis/Usage Use the Specification Analysis]
+     . [wiki:self:SpecAnalysis/Commenting Comment on Specification Analysis]
+     . [wiki:self:SpecAnalysis/Standardization Comment on and Contribute to Standards for OpenDocument Format]
+     . [wiki:self:SpecAnalysis/Participation Participate in Specification Analysis Discussions]
+     . [wiki:self:SpecAnalysis/Contribution Contribute Specification Analysis Content]
+     . '''[wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis wiki]''' (this page)
+       . [wiki:self:SpecAnalysis/Construction/templates templates]
+     . [wiki:self:SpecAnalysis/Discussion Discussion of Specification Analysis]
+
+
+   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Specification Analysis]
+
+[[Anchor(Construction)]][#Construction §]
+= Construction of the Specification Analysis Wiki =
+
+ . '''Provisional Material.'''  This material is parked here until it can be organized in a more-coherent structure.
+
+[[Anchor(p1)]][#p1 ¶] This section provides information on the organization, construction, and maintenance of Specification Analysis materials.
+
+[[Anchor(p2)]][#p2 ¶] A specification analysis consists of a hypertext structure that breaks a specification down into its component parts.  It can be seen as an explosion of the linear specification content into a hierarchy of wiki-organized web pages.  The fragments are cross-linked in a way that permits the entire structure to be navigated as a hypertext.  The cross-references in the original specification are also preserved.
+
+[[Anchor(p3)]][#p3 ¶] An important feature of the hypertext is the provision of permalinks (also known as "purple numbers") by which any particular entry can be referenced directly from other hypertexts that provide commentary, analysis, issues, and other separate annotations.  Permalinks are provided down to the paragraph and list-item level.  They appear as clickable links starting with one of three symbols: § ¶ ● .  (A larger-than-usual "list bullet" is used so that it is recognizable and easily clicked.)
+
+[[Anchor(p4)]][#p4 ¶] In order to find out what the permalink URL is, simply click on one while viewing any page of the hypertext.  When the permalink is clicked, the browser will scroll closer to the link (unless already near the bottom of that page).  The address bar in the browser will show the exact URL to use when cross-referencing to the permalinked passage from another document or web page.  There are also special relative URL forms used in the wikiText to cross-reference to permalinks from within the same page and to other pages of the same specification analysis.
+
+[[Anchor(p5)]][#p5 ¶] There is also provision in the hypertext pages that carry specification text to cross-reference to material that discusses the particular text.
+
+[[Anchor(p6)]][#p6 ¶] All of this cross-referencing also creates a requirement for preserving the referential integrity of the specification material and the associated analysis materials.  These matters required some disciplined practice beyond what can be achieved by automated means.  This section of the Specification Analysis material provides the details that must be observed to preserve the integrity of the analysis materials.
+
+[[Anchor(p7)]][#p7 ¶] It is not necessary to understand the technical complexities of the construction in order to make use of the hypertext and annotate the material with commentary at the places provided.  Cross references are relatively easy to preserve if some simple rules are followed.  The basic practices for contributing to the material are sketched in the section on [wiki:self:SpecAnalysis/Contributing Contributing].
+
+[[Anchor(p8)]][#p8 ¶] One way to obtain a sense of how this organization is managed is to open a page for editing and look at the wikiText markup that is used.  Remember to cancel the edit unless you want to add some annotations or corrections.  You may also find useful material at the overall [wiki:self:SpecAnalysis/Discussion Specification Analysis Discussion] section.
+
+
+
+----
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction-wiki.text construction-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/ SpecAnalysis/construction/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 0.04 2009-04-10-18:33 Adjust the Context at the top of the page to use
+##      the same style as the Specification Analysis page itself.
+## 0.03 2009-04-10-17:47 Bring Under Template and SVN Coordination
+##      Move the ToDo list to the SpecAnalysis.txt file.  Replace the
+##      Sandbox by a link to the templates section.
+## 0.02 2009-01-26-21:31 Reorganize Further
+## 0.01 2009-01-26-21:20 Added To-Do list
+## 0.00 2009-01-18-23:35 Initial Placeholder
+##      Includes tips on the structure being developed
+##
+##      $Id$
+##                    ### end of construction-wiki.txt ###
+
