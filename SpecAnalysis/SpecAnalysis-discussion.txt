@@ -1,4 +1,4 @@
-## SpecAnalysis-discussion.txt 1.07  UTF-8                     dh:2009-04-20
+## SpecAnalysis-discussion.txt 1.08  UTF-8                     dh:2009-04-11
 ##
 ##         DISCUSSION: Specification Analysis on the OIC TC Wiki
 ##         #####################################################
@@ -21,17 +21,23 @@
 == Context ==
 
  * '''[wiki:self:SpecAnalysis Specification Analysis]''' (discussed on this page)
-   . [wiki:self:SpecAnalysis/Usage Use the Specification Analysis]
-   . [wiki:self:SpecAnalysis/Commenting Comment on Specification Analysis]
-   . [wiki:self:SpecAnalysis/Standardization Comment on and Contribute to Standards for OpenDocument Format]
-   . [wiki:self:SpecAnalysis/Participation Participate in Specification Analysis Discussions]
-   . [wiki:self:SpecAnalysis/Contribution Contribute Specification Analysis Content]
-   . [wiki:self:SpecAnalysis/Construction Specification Analysis Wiki Construction]
-     . [wiki:self:SpecAnalysis/Construction/templates Construction Templates]
-       . [wiki:self:SpecAnalysis/Construction/templates/bare-wiki Bare Wiki-Page Template]
-   . '''''[wiki:self:SpecAnalysis/Discussion Specification Analysis Discussion]''''' (this page)
+
    .
- * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Specification Analysis]
+
+   . [wiki:self:SpecAnalysis/What What Is OIC Specification Analysis?]
+
+   . Working with Specification Analysis
+     . [wiki:self:SpecAnalysis/Usage Use the Specification Analysis]
+     . [wiki:self:SpecAnalysis/Commenting Comment on Specification Analysis]
+     . [wiki:self:SpecAnalysis/Standardization Comment on and Contribute to Standards for OpenDocument Format]
+     . [wiki:self:SpecAnalysis/Participation Participate in Specification Analysis Discussions]
+     . [wiki:self:SpecAnalysis/Contribution Contribute Specification Analysis Content]
+     . [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki]
+     . '''[wiki:self:SpecAnalysis/Discussion Discussion of Specification Analysis]''' (this page)
+
+   .
+
+   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Specification Analysis]
 
 [[Anchor(dSpecAnalysis-depends)]][#dSpecAnalysis-depends §]
 == Dependencies ==
@@ -50,11 +56,12 @@ This page is a placeholder for discussions that will be introduced over time.
  * There are no Discussion Topics on the overall Specification Analysis at this time.  -- ["orcmid"] [[DateTime(2009-03-17T18:23:06Z)]]
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/SpecAnalysis-discussion.txt SpecAnalysis-discussion.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis SpecAnalysis] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/SpecAnalysis-discussion.txt SpecAnalysis-discussion.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis SpecAnalysis] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.    See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki].-~
 
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.08 2009-04-11-12:31 Update context and add bottom-of-page "See also."
 ## 1.07 2009-04-10-12:52 Experimental Confirmation of "-" in subfolder
 ##      names.
 ## 1.06 2009-03-20-16:32 Remove the construction and editing notes,

@@ -1,4 +1,4 @@
-# construction.txt 0.01              UTF-8                     dh:2009-04-10
+# construction.txt 0.02              UTF-8                     dh:2009-04-11
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                   OIF SPECIFICATION ANALYSIS CONSTRUCTION
@@ -51,8 +51,10 @@ TODO:
     the neighborhood of the relevant material or consolidated here, or
     perhaps a blend that doesn't lead to maintenance and synchronization of
     duplicate material.
+  * Get the SpecAnalysis/Construction page under a current template.
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.02 2009-04-11-12:21 Formatting and TODO review/update
 0.01 2009-04-10-18:50 Update to reflect template/ subfolder and bringing the
      wiki page under SVN management and the latest formatting approach.
 0.00 2009-04-03-18:09 Initial Placeholder

@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.10              UTF-8                     dh:2009-04-10
+# SpecAnalysis.txt 1.12              UTF-8                     dh:2009-04-11
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                          ODF SPECIFICATION ANALYSIS
@@ -98,8 +98,6 @@ TODO:
     SVN version of that page.
   * Use the discussion.txt page as a model for the other pages of how-to
     information about the Specification Analysis.
-  * Capture the Construction page or make a construction folder, and bring
-    it under SVN maintenance in the manner of all other SpecAnalysis pages.
   * Add enough of section 1.1 so we have sections 1.5 and 1.7 to discuss,
     along with determining what minimum legal packages and XML documents are
   * Start capturing the referenced specifications that matter for
@@ -109,12 +107,14 @@ TODO:
   * I would love to be able to link to schema fragments and from schema
     fragments back to the relevant text.  There is a limitation because the
     PRE form used for code pieces in {...} doesn't allow wiki markup.
-  * Change the title of the SpecAnalysis/Construction section to "Construc-
-    tion of the Specification Analysis wiki" for parallelism with the other
-    subfolders and their titles.
+  * Update SpecAnalysis-wiki.txt to align with one of the templates.
+  * Correct the title of SpecAnalysis/Construction on the discussion page.
+  * Update the context information on the discussion page.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.12 2009-04-11-12:07 Review and update To Do items.  Add the "What Is OIC
+     Specification Analysis?" sub-page.
 1.11 2009-04-10-18:40 Change the title of the SpecAnalysis/Construction sub-
      folder to be parallel to the other titles
 1.10 2009-04-10-17:41 Establish the construction folder and bring it and the

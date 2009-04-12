@@ -1,4 +1,4 @@
-## SpecAnalysis-wiki.txt 1.05        UTF-8                     dh:2009-04-10
+## SpecAnalysis-wiki.txt 1.06        UTF-8                     dh:2009-04-11
 ##
 ##                SPECIFICATION ANALYSIS ON THE OIC TC Wiki
 ##                #########################################
@@ -26,9 +26,11 @@
 
  .
 
+ . '''[wiki:self:/What What Is OIC Specification Analysis?]'''
+
  . '''Working with Specification Analysis'''
    . [wiki:self:/Usage Use the Specification Analysis]
-     . what this material is, how to explore and find particular content, how to link to and reuse the material
+     . how to explore and find particular content, how to link to and reuse the material
    . [wiki:self:/Commenting Comment on Specification Analysis]
      . submitting comments and discussion about Specification Analysis, the extracts, their discussions, and the analysis based on them
    . [wiki:self:/Standardization Comment on and Contribute to Standards for OpenDocument Format]
@@ -48,6 +50,8 @@
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.06 2009-04-11-12:02 Add "What Is OIC Specification Analysis" with
+##      SpecAnalysis/What sub-page.
 ## 1.05 2009-04-10-18:38 Change SpecAnalysis/Construction title to
 ##      "Construction of the Specification Analysis wiki" for parallelism
 ## 1.04 2009-03-20-08:30 Rename to SpecAnalysis-wiki.txt so that we can

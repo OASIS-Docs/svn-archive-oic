@@ -1,4 +1,4 @@
-## construction-wiki.txt 0.04        UTF-8                     dh:2009-04-10
+## construction-wiki.txt 0.06        UTF-8                     dh:2009-04-11
 ##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##                  SPECIFICATION ANALYSIS CONSTRUCTION PAGE
@@ -12,7 +12,7 @@
 ## This page is maintained in the OIC Subversion (SVN) Repository in folder
 ##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/>
 ## This page was brought under SVN management by incorporating a comment
-## wrapper based on Bare Wiki Template 0.03, at the time at
+## wrapper based on Bare Wiki Template 0.04, at the time at
 ## <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/bare-wiki-template.txt>
 ##
 ## WARNING: There is no automatic synchronization between the wiki page,
@@ -25,16 +25,23 @@
 
  * [wiki:self:SpecAnalysis Specification Analysis]
 
+   .
+
+   . [wiki:self:SpecAnalysis/What What Is OIC Specification Analysis?]
+
+   .
+
    . '''Working with Specification Analysis'''
      . [wiki:self:SpecAnalysis/Usage Use the Specification Analysis]
      . [wiki:self:SpecAnalysis/Commenting Comment on Specification Analysis]
      . [wiki:self:SpecAnalysis/Standardization Comment on and Contribute to Standards for OpenDocument Format]
      . [wiki:self:SpecAnalysis/Participation Participate in Specification Analysis Discussions]
      . [wiki:self:SpecAnalysis/Contribution Contribute Specification Analysis Content]
-     . '''[wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis wiki]''' (this page)
+     . '''[wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki]''' (this page)
        . [wiki:self:SpecAnalysis/Construction/templates templates]
      . [wiki:self:SpecAnalysis/Discussion Discussion of Specification Analysis]
 
+   .
 
    * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Specification Analysis]
 
@@ -62,10 +69,13 @@
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction-wiki.text construction-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/ SpecAnalysis/construction/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction-wiki.txt construction-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/ SpecAnalysis/construction/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.  See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.06 2009-04-11-12:17 Add the "What Is OIC Specification Analysis" to the context.  Update the footer to bare-wiki-template 0.05.
+## 0.05 2009-04-10-23:31 Correct the extension of the URL for this page and
+##      reflect the template adjustment.
 ## 0.04 2009-04-10-18:33 Adjust the Context at the top of the page to use
 ##      the same style as the Specification Analysis page itself.
 ## 0.03 2009-04-10-17:47 Bring Under Template and SVN Coordination

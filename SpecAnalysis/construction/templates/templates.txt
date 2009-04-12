@@ -1,4 +1,4 @@
-# templates.txt 0.03                 UTF-8                     dh:2009-04-10
+# templates.txt 0.04                 UTF-8                     dh:2009-04-11
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                       OIC SPECIFICATION-ANALYSIS TEMPLATES
@@ -63,9 +63,14 @@ TODO:
   * Provide guidance to the naming of wiki templates, the naming of the
     SVN pages, the naming of wiki pages, and naming of wikiText pages as SVN
     files.
+  * In addition to linking to the SpecAnalysis/Construction wiki page, also
+    add a link to an SVN SpecANalysis/Construction/construction.htm page
+    when one is ready.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.04 2009-04-11-11:52 Expand bare-wiki-template to also link to the
+     construction section.
 0.03 2009-04-10-14:02 Complete provision of the bare-wiki-template.txt as
      a minimal skeleton that is also the source for its own wiki page.
 0.02 2009-04-10-13:27 Move to construction/template subfolder.
