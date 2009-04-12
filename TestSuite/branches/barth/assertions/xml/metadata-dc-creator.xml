@@ -16,17 +16,19 @@
 	</TestAssertionSetHeader>
 	<TestAssertion>
 		<TestAssertionID>odf11-dc-creator-read</TestAssertionID>
-		<Predicate>String</Predicate>
-		<PrescriptionLevel>permitted</PrescriptionLevel>
+		<Predicate>The implementation displays the name of the person who last modified the document.</Predicate>
+		<PrescriptionLevel>required</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-dc-creator-write</TestAssertionID>
-		<Prerequisite>The implementation supports this element</Prerequisite>
-		<Predicate>The element contains the name of the person who last modified the document.</Predicate>
+		<Prerequisite>A new document has been created and saved by a single person.</Prerequisite>
+		<Predicate>The dc:creator element contains the name of the person who created the document.</Predicate>
 		<PrescriptionLevel>required</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-dc-creator-update</TestAssertionID>
+		<Prerequisite>An existing document has been updated and saved by several persons.</Prerequisite>
+		<Predicate>The dc:creator element contains the name of the person who last modified the document.</Predicate>
 		<PrescriptionLevel>required</PrescriptionLevel>
 	</TestAssertion>
 </TestAssertionSet>

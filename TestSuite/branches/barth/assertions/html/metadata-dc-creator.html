@@ -29,7 +29,7 @@
 </tr>
 <tr>
 <th>Predicate:</th>
-<td>String</td>
+<td>The implementation displays the name of the person who last modified the document.</td>
 </tr>
 </table>
 <h2>Test Assertion</h2>
@@ -40,11 +40,11 @@
 </tr>
 <tr>
 <th>Prerequisite:</th>
-<td>The implementation supports this element</td>
+<td>A new document has been created and saved by a single person.</td>
 </tr>
 <tr>
 <th>Predicate:</th>
-<td>The element contains the name of the person who last modified the document.</td>
+<td>The dc:creator element contains the name of the person who created the document.</td>
 </tr>
 </table>
 <h2>Test Assertion</h2>
@@ -52,6 +52,14 @@
 <tr>
 <th>ID:</th>
 <td>odf11-dc-creator-update</td>
+</tr>
+<tr>
+<th>Prerequisite:</th>
+<td>An existing document has been updated and saved by several persons.</td>
+</tr>
+<tr>
+<th>Predicate:</th>
+<td>The dc:creator element contains the name of the person who last modified the document.</td>
 </tr>
 </table>
 <hr/>
