@@ -1,0 +1,48 @@
+# sandbox.txt 0.01                   UTF-8                     dh:2009-04-14
+#---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+
+                       OIC SPECIFICATION-ANALYSIS SANDBOX
+                       ##################################
+
+This section is a sandbox for experimenting with SVN configuration and the
+editing of OIC SVN Specification Analysis materials for inclusion in the
+Subversion repository.
+
+XXX: This SVN folder does not have an OIC SpecAnalysis Wiki counterpart.
+
+
+  CONTENT
+
+      sandbox.txt  this summary of the content for this portion of the OIC
+                   SVN tree
+
+        index.htm  HTML page that fits the sandbox into the construction
+                   structure of the OIC SVN SpecAnalysis project folders
+                   and also confirms automatic property setting.
+
+TODO:
+
+  * Find a way to conform when mime.types works and when it doesn't and
+    what it takes to produce a path to one on the Windows platform.
+  * Try using mime.types when auto-props are disabled.  See if that will
+    get mime.types to kick in (ruling out whether or not auto-props is
+    trumping mime.types).
+  * See whether the problem is the "\" occurrences in the full-path to the
+    file.
+  * See whether or not the mime.types needs to be in the path or whether
+    just the directory is wanted.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+0.01 2009-04-14-17:41 Add index.htm
+     The addition of this page to the structure also provides a confirmation
+     that auto-props are working properly, especially with a MIME type that
+     has a charset parameter.
+0.00 2009-04-14-12:49 Initial Placeholder
+     Create initial structure with just this sandbox.txt file, pending
+     derivation of customizable templates for the OIC Specification Analysis
+     wiki, SVN, and other materials.
+
+#    $Id$
+#
+#                        ### end of sandbox.txt ###

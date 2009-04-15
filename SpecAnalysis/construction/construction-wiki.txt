@@ -29,8 +29,6 @@
 
    . [wiki:self:SpecAnalysis/What What Is OIC Specification Analysis?]
 
-   .
-
    . '''Working with Specification Analysis'''
      . [wiki:self:SpecAnalysis/Usage Use the Specification Analysis]
      . [wiki:self:SpecAnalysis/Commenting Comment on Specification Analysis]

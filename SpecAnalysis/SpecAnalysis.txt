@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.12              UTF-8                     dh:2009-04-11
+# SpecAnalysis.txt 1.14              UTF-8                     dh:2009-04-14
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                          ODF SPECIFICATION ANALYSIS
@@ -21,6 +21,14 @@ This tree of resources is located in the Subversion repository project at
 
  SpecAnalysis.txt  this summary of the content for this portion of the OIC
                    SVN tree
+
+           config  copy of the Subversion config file used with Tortoise
+                   SVN to use a mime.types file (below) and auto-props for
+                   setting all desired SVN properties on well-known file
+                   extensions.
+
+       mime.types  A file for setting the svn:mime-type properties of new
+                   additions automatically.
 
  SpecAnalyis-wiki.txt
                    a copy of the wiki page for off-line editing and
@@ -70,8 +78,6 @@ TODO:
     repaving and expanding that material, examples, etc.
   * Look at what would provide greater automated assistance in exploding
     sections out of the ODF versions of the ODF specifications.
-  * Find a way to obtain an automatic property of text/plain;charset=UTF-8
-    on new text files without having to provide it manually.
   * Determine what kind of notice should be in the wiki texts and companion
     materials, such as this tree, with regard to source, usage, and being
     the work product of an OASIS Technical Committee.
@@ -110,9 +116,17 @@ TODO:
   * Update SpecAnalysis-wiki.txt to align with one of the templates.
   * Correct the title of SpecAnalysis/Construction on the discussion page.
   * Update the context information on the discussion page.
+  * Review all of the SpecAnalysis tree for correct properties on all of
+    the files, so that from now on automatic property creation will keep
+    everything straight.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.14 2009-04-14-18:22 Update to reflect the working config and mime.types
+     files that are used with Subversion and Tortoise SVN.  Adaptations of
+     these files can be used with subversion clients on other platforms to
+     achieve equivalent effect.
+1.13 2009-04-14-09:15 Add mime.types file at this level.
 1.12 2009-04-11-12:07 Review and update To Do items.  Add the "What Is OIC
      Specification Analysis?" sub-page.
 1.11 2009-04-10-18:40 Change the title of the SpecAnalysis/Construction sub-
@@ -141,4 +155,5 @@ TODO:
      autoprops settings are working on my client (orcmid).
 
 #    $Id$
-#                        ### end of SpecAnalysis.txt ###
+#
+#                       ### end of SpecAnalysis.txt ###

@@ -1,4 +1,4 @@
-# templates.txt 0.04                 UTF-8                     dh:2009-04-11
+# templates.txt 0.07                 UTF-8                     dh:2009-04-13
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                       OIC SPECIFICATION-ANALYSIS TEMPLATES
@@ -27,6 +27,17 @@ tion pages on the wiki.
 
     templates.txt  this summary of the content for this portion of the OIC
                    SVN tree
+
+  templates-wiki.txt
+                   wikiText for SpecAnalysis/Construction/templates page
+                   describing the templates and their usage
+
+        index.htm  placeholder web page for the web-based construction
+                   structure here
+
+      c000004.htm  web page and related material used as boilerplate and
+                   included components for systematic organization of the
+                   web documentation and its maintenance
 
   bare-wiki-template.txt
                    a "blank" wikiText page which has the prologue and
@@ -64,11 +75,19 @@ TODO:
     SVN pages, the naming of wiki pages, and naming of wikiText pages as SVN
     files.
   * In addition to linking to the SpecAnalysis/Construction wiki page, also
-    add a link to an SVN SpecANalysis/Construction/construction.htm page
+    add a link to an SVN SpecAnalysis/Construction/construction.htm page
     when one is ready.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.07 2009-04-13-15:22 Add c000004 material and index.htm
+     Some minimal template and boilerplate material is created in support of
+     templates for web pages developed as part of the Specification Analysis
+     OIC SVN support.
+0.06 2009-04-12-18:11 Add the hardhat-button and the FrontPage template bits
+     for developing web versions of construction-material and documentation.
+0.05 2009-04-12-15:45 Add templates-wiki.txt for completion of the path down
+     to the templates themselves.
 0.04 2009-04-11-11:52 Expand bare-wiki-template to also link to the
      construction section.
 0.03 2009-04-10-14:02 Complete provision of the bare-wiki-template.txt as
