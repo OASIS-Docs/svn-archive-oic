@@ -1,0 +1,29 @@
+<doctest name='metadata-dc-subject'>
+  <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
+  <input>
+    <file location='metadata-test.odt' />
+    <file location='metadata-test.ods' />
+    <file location='metadata-test.odp' />
+    <file location='metadata-test.odg' />
+  </input>
+  <description>This is a test set for the dc:subject element</description>
+  <scenario type='read'
+  		assertion-set='odf11-metadata-dc-subject' assertion='odf11-metadata-dc-subject-read'>
+    <step>open the test document</step>
+    <step>the implementation must be able to show the subject string "This is the subject. This document is part of the OASIS OIC TC test document set. It's purpose is to test implementations of the OpenDocument Format for Applications"</step>
+  </scenario>
+  <scenario type='write'
+    	assertion-set='odf11-metadata-dc-subject' assertion='odf11-metadata-dc-subject-write'>
+    <step>open a new document</step>
+    <step>use the implementation to set the document title to "New subject string"</step>
+    <step>save the document</step>
+    <step>dc:subject element must contain the string "New subject string"</step>
+  </scenario>
+  <scenario type='update'
+    	assertion-set='odf11-metadata-dc-subject' assertion='odf11-metadata-dc-subject-update'>
+    <step>open the test document</step>
+    <step>use the implementation to set the document title to "Updated subject string"</step>
+    <step>save the document</step>
+    <step>dc:subject element must contain the string "Updated subject string"</step>
+  </scenario>
+</doctest>

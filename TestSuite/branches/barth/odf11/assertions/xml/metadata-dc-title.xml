@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestAssertionSet>
+	<TestAssertionSetHeader>
+		<ID>odf11-metadata-dc-title</ID>
+		<Name>dc-title assertion</Name>
+		<Description>Test assertions for the dc:title element</Description>
+		<Shared>
+			<TestAssertionParts>
+				<Target>ODF11</Target>
+				<NormativeSource>
+					<NormativeSourceReference>odf, 1.1, 3.1.2, Title</NormativeSourceReference>
+				</NormativeSource>
+				<NormativeSource>
+					<NormativeSourceReference>dc, 1.1, elements, title</NormativeSourceReference>
+				</NormativeSource>
+				<Prerequisite>The implementation supports this element</Prerequisite>
+			</TestAssertionParts>
+		</Shared>
+	</TestAssertionSetHeader>
+	<TestAssertion>
+		<TestAssertionID>odf11-metadata-dc-title-read</TestAssertionID>
+		<Prerequisite>The document contains a non-empty dc:title element.</Prerequisite>
+		<Predicate>The implementation displays the title of the document.</Predicate>
+		<PrescriptionLevel>required</PrescriptionLevel>
+	</TestAssertion>
+	<TestAssertion>
+		<TestAssertionID>odf11-metadata-dc-title-write</TestAssertionID>
+		<Prerequisite>A new document has been created and saved.</Prerequisite>
+		<Prerequisite>The user has provided a title.</Prerequisite>
+		<Predicate>The dc:title element contains the title provided by the user.</Predicate>
+		<PrescriptionLevel>required</PrescriptionLevel>
+	</TestAssertion>
+	<TestAssertion>
+		<TestAssertionID>odf11-metadata-dc-title-update</TestAssertionID>
+		<Prerequisite>The title of an existing document has been updated and the document has been saved.</Prerequisite>
+		<Predicate>The document contains only one dc:title lement and it contains the new title.</Predicate>
+		<PrescriptionLevel>required</PrescriptionLevel>
+	</TestAssertion>
+</TestAssertionSet>

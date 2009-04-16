@@ -1,0 +1,29 @@
+<doctest name='metadata-dc-description'>
+  <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
+  <input>
+    <file location='metadata-test.odt' />
+    <file location='metadata-test.ods' />
+    <file location='metadata-test.odp' />
+    <file location='metadata-test.odg' />
+  </input>
+  <description>This is a test set for the dc:description element</description>
+  <scenario type='read'
+  		assertion-set='odf11-metadata-dc-description' assertion='odf11-metadata-dc-description-read'>
+    <step>open the test document</step>
+    <step>the implementation must be able to show the description string "This is a description of the test document"</step>
+  </scenario>
+  <scenario type='write'
+    	assertion-set='odf11-metadata-dc-description' assertion='odf11-metadata-dc-description-write'>
+    <step>open a new document</step>
+    <step>use the implementation to set the document title to "New description string"</step>
+    <step>save the document</step>
+    <step>dc:description element must contain the string "New description string"</step>
+  </scenario>
+  <scenario type='update'
+    	assertion-set='odf11-metadata-dc-description' assertion='odf11-metadata-dc-description-update'>
+    <step>open the test document</step>
+    <step>use the implementation to set the document title to "Updated description string"</step>
+    <step>save the document</step>
+    <step>dc:description element must contain the string "Updated description string"</step>
+  </scenario>
+</doctest>

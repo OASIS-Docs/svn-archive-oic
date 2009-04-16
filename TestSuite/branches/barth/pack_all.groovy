@@ -4,7 +4,7 @@
  *
  * Requires Groovy 1.6 and Java SE 6
  *
- * 2009-03-31 Bart Hanssens, Fedict
+ * 2009-04-12 Bart Hanssens, Fedict
  * For the OASIS OIC TC
  * EUPL v1.1
  */
@@ -62,9 +62,10 @@ def addZipDir(zip, dir) {
 
 /* "main" */
 
-def txtdir = new File("documents");
-def xmldir = new File("scenarios");
-def htmldir = new File("results");
+def docdir = new File("documents");
+def assertdir = new File("assertions");
+def scenariodir = new File("scenarios");
+def resultdir = new File("results");
 
 // (over)write zip into current directory
 def today = new Date().format("yyyy-MM-dd");
@@ -73,7 +74,8 @@ println "Writing " + zip;
 
 def zipout = new ZipOutputStream(
 				new BufferedOutputStream(new FileOutputStream(zip)));
-addZipDir(zipout, txtdir);
-addZipDir(zipout, xmldir);
-addZipDir(zipout, htmldir);
+addZipDir(zipout, docdir);
+addZipDir(zipout, assertdir);
+addZipDir(zipout, scenariodir);
+addZipDir(zipout, resultdir);
 zipout.close();

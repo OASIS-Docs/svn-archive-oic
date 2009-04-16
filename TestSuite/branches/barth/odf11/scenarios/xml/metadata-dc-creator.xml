@@ -1,0 +1,29 @@
+<doctest name='metadata-dc-creator'>
+  <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
+  <input>
+    <file location='metadata-test.odt' />
+    <file location='metadata-test.ods' />
+    <file location='metadata-test.odp' />
+    <file location='metadata-test.odg' />
+  </input>
+  <description>This is a test set for the dc:creator element</description>
+  <scenario type='read' 
+		assertion-set='odf11-metadata-dc-creator' assertion='odf11-metadata-dc-creator-read'>
+    <step>open the test document</step>
+    <step>the implementation must be able to show the string "John Doe (create)"</step>
+  </scenario>
+  <scenario type='write' 
+		assertion-set='odf11-metadata-dc-creator' assertion='odf11-metadata-dc-creator-write'>
+    <step>open a new document</step>
+    <step>insert a sample string "test" into the document</step>
+    <step>save the document</step>
+    <step>dc:creator must contain your name</step>
+  </scenario>
+  <scenario type='update' 
+		assertion-set='odf11-metadata-dc-creator' assertion='odf11-metadata-dc-creator-update'>
+    <step>open the test document</step>
+    <step>insert a sample string "test" into the document</step>
+    <step>save the document</step>
+    <step>dc:creator must contain your name</step>
+  </scenario>
+</doctest>

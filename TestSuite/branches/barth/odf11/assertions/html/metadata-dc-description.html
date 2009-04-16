@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>Test Assertion Set - odf11-metadata-dc-description</title>
+<link rel="stylesheet" type="text/css" href="layout.css"/>
+</head>
+<body>
+<h1>Test Assertion - odf11-metadata-dc-description</h1>
+<table>
+<tr>
+<th>ID:</th>
+<td>odf11-metadata-dc-description</td>
+</tr>
+<tr>
+<th>Name:</th>
+<td>dc-description assertion</td>
+</tr>
+<tr>
+<th>Description:</th>
+<td>Test assertions for the dc:description element</td>
+</tr>
+</table>
+<hr/>
+<a name="#$odf11-metadata-dc-description-readThe document contains a non-empty dc:description element.The implementation displays the description of the document.required"/>
+<h2>Test Assertion</h2>
+<table>
+<tr>
+<th>ID:</th>
+<td>odf11-metadata-dc-description-read</td>
+</tr>
+<tr>
+<th>Prerequisite:</th>
+<td>The document contains a non-empty dc:description element.</td>
+</tr>
+<tr>
+<th>Predicate:</th>
+<td>The implementation displays the description of the document.</td>
+</tr>
+</table>
+<a name="#$odf11-metadata-dc-description-writeA new document has been created and saved.The user has provided a description.The dc:description element contains the description provided by the user.required"/>
+<h2>Test Assertion</h2>
+<table>
+<tr>
+<th>ID:</th>
+<td>odf11-metadata-dc-description-write</td>
+</tr>
+<tr>
+<th>Prerequisite:</th>
+<td>A new document has been created and saved.</td>
+</tr>
+<tr>
+<th>Prerequisite:</th>
+<td>The user has provided a description.</td>
+</tr>
+<tr>
+<th>Predicate:</th>
+<td>The dc:description element contains the description provided by the user.</td>
+</tr>
+</table>
+<a name="#$odf11-metadata-dc-description-updateThe description of an existing document has been updated and the document has been saved.The document contains only one dc:description element and it contains the new description.required"/>
+<h2>Test Assertion</h2>
+<table>
+<tr>
+<th>ID:</th>
+<td>odf11-metadata-dc-description-update</td>
+</tr>
+<tr>
+<th>Prerequisite:</th>
+<td>The description of an existing document has been updated and the document has been saved.</td>
+</tr>
+<tr>
+<th>Predicate:</th>
+<td>The document contains only one dc:description element and it contains the new description.</td>
+</tr>
+</table>
+<hr/>
+<hr/>2009 Copyright OASIS OIC TC<br/>SVN $Id$</body>
+</html>

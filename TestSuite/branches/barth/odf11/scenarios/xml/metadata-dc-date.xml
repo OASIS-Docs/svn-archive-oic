@@ -1,0 +1,29 @@
+<doctest name='metadata-dc-date'>
+  <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
+  <input>
+    <file location='metadata-test.odt' />
+    <file location='metadata-test.ods' />
+    <file location='metadata-test.odp' />
+    <file location='metadata-test.odg' />
+  </input>
+  <description>This is a test set for the dc:date element</description>
+  <scenario type='read'
+		assertion-set='odf11-metadata-dc-date' assertion='odf11-metadata-dc-date-read'>
+    <step>open the test document</step>
+    <step>the implementation must be able to show the timestamp 2009-01-07T21:59:12 (or a localized string representation of it)</step>
+  </scenario>
+  <scenario type='write'
+  		assertion-set='odf11-metadata-dc-date' assertion='odf11-metadata-dc-date-write'>
+    <step>open a new document</step>
+    <step>insert a sample string "test" into the document</step>
+    <step>save the document</step>
+    <step>dc:date must contain the current (local) timestamp in YYYY-MM-DDThh:mm:ss format</step>
+  </scenario>
+  <scenario type='update'
+  		assertion-set='odf11-metadata-dc-date' assertion='odf11-metadata-dc-date-update'>
+    <step>open the test document</step>
+    <step>insert a sample string "test" into the document</step>
+    <step>save the document</step>
+    <step>dc:date must contain the current (local) timestamp in YYYY-MM-DDThh:mm:ss format</step>
+  </scenario>
+</doctest>

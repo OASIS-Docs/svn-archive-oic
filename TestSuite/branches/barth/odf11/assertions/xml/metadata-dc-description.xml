@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestAssertionSet>
+	<TestAssertionSetHeader>
+		<ID>odf11-metadata-dc-description</ID>
+		<Name>dc-description assertion</Name>
+		<Description>Test assertions for the dc:description element</Description>
+		<Shared>
+			<TestAssertionParts>
+				<Target>ODF11</Target>
+				<NormativeSource>
+					<NormativeSourceReference>odf, 1.1, 3.1.3, Description</NormativeSourceReference>
+				</NormativeSource>
+				<NormativeSource>
+					<NormativeSourceReference>dc, 1.1, elements, description</NormativeSourceReference>
+				</NormativeSource>
+				<Prerequisite>The implementation supports this element</Prerequisite>
+			</TestAssertionParts>
+		</Shared>
+	</TestAssertionSetHeader>
+	<TestAssertion>
+		<TestAssertionID>odf11-metadata-dc-description-read</TestAssertionID>
+		<Prerequisite>The document contains a non-empty dc:description element.</Prerequisite>
+		<Predicate>The implementation displays the description of the document.</Predicate>
+		<PrescriptionLevel>required</PrescriptionLevel>
+	</TestAssertion>
+	<TestAssertion>
+		<TestAssertionID>odf11-metadata-dc-description-write</TestAssertionID>
+		<Prerequisite>A new document has been created and saved.</Prerequisite>
+		<Prerequisite>The user has provided a description.</Prerequisite>
+		<Predicate>The dc:description element contains the description provided by the user.</Predicate>
+		<PrescriptionLevel>required</PrescriptionLevel>
+	</TestAssertion>
+	<TestAssertion>
+		<TestAssertionID>odf11-metadata-dc-description-update</TestAssertionID>
+		<Prerequisite>The description of an existing document has been updated and the document has been saved.</Prerequisite>
+		<Predicate>The document contains only one dc:description element and it contains the new description.</Predicate>
+		<PrescriptionLevel>required</PrescriptionLevel>
+	</TestAssertion>
+</TestAssertionSet>
