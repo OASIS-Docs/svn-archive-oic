@@ -6,31 +6,24 @@
     <file location='metadata-test.odp' />
     <file location='metadata-test.odg' />
   </input>
-  <description>This is a test for the meta:creation-date element</description>
-  <scenario type='read'>
+  <description>This is a test set for the meta:creation-date element</description>
+  <scenario type='read'
+    	assertion-set='odf11-metadata-meta-creation-date' assertion='odf11-metadata-meta-creation-date-read'>
     <step>open the test document</step>
     <step>the implementation must be able to show the timestamp 2008-12-26T20:57:01 (or a string representation of it)</step>
   </scenario>
-  <scenario type='write'>
+  <scenario type='write'
+      	assertion-set='odf11-metadata-meta-creation-date' assertion='odf11-metadata-meta-creation-date-write'>
     <step>open a new document</step>
     <step>insert a sample string "test" into the document</step>
     <step>save the document</step>
     <step>meta:creation-date must contain the current (local) timestamp in YYYY-MM-DDThh:mm:ss format</step>
   </scenario>
-  <scenario type='update'>
+  <scenario type='update'
+      	assertion-set='odf11-metadata-meta-creation-date' assertion='odf11-metadata-meta-creation-date-update'>
     <step>open the test document</step>
     <step>insert a sample string "test" into the document</step>
     <step>save the document</step>
     <step>meta:creation-date must still contain the original timestamp 2008-12-26T20:57:01</step>
   </scenario>
-  <specs>
-    <docspec name='odf' version='1.1' section='3.1.9'>Creation Date and Time</docspec>
-    <docspec name='odf' version='1.2' section='3.3.2.9'>&lt;meta:creation-date&gt;</docspec>
-    <otherspec name='xmlschema' version='1.0 Ed.2' section='part 2 - 3.2.7'>dateTime</otherspec>
-    <otherspec name='iso8601' version='' section='' />
-  </specs>
-  <eavs>
-    <eav version='1.1' eav='meta:creation-date' />
-    <eav version='1.2' eav='meta:creation-date' />
-  </eavs>
 </doctest>
