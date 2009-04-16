@@ -1,4 +1,4 @@
-# sandbox.txt 0.01                   UTF-8                     dh:2009-04-14
+# sandbox.txt 0.02                   UTF-8                     dh:2009-04-15
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                        OIC SPECIFICATION-ANALYSIS SANDBOX
@@ -31,9 +31,15 @@ TODO:
     file.
   * See whether or not the mime.types needs to be in the path or whether
     just the directory is wanted.
+  * Create a hypertext sandbox.htm document and tie it into the anchor 
+    structure.
+  * Make a demonstration with the *-SpecAdds.png files in some way.  This
+    would normally be a construction document, and that deserves some
+    consideration.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.02 2009-04-15-20:58 Update ToDo list
 0.01 2009-04-14-17:41 Add index.htm
      The addition of this page to the structure also provides a confirmation
      that auto-props are working properly, especially with a MIME type that
