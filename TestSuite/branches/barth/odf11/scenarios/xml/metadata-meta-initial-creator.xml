@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <doctest name='metadata-meta-initial-creator'>
   <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
   <input>
@@ -7,28 +8,23 @@
     <file location='metadata-test.odg' />
   </input>
   <description>This is a test for the meta:initial-creator element</description>
-  <scenario type='read'>
+  <scenario type='read'
+  		assertion-set='odf11-metadata-meta-initial-creator' assertion='odf11-metadata-meta-initial-creator-read'>
     <step>open the test document</step>
     <step>the implementation must be able to show the string "John Doe (init)"</step>
   </scenario>
-  <scenario type='write'>
+  <scenario type='write'
+    	assertion-set='odf11-metadata-meta-initial-creator' assertion='odf11-metadata-meta-initial-creator-write'>
     <step>open a new document</step>
     <step>insert a sample string "test" into the document</step>
     <step>save the document</step>
     <step>meta:initial-creator must contain your name</step>
   </scenario>
-  <scenario type='update'>
+  <scenario type='update'
+    	assertion-set='odf11-metadata-meta-initial-creator' assertion='odf11-metadata-meta-initial-creator-update'>
     <step>open the test document</step>
     <step>insert a sample string "test" into the document</step>
     <step>save the document</step>
     <step>meta:initial-creator must still contain the string "John Doe (init)"</step>
   </scenario>
-  <specs>
-    <docspec name='odf' version='1.1' section='3.1.6'>Initial Creator</docspec>
-    <docspec name='odf' version='1.2' section='3.3.2.6'>&lt;meta:initial-creator&gt;</docspec>
-  </specs>
-  <eavs>
-    <eav version='1.1' eav='meta:initial-creator' />
-    <eav version='1.2' eav='meta:initial-creator' />
-  </eavs>
 </doctest>

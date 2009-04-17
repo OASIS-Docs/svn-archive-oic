@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <doctest name='metadata-meta-generator'>
   <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
   <input>
@@ -6,34 +7,27 @@
     <file location='metadata-test.odp' />
     <file location='metadata-test.odg' />
   </input>
-  <description>This is a test for the meta:generator element</description>
-  <scenario type='read'>
+  <description>This is a test set for the meta:generator element</description>
+  <scenario type='read'
+		assertion-set='odf11-metadata-meta-generator' assertion='odf11-metadata-meta-generator-read'>
     <step>open the test document</step>
     <step>the implementation must be able to show the generator string "Hand Crafted/1.0"</step>
     <step>the string must match the pattern defined in rfc2616</step>
   </scenario>
-  <scenario type='write'>
+  <scenario type='write'
+  		assertion-set='odf11-metadata-meta-generator' assertion='odf11-metadata-meta-generator-write'>
     <step>open a new document</step>
     <step>insert a sample string "test" into the document</step>
     <step>save the document</step>
     <step>meta:generator element must contain the implementation's generator string</step>
     <step>the string must match the pattern defined in rfc2616</step>
   </scenario>
-  <scenario type='update'>
+  <scenario type='update'
+  		assertion-set='odf11-metadata-meta-generator' assertion='odf11-metadata-meta-generator-update'>
     <step>open the test document</step>
     <step>insert "test" into the document</step>
     <step>save the document</step>
     <step>meta:generator must contain the updated generator string</step>
     <step>the string must match the pattern defined in rfc2616</step>
   </scenario>
-  <specs>
-    <docspec name='odf' version='1.1' section='3.1.1'>Generator</docspec>
-    <docspec name='odf' version='1.2' section='3.3.2.1'>&lt;meta:generator&gt;</docspec>
-    <otherspec name='rfc2616' version='' section='3.8' />
-    <otherspec name='rfc2616' version='' section='14.43' />
-  </specs>
-  <eavs>
-    <eav version='1.1' eav='meta:generator' />
-    <eav version='1.2' eav='meta:generator' />
-  </eavs>
 </doctest>

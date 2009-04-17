@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>Test Assertion Set - odf11-metadata-meta-generator</title>
+<link rel="stylesheet" type="text/css" href="layout.css"/>
+</head>
+<body>
+<h1>Test Assertion - odf11-metadata-meta-generator</h1>
+<table>
+<tr>
+<th>ID:</th>
+<td>odf11-metadata-meta-generator</td>
+</tr>
+<tr>
+<th>Name:</th>
+<td>meta-generator assertion</td>
+</tr>
+<tr>
+<th>Description:</th>
+<td>Test assertions for the meta-generator element</td>
+</tr>
+</table>
+<hr/>
+<a name="#$odf11-metadata-meta-generator-readThe document contains a non-empty meta:generator element.The implementation displays the implementation identifier.required"/>
+<h2>Test Assertion</h2>
+<table>
+<tr>
+<th>ID:</th>
+<td>odf11-metadata-meta-generator-read</td>
+</tr>
+<tr>
+<th>Prerequisite:</th>
+<td>The document contains a non-empty meta:generator element.</td>
+</tr>
+<tr>
+<th>Predicate:</th>
+<td>The implementation displays the implementation identifier.</td>
+</tr>
+</table>
+<a name="#$odf11-metadata-meta-generator-writeA new document has been created and saved by a single person.The meta:generator element contains the implementation identifier that was used to create the document as an rfc2616 User-Agent string.required"/>
+<h2>Test Assertion</h2>
+<table>
+<tr>
+<th>ID:</th>
+<td>odf11-metadata-meta-generator-write</td>
+</tr>
+<tr>
+<th>Prerequisite:</th>
+<td>A new document has been created and saved by a single person.</td>
+</tr>
+<tr>
+<th>Predicate:</th>
+<td>The meta:generator element contains the implementation identifier that was used to create the document as an rfc2616 User-Agent string.</td>
+</tr>
+</table>
+<a name="#$odf11-metadata-meta-generator-updateAn existing document has been updated and saved by several different implementations.The meta:generator element contains the implementation identifier of the last implementation that was used to save the document as an rfc2616 User-Agent string.required"/>
+<h2>Test Assertion</h2>
+<table>
+<tr>
+<th>ID:</th>
+<td>odf11-metadata-meta-generator-update</td>
+</tr>
+<tr>
+<th>Prerequisite:</th>
+<td>An existing document has been updated and saved by several different implementations.</td>
+</tr>
+<tr>
+<th>Predicate:</th>
+<td>The meta:generator element contains the implementation identifier of the last implementation that was used to save the document as an rfc2616 User-Agent string.</td>
+</tr>
+</table>
+<hr/>
+<hr/>2009 Copyright OASIS OIC TC<br/>SVN $Id$</body>
+</html>

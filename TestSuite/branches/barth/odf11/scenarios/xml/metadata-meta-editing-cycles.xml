@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <doctest name='metadata-meta-editing-cycles'>
   <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
   <input>
@@ -6,29 +7,24 @@
     <file location='metadata-test.odp' />
     <file location='metadata-test.odg' />
   </input>
-  <description>This is a test for the meta:editing-cycles element</description>
-  <scenario type='read'>
+  <description>This is a test set for the meta:editing-cycles element</description>
+  <scenario type='read'
+        assertion-set='odf11-metadata-meta-editing-cycles' assertion='odf11-metadata-meta-editing-cycles-read'>
     <step>open the test document</step>
     <step>the implementation must be able to show the number 4</step>
   </scenario>
-  <scenario type='write'>
+  <scenario type='write'
+		assertion-set='odf11-metadata-meta-editing-cycles' assertion='odf11-metadata-meta-editing-cycles-write'>
     <step>open a new document</step>
     <step>insert a sample string "test" into the document</step>
     <step>save the document</step>
     <step>meta:editing-cycles must contain the number 1 as text</step>
   </scenario>
-  <scenario type='update'>
+  <scenario type='update'
+	assertion-set='odf11-metadata-meta-editing-cycles' assertion='odf11-metadata-meta-editing-cycles-update'>
     <step>open the test document</step>
     <step>insert a sample string "test" into the document</step>
     <step>save the document</step>
     <step>meta:editing-cycles must contain the number 5 as text</step>
   </scenario>
-  <specs>
-    <docspec name='odf' version='1.1' section='3.1.16'>Editing Cycles</docspec>
-    <docspec name='odf' version='1.2' section='3.3.2.16'>&lt;meta:editing-cycles&gt;</docspec>
-  </specs>
-  <eavs>
-    <eav version='1.1' eav='meta:editing-cycles' />
-    <eav version='1.2' eav='meta:editing-cycles' />
-  </eavs>
 </doctest>

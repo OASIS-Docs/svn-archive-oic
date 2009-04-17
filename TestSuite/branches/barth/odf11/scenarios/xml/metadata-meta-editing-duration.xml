@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <doctest name='metadata-meta-editing-duration'>
   <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
   <input>
@@ -6,33 +7,26 @@
     <file location='metadata-test.odp' />
     <file location='metadata-test.odg' />
   </input>
-  <description>This is a test for the meta:editing-duration element</description>
-  <scenario type='read'>
+  <description>This is a test set for the meta:editing-duration element</description>
+  <scenario type='read'
+		assertion-set='odf11-metadata-meta-editing-duration' assertion='odf11-metadata-meta-editing-duration-read'>
     <step>open the test document</step>
     <step>the implementation must be able to show the duration P0Y0M0DT1H15M3S (or a string representation)</step>
   </scenario>
-  <scenario type='write'>
+  <scenario type='write'
+  		assertion-set='odf11-metadata-meta-editing-duration' assertion='odf11-metadata-meta-editing-duration-write'>
     <step>open a new document</step>
     <step>insert a sample string "test" into the document</step>
     <step>wait for about 1 minute and 30 seconds</step>
     <step>save the document</step>
     <step>meta:editing-duration must contain the duration P0Y0M0DT0H1M30S or slightly longer</step>
   </scenario>
-  <scenario type='update'>
+  <scenario type='update'
+  		assertion-set='odf11-metadata-meta-editing-duration' assertion='odf11-metadata-meta-editing-duration-update'>
     <step>open the test document</step>
     <step>insert a sample string "test" into the document</step>
     <step>wait for about 1 minute and 30 seconds</step>
     <step>save the document</step>
     <step>meta:editing-duration must contain the duration P0Y0M0DT1H16M33S or slightly longer</step>
   </scenario>
-  <specs>
-    <docspec name='odf' version='1.1' section='3.1.17'>Editing Duration</docspec>
-    <docspec name='odf' version='1.2' section='3.3.2.17'>&lt;meta:editing-duration&gt;</docspec>
-    <otherspec name='xmlschema' version='1.0 Ed.2' section='part 2 - 3.2.6'>duration</otherspec>
-    <otherspec name='iso8601' version='' section='' />
-  </specs>
-  <eavs>
-    <eav version='1.1' eav='meta:editing-cycles' />
-    <eav version='1.2' eav='meta:editing-cycles' />
-  </eavs>
 </doctest>
