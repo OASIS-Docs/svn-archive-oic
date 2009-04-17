@@ -1,27 +1,33 @@
-# templates.txt 0.07                 UTF-8                     dh:2009-04-13
+# templates.txt 0.10                 UTF-8                     dh:2009-04-16
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                       OIC SPECIFICATION-ANALYSIS TEMPLATES
                       ####################################
 
 This section provides the templates -- customizable custom pages -- for use
-in the development of the OIC Specification Analysis materials.
+in the development of OIC Specification Analysis materials.
 
-Some templates are in wikiText format that are customizable to make various
+Some templates are in WikiText format that are customizable to make various
 wiki pages relied upon in the creation of the Specification Analysis wiki
-materials.
+materials.  The wiki templates are usable as the WikiText pages for their
+own documentation on the wiki.
 
 Other templates apply to the creation of supporting and auxilliary materials
-on the OASIS OIC TC Subversion repository.
+on the OASIS OIC TC Subversion repository, including text files and HTML
+pages.
 
 There may be additional templates for other purposes related to the OIC
 Specification Analysis activities.
 
-This folder is located in the Subversion repository project at
-<http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/>.
+ * This material is maintained in the OIC SVN SpecAnalysis project
+   repository at
+   <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/>.
 
-The wiki templates are usable as the textWiki pages for their own documenta-
-tion pages on the wiki.
+ * The Specification Analysis wiki page corresponding to this folder is at
+   <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction/templates>.
+
+ * Entry to the hypertext documentation for this material is at
+   <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/templates.htm>.
 
   CONTENT
 
@@ -39,6 +45,10 @@ tion pages on the wiki.
                    included components for systematic organization of the
                    web documentation and its maintenance
 
+  hardhat-button.gif
+                   image used in the web-page templates and automatically-
+                   included components
+
   bare-wiki-template.txt
                    a "blank" wikiText page which has the prologue and
                    epilogue of comments that wrap the actual wikiText.
@@ -48,23 +58,22 @@ tion pages on the wiki.
                    establishes version information for the page.  It also
                    connects the wiki page to its OIC SVN counterpart.
 
+  discussion-template.txt
+                   a customizable WikiText page for making Discussion
+                   pages in association with the pages containing
+                   extracts of an ODF specification under OIC analysis
+
+  specification-template.txt
+                   a customizable WikiText page for making Specification-
+                   Extract Pages that comprise a hypertext version of the
+                   specification being analyzed
+
 
 TODO:
 
-  * Make a SpecAnalysis-templates-wiki.txt Wiki page providing information
-    about the templates and instructions for their use.
-  * Make a SpecAnalysis-wiki-template.txt for the normal wiki pages that
-    comprise the hypertext replica of a specification.
-  * Make a SpecAnalysis-discussion-template.txt for the wiki pages that
-    comprise the discussions attached to the hypertext specification.
   * Make a SpecAnalysis-analysis.template.txt for the the wiki pages that
     comprise the analysis tied to the specification, the discussions, and
     other resources.
-  * Align on a standard footing for connection pages to where they are on
-    the wiki, where they are on the SVN, and where there is information on
-    their construction.
-  * Consider having the templates identified so that we know which version
-    of a template a page was customized from.
   * Include a comment in templates or somewhere else noticeable on how there
     may be a lag in the SVN Id field.
   * Expand the bare-wiki-template.txt to be more than an undocumented
@@ -74,12 +83,19 @@ TODO:
   * Provide guidance to the naming of wiki templates, the naming of the
     SVN pages, the naming of wiki pages, and naming of wikiText pages as SVN
     files.
-  * In addition to linking to the SpecAnalysis/Construction wiki page, also
-    add a link to an SVN SpecAnalysis/Construction/construction.htm page
-    when one is ready.
+  * After this section wiki pages are updated and the SVN Commits are done
+    for this section, update the wiki pages with the post-commitment forms.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.10 2009-04-16-21:14 Add the specification-template.txt and reflect it in
+     templates-wiki.txt
+0.09 2009-04-16-20:12 Add the discussion-template.txt and reflect it in
+     templates-wiki.txt
+0.08 2009-04-16-16:54 Update templates to link to the OIC SVN SpecAnalysis
+     Construction Material as well as the Wiki SpecAnalyis/Construction.
+     Tidy up this section to use the latest templates as applicable.  Adjust
+     text and clear out completed items from the ToDo list.
 0.07 2009-04-13-15:22 Add c000004 material and index.htm
      Some minimal template and boilerplate material is created in support of
      templates for web pages developed as part of the Specification Analysis
@@ -102,5 +118,6 @@ TODO:
      derivation of customizable templates for the OIC Specification Analysis
      wiki, SVN, and other materials.
 
-#    $Id$
-#                         ### end of templates.txt ###
+     $Id$
+
+                          ### end of templates.txt ###

@@ -1,4 +1,4 @@
-## SpecAnalysis-wiki.txt 1.06        UTF-8                     dh:2009-04-11
+## SpecAnalysis-wiki.txt 1.07        UTF-8                     dh:2009-04-16
 ##
 ##                SPECIFICATION ANALYSIS ON THE OIC TC Wiki
 ##                #########################################
@@ -8,6 +8,8 @@
 ##     <http://wiki.oasis-open.org/oic/SpecAnalysis>.
 ## This page is maintained in the OIC SubVersion (SVN) Repository in folder
 ##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/>
+## This page is consistent with Bare Wiki Template 0.06 found at
+## <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/bare-wiki-template.txt>
 ##
 ## WARNING: There is no automatic synchronization between the wiki page,
 ##    which can be edited directly, and the SVN page, which can be edited
@@ -46,10 +48,12 @@
      . (separate discussion and analysis found at individual pages)
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/SpecAnalysis-wiki.txt SpecAnalysis-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/ SpecAnalysis] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/SpecAnalysis-wiki.txt SpecAnalysis-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/ SpecAnalysis] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
+       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.07 2009-04-16-16:33 Update in alignment with Bare Wiki Template 0.06
 ## 1.06 2009-04-11-12:02 Add "What Is OIC Specification Analysis" with
 ##      SpecAnalysis/What sub-page.
 ## 1.05 2009-04-10-18:38 Change SpecAnalysis/Construction title to

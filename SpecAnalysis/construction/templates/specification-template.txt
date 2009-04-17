@@ -1,0 +1,81 @@
+## specification-template.txt 0.00   UTF-8                     dh:2009-04-16
+##
+##          TEMPLATE FOR SPECIFICATION EXTRACTS IN THE ANALYSIS WIKI
+##          ########################################################
+##
+## This wiki-format text file is the template for specification extracts in
+## OIC Specification Analysis WikiText format.  The template is customized
+## by editing of its sections and following any instructions in the Wiki-
+## Text comments (these ##-lines) and in the displayed Wiki page itself.
+## The basic idea is simply to morph all comments and WikiText so they
+## apply for the specification extract in the location it is being created.
+##
+##  * The latest wiki page based on this WikiText is at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction/templates/spec-extract>.
+##  * This page is maintained in the OIC Subversion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/>
+##  * This page customizes specification-template.txt version 0.00 at
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/specification-template.txt>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+ * '''[wiki:self:SpecAnalysis Specification Analysis]'''
+
+   .
+
+   . '''Working with Specification Analysis'''
+     . '''[wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki]'''
+       . '''[wiki:self:SpecAnalysis/Construction/templates templates]'''
+         . [wiki:self:SpecAnalysis/Construction/templates/bare-wiki Bare Wiki Template]
+         . '''[wiki:self:SpecAnalysis/Construction/templates/spec-extract Specification-Extract Page Template]''' (this page)
+         . [wiki:self:SpecAnalysis/Construction/templates/wiki-discussion Wiki Discussion Page Template]
+
+
+[[Anchor(aSpec-Template)]][#aSpec-Template §]
+= Specification-Extract Page Template =
+
+
+[[Anchor(aSpec-Template.1)]][#aSpec-Template.1 §]
+== 1. Customization of the Specification-Extract Wrapper ==
+
+[[Anchor(aSpec-Template.1-p1)]][#aSpec-Template.1-p1 ¶] The page prologue and epilogue (only visible in Wiki''''''Text and not displayed on the Wiki page) are customized as part of cloning the template for use as a specific discussion page.
+
+[[Anchor(aSpec-Template.1-p2)]][#aSpec-Template.1-p2 ¶] The page-footer information about where the page is maintained is customized to reflect the location of the new discussion page on the OIC SVN Specification Analysis project repository.
+
+[[Anchor(aSpec-Template.2)]][#aSpec-Template.2 §]
+== 2. Customization of the Content Body ==
+
+[[Anchor(aSpec-Template.2-p1)]][#aSpec-Template.2-p1 ¶]The visible parts in the body of this page are replaced by appropriate versions applicable to the discussion:
+
+ . [[Anchor(aSpec-Template.2-p2i1)]][#aSpec-Template.2-p2i1 ●] The context material above the page title is customized to provide context for the new discussion page in its Wiki location.
+
+ . [[Anchor(aSpec-Template.2-p2i2)]][#aSpec-Template.2-p2i2 ●] The "Continue to" items in the section beyond the extraction is also cusotmized in support of navigation among the extracts.
+
+ . [[Anchor(aSpec-Template.2-p2i3)]][#aSpec-Template.2-p2i3 ●] The content sections are replaced by a place-holder or, if available, an edited extract of the relevant specification portions.
+
+[[Anchor(aSpec-Template.2-p3)]][#aSpec-Template.2-p3 ¶] Already-extracted sections serve as models for the organization and formatting of extracted specification passages.  Existing material illustrates the inclusion of diagrams, tables, and schema fragments.  Also notice how discussion and other linked material is introduced.
+
+----
+Continue to
+ . [wiki:self:SpecAnalysis/Construction/templates templates]
+   . [wiki:self:SpecAnalysis/Construction/templates/bare-wiki Bare Wiki Template]
+   . [wiki:self:SpecAnalysis/Construction/templates/spec-extract Specification-Extract Page Template] (here)
+   . '''[wiki:self:SpecAnalysis/Construction/templates/wiki-discussion Wiki Discussion Page Template]''' (next)
+
+----
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/specification-template.txt specification-template.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/ SpecAnalysis/construction/templates/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
+       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 0.00 2009-04-16-21:06 Create Initial Template
+##      The discussion-template.txt 0.00 page is customized for use as
+##      as an initial specification-extract page.
+##
+##      $Id$
+##
+##                 ### end of specification-template.txt ###

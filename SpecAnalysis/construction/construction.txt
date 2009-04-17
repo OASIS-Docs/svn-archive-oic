@@ -1,4 +1,4 @@
-# construction.txt 0.03              UTF-8                     dh:2009-04-15
+# construction.txt 0.04              UTF-8                     dh:2009-04-16
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                   OIF SPECIFICATION ANALYSIS CONSTRUCTION
@@ -18,19 +18,23 @@ Additional material on specialized uses of the OIC SVN independent of the
 wiki may be here and in other parts of the SVN repository.  Those materials
 may be linked from the wiki, but they are not part of the wiki construction.
 
-This material is developed in the OIC Subversion repository folder at
-<http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/>.
+ * This material is maintained in the OIC SVN SpecAnalysis project
+   repository at
+   <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/>.
 
-The corresponding location of wiki pages is at
-<http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+ * The Specification Analysis wiki page corresponding to this folder is at
+   <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+ * Entry to the hypertext documentation for this material is at
+   <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm>.
+
 
 CONTENT
 
  construction.txt  this descriptive page for OIC SVN folder
                    SpecAnalysis/construction/
 
- construction.htm  the HTML description for this Construction Material
-                   for browser access
+ construction.htm  the web hypertext entry for this Construction Material
 
  construction-wiki.txt
                    the wiki page for SpecAnalysis/Construction
@@ -60,18 +64,19 @@ TODO:
     the neighborhood of the relevant material or consolidated here, or
     perhaps a blend that doesn't lead to maintenance and synchronization of
     duplicate material.
-  * Get the SpecAnalysis/Construction page under a current template.
-  * Provide provisional placeholder description in construction.htm so the
-    page can be the target of links in the construction structure and other
-    pages
-  * Update the templates to use construction.htm for SpecAnalysis SVN
-    construction material description.
-  * Upate non-templated pages to refer to this SVN SpecAnalysis construc-
-    tion material, including the wiki pages.
-  * Stitch the anchor blocks to the corresponding description pages, not the
-    default directories.
+  * Decide to have a SpecAnalysis.htm page, and if so, fix the anchor block
+    in all local and subordinate hypertext pages to link to it.
+  * Add web hypertext structure to the sandbox folder.
+  * Consider whether it is appropriate that the SVN sandbox does not have a
+    wiki counterpart, or should there be representation of wiki pages.
+  * After this section wiki pages are updated and the SVN Commits are done
+    for this section, update the wiki pages with the post-commitment forms.
+
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.04 2009-04-16-16:21 Update Template Usage
+     The template.txt heading layout is followed along with other cleanups
+     here.  The WikiText is updated to reflect Bare Wiki Template 0.06.
 0.03 2009-04-15-21:00 Introduce sandbox/ and also the provisional
      construction.htm and index.htm pages
 0.02 2009-04-11-12:21 Formatting and TODO review/update

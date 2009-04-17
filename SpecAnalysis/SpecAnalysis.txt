@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.14              UTF-8                     dh:2009-04-14
+# SpecAnalysis.txt 1.15              UTF-8                     dh:2009-04-16
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                          ODF SPECIFICATION ANALYSIS
@@ -14,8 +14,13 @@ There is also narrative material reflecting work in progress, revision
 activity, and the overall interconnection of the material.  This text
 document is an example of such material.
 
-This tree of resources is located in the Subversion repository project at
-<http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/>
+ * This material is maintained in the OIC SVN SpecAnalysis project
+   repository at
+   <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/>.
+
+ * The Specification Analysis wiki page corresponding to this folder is at
+   <http://wiki.oasis-open.org/oic/SpecAnalysis>.
+
 
   CONTENT
 
@@ -92,7 +97,7 @@ TODO:
   * Evolve the relationship between this material and the artifacts and
     resources associated with tests, test documents, and test results so
     that they are related but are developed, evolved, and "released"
-    separately.
+    separately. ** Cover considerations in the Discussion **
   * Define a procedure for merging off-line wikiText with the possibly-
     changed wiki page that the text was derived from.  Start with avoiding
     collisions and then deal with how collisions can be resolved when they
@@ -102,7 +107,7 @@ TODO:
   * Add information on the construction page that describes the procedure
     for synchronizing between the wiki version of a wikiText page and the
     SVN version of that page.
-  * Use the discussion.txt page as a model for the other pages of how-to
+  * Use the -discussion.txt page as a model for the other pages of how-to
     information about the Specification Analysis.
   * Add enough of section 1.1 so we have sections 1.5 and 1.7 to discuss,
     along with determining what minimum legal packages and XML documents are
@@ -113,15 +118,19 @@ TODO:
   * I would love to be able to link to schema fragments and from schema
     fragments back to the relevant text.  There is a limitation because the
     PRE form used for code pieces in {...} doesn't allow wiki markup.
-  * Update SpecAnalysis-wiki.txt to align with one of the templates.
   * Correct the title of SpecAnalysis/Construction on the discussion page.
   * Update the context information on the discussion page.
-  * Review all of the SpecAnalysis tree for correct properties on all of
-    the files, so that from now on automatic property creation will keep
-    everything straight.
+  * Add a SpecAnalysis.htm hypertext-document entry here so that we can
+    stitch in all of the HowTo information that is compiled under the SVN
+    repository.
+
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.15 2009-04-16-16:47 Adjust text and ToDo items, along with putting the
+     SpecAnalysis and SpecAnalysis-discussion WikiText pages under a common
+     template with its footer.  Verified that all files now have correct
+     SVN properties and serve up with appropriate MIME types.
 1.14 2009-04-14-18:22 Update to reflect the working config and mime.types
      files that are used with Subversion and Tortoise SVN.  Adaptations of
      these files can be used with subversion clients on other platforms to

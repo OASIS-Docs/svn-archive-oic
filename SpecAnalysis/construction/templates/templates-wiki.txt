@@ -1,4 +1,4 @@
-## templates-wiki.txt 0.00           UTF-8                     dh:2009-04-12
+## templates-wiki.txt 0.03           UTF-8                     dh:2009-04-16
 ##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##             OIC SPECIFICATION ANALYSIS CONSTRUCTION TEMPLATES
@@ -11,7 +11,7 @@
 ##     <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction/templates>.
 ## This page is maintained in the OIC Subversion (SVN) Repository in folder
 ##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/>
-## This page was created by customizing text-file template version 0.05 at
+## This page was created by customizing text-file template version 0.06 at
 ## <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/bare-wiki-template.txt>
 ##
 ## WARNING: There is no automatic synchronization between the wiki page,
@@ -31,6 +31,8 @@
      . '''[wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki]'''
        . '''[wiki:self:SpecAnalysis/Construction/templates templates]''' (this page)
          . [wiki:self:/bare-wiki Bare Wiki Template]
+         . [wiki:self:/spec-extract Specification-Extract Page Template]
+         . [wiki:self:/wiki-discussion Wiki Discussion Page Template]
      . [wiki:self:SpecAnalysis/Discussion Discussion of Specification Analysis]
 
    .
@@ -44,13 +46,20 @@
  * Further content will be added as documentation is developed on the construction of the OIC Specification Analysis wiki.
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/templates-wiki.txt templates-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates SpecAnalysis/construction/templates] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.  See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki].-~
-
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/templates-wiki.txt templates-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates SpecAnalysis/construction/templates] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
+       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.03 2009-04-16-20:23 Add spec-extract subpage link for the Specification
+##      Extract Page Template
+## 0.02 2009-04-16-19:52 Add wiki-discussion subpage link for the
+##      Wiki Discussion Page Template
+## 0.01 2009-04-16-15:56 Bring Construction Connections Current
+##      The page is synchronized with Bare Wiki Template 0.06.
 ## 0.00 2009-04-12-15:40 Initial Skeleton
 ##      Provide a provisional skeleton to make a link target.  Additional
 ##      material can come along later.
 ##
 ##      $Id$
+##
 ##                      ### end of templates-wiki.txt ###
