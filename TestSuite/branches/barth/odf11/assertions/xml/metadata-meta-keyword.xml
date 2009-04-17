@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestAssertionSet>
+	<TestAssertionSetHeader>
+		<ID>odf11-metadata-meta-keyword</ID>
+		<Name>meta-keyword assertion</Name>
+		<Description>Test assertions for the meta:keyword element</Description>
+		<Shared>
+			<TestAssertionParts>
+				<Target>ODF11</Target>
+				<NormativeSource>
+					<NormativeSourceReference>odf, 1.1, 3.1.5, Keywords</NormativeSourceReference>
+				</NormativeSource>
+				<Prerequisite>The implementation supports multiple instances of this element</Prerequisite>
+			</TestAssertionParts>
+		</Shared>
+	</TestAssertionSetHeader>
+	<TestAssertion>
+		<TestAssertionID>odf11-metadata-meta-keyword-read</TestAssertionID>
+		<Prerequisite>The document contains one or more non-empty meta:keyword element.</Prerequisite>
+		<Predicate>The implementation displays the keyword(s).</Predicate>
+		<PrescriptionLevel>required</PrescriptionLevel>
+	</TestAssertion>
+	<TestAssertion>
+		<TestAssertionID>odf11-metadata-meta-keyword-write</TestAssertionID>
+		<Prerequisite>A new document has been created and one or more keywords have been added.</Prerequisite>
+		<Predicate>For each keyword the value is stored in a separate meta:keyword element.</Predicate>
+		<PrescriptionLevel>required</PrescriptionLevel>
+	</TestAssertion>
+	<TestAssertion>
+		<TestAssertionID>odf11-metadata-meta-keyword-update</TestAssertionID>
+		<Prerequisite>An existing document with keywords has been updated and one or more keywords have been updated.</Prerequisite>
+		<Predicate>The meta:keyword elements contain the updated keywords.</Predicate>
+		<PrescriptionLevel>required</PrescriptionLevel>
+	</TestAssertion>
+</TestAssertionSet>

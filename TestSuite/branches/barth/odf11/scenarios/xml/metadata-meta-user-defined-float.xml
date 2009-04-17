@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <doctest name='metadata-meta-user-defined-float'>
   <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
   <input>
@@ -6,12 +7,14 @@
     <file location='metadata-test.odp' />
     <file location='metadata-test.odg' />
   </input>
-  <description>This is a test for the meta:user-defined element with attribute float</description>
-  <scenario type='read'>
+  <description>This is a test set for the meta:user-defined element with attribute float</description>
+  <scenario type='read'
+      	assertion-set='odf11-metadata-meta-user-defined-float' assertion='odf11-metadata-meta-user-defined-float-read'>
     <step>open the test document</step>
     <step>the implementation must be able to show the user defined variable "user-float" with (double) value -1.23</step>
   </scenario>
-  <scenario type='write'>
+  <scenario type='write'
+      	assertion-set='odf11-metadata-meta-user-defined-float' assertion='odf11-metadata-meta-user-defined-float-write'>
     <step>open a new document</step>
     <step>use the implementation to create a user defined variable "user-float" </step>
     <step>set the variable to -1.23</step>
@@ -19,24 +22,12 @@
     <step>meta:user-defined[@meta:name="user-float"] must contain the (double) value -1.23</step>
     <step>meta:user-defined[@meta:value-type] must be set to "float"</step>
   </scenario>
-  <scenario type='update'>
+  <scenario type='update'
+      	assertion-set='odf11-metadata-meta-user-defined-float' assertion='odf11-metadata-meta-user-defined-float-update'>
     <step>open the test document</step>
     <step>use the implementation to set the user defined variable "user-float" to -2.34</step>
     <step>save the document</step>
     <step>meta:user-defined[@meta:name="user-float"] must contain the (double) value -2.34</step>
     <step>meta:user-defined[@meta:value-type] must still be set to "float"</step>
   </scenario>
-  <specs>
-    <docspec name='odf' version='1.1' section='3.2'>User-defined Metadata</docspec>
-    <docspec name='odf' version='1.1' section='16.1'>Data types</docspec>
-    <docspec name='odf' version='1.2' section='3.3.3'>&lt;meta:user-defined&gt;</docspec>
-    <docspec name='odf' version='1.2' section='17.2'>W3C Schema Datatypes</docspec>
-    <otherspec name='xmlschema' version='1.0 Ed.2' section='part 2 - 3.2.5'>double</otherspec>
-  </specs>
-  <eavs>
-    <eav version='1.1' eav='meta:user-defined' />
-    <eav version='1.1' eav='meta:user-defined' />
-    <eav version='1.2' eav='meta:user-defined' />
-    <eav version='1.2' eav='meta:user-defined' />
-  </eavs>
 </doctest>

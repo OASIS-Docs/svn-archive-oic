@@ -29,14 +29,14 @@
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-meta-editing-duration-write</TestAssertionID>
 		<Prerequisite>A new document has been created and saved.</Prerequisite>
-		<Predicate>The meta:editing-duration element contains the length of time between the creation and the saving time of the document.</Predicate>
+		<Predicate>The meta:editing-duration element contains the length of time between the creation and the saving time of the document in PyYmMdDThHmMsS format.</Predicate>
 		<PrescriptionLevel>required</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-meta-editing-duration-update</TestAssertionID>
 		<Prerequisite>An existing document has been updated and saved.</Prerequisite>
 		<Prerequisite>The existing document already contained a non-empty meta:editing-duration element containing a non-negative duration.</Prerequisite>
-		<Predicate>The value of the meta:editing-duration element has been incremented by the length of time between the last opening and saving of the document.</Predicate>
+		<Predicate>The value of the meta:editing-duration element has been incremented by the length of time between the last opening and saving of the document in PyYmMdDThHmMsS format.</Predicate>
 		<PrescriptionLevel>required</PrescriptionLevel>
 	</TestAssertion>
 </TestAssertionSet>

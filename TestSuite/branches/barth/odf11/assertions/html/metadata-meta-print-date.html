@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>Test Assertion Set - odf11-metadata-meta-print-date</title>
+<link rel="stylesheet" type="text/css" href="layout.css"/>
+</head>
+<body>
+<h1>Test Assertion - odf11-metadata-meta-print-date</h1>
+<table>
+<tr>
+<th>ID:</th>
+<td>odf11-metadata-meta-print-date</td>
+</tr>
+<tr>
+<th>Name:</th>
+<td>meta-print-date assertion</td>
+</tr>
+<tr>
+<th>Description:</th>
+<td>Test assertions for the meta:print-date element</td>
+</tr>
+</table>
+<hr/>
+<a name="#$odf11-metadata-meta-print-date-readThe document contains a non-empty meta:print-date element in YYYY-MM-DDThh:mm:ss formatThe implementation displays the date and time the document was last printed.required"/>
+<h2>Test Assertion</h2>
+<table>
+<tr>
+<th>ID:</th>
+<td>odf11-metadata-meta-print-date-read</td>
+</tr>
+<tr>
+<th>Prerequisite:</th>
+<td>The document contains a non-empty meta:print-date element in YYYY-MM-DDThh:mm:ss format</td>
+</tr>
+<tr>
+<th>Predicate:</th>
+<td>The implementation displays the date and time the document was last printed.</td>
+</tr>
+</table>
+<a name="#$odf11-metadata-meta-print-date-writeA new document has been created, printed and saved.The meta:print-date element contains the date and time the document was printed in YYYY-MM-DDThh:mm:ss format.required"/>
+<h2>Test Assertion</h2>
+<table>
+<tr>
+<th>ID:</th>
+<td>odf11-metadata-meta-print-date-write</td>
+</tr>
+<tr>
+<th>Prerequisite:</th>
+<td>A new document has been created, printed and saved.</td>
+</tr>
+<tr>
+<th>Predicate:</th>
+<td>The meta:print-date element contains the date and time the document was printed in YYYY-MM-DDThh:mm:ss format.</td>
+</tr>
+</table>
+<a name="#$odf11-metadata-meta-print-date-updateAn existing document has been updated, printed and saved several times.The meta:print-date element contains the date and time the document was last printed in YYYY-MM-DDThh:mm:ss formatrequired"/>
+<h2>Test Assertion</h2>
+<table>
+<tr>
+<th>ID:</th>
+<td>odf11-metadata-meta-print-date-update</td>
+</tr>
+<tr>
+<th>Prerequisite:</th>
+<td>An existing document has been updated, printed and saved several times.</td>
+</tr>
+<tr>
+<th>Predicate:</th>
+<td>The meta:print-date element contains the date and time the document was last printed in YYYY-MM-DDThh:mm:ss format</td>
+</tr>
+</table>
+<hr/>
+<hr/>2009 Copyright OASIS OIC TC<br/>SVN $Id$</body>
+</html>

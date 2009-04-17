@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <doctest name='metadata-meta-printed-by'>
   <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
   <input>
@@ -6,31 +7,26 @@
     <file location='metadata-test.odp' />
     <file location='metadata-test.odg' />
   </input>
-  <description>This is a test for the meta:printed-by element</description>
-  <scenario type='read'>
+  <description>This is a test set for the meta:printed-by element</description>
+  <scenario type='read'
+      	assertion-set='odf11-metadata-meta-printed-by' assertion='odf11-metadata-meta-printed-by-read'>
     <step>open the test document</step>
     <step>the implementation must be able to show the string "John Doe (print)"</step>
   </scenario>
-  <scenario type='write'>
+  <scenario type='write'
+      	assertion-set='odf11-metadata-meta-printed-by' assertion='odf11-metadata-meta-printed-by-write'>
     <step>open a new document</step>
     <step>insert a sample string "test" into the document</step>
     <step>print the document</step>
     <step>save the document</step>
     <step>meta:printed-by must contain your name</step>
   </scenario>
-  <scenario type='update'>
+  <scenario type='update'
+      	assertion-set='odf11-metadata-meta-printed-by' assertion='odf11-metadata-meta-printed-by-update'>
     <step>open the test document</step>
     <step>insert a sample string "test" into the document</step>
     <step>print the document</step>
     <step>save the document</step>
     <step>meta:printed-by must contain your name</step>
   </scenario>
-  <specs>
-    <docspec name='odf' version='1.1' section='3.1.8'>Printed By</docspec>
-    <docspec name='odf' version='1.2' section='3.3.2.8'>&lt;meta:printed-by&gt;</docspec>
-  </specs>
-  <eavs>
-    <eav version='1.1' eav='meta:printed-by' />
-    <eav version='1.2' eav='meta:printed-by' />
-  </eavs>
 </doctest>

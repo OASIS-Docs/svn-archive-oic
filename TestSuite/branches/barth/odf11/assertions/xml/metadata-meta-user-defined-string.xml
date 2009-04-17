@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestAssertionSet>
+	<TestAssertionSetHeader>
+		<ID>odf11-metadata-meta-user-defined-string</ID>
+		<Name>meta-user-defined-string assertion</Name>
+		<Description>Test assertions for the meta:user-defined element with type string</Description>
+		<Shared>
+			<TestAssertionParts>
+				<Target>ODF11</Target>
+				<NormativeSource>
+					<NormativeSourceReference>odf, 1.1, 3.2, User-defined Metadata</NormativeSourceReference>
+				</NormativeSource>
+				<NormativeSource>
+					<NormativeSourceReference>odf, 1.1, 16.1, Data types</NormativeSourceReference>
+				</NormativeSource>
+				<Prerequisite>The implementation supports multiple instances of this element</Prerequisite>
+			</TestAssertionParts>
+		</Shared>
+	</TestAssertionSetHeader>
+	<TestAssertion>
+		<TestAssertionID>odf11-metadata-meta-user-defined-string-read</TestAssertionID>
+		<Prerequisite>The document contains one or more non-empty meta:user-defined elements with meta:value-type attribute set to string.</Prerequisite>
+		<Predicate>The implementation displays the user defined string metadata.</Predicate>
+		<PrescriptionLevel>required</PrescriptionLevel>
+	</TestAssertion>
+	<TestAssertion>
+		<TestAssertionID>odf11-metadata-meta-user-defined-string-write</TestAssertionID>
+		<Prerequisite>A new document has been created and one or more user defined string properties have been added.</Prerequisite>
+		<Predicate>For each string property the value is stored in a separate meta:user-defined element with meta:value-type attribute set to string.</Predicate>
+		<PrescriptionLevel>required</PrescriptionLevel>
+	</TestAssertion>
+	<TestAssertion>
+		<TestAssertionID>odf11-metadata-meta-user-defined-string-update</TestAssertionID>
+		<Prerequisite>An existing document with user defined string properties has been updated and one or more user defined string properties have been updated.</Prerequisite>
+		<Predicate>The meta:user-defined elements contain the updated string properties.</Predicate>
+		<PrescriptionLevel>required</PrescriptionLevel>
+	</TestAssertion>
+</TestAssertionSet>

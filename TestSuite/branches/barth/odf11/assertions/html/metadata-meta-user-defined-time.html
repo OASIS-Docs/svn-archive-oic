@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>Test Assertion Set - odf11-metadata-meta-user-defined-time</title>
+<link rel="stylesheet" type="text/css" href="layout.css"/>
+</head>
+<body>
+<h1>Test Assertion - odf11-metadata-meta-user-defined-time</h1>
+<table>
+<tr>
+<th>ID:</th>
+<td>odf11-metadata-meta-user-defined-time</td>
+</tr>
+<tr>
+<th>Name:</th>
+<td>meta-user-defined-time assertion</td>
+</tr>
+<tr>
+<th>Description:</th>
+<td>Test assertions for the meta:user-defined element with type duration</td>
+</tr>
+</table>
+<hr/>
+<a name="#$odf11-metadata-meta-user-defined-time-readThe document contains one or more non-empty meta:user-defined elements with meta:value-type attribute set to time.The implementation displays the user defined duration metadata.required"/>
+<h2>Test Assertion</h2>
+<table>
+<tr>
+<th>ID:</th>
+<td>odf11-metadata-meta-user-defined-time-read</td>
+</tr>
+<tr>
+<th>Prerequisite:</th>
+<td>The document contains one or more non-empty meta:user-defined elements with meta:value-type attribute set to time.</td>
+</tr>
+<tr>
+<th>Predicate:</th>
+<td>The implementation displays the user defined duration metadata.</td>
+</tr>
+</table>
+<a name="#$odf11-metadata-meta-user-defined-time-writeA new document has been created and one or more user defined duration properties have been added in PyYmMdDThHmMsS format.For each duration property the value is stored in a separate meta:user-defined element in PyYmMdDThHmMsS format with meta:value-type attribute set to time.required"/>
+<h2>Test Assertion</h2>
+<table>
+<tr>
+<th>ID:</th>
+<td>odf11-metadata-meta-user-defined-time-write</td>
+</tr>
+<tr>
+<th>Prerequisite:</th>
+<td>A new document has been created and one or more user defined duration properties have been added in PyYmMdDThHmMsS format.</td>
+</tr>
+<tr>
+<th>Predicate:</th>
+<td>For each duration property the value is stored in a separate meta:user-defined element in PyYmMdDThHmMsS format with meta:value-type attribute set to time.</td>
+</tr>
+</table>
+<a name="#$odf11-metadata-meta-user-defined-time-updateAn existing document with user defined duration properties has been updated and one or more user defined duration properties have been updated.The meta:user-defined elements contain the updated duration properties in PyYmMdDThHmMsS format.required"/>
+<h2>Test Assertion</h2>
+<table>
+<tr>
+<th>ID:</th>
+<td>odf11-metadata-meta-user-defined-time-update</td>
+</tr>
+<tr>
+<th>Prerequisite:</th>
+<td>An existing document with user defined duration properties has been updated and one or more user defined duration properties have been updated.</td>
+</tr>
+<tr>
+<th>Predicate:</th>
+<td>The meta:user-defined elements contain the updated duration properties in PyYmMdDThHmMsS format.</td>
+</tr>
+</table>
+<hr/>
+<hr/>2009 Copyright OASIS OIC TC<br/>SVN $Id$</body>
+</html>

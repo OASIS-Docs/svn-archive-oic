@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <doctest name='metadata-meta-keyword'>
   <author email='bart.hanssens@fedict.be'>Bart Hanssens</author>
   <input>
@@ -6,30 +7,25 @@
     <file location='metadata-test.odp' />
     <file location='metadata-test.odg' />
   </input>
-  <description>This is a test for the meta:keyword element</description>
-  <scenario type='read'>
+  <description>This is a test set for the meta:keyword element</description>
+  <scenario type='read'
+    	assertion-set='odf11-metadata-meta-keyword' assertion='odf11-metadata-meta-keyword-read'>
     <step>open the test document</step>
     <step>the implementation must be able to show the 4 keywords "ODF", "OASIS", "OIC TC", "test"</step>
   </scenario>
-  <scenario type='write'>
+  <scenario type='write'
+      	assertion-set='odf11-metadata-meta-keyword' assertion='odf11-metadata-meta-keyword-write'>
     <step>open a new document</step>
     <step>use the implementation to add a new keyword "New keyword"</step>
     <step>save the document</step>
     <step>meta:keyword must contain the string "New keyword"</step>
   </scenario>
-  <scenario type='update'>
+  <scenario type='update'
+      	assertion-set='odf11-metadata-meta-keyword' assertion='odf11-metadata-meta-keyword-update'>
     <step>open the test document</step>
     <step>use the implementation to change the keyword "test" to "Updated keyword"</step>
     <step>use the implementation to add a new keyword "New keyword"</step>
     <step>save the document</step>
     <step>5 meta:keyword must be present and contain the strings "ODF", "OASIS", "OIC TC", "Updated keyword", "New keyword" respectively</step>
   </scenario>
-  <specs>
-    <docspec name='odf' version='1.1' section='3.1.5'>Keywords</docspec>
-    <docspec name='odf' version='1.2' section='3.3.2.5'>&lt;meta:keyword&gt;</docspec>
-  </specs>
-  <eavs>
-    <eav version='1.1' eav='meta:keyword' />
-    <eav version='1.2' eav='meta:keyword' />
-  </eavs>
 </doctest>

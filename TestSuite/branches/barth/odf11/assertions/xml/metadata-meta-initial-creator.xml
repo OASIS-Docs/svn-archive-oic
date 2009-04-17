@@ -2,7 +2,7 @@
 <TestAssertionSet>
 	<TestAssertionSetHeader>
 		<ID>odf11-metadata-meta-initial-creator</ID>
-		<Name>dc-creator assertion</Name>
+		<Name>meta-initial-creator assertion</Name>
 		<Description>Test assertions for the meta:initial-creator element</Description>
 		<Shared>
 			<TestAssertionParts>
