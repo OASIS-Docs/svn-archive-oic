@@ -1,4 +1,4 @@
-## construction-wiki.txt 0.07        UTF-8                     dh:2009-04-16
+## construction-wiki.txt 0.09        UTF-8                     dh:2009-04-18
 ##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##                  SPECIFICATION ANALYSIS CONSTRUCTION PAGE
@@ -7,13 +7,13 @@
 ## This is the main narrative page for the Specification Analysis Construc-
 ## tion description on the OIC Wiki.
 ##
-## The latest wiki page based on this wikiText is at
+##  * The latest wiki page based on this WikiText is at
 ##     <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
-## This page is maintained in the OIC Subversion (SVN) Repository in folder
+##  * This page is maintained in the OIC Subversion (SVN) Repository in
+##    folder
 ##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/>
-## This page was brought under SVN management by incorporating a comment
-## wrapper based on Bare Wiki Template 0.06, at the time at
-## <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/bare-wiki-template.txt>
+##  * This page conforms to Specification-Extract Template 0.02 at
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/specification-template.txt>
 ##
 ## WARNING: There is no automatic synchronization between the wiki page,
 ##    which can be edited directly, and the SVN page, which can be edited
@@ -24,24 +24,10 @@
 
 
  * [wiki:self:SpecAnalysis Specification Analysis]
-
-   .
-
-   . [wiki:self:SpecAnalysis/What What Is OIC Specification Analysis?]
-
-   . '''Working with Specification Analysis'''
-     . [wiki:self:SpecAnalysis/Usage Use the Specification Analysis]
-     . [wiki:self:SpecAnalysis/Commenting Comment on Specification Analysis]
-     . [wiki:self:SpecAnalysis/Standardization Comment on and Contribute to Standards for OpenDocument Format]
-     . [wiki:self:SpecAnalysis/Participation Participate in Specification Analysis Discussions]
-     . [wiki:self:SpecAnalysis/Contribution Contribute Specification Analysis Content]
+   . Working with Specification Analysis
      . '''[wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki]''' (this page)
        . [wiki:self:SpecAnalysis/Construction/templates templates]
-     . [wiki:self:SpecAnalysis/Discussion Discussion of Specification Analysis]
 
-   .
-
-   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Specification Analysis]
 
 [[Anchor(Construction)]][#Construction §]
 = Construction of the Specification Analysis Wiki =
@@ -72,8 +58,12 @@
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.09 2009-04-18-18:59 Conform to Specification-Extract Template 0.02
+## 0.08 2009-04-18-13:30 Adjust nesting and style of the Discussion entry in
+##      the top-level outline
 ## 0.07 2009-04-16-16:14 Make consistent with Bare WIki Template 0.06
-## 0.06 2009-04-11-12:17 Add the "What Is OIC Specification Analysis" to the context.  Update the footer to bare-wiki-template 0.05.
+## 0.06 2009-04-11-12:17 Add the "What Is OIC Specification Analysis" to the
+##      context.  Update the footer to bare-wiki-template 0.05.
 ## 0.05 2009-04-10-23:31 Correct the extension of the URL for this page and
 ##      reflect the template adjustment.
 ## 0.04 2009-04-10-18:33 Adjust the Context at the top of the page to use
@@ -87,5 +77,6 @@
 ##      Includes tips on the structure being developed
 ##
 ##      $Id$
+##
 ##                    ### end of construction-wiki.txt ###
 

@@ -1,0 +1,47 @@
+# 1.txt 0.00                         UTF-8                     dh:2009-04-18
+#---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+
+                        Chapter 1, Introduction ANALYSIS
+                        ################################
+
+This folder corresponds to the OIC Wiki SpecAnalysis/1.1/1 page, the top of
+the expansion for OASIS OpenDocument 1.1 Standard Chapter 1, Introduction.
+
+ * This material is maintained in the OIC SVN SpecAnalysis project
+   repository at
+   <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/>.
+
+ * The Specification Analysis Wiki page corresponding to this folder is at
+   <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/1>.
+
+CONTENT
+
+             1.txt  this description file
+
+    1.1-1-wiki.txt  a copy of the wiki page for off-line editing and
+                    development.  See the SpecAnalysis level for guidance.
+                    This page includes the Chapter 1 glue material and the
+                    first two introductory sections.
+
+XXX: When making off-line edits to the wiki content via this structure, be
+     careful to follow the guidelines found via the SpecAnalysis folder.
+
+TODO:
+ * Add section 1.3 on Namespaces so we can refer to it from other sections
+   and their discussions.
+ * Add Section 1.4 So we can get started stitching the schema together and
+   working on cross-references among schema-fragments.
+ * Add section 1.7 because of its relevance to document structure.
+ * Then add Section 1.5 because it also comes up around our ability to make
+   test assertions and what is permissible for prescription levels and normative sources.
+ * That leaves 1.6 and we are done with Chapter 1.
+ * Make redirects for sections 1.1 and 1.2.
+ * Fill in the reference to the ISO/IEC Procedures in section 1.2
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+0.00 2009-04-18-20:48 Create initial skeleton for Chapter 1 material.
+
+     $Id$
+
+                         ### end of 1.txt ###

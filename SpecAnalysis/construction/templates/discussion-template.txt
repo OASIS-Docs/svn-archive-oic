@@ -1,4 +1,4 @@
-## discussion-template.txt 0.00      UTF-8                     dh:2009-04-16
+## discussion-template.txt 0.01      UTF-8                     dh:2009-04-18
 ##
 ##         TEMPLATE FOR SPECIFICATION ANALYSIS WIKI DISCUSSION PAGES
 ##         #########################################################
@@ -14,7 +14,7 @@
 ##     <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction/templates/wiki-discussion>.
 ##  * This page is maintained in the OIC Subversion (SVN) Repository in folder
 ##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/>
-##  * This page customizes discusson-template version 0.00 at
+##  * This page customizes discusson-template version 0.01 at
 ##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/discussion-template.txt>
 ##
 ## WARNING: There is no automatic synchronization between the wiki page,
@@ -47,18 +47,19 @@ Here are other sections that contain material on which this material will depend
  * In section [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki]
    * [wiki:self:SpecAnalysis/Construction/templates templates]
      * [wiki:self:SpecAnalysis/Construction/templates/bare-wiki Bare Wiki Template]
-   . Other construction-related information on the formatting and maintenance of Specification Analysis Wiki content
+ . - and additional material there on the formatting and maintenance of Specification Analysis Wiki content
+ .
  * In typical sections such as
    * ODF 1.1 Chapter [wiki:self:SpecAnalysis/1.1/17 17 Packages]
    * ODF 1.1 [wiki:self:SpecAnalysis/1.1/B Appendix B. References]
-   . for the treatment of context between the specification-content page and the associated discussion page
-   . for general typography, format, and organization of discussions
+ . - for treatment of context between the specification-content page and the associated discussion page
+ . - for general typography, format, and organization of discussions
 
 
 [[Anchor(dDiscussion-topics)]][#dDiscussion-topics §]
 = Discussion Topics =
 
-''This is where discussion topics are enumerated, each having bulleted comment items that are contributed on behalf of the analysis.''
+''This is where discussion topics are enumerated, each having bulleted comment items that are contributed on behalf of the discussion and alignment on an analysis.''
 
 [[Anchor(dDiscussion-t1)]][#dDiscussion-t1 §]
 == 1. Customization of the Discussion-Page Template ==
@@ -67,7 +68,9 @@ Here are other sections that contain material on which this material will depend
 
  * The page-footer information about where the page is maintained is customized to reflect the location of the new discussion page on the OIC SVN Specification Analysis project repository.  -- ["orcmid"] [[DateTime(2009-04-17T03:00:40Z)]]
 
- * The visible parts in the body of this page are replaced by appropriate versions applicable to the discussion.
+ * The visible parts in the body of this page are replaced by appropriate versions applicable to the discussion:
+
+   .
 
    * [#dDiscussion-context Context] is customized to provide context for the new discussion page in its Wiki location.
 
@@ -81,6 +84,9 @@ Here are other sections that contain material on which this material will depend
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.01 2009-04-18-13:05 Adjust Text
+##      When synchronizing 0.00 with the wiki, review, correct, and adjust
+##      the text to work better
 ## 0.00 2009-04-16-19:59 Create Initial Template
 ##      The SpecAnalysis-discussion.txt 1.09 page is customized for use as
 ##      as an initial template, with additional inspiration from the

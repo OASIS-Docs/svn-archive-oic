@@ -1,14 +1,19 @@
-## wiki.txt 1.03                     UTF-8                     dh:2009-03-20
+## 1.1-wiki.txt 1.04                 UTF-8                     dh:2009-04-18
+##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##                  ODF 1.1 SPECIFICATION ANALYSIS OIC WIKI
 ##                  #######################################
 ##
-## This wiki-format text file is the off-line source of content for the OIC
-## Wiki page found at
+## This WikiText file is the off-line source of content for the overall
+## organization page of the ODF 1.1 Specification hypertext extraction on
+## the OIC Specification Analysis Wiki.
+##
+## The latest wiki page based on this wikiText is at
 ##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1>.
-## This page is maintained in the OIC SubVersion (SVN) Repository in folder
-##     <http://tools.oasis-open.org/version-control/svn/oic
-##               /SpecAnalysis/1.1/>
+## This page is maintained in the OIC Subversion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/>
+## This page was created by customizing text-file template version 0.06 at
+## <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/bare-wiki-template.txt>
 ##
 ## WARNING: There is no automatic synchronization between the wiki page,
 ##    which can be edited directly, and the SVN page, which can be edited
@@ -66,10 +71,12 @@
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1.1-wiki.txt 1.1-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/ SpecAnalysis/1.1] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1.1-wiki.txt 1.1-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/ SpecAnalysis/1.1] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
+       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.04 2009-04-18-14:08 Align with Bare Wiki Template 0.06
 ## 1.03 2009-03-20-09:29 Rename to 1.1-wiki.txt as part of having more
 ##      context in the names of these files while working on them.
 ## 1.02 2009-03-17-14:41 Add Context top-of-page matching other pages.
@@ -78,4 +85,5 @@
 ##      sub-structure defined.
 ##
 ##      $Id$
+##
 ##                       ### end of 1.1-wiki.txt ###

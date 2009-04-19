@@ -1,14 +1,18 @@
-## 1.1-17-wiki.txt 1.05              UTF-8                     dh:2009-03-20
+## 1.1-17-wiki.txt 1.09              UTF-8                     dh:2009-04-18
 ##
 ##                        ODF 1.1 CHAPTER 17 PACKAGES
 ##                        ###########################
 ##
-## This wiki-format text file is the off-line source of content for the OIC
-## Wiki page found at
+## This WikiText page is the off-line source of content for the OIC
+## Specification Analysis Wiki page corresponding to the top level of
+## OF 1.1 Chapter 17, Packages.
+##
+##  * The latest wiki page based on this WikiText is at
 ##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17>.
-## This page is maintained in the OIC SubVersion (SVN) Repository in folder
-##     <http://tools.oasis-open.org/version-control/svn/oic
-##               /SpecAnalysis/1.1/17/>
+##  * This page is maintained in the OIC Subversion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/>
+##  * This page conforms to Specification-Extract Template 0.02 at
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/specification-template.txt>
 ##
 ## WARNING: There is no automatic synchronization between the wiki page,
 ##    which can be edited directly, and the SVN page, which can be edited
@@ -35,10 +39,10 @@
 [[Anchor(a17-p1)]][#a17-p1 ¶] This Chapter describes the package format that optionally can be used in Open''''''Document.  It contains the following sections:
 
  . [[Anchor(a17-p2i1)]][#a17-p2i1 ●] [#a17.1 Introduction]
- . [[Anchor(a17-p2i2)]][#a17-p2i2 ●] [wiki:self:/2 Zip File Structure]
- . [[Anchor(a17-p2i3)]][#a17-p2i3 ●] [wiki:self:/3 Encryption]
- . [[Anchor(a17-p2i4)]][#a17-p2i4 ●] [wiki:self:/6 Preview Image]
- . [[Anchor(a17-p2i5)]][#a17-p2i5 ●] [wiki:self:/7 Manifest File]
+ . [[Anchor(a17-p2i2)]][#a17-p2i2 ●] [wiki:self:/17.2 Zip File Structure]
+ . [[Anchor(a17-p2i3)]][#a17-p2i3 ●] [wiki:self:/17.3 Encryption]
+ . [[Anchor(a17-p2i4)]][#a17-p2i4 ●] [wiki:self:/17.6 Preview Image]
+ . [[Anchor(a17-p2i5)]][#a17-p2i5 ●] [wiki:self:/17.7 Manifest File]
 
 [[Anchor(a17.1)]][#a17.1 §]
 == 17.1 Introduction ==
@@ -54,7 +58,7 @@
 ----
 Continue to
  . [#a17.1 17.1 Introduction] (here)
- . '''[wiki:self:/2 17.2 Zip File Structure]''' (next)
+ . '''[wiki:self:/17.2 17.2 Zip File Structure]''' (next)
  . [wiki:self:/17.3 17.3 Encryption]
  . [wiki:self:/17.4 17.4 MIME Type Stream]
  . [wiki:self:/17.5 17.5 Usage of IRIs Within Packages]
@@ -62,10 +66,18 @@ Continue to
  . [wiki:self:/17.7 17.7 Manifest File]
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/1.1-17-wiki.txt 1.1-17-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/ SpecAnalysis/1.1/17/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/1.1-17-wiki.txt 1.1-17-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/ SpecAnalysis/1.1/17/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
+       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.09 2009-04-18-20:51 Correct lingering references to the old sub-pages.
+## 1.08 2009-04-18-19:16 Identify conformance to Specification-Extract
+##      Template 0.02
+## 1.07 2009-04-18-15:55 Correct 17.2 continuation link to avoid the
+##      redirection
+## 1.06 2009-04-18-15:12 Align with specification-template 0.01, making this
+##      an useful model for Chapter-level specification extracts.
 ## 1.05 2009-03-20-10:49 Rename from wiki.txt to 1.1-17-wiki.txt
 ## 1.04 2009-03-17-15:18 Remove Sample Manifest from this level, and
 ##      rename the sub-folders to match up with the SVN names.  Add standard
@@ -79,4 +91,5 @@ Continue to
 ##      use of anchors.
 ##
 ##      $Id$
+##
 ##                     ### end of 1.1-17-wiki.txt ###

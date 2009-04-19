@@ -1,4 +1,4 @@
-# 17.txt 1.33                        UTF-8                     dh:2009-03-20
+# 17.txt 1.35                        UTF-8                     dh:2009-04-18
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                        Chapter 17, Packages ANALYSIS
@@ -93,18 +93,19 @@ TODO:
     inspection and extraction of material in ODF packages, and in the
     document forensics -- analysis and trouble-shooting -- of ODF documents
     represented in packages.
-  * The wiki link to 17.7 is broken on the Sample Manifest Page.  Correct it
-    on the moved version.
   * Move items that apply to lower level sections to the description pages
     for management of those sections, as they are created and populated.
   * Once there is a clean chapter on the wiki, start reviewing these
     description pages for TODO items to implement next.
-  * Before switching the Chapter 17 page to index into the 17.x folders,
-    review all of the to-be-obsoleted pages and make sure they do not have
-    any edits that need to be merged.  Mark each of them as obsolete and link/redirect to the new location.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.35 2009-04-18-20:57 Touch up 1.1-17-wiki one more time to eliminate the
+     references to obsolete sub-pages in the bulleted list at the top of the
+     chapter.
+1.34 2009-04-18-15:20 Adjust 1.1-17-wiki.txt to specification-extract
+     template but retain the emphasis that works best with only the sections
+     covered bolded.  Review ToDo items.
 1.33 2009-03-20-15:11 Synchronize all changes to the wiki so that cross-
      references from the refactored pages will land on the correct material.
 1.32 2009-03-20-14:59 Refresh all of 17.5, 17.6, and 17.7 material to follow
@@ -198,5 +199,6 @@ TODO:
 1.00 2009-01-17-20:01 Experimenting with hierarchical up-links to preserve
      context.
 
-#    $Id$
-#                        ### end of 17.txt ###
+     $Id$
+
+                         ### end of 17.txt ###

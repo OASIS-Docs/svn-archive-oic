@@ -1,4 +1,4 @@
-# construction.txt 0.04              UTF-8                     dh:2009-04-16
+# construction.txt 0.05              UTF-8                     dh:2009-04-18
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                   OIF SPECIFICATION ANALYSIS CONSTRUCTION
@@ -74,6 +74,8 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.05 2009-04-18-19:03 Conform all content here to the Specification-
+     Extract Template 0.02
 0.04 2009-04-16-16:21 Update Template Usage
      The template.txt heading layout is followed along with other cleanups
      here.  The WikiText is updated to reflect Bare Wiki Template 0.06.

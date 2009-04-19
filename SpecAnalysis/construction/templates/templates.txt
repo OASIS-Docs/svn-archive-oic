@@ -1,4 +1,4 @@
-# templates.txt 0.10                 UTF-8                     dh:2009-04-16
+# templates.txt 0.12                 UTF-8                     dh:2009-04-18
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                       OIC SPECIFICATION-ANALYSIS TEMPLATES
@@ -83,11 +83,19 @@ TODO:
   * Provide guidance to the naming of wiki templates, the naming of the
     SVN pages, the naming of wiki pages, and naming of wikiText pages as SVN
     files.
-  * After this section wiki pages are updated and the SVN Commits are done
-    for this section, update the wiki pages with the post-commitment forms.
+  * Explain what the SVN-Wiki synchronization is and how it is done.  Also,
+    describe how out-of-synchronization changes are signalled by restoring
+    the plain $-surrounded Id keyword.
+  * The specification-template.txt should include a list and links to
+    exemplars and construction guidance on text-structure, permalinks,
+    paragraphs, lists, diagrams, tables, schema fragments, and links to
+    discussion and other cross-referenced material.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.12 2009-04-18-18:53 Revamped templates and pages here to conform to them
+0.11 2009-04-18-13:03 Synchronize SVN-Wiki and also adjust the text of some
+     templates.
 0.10 2009-04-16-21:14 Add the specification-template.txt and reflect it in
      templates-wiki.txt
 0.09 2009-04-16-20:12 Add the discussion-template.txt and reflect it in

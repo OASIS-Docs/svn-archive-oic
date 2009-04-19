@@ -1,4 +1,4 @@
-## SpecAnalysis-discussion.txt 1.09  UTF-8                     dh:2009-04-16
+## SpecAnalysis-discussion.txt 1.10  UTF-8                     dh:2009-04-18
 ##
 ##         DISCUSSION: Specification Analysis on the OIC TC Wiki
 ##         #####################################################
@@ -35,7 +35,7 @@
      . [wiki:self:SpecAnalysis/Participation Participate in Specification Analysis Discussions]
      . [wiki:self:SpecAnalysis/Contribution Contribute Specification Analysis Content]
      . [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki]
-     . '''[wiki:self:SpecAnalysis/Discussion Discussion of Specification Analysis]''' (this page)
+   . '''''[wiki:self:SpecAnalysis/Discussion Discussion of Specification Analysis]''''' (this page)
 
    .
 
@@ -63,6 +63,7 @@ This page is a placeholder for discussions that will be introduced over time.
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.10 2009-04-18-13:35 Adjust style of Discussion topic in context outline
 ## 1.09 2009-04-16-16:46 Align with Bare Wiki Template 0.06
 ## 1.08 2009-04-11-12:31 Update context and add bottom-of-page "See also."
 ## 1.07 2009-04-10-12:52 Experimental Confirmation of "-" in subfolder

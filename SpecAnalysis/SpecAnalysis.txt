@@ -1,8 +1,8 @@
-# SpecAnalysis.txt 1.15              UTF-8                     dh:2009-04-16
+# SpecAnalysis.txt 1.16              UTF-8                     dh:2009-04-18
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
-#                          ODF SPECIFICATION ANALYSIS
-#                          ##########################
+                           ODF SPECIFICATION ANALYSIS
+                           ##########################
 
 This tree provides material that parallels the OIC TC Wiki pages starting at
 <http://wiki.oasis-open.org/oic/SpecAnalysis>.  In addition to providing a
@@ -49,7 +49,10 @@ document is an example of such material.
                    off-line version or a backup of later direct edits to the
                    discussion wiki page
 
-             1.1/  Specification Analysis for the OASIS ODF 1.1 Standard.
+    construction/  Material on Construction of the Specification Analysis
+                   Wiki as well as the OIC SVN SpecAnalysis
+
+             1.1/  Specification Analysis for the OASIS ODF 1.1 Standard
 
 The main purpose of this SVN project is to retain "master" versions of the
 wiki content as well as companion materials of that content.  Content-
@@ -87,7 +90,7 @@ TODO:
     materials, such as this tree, with regard to source, usage, and being
     the work product of an OASIS Technical Committee.
   * Add material to the top Wiki+SVN SpecAnalysis level for guidance on
-    using and referencing to the material.
+    using and referencing the material.
   * Add Wiki+SVN material around commenting and contributing on
     the specification.
   * Add Wiki+SVN material on commenting and contributing to the
@@ -107,8 +110,6 @@ TODO:
   * Add information on the construction page that describes the procedure
     for synchronizing between the wiki version of a wikiText page and the
     SVN version of that page.
-  * Use the -discussion.txt page as a model for the other pages of how-to
-    information about the Specification Analysis.
   * Add enough of section 1.1 so we have sections 1.5 and 1.7 to discuss,
     along with determining what minimum legal packages and XML documents are
   * Start capturing the referenced specifications that matter for
@@ -118,15 +119,22 @@ TODO:
   * I would love to be able to link to schema fragments and from schema
     fragments back to the relevant text.  There is a limitation because the
     PRE form used for code pieces in {...} doesn't allow wiki markup.
-  * Correct the title of SpecAnalysis/Construction on the discussion page.
-  * Update the context information on the discussion page.
+    [dh:2009-04-18-13:50 I can do this by breaking up the schema fragments
+    into sub-fragments with their own perma-links and cross-references.]
   * Add a SpecAnalysis.htm hypertext-document entry here so that we can
     stitch in all of the HowTo information that is compiled under the SVN
     repository.
-
+  * Provide a path to the Chapter 3 Metadata treatment for line-up with the
+    test-assertion and test case materials being developed.
+  * Redo Emphasis on this page and down through the construction section,
+    including templates, to align with Chapter 17 style and the Chapter 17
+    Discussion style.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.16 2009-04-18-19:08 Adjust this level and the construction side to have
+     consistent style for context outline placement of discussion topics.
+     Add construction/ to Content and review ToDo items.
 1.15 2009-04-16-16:47 Adjust text and ToDo items, along with putting the
      SpecAnalysis and SpecAnalysis-discussion WikiText pages under a common
      template with its footer.  Verified that all files now have correct
@@ -163,6 +171,6 @@ TODO:
      to keep myself sane.  This file also confirms whether the desired SVN
      autoprops settings are working on my client (orcmid).
 
-#    $Id$
-#
-#                       ### end of SpecAnalysis.txt ###
+     $Id$
+
+                        ### end of SpecAnalysis.txt ###
