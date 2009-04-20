@@ -1,0 +1,109 @@
+## 1.1-1.3-wiki.txt 0.06             UTF-8                     dh:2009-04-19
+##
+##                       ODF 1.1 SECTION 1.3 NAMESPACES
+##                       ##############################
+##
+## This WikiText page is the off-line source of content for the OIC
+## Specification Analysis Wiki page that holds the extract of Section 1.3,
+## Namespaces.
+##
+##  * The latest wiki page based on this WikiText is at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/1/1.3>.
+##  * This page is maintained in the OIC Subversion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.3/>
+##  * This page conforms to Specification-Extract Template 0.02 at
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/specification-template.txt>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+ * [wiki:self:SpecAnalysis Specification Analysis]
+   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+     * [wiki:self:SpecAnalysis/1.1/1 1 Introduction]
+       * [wiki:self:SpecAnalysis/1.1/1#a1.1 1.1 Introduction]
+       * [wiki:self:SpecAnalysis/1.1/1#a1.2 1.2 Notation]
+       * '''[wiki:self:SpecAnalysis/1.1/1/1.3 1.3 Namespaces]''' (this page)
+         . ''[wiki:self:/Discussion Discussion of this Section]''
+       * [wiki:self:SpecAnalysis/1.1/1/1.4 1.4 Relax-NG Schema]
+       * [wiki:self:SpecAnalysis/1.1/1/1.5 1.5 Document Processing and Conformance]
+       * [wiki:self:SpecAnalysis/1.1/1/1.6 1.6 White-Space Processing and EOL Handling]
+       * [wiki:self:SpecAnalysis/1.1/1/1.7 1.7 MIME Types and File Name Extensions]
+
+
+
+[[Anchor(a1.3)]][#a1.3 §]
+= 1.3 Namespaces =
+
+[[Anchor(a1.3-p1)]][#a1.3-p1 ¶] Table 1 lists the namespaces that are defined by the Open''''''Document format and their default prefixes. For more information about XML namespaces, please refer to the Namespaces in XML specification [xml-names].
+
+ . [[Anchor(a1.3-t1)]][#a1.3-t1 ¶] ''Table 1: XML Namespaces defined by the Open''''''Document schema''
+||<tablestyle="width:100%" style="border-width:0">||<:>'''''Prefix'''''||<:>'''''Description'''''||<:>'''''Namespace'''''||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t1r1)]]'''[#a1.3-t1r1 ·]'''||<^>office||<^>For all common pieces of information that are not contained in another, more specific namespace.||<^>urn:oasis:names:tc:opendocument:xmlns:office:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t1r2)]]'''[#a1.3-t1r2 ·]'''||<^>meta||<^>For elements and attributes that describe meta information.||<^>urn:oasis:names:tc:opendocument:xmlns:meta:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t1r3)]]'''[#a1.3-t1r3 ·]'''||<^>config||<^>For elements and attributes that describe application specific settings.||<^>urn:oasis:names:tc:opendocument:xmlns:config:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t1r4)]]'''[#a1.3-t1r4 ·]'''||<^>text||<^>For elements and attributes that may occur within text documents and text parts of other document types, such as the contents of a spreadsheet cell.||<^>urn:oasis:names:tc:opendocument:xmlns:text:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t1r5)]]'''[#a1.3-t1r5 ·]'''||<^>table||<^>For elements and attributes that may occur within spreadsheets or within table definitions of a text document.||<^>urn:oasis:names:tc:opendocument:xmlns:table:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t1r6)]]'''[#a1.3-t1r6 ·]'''||<^>drawing||<^>For elements and attributes that describe graphic content.||<^>urn:oasis:names:tc:opendocument:xmlns:''''''drawing'''''':1.0||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t1r7)]]'''[#a1.3-t1r7 ·]'''||<^>presentation||<^>For elements and attributes that describe presentation content.||<^>urn:oasis:names:tc:opendocument:xmlns:presentation:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t1r8)]]'''[#a1.3-t1r8 ·]'''||<^>d3d||<^>For elements and attributes that describe 3D graphic content.||<^>urn:oasis:names:tc:opendocument:xmlns:dr3d:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t1r9)]]'''[#a1.3-t1r9 ·]'''||<^>anim||<^>For elements and attributes that describe animation content.||<^>urn:oasis:names:tc:opendocument:xmlns:animation:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t1r10)]]'''[#a1.3-t1r10 ·]'''||<^>chart||<^>For elements and attributes that describe chart content.||<^>urn:oasis:names:tc:opendocument:xmlns:chart:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t1r11)]]'''[#a1.3-t1r11 ·]'''||<^>form||<^>For elements and attributes that describe forms and controls.||<^>urn:oasis:names:tc:opendocument:xmlns:form:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t1r12)]]'''[#a1.3-t1r12 ·]'''||<^>script||<^>For elements and attributes that represent scripts or events.||<^>urn:oasis:names:tc:opendocument:xmlns:script:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t1r13)]]'''[#a1.3-t1r13 ·]'''||<^>style||<^>For elements and attributes that describe the style and inheritance model used by the Open''''''Document format as well as some common formatting attributes.||<^>urn:oasis:names:tc:opendocument:xmlns:style:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t1r14)]]'''[#a1.3-t1r14 ·]'''||<^>number||<^>For elements and attributes that describe data style information.||<^>urn:oasis:names:tc:opendocument:xmlns:data style:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t1r15)]]'''[#a1.3-t1r15 ·]'''||<^>manifest||<^>For elements and attribute contained in the package manifest.||<^>urn:oasis:names:tc:opendocument:xmlns:manifest:1.0||
+
+[[Anchor(a1.3-p2)]][#a1.3-p2 ¶] Table 2 lists the namespaces that are defined by the Open''''''Document format, but contain elements and attributes whose semantics are compatible to elements and attributes from other specifications.
+
+ . [[Anchor(a1.3-t2)]][#a1.3-t2 ¶] ''Table 2: XML Namespaces defined by the  Open''''''Document schema that include elements and attributes that are compatible to elements and attributes of other standards.''
+||<tablestyle="width:100%" style="border-width:0">||<:>'''''Prefix'''''||<:>'''''Description'''''||<:>'''''Namespace'''''||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t2r1)]]'''[#a1.3-t2r1 ·]'''||<^>fo||<^>For attributes that are compatible to attributes defined in [XSL].||<^>urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t2r2)]]'''[#a1.3-t2r2 ·]'''||<^>svg||<^>For elements and attributes that are compatible to elements or attributes defined in [SVG].||<^>urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t2r3)]]'''[#a1.3-t2r3 ·]'''||<^>smil||<^>For attributes that are compatible to attributes defined in [SMIL20].||<^>urn:oasis:names:tc:opendocument:xmlns:smil-compatible:1.0||
+
+[[Anchor(a1.3-p3)]][#a1.3-p3 ¶] Table 3 lists the namespaces that are imported into the Open''''''Document format and their default prefixes.
+
+ . [[Anchor(a1.3-t3)]][#a1.3-t3 ¶] ''Table 3: XML Namespaces used by the  Open''''''Document schema''
+||<tablestyle="width:100%" style="border-width:0"> ||<:>'''''Prefix'''''||<:>'''''Description'''''||<:>'''''Namespace'''''||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t3r1)]]'''[#a1.3-t3r1 ·]'''||<^>dc||<^>The Dublin Core Namespace (see [DCMI]).||<^>ht''''''tp://purl.org/dc/elements/1.1/||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t3r2)]]'''[#a1.3-t3r2 ·]'''||<^>xlink||<^>The XLink namespace (see [XLink]).||<^>ht''''''tp://www.w3.org/1999/xlink||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t3r3)]]'''[#a1.3-t3r3 ·]'''||<^>math||<^>MathML Namespace (see [MathML])||<^>ht''''''tp://www.w3.org/1998/Math/MathML||
+||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a1.3-t3r4)]]'''[#a1.3-t3r4 ·]'''||<^>xforms||<^>The XForms namespace (see [XForms]).||<^>ht''''''tp://www.w3.org/2002/xforms||
+
+
+
+----
+Continue to
+ . [wiki:self:SpecAnalysis/1.1/1#a1.1 1.1 Introduction]
+ . [wiki:self:SpecAnalysis/1.1/1#a1.2 1.2 Notation]
+ . [wiki:self:SpecAnalysis/1.1/1/1.3 1.3 Namespaces] (here)
+ . '''[wiki:self:SpecAnalysis/1.1/1/1.4 1.4 Relax-NG Schema]''' (next)
+ . [wiki:self:SpecAnalysis/1.1/1/1.5 1.5 Document Processing and Conformance]
+ . [wiki:self:SpecAnalysis/1.1/1/1.6 1.6 White-Space Processing and EOL Handling]
+ . [wiki:self:SpecAnalysis/1.1/1/1.7 1.7 MIME Types and File Name Extensions]
+
+
+----
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.3/1.1-1.3-wiki.txt 1.1-1.3-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.3/ SpecAnalysis/1.1/1/1.3/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
+       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 0.06 2009-04-19-20:48 Change Table 1 to use the new permalink layout,
+##      completing introduction of the new format.
+## 0.05 2009-04-19-20:34 Change Table 2 to use the new permalink layout.
+## 0.04 2009-04-19-20:24 Experiment move of Table 3 Row permalinks in
+##      front of the Prefix column.
+## 0.03 2009-04-19-18:59 Complete layout of Table 3
+## 0.02 2009-04-19-18:44 Complete layout of Table 2
+## 0.01 2009-04-19-18:06 Complete layout of Table 1
+## 0.00 2009-04-19-17:27 Create trial section content to confirm that table
+##      layout is working.
+##
+##      $Id$
+##
+##                     ### end of 1.1-1.3-wiki.txt ###

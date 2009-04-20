@@ -1,4 +1,4 @@
-# 1.1.txt 1.06                       UTF-8                     dh:2009-03-20
+# 1.1.txt 1.07                       UTF-8                     dh:2009-04-19
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                            SpecAnalysis/1.1 SUBTREE
@@ -20,6 +20,10 @@ This tree is located at
      1.1-wiki.txt  a copy of the wiki page for off-line editing and
                    development.  See the SpecAnalysis level for guidance.
 
+               1/  Chatper 1, Introduction
+               2/  Chapter 2, Document Structure
+               3/  Chapter 3, Metadata Elements
+
               17/  Chapter 17, Packages
 
                B/  Appendix B, References
@@ -37,9 +41,21 @@ TODO:
   * Provide the Original Sources section content.
   * Complete providing the basis on which this is an allowed usage of the
     specification.
+  * Add Chapter 16 Next so that Schema Tie-in to Datatypes can be set up
+    for cross-reference from other sections.
+  * Create opportunistic approach to paving the top levels of additional
+    sections, based on when they come under scrutiny as part of test
+    assertions and test cases as well as application scenarios.
+  * Add Appendix C on MIME Types and File Extensions for its relevance to
+    Document Structure and to Packages
+  * Check the title for Appendix A - Suffix seems like the wrong term
+  * Chapters 4-5 (Text) and 14-15 (Styles and Formatting) would appear to
+    be the next important ones to have top-level coverage for selective
+    deepening
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.07 2009-04-19-11:17 Add Chapters 1-3 and review ToDo List
 1.06 2009-03-20-09:31 Rename wiki.txt to 1.1-wiki.txt
 1.05 2009-03-17-14:36 Update this page and the wiki.txt page to cross-
      couple with this SVN folder.

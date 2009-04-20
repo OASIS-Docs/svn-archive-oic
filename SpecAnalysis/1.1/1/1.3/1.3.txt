@@ -1,0 +1,40 @@
+# 1.3.txt 0.00                       UTF-8                     dh:2009-04-19
+#---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+
+                        Section 1.3, Namespaces ANALYSIS
+                        ################################
+
+This folder corresponds to the OIC Wiki SpecAnalysis/1.1/1/1.3 page, the expansion for OASIS OpenDocument 1.1 Standard Section 1.3, Namespaces.
+
+ * This material is maintained in the OIC SVN SpecAnalysis project
+   repository at
+   <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.3/>.
+
+ * The Specification Analysis Wiki page corresponding to this folder is at
+   <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/1/1.3>.
+
+CONTENT
+
+           1.3.txt  this description file
+
+  1.1-1.3-wiki.txt  a copy of the wiki page for off-line editing and
+                    development.  See the SpecAnalysis level for guidance.
+                    This page includes the Section 1.3 content.
+
+XXX: When making off-line edits to the wiki content via this structure, be
+     careful to follow the guidelines found via the SpecAnalysis folder.
+
+TODO:
+ * Link to [name-spaces] in the Bibliographic References.
+ * Link to the references in Table 2 and Table 3 in the Bibliographic
+   References.
+ * See if there is a way to shrink the permalink column to minimum, allowing
+   the visible part to be the same width for each of the three tables.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+0.00 2009-04-19-20:52 Create initial draft of the section 1.3 material.
+
+     $Id$
+
+                         ### end of 1.3.txt ###
