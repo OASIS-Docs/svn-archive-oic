@@ -4,7 +4,7 @@
  *
  * Requires Groovy 1.6 and Java SE 6
  *
- * 2009-04-12 Bart Hanssens, Fedict
+ * 2009-04-20 Bart Hanssens, Fedict
  * For the OASIS OIC TC
  * EUPL v1.1
  */
@@ -62,20 +62,24 @@ def addZipDir(zip, dir) {
 
 /* "main" */
 
-def docdir = new File("documents");
-def assertdir = new File("assertions");
-def scenariodir = new File("scenarios");
-def resultdir = new File("results");
+def odfver = ["odf11", "odf12"];
 
-// (over)write zip into current directory
-def today = new Date().format("yyyy-MM-dd");
-def zip = new File("svn-testsuite-" + today + ".zip");
-println "Writing " + zip;
+odfver.each { ver ->
+	def docdir = new File(ver, "documents");
+	def assertdir = new File(ver, "assertions");
+	def scenariodir = new File(ver, "scenarios");
+	def resultdir = new File(ver, "results");
 
-def zipout = new ZipOutputStream(
+	// (over)write zip into current directory
+	def today = new Date().format("yyyy-MM-dd");
+	def zip = new File("svn-" + ver + "-testsuite-" + today + ".zip");
+	println "Writing " + zip;
+
+	def zipout = new ZipOutputStream(
 				new BufferedOutputStream(new FileOutputStream(zip)));
-addZipDir(zipout, docdir);
-addZipDir(zipout, assertdir);
-addZipDir(zipout, scenariodir);
-addZipDir(zipout, resultdir);
-zipout.close();
+	addZipDir(zipout, docdir);
+	addZipDir(zipout, assertdir);
+	addZipDir(zipout, scenariodir);
+	addZipDir(zipout, resultdir);
+	zipout.close();
+}
