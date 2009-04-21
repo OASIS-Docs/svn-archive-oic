@@ -3,7 +3,7 @@
 <!-- 
    Converts an Test Assertion XML file to an (X)HTML file
 
-	2009-04-16, Bart Hanssens, Fedict
+	2009-04-21, Bart Hanssens, Fedict
 	For the OASIS OIC TC and OASIS TAG TC
 	EUPL v1.1
 -->
@@ -182,7 +182,9 @@
 		<tr><th>Description:</th>
 			<td><xsl:value-of select="."/></td></tr>		
 	</xsl:for-each>
-
+	
+	<xsl:apply-templates />
+	
 	</table>
 	<hr/>
 
