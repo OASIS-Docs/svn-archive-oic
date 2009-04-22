@@ -6,6 +6,8 @@
 </head>
 <body>
 <h1>Test Assertion - odf11-metadata-dc-subject</h1>
+<div class="header">
+<h2>General Info</h2>
 <table>
 <tr>
 <th>ID:</th>
@@ -18,7 +20,9 @@
 <tr>
 <th>Description:</th>
 <td>Test assertions for the dc:subject element</td>
-</tr>odf11-metadata-dc-subjectdc-subject assertionTest assertions for the dc:subject element<h2>Shared</h2>
+</tr>
+</table>
+<h2>Shared Parts</h2>
 <table>
 <tr>
 <th>Target:</th>
@@ -37,10 +41,9 @@
 <td>The implementation supports this element</td>
 </tr>
 </table>
-<hr/>
-</table>
-<hr/>
-<a name="#$odf11-metadata-dc-subject-readThe document contains a non-empty dc:subject element.The implementation displays the subject of the document.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-dc-subject-read"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -55,8 +58,14 @@
 <th>Predicate:</th>
 <td>The implementation displays the subject of the document.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
-<a name="#$odf11-metadata-dc-subject-writeA new document has been created and saved.The user has provided a subject.The dc:subject element contains the subject provided by the user.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-dc-subject-write"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -75,8 +84,14 @@
 <th>Predicate:</th>
 <td>The dc:subject element contains the subject provided by the user.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
-<a name="#$odf11-metadata-dc-subject-updateThe subject of an existing document has been updated and the document has been saved.The document contains only one dc:subject element and it contains the new subject.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-dc-subject-update"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -91,7 +106,12 @@
 <th>Predicate:</th>
 <td>The document contains only one dc:subject element and it contains the new subject.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
+</div>
 <hr/>
 <hr/>2009 Copyright OASIS OIC TC<br/>SVN $Id$</body>
 </html>

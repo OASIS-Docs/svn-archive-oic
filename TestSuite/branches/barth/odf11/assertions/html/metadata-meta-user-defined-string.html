@@ -6,6 +6,8 @@
 </head>
 <body>
 <h1>Test Assertion - odf11-metadata-meta-user-defined-string</h1>
+<div class="header">
+<h2>General Info</h2>
 <table>
 <tr>
 <th>ID:</th>
@@ -18,7 +20,9 @@
 <tr>
 <th>Description:</th>
 <td>Test assertions for the meta:user-defined element with type string</td>
-</tr>odf11-metadata-meta-user-defined-stringmeta-user-defined-string assertionTest assertions for the meta:user-defined element with type string<h2>Shared</h2>
+</tr>
+</table>
+<h2>Shared Parts</h2>
 <table>
 <tr>
 <th>Target:</th>
@@ -37,10 +41,9 @@
 <td>The implementation supports multiple instances of this element</td>
 </tr>
 </table>
-<hr/>
-</table>
-<hr/>
-<a name="#$odf11-metadata-meta-user-defined-string-readThe document contains one or more non-empty meta:user-defined elements with meta:value-type attribute set to string.The implementation displays the user defined string metadata.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-meta-user-defined-string-read"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -55,8 +58,14 @@
 <th>Predicate:</th>
 <td>The implementation displays the user defined string metadata.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
-<a name="#$odf11-metadata-meta-user-defined-string-writeA new document has been created and one or more user defined string properties have been added.For each string property the value is stored in a separate meta:user-defined element with meta:value-type attribute set to string.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-meta-user-defined-string-write"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -71,8 +80,14 @@
 <th>Predicate:</th>
 <td>For each string property the value is stored in a separate meta:user-defined element with meta:value-type attribute set to string.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
-<a name="#$odf11-metadata-meta-user-defined-string-updateAn existing document with user defined string properties has been updated and one or more user defined string properties have been updated.The meta:user-defined elements contain the updated string properties.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-meta-user-defined-string-update"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -87,7 +102,12 @@
 <th>Predicate:</th>
 <td>The meta:user-defined elements contain the updated string properties.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
+</div>
 <hr/>
 <hr/>2009 Copyright OASIS OIC TC<br/>SVN $Id$</body>
 </html>

@@ -6,6 +6,8 @@
 </head>
 <body>
 <h1>Test Assertion - odf11-metadata-meta-printed-by</h1>
+<div class="header">
+<h2>General Info</h2>
 <table>
 <tr>
 <th>ID:</th>
@@ -18,7 +20,9 @@
 <tr>
 <th>Description:</th>
 <td>Test assertions for the meta:printed-by element</td>
-</tr>odf11-metadata-meta-printed-bymeta-printed-by assertionTest assertions for the meta:printed-by element<h2>Shared</h2>
+</tr>
+</table>
+<h2>Shared Parts</h2>
 <table>
 <tr>
 <th>Target:</th>
@@ -33,10 +37,9 @@
 <td>The implementation supports this element</td>
 </tr>
 </table>
-<hr/>
-</table>
-<hr/>
-<a name="#$odf11-metadata-meta-printed-by-readThe document contains a non-empty meta:printed-by element.The implementation displays the name of the person who printed the document.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-meta-printed-by-read"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -51,8 +54,14 @@
 <th>Predicate:</th>
 <td>The implementation displays the name of the person who printed the document.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
-<a name="#$odf11-metadata-meta-printed-by-writeA new document has been created, printed and saved.The meta:printed-by element contains the name of the person who printed the document.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-meta-printed-by-write"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -67,8 +76,14 @@
 <th>Predicate:</th>
 <td>The meta:printed-by element contains the name of the person who printed the document.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
-<a name="#$odf11-metadata-meta-printed-by-updateAn existing document has been updated, printed and saved by several persons.The meta:printed-by element contains the name of the person who last printed the document.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-meta-printed-by-update"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -83,7 +98,12 @@
 <th>Predicate:</th>
 <td>The meta:printed-by element contains the name of the person who last printed the document.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
+</div>
 <hr/>
 <hr/>2009 Copyright OASIS OIC TC<br/>SVN $Id$</body>
 </html>

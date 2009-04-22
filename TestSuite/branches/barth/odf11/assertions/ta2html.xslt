@@ -19,7 +19,8 @@
 </xsl:variable>
 
 
-<!-- details per spec -->
+<!-- Details per spec -->
+<!-- NOT USED YET
 <xsl:template name="odfspecdetails">
 	<xsl:param name="version"/>
 	<xsl:param name="sections"/>
@@ -45,85 +46,81 @@
 	</xsl:for-each>
 	</ul>
 </xsl:template>
+-->
 
 
-<xsl:template name="testasserts">
-	<table>
-	
-	<xsl:if test="TestAssertionID">
-		<tr><th>ID:</th>
-			<td><xsl:value-of select="TestAssertionID"/></td></tr>
-	</xsl:if>
-	
-	<xsl:for-each select="Target">
-		<tr><th>Target:</th>
-			<td><xsl:value-of select="."/></td></tr>
-	</xsl:for-each>
-	
-	<xsl:for-each select="NormativeSource">
-		<tr><th>Normative:</th>
-			<td>
-			<xsl:if test="NormativeSourceReference">
-				<xsl:text>Reference: </xsl:text>
-				<xsl:value-of select="NormativeSourceReference"/>
-			</xsl:if>
-			<xsl:if test="NormativeSourceText">
-				<xsl:text>Source: </xsl:text>
-				<xsl:value-of select="NormativeSourceText"/>
-			</xsl:if>
-			</td></tr>
-	</xsl:for-each>
-	
-	<xsl:for-each select="Prerequisite">
-		<tr><th>Prerequisite:</th>
-			<td>
-			<xsl:if test="@expressionLanguage">
-				<xsl:text>(</xsl:text><xsl:value-of select="@expressionLanguage"/><xsl:text>) </xsl:text>
-			</xsl:if>
-			<xsl:value-of select="."/>
-			</td></tr>
-	</xsl:for-each>
-	
-	<xsl:for-each select="Predicate">
-		<tr><th>Predicate:</th>
-			<td>
-			<xsl:if test="@expressionLanguage">
-				<xsl:text>(</xsl:text><xsl:value-of select="@expressionLanguage"/><xsl:text>) </xsl:text>
-			</xsl:if>
-			<xsl:value-of select="."/>
-			</td></tr>
-	</xsl:for-each>
-	
-	<xsl:if test="Prescription">
-		<tr><th>Prescription:</th>
-			<td><xsl:value-of select="PrescriptionLevel"/></td></tr>
-	</xsl:if>
-		
-	<xsl:for-each select="Tags">
-	<tr><th>Tags:</th>
-			<td><xsl:value-of select="."/></td></tr>
-	</xsl:for-each>
-	
-	</table>
+<!-- Information on test assertion -->
+<xsl:template match="TestAssertionID">
+	<tr><th>ID:</th><td><xsl:value-of select="."/></td></tr>
 </xsl:template>
 
+<xsl:template match="Target">
+	<tr><th>Target:</th><td><xsl:value-of select="."/></td></tr>
+</xsl:template>
+
+<xsl:template match="NormativeSourceReference">
+	<xsl:text>Reference: </xsl:text><xsl:value-of select="."/>
+</xsl:template>
+
+<xsl:template match="NormativeSourceText">
+	<xsl:text>Text: </xsl:text><xsl:value-of select="."/>
+</xsl:template>
+
+<xsl:template match="NormativeSource">
+	<tr><th>Normative:</th>
+		<td><xsl:apply-templates/></td></tr>
+</xsl:template>
+
+<xsl:template match="Prerequisite">
+	<tr><th>Prerequisite:</th>
+		<td>
+		<xsl:if test="@expressionLanguage">
+			<xsl:text>(</xsl:text><xsl:value-of select="@expressionLanguage"/><xsl:text>) </xsl:text>
+		</xsl:if>
+		<xsl:value-of select="."/>
+		</td></tr>
+</xsl:template>
+
+<xsl:template match="Predicate">
+	<tr><th>Predicate:</th>
+		<td>
+		<xsl:if test="@expressionLanguage">
+			<xsl:text>(</xsl:text><xsl:value-of select="@expressionLanguage"/><xsl:text>) </xsl:text>
+		</xsl:if>
+		<xsl:value-of select="."/>
+		</td></tr>
+</xsl:template>	
+
+<xsl:template match="PrescriptionLevel">
+	<tr><th>Level:</th><td><xsl:value-of select="."/></td></tr>
+</xsl:template>
+
+<xsl:template match="Tags">
+	<tr><th>Tags:</th><td><xsl:value-of select="."/></td></tr>
+</xsl:template>
+
+
+<!-- Shared parts within a set -->
 <xsl:template match="TestAssertionParts">
-	<xsl:call-template name="testasserts">
-		<xsl:value-of select="."/>
-	</xsl:call-template>
-	
-	<hr/>
+	<table>
+		<xsl:apply-templates/>
+	</table>	
 </xsl:template>
 
+
+<!-- The test assertions -->
 <xsl:template match="TestAssertion">
-	<a name="#${.}"/>
+	<div class="assert">
+	<a name="#{./TestAssertionID}"/>
 	<h2>Test Assertion</h2>
-	<xsl:call-template name="testasserts">
-		<xsl:value-of select="."/>
-	</xsl:call-template>
+	<table>
+		<xsl:apply-templates/>
+	</table>
+	</div>
 </xsl:template>
 
 
+<!-- -->
 <xsl:template match="TestAssertionReference">
 	<h2>Assertion Reference</h2>
 	
@@ -136,8 +133,9 @@
 </xsl:template>
 
 
+<!-- Shared context for all assertions -->
 <xsl:template match="Shared">
-	<h2>Shared</h2>
+	<h2>Shared Parts</h2>
 	<xsl:apply-templates/>
 	
 	<xsl:if test="Rules">
@@ -164,30 +162,30 @@
 </xsl:template>
 
 
+<!-- Test assertion info -->
+<xsl:template match="TestAssertionSetHeader/ID">
+	<tr><th>ID:</th><td><xsl:value-of select="."/></td></tr>
+</xsl:template>
+
+<xsl:template match="TestAssertionSetHeader/Name">
+	<tr><th>Name:</th><td><xsl:value-of select="."/></td></tr>
+</xsl:template>
+
+<xsl:template match="TestAssertionSetHeader/Description">
+	<tr><th>Description:</th><td><xsl:value-of select="."/></td></tr>
+</xsl:template>
+
+
+<!-- Start of a set of test assertions -->
 <xsl:template match="TestAssertionSetHeader">
 	<h1>Test Assertion - <xsl:value-of select="ID"/></h1>
-	<table>
-	
-	<xsl:if test="ID">
-		<tr><th>ID:</th>
-			<td><xsl:value-of select="ID"/></td></tr>
-	</xsl:if>
-
-	<xsl:if test="Name">	
-		<tr><th>Name:</th>
-			<td><xsl:value-of select="Name"/></td></tr>
-	</xsl:if>
-
-	<xsl:for-each select="Description">
-		<tr><th>Description:</th>
-			<td><xsl:value-of select="."/></td></tr>		
-	</xsl:for-each>
-	
-	<xsl:apply-templates />
-	
-	</table>
-	<hr/>
-
+	<div class="header">
+		<h2>General Info</h2>
+		<table>
+			<xsl:apply-templates select="ID|Name|Description"/>
+		</table>
+		<xsl:apply-templates select="Shared"/>
+	</div>
 </xsl:template>
 
 

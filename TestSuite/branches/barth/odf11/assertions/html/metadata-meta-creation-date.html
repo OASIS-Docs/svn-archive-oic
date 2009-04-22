@@ -6,6 +6,8 @@
 </head>
 <body>
 <h1>Test Assertion - odf11-metadata-meta-creation-date</h1>
+<div class="header">
+<h2>General Info</h2>
 <table>
 <tr>
 <th>ID:</th>
@@ -18,7 +20,9 @@
 <tr>
 <th>Description:</th>
 <td>Test assertions for the meta:creation-date element</td>
-</tr>odf11-metadata-meta-creation-datemeta-creation-date assertionTest assertions for the meta:creation-date element<h2>Shared</h2>
+</tr>
+</table>
+<h2>Shared Parts</h2>
 <table>
 <tr>
 <th>Target:</th>
@@ -41,10 +45,9 @@
 <td>The implementation supports this element</td>
 </tr>
 </table>
-<hr/>
-</table>
-<hr/>
-<a name="#$odf11-metadata-meta-creation-date-readThe document contains a non-empty meta:creation-date element in YYYY-MM-DDThh:mm:ss format.The implementation displays the date and time the document was created.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-meta-creation-date-read"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -59,8 +62,14 @@
 <th>Predicate:</th>
 <td>The implementation displays the date and time the document was created.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
-<a name="#$odf11-metadata-meta-creation-date-writeA new document has been created and saved.The meta:creation-date element contains the date and time the document was created in YYYY-MM-DDThh:mm:ss format.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-meta-creation-date-write"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -75,8 +84,14 @@
 <th>Predicate:</th>
 <td>The meta:creation-date element contains the date and time the document was created in YYYY-MM-DDThh:mm:ss format.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
-<a name="#$odf11-metadata-meta-creation-date-updateAn existing document has been updated and saved.The meta:creation-date element contains the date and time the document was created.The meta:creation-date element remains unchanged.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-meta-creation-date-update"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -95,7 +110,12 @@
 <th>Predicate:</th>
 <td>The meta:creation-date element remains unchanged.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
+</div>
 <hr/>
 <hr/>2009 Copyright OASIS OIC TC<br/>SVN $Id$</body>
 </html>

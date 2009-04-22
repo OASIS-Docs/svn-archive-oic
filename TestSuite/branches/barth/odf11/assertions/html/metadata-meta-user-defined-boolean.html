@@ -6,6 +6,8 @@
 </head>
 <body>
 <h1>Test Assertion - odf11-metadata-meta-user-defined-boolean</h1>
+<div class="header">
+<h2>General Info</h2>
 <table>
 <tr>
 <th>ID:</th>
@@ -18,7 +20,9 @@
 <tr>
 <th>Description:</th>
 <td>Test assertions for the meta:user-defined element with type boolean</td>
-</tr>odf11-metadata-meta-user-defined-booleanmeta-user-defined-boolean assertionTest assertions for the meta:user-defined element with type boolean<h2>Shared</h2>
+</tr>
+</table>
+<h2>Shared Parts</h2>
 <table>
 <tr>
 <th>Target:</th>
@@ -37,10 +41,9 @@
 <td>The implementation supports multiple instances of this element</td>
 </tr>
 </table>
-<hr/>
-</table>
-<hr/>
-<a name="#$odf11-metadata-meta-user-defined-boolean-readThe document contains one or more non-empty meta:user-defined elements with meta:value-type attribute set to boolean.The implementation displays the user defined boolean metadata.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-meta-user-defined-boolean-read"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -55,8 +58,14 @@
 <th>Predicate:</th>
 <td>The implementation displays the user defined boolean metadata.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
-<a name="#$odf11-metadata-meta-user-defined-boolean-writeA new document has been created and one or more user defined boolean properties have been added.For each boolean property the value is stored in a separate meta:user-defined element with meta:value-type attribute set to boolean.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-meta-user-defined-boolean-write"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -71,8 +80,14 @@
 <th>Predicate:</th>
 <td>For each boolean property the value is stored in a separate meta:user-defined element with meta:value-type attribute set to boolean.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
-<a name="#$odf11-metadata-meta-user-defined-boolean-updateAn existing document with user defined boolean properties has been updated and one or more user defined boolean properties have been updated.The meta:user-defined elements contain the updated boolean properties.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-meta-user-defined-boolean-update"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -87,7 +102,12 @@
 <th>Predicate:</th>
 <td>The meta:user-defined elements contain the updated boolean properties.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
+</div>
 <hr/>
 <hr/>2009 Copyright OASIS OIC TC<br/>SVN $Id$</body>
 </html>

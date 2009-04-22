@@ -6,6 +6,8 @@
 </head>
 <body>
 <h1>Test Assertion - odf11-metadata-dc-title</h1>
+<div class="header">
+<h2>General Info</h2>
 <table>
 <tr>
 <th>ID:</th>
@@ -18,7 +20,9 @@
 <tr>
 <th>Description:</th>
 <td>Test assertions for the dc:title element</td>
-</tr>odf11-metadata-dc-titledc-title assertionTest assertions for the dc:title element<h2>Shared</h2>
+</tr>
+</table>
+<h2>Shared Parts</h2>
 <table>
 <tr>
 <th>Target:</th>
@@ -37,10 +41,9 @@
 <td>The implementation supports this element</td>
 </tr>
 </table>
-<hr/>
-</table>
-<hr/>
-<a name="#$odf11-metadata-dc-title-readThe document contains a non-empty dc:title element.The implementation displays the title of the document.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-dc-title-read"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -55,8 +58,14 @@
 <th>Predicate:</th>
 <td>The implementation displays the title of the document.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
-<a name="#$odf11-metadata-dc-title-writeA new document has been created and saved.The user has provided a title.The dc:title element contains the title provided by the user.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-dc-title-write"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -75,8 +84,14 @@
 <th>Predicate:</th>
 <td>The dc:title element contains the title provided by the user.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
-<a name="#$odf11-metadata-dc-title-updateThe title of an existing document has been updated and the document has been saved.The document contains only one dc:title lement and it contains the new title.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-dc-title-update"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -91,7 +106,12 @@
 <th>Predicate:</th>
 <td>The document contains only one dc:title lement and it contains the new title.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
+</div>
 <hr/>
 <hr/>2009 Copyright OASIS OIC TC<br/>SVN $Id$</body>
 </html>

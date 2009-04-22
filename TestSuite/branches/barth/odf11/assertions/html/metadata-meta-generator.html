@@ -6,6 +6,8 @@
 </head>
 <body>
 <h1>Test Assertion - odf11-metadata-meta-generator</h1>
+<div class="header">
+<h2>General Info</h2>
 <table>
 <tr>
 <th>ID:</th>
@@ -18,7 +20,9 @@
 <tr>
 <th>Description:</th>
 <td>Test assertions for the meta-generator element</td>
-</tr>odf11-metadata-meta-generatormeta-generator assertionTest assertions for the meta-generator element<h2>Shared</h2>
+</tr>
+</table>
+<h2>Shared Parts</h2>
 <table>
 <tr>
 <th>Target:</th>
@@ -41,10 +45,9 @@
 <td>The implementation supports this element</td>
 </tr>
 </table>
-<hr/>
-</table>
-<hr/>
-<a name="#$odf11-metadata-meta-generator-readThe document contains a non-empty meta:generator element.The implementation displays the implementation identifier.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-meta-generator-read"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -59,8 +62,14 @@
 <th>Predicate:</th>
 <td>The implementation displays the implementation identifier.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
-<a name="#$odf11-metadata-meta-generator-writeA new document has been created and saved by a single person.The meta:generator element contains the implementation identifier that was used to create the document as an rfc2616 User-Agent string.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-meta-generator-write"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -75,8 +84,14 @@
 <th>Predicate:</th>
 <td>The meta:generator element contains the implementation identifier that was used to create the document as an rfc2616 User-Agent string.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
-<a name="#$odf11-metadata-meta-generator-updateAn existing document has been updated and saved by several different implementations.The meta:generator element contains the implementation identifier of the last implementation that was used to save the document as an rfc2616 User-Agent string.required"/>
+</div>
+<div class="assert">
+<a name="#odf11-metadata-meta-generator-update"/>
 <h2>Test Assertion</h2>
 <table>
 <tr>
@@ -91,7 +106,12 @@
 <th>Predicate:</th>
 <td>The meta:generator element contains the implementation identifier of the last implementation that was used to save the document as an rfc2616 User-Agent string.</td>
 </tr>
+<tr>
+<th>Level:</th>
+<td>required</td>
+</tr>
 </table>
+</div>
 <hr/>
 <hr/>2009 Copyright OASIS OIC TC<br/>SVN $Id$</body>
 </html>
