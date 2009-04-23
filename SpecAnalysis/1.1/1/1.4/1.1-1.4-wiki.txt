@@ -1,0 +1,114 @@
+## 1.1-1.4-wiki.txt 0.00             UTF-8                     dh:2009-04-22
+##
+##                    ODF 1.1 SECTION 1.4 RELAX-NG SCHEMA
+##                    ###################################
+##
+## This WikiText page is the off-line source of content for the OIC
+## Specification Analysis Wiki page holding the extract of Section 1.4,
+## Relax-NG Schema.
+##
+##  * The latest wiki page based on this WikiText is at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/1/1.4>.
+##  * This page is maintained in the OIC Subversion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.4/>
+##  * This page conforms to Specification-Extract Template 0.02 at
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/specification-template.txt>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+ * [wiki:self:SpecAnalysis Specification Analysis]
+   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+     * [wiki:self:SpecAnalysis/1.1/1 1 Introduction]
+       * [wiki:self:SpecAnalysis/1.1/1#a1.1 1.1 Introduction]
+       * [wiki:self:SpecAnalysis/1.1/1#a1.2 1.2 Notation]
+       * [wiki:self:SpecAnalysis/1.1/1/1.3 1.3 Namespaces]
+       * '''[wiki:self:SpecAnalysis/1.1/1/1.4 1.4 Relax-NG Schema]''' (this page)
+         . ''[wiki:self:/Discussion Discussion of this Section]''
+       * [wiki:self:SpecAnalysis/1.1/1/1.5 1.5 Document Processing and Conformance]
+       * [wiki:self:SpecAnalysis/1.1/1/1.6 1.6 White-Space Processing and EOL Handling]
+       * [wiki:self:SpecAnalysis/1.1/1/1.7 1.7 MIME Types and File Name Extensions]
+
+
+
+[[Anchor(a1.4)]][#a1.4 §]
+= 1.4 Relax-NG Schema =
+
+[[Anchor(a1.4-p1)]][#a1.4-p1 ¶] The normative XML Schema for the Open''''''Document format is embedded within this specification. It can be obtained from the specification document by concatenating all schema fragments contained in chapters 1 to 16. All schema fragments have a gray background color and line numbers.
+
+[[Anchor(a1.4-p2)]][#a1.4-p2 ¶] The schema language used within this specification is Relax-NG (see [RNG]). The attribute default value feature specified in [RNG-Compat] is used to provide attribute default values.
+
+[[Anchor(a1.4-p3)]][#a1.4-p3 ¶] The schema provided in this specification permits arbitrary content within meta information elements and formatting properties elements as described in [wiki:self:SpecAnalysis/1.1/1/1.5 section 1.5]. [wiki:self:SpecAnalysis/1.1/A Appendix A] contains a schema that restricts the content within these elements to the attributes and elements defined in this specification.
+
+[[Anchor(a1.4-p4)]][#a1.4-p4 ¶] ''Prefix for the normative Relax-NG schema:''
+
+ . [[Anchor(a1.4-p5)]][#a1.4-p5 ¶]{{{#!java start=1 numbering=on
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    OASIS OpenDocument v1.1
+    OASIS Standard, 1 Feb 2007
+    Relax-NG Schema
+
+    $Id$
+
+    © 2002-2007 OASIS Open
+    © 1999-2007 Sun Microsystems, Inc.
+-->
+
+<grammar
+    xmlns="http://relaxng.org/ns/structure/1.0"
+    xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0"
+
+    datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes"
+
+    xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0"
+    xmlns:meta="urn:oasis:names:tc:opendocument:xmlns:meta:1.0"
+    xmlns:config="urn:oasis:names:tc:opendocument:xmlns:config:1.0"
+    xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0"
+    xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0"
+    xmlns:draw="urn:oasis:names:tc:opendocument:xmlns:drawing:1.0"
+    xmlns:presentation="urn:oasis:names:tc:opendocument:xmlns:presentation:1.0"
+    xmlns:dr3d="urn:oasis:names:tc:opendocument:xmlns:dr3d:1.0"
+    xmlns:chart="urn:oasis:names:tc:opendocument:xmlns:chart:1.0"
+    xmlns:form="urn:oasis:names:tc:opendocument:xmlns:form:1.0"
+    xmlns:script="urn:oasis:names:tc:opendocument:xmlns:script:1.0"
+    xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0"
+    xmlns:number="urn:oasis:names:tc:opendocument:xmlns:datastyle:1.0"
+    xmlns:anim="urn:oasis:names:tc:opendocument:xmlns:animation:1.0"
+
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:math="http://www.w3.org/1998/Math/MathML"
+    xmlns:xforms="http://www.w3.org/2002/xforms"
+
+    xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0"
+    xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0"
+    xmlns:smil="urn:oasis:names:tc:opendocument:xmlns:smil-compatible:1.0"
+>
+}}}
+
+----
+Continue to
+ . [wiki:self:SpecAnalysis/1.1/1#a1.1 1.1 Introduction]
+ . [wiki:self:SpecAnalysis/1.1/1#a1.2 1.2 Notation]
+ . [wiki:self:SpecAnalysis/1.1/1/1.3 1.3 Namespaces]
+ . [wiki:self:SpecAnalysis/1.1/1/1.4 1.4 Relax-NG Schema] (here)
+ . '''[wiki:self:SpecAnalysis/1.1/1/1.5 1.5 Document Processing and Conformance]''' (next)
+ . [wiki:self:SpecAnalysis/1.1/1/1.6 1.6 White-Space Processing and EOL Handling]
+ . [wiki:self:SpecAnalysis/1.1/1/1.7 1.7 MIME Types and File Name Extensions]
+
+
+----
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.4/1.1-1.4-wiki.txt 1.1-1.4-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.4/ SpecAnalysis/1.1/1/1.4/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
+       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 0.00 2009-04-22-16:50 Create initial extract of ODF 1.1 Section 1.4.
+##
+##      $Id$
+##
+##                     ### end of 1.1-1.4-wiki.txt ###

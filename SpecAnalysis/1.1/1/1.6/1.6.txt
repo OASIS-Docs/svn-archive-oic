@@ -1,0 +1,42 @@
+# 1.6.txt 0.00                       UTF-8                     dh:2009-04-22
+#---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+
+         Section 1.6, White-Space Processing and EOL Handling ANALYSIS
+         ###########################################################
+
+This folder corresponds to the OIC Wiki SpecAnalysis/1.1/1/1.6 page, the
+expansion for OASIS OpenDocument 1.1 Standard Section 1.6, White-Space
+Processing and EOL Handling.
+
+ * This material is maintained in the OIC SVN SpecAnalysis project
+   repository at
+   <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.6/>.
+
+ * The Specification Analysis Wiki page corresponding to this folder is at
+   <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/1/1.6>.
+
+CONTENT
+
+           1.6.txt  this description file
+
+  1.1-1.6-wiki.txt  a copy of the wiki page for off-line editing and
+                    development.  See the SpecAnalysis level for guidance.
+                    This page includes the Section 1.6 content.
+
+XXX: When making off-line edits to the wiki content via this structure, be
+     careful to follow the guidelines found via the SpecAnalysis folder.
+
+TODO:
+ * Link to references for [XML1.0] and [UNICODE].
+ * Consider using Unicode code-point notation rather than XML syntax
+   notation.
+ * Check out what XML really says about this and when the character entities
+   are processed.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+0.00 2009-04-22-19:49 Create initial draft of the section 1.6 material.
+
+     $Id$
+
+                         ### end of 1.6.txt ###

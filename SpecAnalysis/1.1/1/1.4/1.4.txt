@@ -1,0 +1,45 @@
+# 1.4.txt 0.00                       UTF-8                     dh:2009-04-22
+#---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+
+                     Section 1.4, Relax-NG Schema ANALYSIS
+                     #####################################
+
+This folder corresponds to the OIC Wiki SpecAnalysis/1.1/1/1.4 page, the
+expansion for OASIS OpenDocument 1.1 Standard Section 1.4, Relax-NG Schema.
+
+ * This material is maintained in the OIC SVN SpecAnalysis project
+   repository at
+   <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.4/>.
+
+ * The Specification Analysis Wiki page corresponding to this folder is at
+   <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/1/1.4>.
+
+CONTENT
+
+           1.4.txt  this description file
+
+  1.1-1.4-wiki.txt  a copy of the wiki page for off-line editing and
+                    development.  See the SpecAnalysis level for guidance.
+                    This page includes the Section 1.4 content.
+
+XXX: When making off-line edits to the wiki content via this structure, be
+     careful to follow the guidelines found via the SpecAnalysis folder.
+
+TODO:
+ * Link to [RNG] and [RNG-Compat] in the Bibliographic References.
+ * Add a note that says the format is different, after the first paragraph.
+ * Verify the namespaces shown in the <grammar>
+ * Check the namespace declarations against section 1.3 and, in the
+   respective discussions, mention the other section and the agreement.
+ * Find the arrow symbols for connecting the schema bits and being able to
+   thread through them.
+ * Add the discussion page that is needed here.
+ * Replace tabs in the schema fragment with spacings.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+0.00 2009-04-22-18:04 Create initial draft of the section 1.4 material.
+
+     $Id$
+
+                         ### end of 1.4.txt ###

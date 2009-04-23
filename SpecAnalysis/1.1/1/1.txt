@@ -1,4 +1,4 @@
-# 1.txt 0.01                         UTF-8                     dh:2009-04-19
+# 1.txt 0.04                         UTF-8                     dh:2009-04-22
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                         Chapter 1, Introduction ANALYSIS
@@ -25,21 +25,28 @@ CONTENT
 
               1.3/  Section 1.3 Namespaces
 
+              1.4/  Section 1.4 Relax-NG Schema
+
+              1.5/  Section 1.5 Document Processing and Conformance
+
+              1.6   Section 1.6 White-Space Processing and EOL Handling
+
+              1.7   Section 1.7 MIME Types and File Name Extensions
+
 XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
- * Add Section 1.4 So we can get started stitching the schema together and
-   working on cross-references among schema-fragments.
- * Add section 1.7 because of its relevance to document structure.
- * Then add Section 1.5 because it also comes up around our ability to make
-   test assertions and what is permissible for prescription levels and normative sources.
- * That leaves 1.6 and we are done with Chapter 1.
+
  * Make redirects for sections 1.1 and 1.2.
  * Fill in the reference to the ISO/IEC Procedures in section 1.2
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.04 2009-04-22-20:14 Add 1.7 MIME Types and File Name Extensions
+0.03 2009-04-22-19:50 Add 1.6 White-Space Processing and EOL Handling
+0.02 2009-04-22-18:19 Add 1.5 Document Processing and Conformance
+0.01 2009-04-22-17:19 Add 1.4 Relax-NG Schema section
 0.01 2009-04-19-20:55 Add 1.3 Namespaces section
 0.00 2009-04-18-20:48 Create initial skeleton for Chapter 1 material.
 
