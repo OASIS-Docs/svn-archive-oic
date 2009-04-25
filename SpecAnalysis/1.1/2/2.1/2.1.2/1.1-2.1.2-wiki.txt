@@ -1,0 +1,96 @@
+## 1.1-2.1.2-wiki.txt 0.00           UTF-8                     dh:2009-04-24
+##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+##
+##              ODF 1.1 SECTION 2.1.2 DOCUMENT ROOT ATTRIBUTES
+##              ##############################################
+##
+## This WikiText page is the off-line source of content for the OIC
+## Specification Analysis Wiki page corresponding to the full content of
+## Section 2.1.2, Document Root Attributes.
+##
+##  * The latest wiki page based on this WikiText is at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/2/2.1/2.1.2>.
+##  * This page is maintained in the OIC Subversion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.1/2.1.2/>
+##  * This page conforms to Specification-Extract Template 0.02 at
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/specification-template.txt>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+ * [wiki:self:SpecAnalysis Specification Analysis]
+   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+     * [wiki:self:SpecAnalysis/1.1/2 2 Document Structure]
+       * [wiki:self:SpecAnalysis/1.1/2/2.1 2.1 Document Roots]
+         * [wiki:self:SpecAnalysis/1.1/2/2.1/2.1.1 2.1.1 Document Root Element Content Models]
+         * '''[wiki:self:SpecAnalysis/1.1/2/2.1/2.1.2 2.1.2 Document Root Attributes]''' (this page)
+           . ''[wiki:self:/Discussion Discussion of this Section]''
+       * [wiki:self:SpecAnalysis/1.1/2/2.2 2.2 Document Metadata]
+       * [wiki:self:SpecAnalysis/1.1/2/2.3 2.3 Body Element and Document Types]
+       * [wiki:self:SpecAnalysis/1.1/2/2.4 2.4 Application Settings]
+       * [wiki:self:SpecAnalysis/1.1/2/2.5 2.5 Scripts]
+       * [wiki:self:SpecAnalysis/1.1/2/2.6 2.6 Font Face Declarations]
+       * [wiki:self:SpecAnalysis/1.1/2/2.7 2.7 Styles]
+       * [wiki:self:SpecAnalysis/1.1/2/2.8 2.8 Page Styles and Layout]
+
+
+[[Anchor(a2.1.2)]][#a2.1.2 §]
+= 2.1.2 Document Root Attributes =
+
+[[Anchor(a2.1.2.1)]][#a2.1.2.1 §]
+== Version ==
+
+[[Anchor(a2.1.2.1-p1)]][#a2.1.2.1-p1 ¶] All root elements take an `office:version` attribute, which indicates which version of this specification it complies with. The version number is in the format `revision.version`. If the file has a version known to an XML processor, it may validate the document. Otherwise, it is optional to validate the document, but the document must be well formed.
+
+ . [[Anchor(a2.1.2.1-p2)]][#a2.1.2.1-p2 ¶]{{{#!java start=103 numbering=on
+<define name="office-document-common-attrs" combine="interleave">
+    <optional>
+        <attribute name="office:version">
+            <ref name="string"/>
+        </attribute>
+    </optional>
+</define>
+}}}
+
+[[Anchor(a2.1.2.2)]][#a2.1.2.2 §]
+== MIME Type ==
+
+[[Anchor(a2.1.2.2-p1)]][#a2.1.2.2-p1 ¶] The `<office:document>` element takes an `office:mimetype` attribute, which indicates the type of document (text, spreadsheet etc.). This attribute is especially important for flat XML files, where this is the only way the type of document can be detected (in a package, the MIME type is also present in a separate file, see [wiki:self:SpecAnalysis/1.1/17/17.4 section 17.4]). Its values are the MIME types that are used for the packaged variant of office documents (see [wiki:self:SpecAnalysis/1.1/1/1.7 section 1.7]).
+
+ . [[Anchor(a2.1.2.2-p2)]][#a2.1.2.2-p2 ¶]{{{#!java start=110 numbering=on
+<define name="office-document-attrs" combine="interleave">
+    <attribute name="office:mimetype">
+        <ref name="string"/>
+    </attribute>
+</define>
+}}}
+
+
+----
+Continue to
+ . [wiki:self:SpecAnalysis/1.1/2/2.1 2.1 Document Roots]
+   . [wiki:self:SpecAnalysis/1.1/2/2.1/2.1.1 2.1.1 Document Root Element Content Models]
+   . [wiki:self:SpecAnalysis/1.1/2/2.1/2.1.2 2.1.2 Document Root Attributes] (here)
+ . '''[wiki:self:SpecAnalysis/1.1/2/2.2 2.2 Document Metadata]''' (next)
+ . [wiki:self:SpecAnalysis/1.1/2/2.3 2.3 Body Element and Document Types]
+ . [wiki:self:SpecAnalysis/1.1/2/2.4 2.4 Application Settings]
+ . [wiki:self:SpecAnalysis/1.1/2/2.5 2.5 Scripts]
+ . [wiki:self:SpecAnalysis/1.1/2/2.6 2.6 Font Face Declarations]
+ . [wiki:self:SpecAnalysis/1.1/2/2.7 2.7 Styles]
+ . [wiki:self:SpecAnalysis/1.1/2/2.8 2.8 Page Styles and Layout]
+
+
+----
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.1/2.1.2/1.1-2.1.2-wiki.txt 1.1-2.1.2-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.1/2.1.12 SpecAnalysis/1.1/2/2.1/2.1.2/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
+       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 0.00 2009-04-24-16:58 Extract first-draft of section 2.1.2.
+##
+##      $Id$
+##
+##                   ### end of 1.1-2.1.2-wiki.txt ###

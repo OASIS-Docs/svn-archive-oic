@@ -1,0 +1,45 @@
+# 2.1.txt 0.02                       UTF-8                     dh:2009-04-24
+#---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+
+                      Section 2.1 Document Roots ANALYSIS
+                      ###################################
+
+This folder corresponds to the OIC Wiki SpecAnalysis/1.1/2/2.1 page, the
+expansion for OASIS OpenDocument 1.1 Standard Section 2.1 Document Roots.
+
+ * This material is maintained in the OIC SVN SpecAnalysis project
+   repository at
+   <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.1/>.
+
+ * The Specification Analysis Wiki page corresponding to this folder is at
+   <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/2/2.1>.
+
+CONTENT
+
+           2.1.txt  this description file
+
+  1.1-2.1-wiki.txt  a copy of the wiki page for off-line editing and
+                    development.  See the SpecAnalysis level for guidance.
+                    This page includes the front matter of section 2.1
+
+            2.1.1/  Section 2.1.1 Document Root Element Content Models
+
+            2.1.2/  Section 2.1.2 Document Root Element Attributes
+
+XXX: When making off-line edits to the wiki content via this structure, be
+     careful to follow the guidelines found via the SpecAnalysis folder.
+
+TODO:
+ * Add Discussion Page for this material
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+0.02 2009-04-24-17:04 Add subpage and subfolder having section 2.1.2
+     extraction
+0.01 2009-04-24-16:36 Add subpage and subfolder having section 2.1.1
+     extraction
+0.00 2009-04-24-12:58 Create initial draft for section 2.1 extraction.
+
+     $Id$
+
+                         ### end of 2.1.txt ###

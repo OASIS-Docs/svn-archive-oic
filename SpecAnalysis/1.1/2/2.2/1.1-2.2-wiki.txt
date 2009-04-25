@@ -1,4 +1,4 @@
-## 1.1-2.2-wiki.txt 0.00             UTF-8                     dh:2009-04-23
+## 1.1-2.2-wiki.txt 0.01             UTF-8                     dh:2009-04-24
 ##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##                   ODF 1.1 SECTION 2.2 DOCUMENT METADATA
@@ -121,11 +121,13 @@ Continue to
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/1.1-2.2-wiki.txt 1.1-2.2-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.2/ SpecAnalysis/1.1/2/2.2/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.2/1.1-2.2-wiki.txt 1.1-2.2-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.2/ SpecAnalysis/1.1/2/2.2/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
        . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.01 2009-04-24-12:10 Correct links in the footer to find the correct
+##      locations and files
 ## 0.00 2009-04-23-18:37 Create Initial Draft for Section 2.2 for connection
 ##      with the Metadata Chapter.
 ##

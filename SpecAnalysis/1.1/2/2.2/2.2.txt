@@ -1,11 +1,11 @@
-# 2.2.txt 0.00                       UTF-8                     dh:2009-04-23
+# 2.2.txt 0.01                       UTF-8                     dh:2009-04-24
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
-                     Section 2.4 Document Metadata ANALYSIS
+                     Section 2.2 Document Metadata ANALYSIS
                      ######################################
 
 This folder corresponds to the OIC Wiki SpecAnalysis/1.1/2/2.2 page, the
-expansion for OASIS OpenDocument 1.1 Standard Section 2.4 Document Metadata.
+expansion for OASIS OpenDocument 1.1 Standard Section 2.2 Document Metadata.
 
  * This material is maintained in the OIC SVN SpecAnalysis project
    repository at
@@ -30,6 +30,8 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.01 2009-04-24-12:03 Correct the Section number in the heading of this
+     file.
 0.00 2009-04-23-18:44 Create initial draft of Section 2.2 Extraction.
 
      $Id$

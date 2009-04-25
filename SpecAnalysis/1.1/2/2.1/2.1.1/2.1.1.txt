@@ -1,0 +1,40 @@
+# 2.1.1.txt 0.00                     UTF-8                     dh:2009-04-24
+#---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+
+         Section 2.1.1  Document Root Element Content Models ANALYSIS
+         ############################################################
+
+This folder corresponds to the OIC Wiki SpecAnalysis/1.1/2/2.1/2.1.1 page,
+the expansion for OASIS OpenDocument 1.1 Standard Section 2.1.1 Document
+Root Element Content Models.
+
+ * This material is maintained in the OIC SVN SpecAnalysis project
+   repository at
+   <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.1/2.1.1/>.
+
+ * The Specification Analysis Wiki page corresponding to this folder is at
+   <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/2/2.1/2.1.1>.
+
+CONTENT
+
+         2.1.1.txt  this description file
+
+  1.1-2.1.1-wiki.txt
+                    a copy of the wiki page for off-line editing and
+                    development.  See the SpecAnalysis level for guidance.
+                    This page includes the complete section 2.1.1
+
+XXX: When making off-line edits to the wiki content via this structure, be
+     careful to follow the guidelines found via the SpecAnalysis folder.
+
+TODO:
+ * Add Discussion Page for this material
+ * Determine how to thread the various schema refs, elements, and attributes
+   in a way where the schema can be navigated in a comprehensive way.
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+0.00 2009-04-24-17:03 Create initial draft for section 2.1.1 extraction.
+
+     $Id$
+
+                        ### end of 2.1.1.txt ###
