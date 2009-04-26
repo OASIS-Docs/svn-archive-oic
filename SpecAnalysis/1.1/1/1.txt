@@ -1,4 +1,4 @@
-# 1.txt 0.04                         UTF-8                     dh:2009-04-22
+# 1.txt 0.05                         UTF-8                     dh:2009-04-24
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                         Chapter 1, Introduction ANALYSIS
@@ -23,6 +23,10 @@ CONTENT
                     This page includes the Chapter 1 glue material and the
                     first two introductory sections.
 
+  1.1-1.1-wiki.txt  Redirect from wiki location of section 1.1 to Chapter 1
+
+  1.1-1.2-wiki.txt  Redirect from wiki location of section 1.2 to Chapter 1
+
               1.3/  Section 1.3 Namespaces
 
               1.4/  Section 1.4 Relax-NG Schema
@@ -43,6 +47,7 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.05 2009-04-24-20:42 Add Redirects for sections 1.1 and 1.2
 0.04 2009-04-22-20:14 Add 1.7 MIME Types and File Name Extensions
 0.03 2009-04-22-19:50 Add 1.6 White-Space Processing and EOL Handling
 0.02 2009-04-22-18:19 Add 1.5 Document Processing and Conformance

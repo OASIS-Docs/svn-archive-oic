@@ -1,0 +1,47 @@
+# 3.1.1.txt 0.00                     UTF-8                     dh:2009-04-24
+#---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+
+                            Section 3.1.1 Generator
+                            #######################
+
+This folder corresponds to ODF 1.1 Pre-Defined Metadata Section 3.1.1 Generator.
+
+ * This material is maintained in the OIC SVN SpecAnalysis project
+   repository at
+   <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/3/3.1/3.1.1/>.
+
+ * The Specification Analysis Wiki page corresponding to this folder is
+   redirection page <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/3/3.1/3.1.1>.
+
+CONTENT
+
+         3.1.1.txt  this description file
+
+     1.1-3.1.1-wiki.txt
+                    the WikiText for the extract of section 3.1.1.
+
+XXX: When making off-line edits to the wiki content via this structure, be
+     careful to follow the guidelines found via the SpecAnalysis folder.
+
+TODO:
+ * Add Discussion for this section
+ * Report experience of inspections for this element
+ * Report requirement of the HTTP definition that is appealed to here.
+ * Determine character set limitations
+ * Determine format limitations
+ * Consider its strong advisability so that there can be agreement on
+   workarounds, and advisories on workarounds for deviations encountered
+   with an identified implementation.
+ * Add [RFC2616] Fragment ID and entry in the References (Appendix B).  Find
+   the precise passage in section 14.43 and the other portions that impact
+   this particular string.
+ * Time to do something about string types or at least connect to the
+   definitions of types.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+0.00 2009-04-26-13:36 Create initial draft materials
+
+     $Id$
+
+                        ### end of 3.1.1.txt ###

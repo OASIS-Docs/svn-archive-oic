@@ -1,0 +1,35 @@
+#REDIRECT SpecAnalysis/1.1/2/2.2
+## 1.1-2.2.1-wiki.txt 0.00           UTF-8                     dh:2009-04-24
+##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+##
+##        REDIRECTION OF 2.2.1 Document Root Element Content Metadata
+##        ###########################################################
+##
+## This page redirects direct references to SpecAnalysis/1.1/1/2.2/2.2.1 to
+## the main section 2.2 page where the content is provided.
+##
+## The latest wiki page based on this wikiText is at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/2/2.2/2.2.1?action=edit>.
+## This page is maintained in the OIC Subversion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.2/>
+## This page was created by customizing redirect template version 0.00 at
+## <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/redirect-wiki-template.txt>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+
+----
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.2/1.1-2.2.1-wiki.txt 1.1-2.2.1-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.2/ SpecAnalysis/1.1/2/2.2/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
+       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 0.00 2009-04-24-20:50 Redirect 2.2.1 to the section 2.2 page
+##
+##      $Id$
+##
+##                      ### end of 1.1-2.2.1-wiki.txt ###

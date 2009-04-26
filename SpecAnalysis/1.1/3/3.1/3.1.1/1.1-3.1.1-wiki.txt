@@ -1,0 +1,82 @@
+## 1.1-3.1.1-wiki.txt 0.00           UTF-8                     dh:2009-04-26
+##
+##                      ODF 1.1 SECTION 3.1.1 GENERATOR
+##                      ###############################
+##
+## This WikiText page is the off-line source of content for the OIC
+## Specification Analysis Wiki page for ODF 1.1 Pre-Defined Metadata section
+## 3.1.1, Generator.
+##
+##  * The latest wiki page based on this WikiText is at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/3/3.1/3.1.1>.
+##  * This page is maintained in the OIC Subversion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/3/3.1/3.1.1/>
+##  * This page customizes specification-template.txt version 0.01 at
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/specification-template.txt>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+ * [wiki:self:SpecAnalysis Specification Analysis]
+   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
+     * [wiki:self:SpecAnalysis/1.1/3 3 Metadata Elements]
+       * [wiki:self:SpecAnalysis/1.1/3#a3.1 3.1 Pre-Defined Metadata Elements]
+         * '''[wiki:self:SpecAnalysis/1.1/3/3.1/3.1.1 3.1.1 Generator]''' (this page)
+            . ''[wiki:self:/Discussion Discussion of this section]''
+
+[[Anchor(a3.1.1)]][#a3.1.1 §]
+= 3.1.1 Generator =
+
+[[Anchor(a3.1.1-p1)]][#a3.1.1-p1 ¶] The `<meta:generator>` element contains a string that identifies the application or tool that was used to create or last modify the XML document. This string '''should''' match the definition for user-agents in the HTTP protocol a specified in section 14.43 of [''''''[wiki:self:SpecAnalysis/1.1/B#rRFC2616 RFC2616]'''''']. The generator string '''should''' allow product versions to differ between all released versions of a user agent, for instance by including build ids or patch level information.
+
+[[Anchor(a3.1.1-p2)]][#a3.1.1-p2 ¶] Conforming applications '''may''' use the generator string to work around bugs that exist or existed in certain applications, but '''shall not''' deliberately implement a different behavior depending on a certain generator string.
+
+[[Anchor(a3.1.1-p3)]][#a3.1.1-p3 ¶] If the application that created the document could not provide an identifier string, the application does not export this element. If another application modifies the document and it cannot provide a unique identifier, it '''shall not''' export the original identifier belonging to the application that created the document.
+
+ . [[Anchor(a3.1.1-p4)]][#a3.1.1-p4 ¶]{{{#!java start=595 numbering=on
+<define name="office-meta-data" combine="choice">
+    <element name="meta:generator">
+        <ref name="string"/>
+    </element>
+</define>
+}}}
+
+----
+Continue to
+ . [wiki:self:SpecAnalysis/1.1/3#a3.1 3.1 Pre-Defined Metadata Elements]
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.1 3.1.1 Generator] (here)
+   . '''[wiki:self:SpecAnalysis/1.1/3/3.1/3.1.2 3.1.2 Title]''' (next)
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.3 3.1.3 Description]
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.4 3.1.4 Subject]
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.5 3.1.5 Keywords]
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.6 3.1.6 Initial Creator]
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.7 3.1.7 Creator]
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.8 3.1.8 Printed By]
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.9 3.1.9 Creation Date and Time]
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.10 3.1.10 Modification Date and Time]
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.11 3.1.11 Print Date and Time]
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.12 3.1.12 Document Template]
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.13 3.1.13 Automatic Reload]
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.14 3.1.14 Hyperlink Behavior]
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.15 3.1.15 Language]
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.16 3.1.16 Editing Cycles]
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.17 3.1.17 Editing Duration]
+   . [wiki:self:SpecAnalysis/1.1/3/3.1/3.1.18 3.1.18 Document Statistics]
+ . [wiki:self:SpecAnalysis/1.1/3/3.2 3.2 User-Defined Metadata]
+ . [wiki:self:SpecAnalysis/1.1/3/3.3 3.3 Custom Metadata]
+
+
+----
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/3/3.1/3.1.1/1.1-3.1.1-wiki.txt 1.1-3.1.1-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/3/3.1/3.1.1/ SpecAnalysis/1.1/3/3.1/3.1.1/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
+       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 0.00 2009-04-26-13:32 Create initial draft for the extract of 3.1.1
+##
+##      $Id$
+##
+##                   ### end of 1.1-3.1.1-wiki.txt ###

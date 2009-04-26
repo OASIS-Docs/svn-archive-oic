@@ -1,4 +1,4 @@
-# 2.2.txt 0.01                       UTF-8                     dh:2009-04-24
+# 2.2.txt 0.02                       UTF-8                     dh:2009-04-24
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                      Section 2.2 Document Metadata ANALYSIS
@@ -16,11 +16,15 @@ expansion for OASIS OpenDocument 1.1 Standard Section 2.2 Document Metadata.
 
 CONTENT
 
-           2.2.txt  this description file
+             2.2.txt  this description file
 
-  1.1-2.2-wiki.txt  a copy of the wiki page for off-line editing and
-                    development.  See the SpecAnalysis level for guidance.
-                    This page includes the complete Section 2.2.
+    1.1-2.2-wiki.txt  a copy of the wiki page for off-line editing and
+                      development.  See the SpecAnalysis level for guidance.
+                      This page includes the complete Section 2.2.
+
+  1.1-2.2.1-wiki.txt  Redirection of 2.2.1 to the combined 2.2 page
+
+  1.1-2.2.2-wiki.txt  Redirection of 2.2.2 to the combined 2.2 page
 
 XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
@@ -30,6 +34,7 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.02 2009-04-24-20:58 Add redirections for 2.2.1 and 2.2.2 up to 2.2.
 0.01 2009-04-24-12:03 Correct the Section number in the heading of this
      file.
 0.00 2009-04-23-18:44 Create initial draft of Section 2.2 Extraction.

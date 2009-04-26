@@ -1,4 +1,4 @@
-# templates.txt 0.12                 UTF-8                     dh:2009-04-18
+# templates.txt 0.13                 UTF-8                     dh:2009-04-24
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                       OIC SPECIFICATION-ANALYSIS TEMPLATES
@@ -68,6 +68,13 @@ Specification Analysis activities.
                    Extract Pages that comprise a hypertext version of the
                    specification being analyzed
 
+  redirect-wiki-template.txt
+                   a customizable WikiText page for making redirect pages
+                   that transfer from one wiki location to a different one
+                   on being accessed.  It is necessary to alter the URL with
+                   a "?action=edit" suffix in order to see the redirect page
+                   without the redirection taking place.
+
 
 TODO:
 
@@ -78,8 +85,6 @@ TODO:
     may be a lag in the SVN Id field.
   * Expand the bare-wiki-template.txt to be more than an undocumented
     skeleton.
-  * Make a redirect-wiki-template that is just what is needed to have a page
-    that redirects to another place in the wiki.
   * Provide guidance to the naming of wiki templates, the naming of the
     SVN pages, the naming of wiki pages, and naming of wikiText pages as SVN
     files.
@@ -93,6 +98,7 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.13 2009-04-18-18:43 Add Redirect Wiki Page Template to templates
 0.12 2009-04-18-18:53 Revamped templates and pages here to conform to them
 0.11 2009-04-18-13:03 Synchronize SVN-Wiki and also adjust the text of some
      templates.

@@ -1,4 +1,4 @@
-## templates-wiki.txt 0.05           UTF-8                     dh:2009-04-18
+## templates-wiki.txt 0.06           UTF-8                     dh:2009-04-24
 ##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##             OIC SPECIFICATION ANALYSIS CONSTRUCTION TEMPLATES
@@ -9,9 +9,10 @@
 ##
 ##  * The latest wiki page based on this WikiText is at
 ##     <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction/templates>.
-##  * This page is maintained in the OIC Subversion (SVN) Repository in folder
+##  * This page is maintained in the OIC Subversion (SVN) Repository in
+## folder
 ##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/>
-##  * This page conforms to Specification-Extract Template 0.02 at
+##  * This page conforms to Specification-Extract Template 0.06 at
 ##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/specification-template.txt>
 ##
 ## WARNING: There is no automatic synchronization between the wiki page,
@@ -30,6 +31,7 @@
          . [wiki:self:/bare-wiki Bare Wiki Template]
          . [wiki:self:/spec-extract Specification-Extract Page Template]
          . [wiki:self:/wiki-discussion Wiki Discussion Page Template]
+         . [wiki:self:/redirect-wiki Redirect Wiki Page Template] ([http://wiki.oasis-open.org/oic/SpecAnalysis/Construction/templates/redirect-wiki?action=edit not redirected])
 
 
 = Specification Analysis Construction Templates =
@@ -43,6 +45,7 @@
        . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.06 2009-04-24-18:35 Add link for the Redirect Wiki Page
 ## 0.05 2009-04-18-18:51 Conform to Specification-Extract Template 0.02
 ## 0.04 2009-04-18-13:21 Reflect consistent pattern for Discussion topic of
 ##      any section
