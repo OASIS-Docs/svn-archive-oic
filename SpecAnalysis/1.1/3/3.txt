@@ -35,8 +35,8 @@ TODO:
   * Add Discussion for the overall conditions on the Metadata element,
     tied back to the optionality of meta.xml, the omission of <office:meta>
     and the general rules around elements therein.
-    Add section 3.2
-    Add section 3.3
+  * Add section 3.2
+  * Add section 3.3
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 

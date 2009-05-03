@@ -1,14 +1,18 @@
-## 1.1-17.7.3-wiki.txt 1.02          UTF-8                     dh:2009-03-20
+## 1.1-17.7.3-wiki.txt 1.05          UTF-8                     dh:2009-05-02
 ##
 ##                     ODF 1.1 SECTION 17.7.3 FILE ENTRY
 ##                     #################################
 ##
-## This wiki-format text file is the off-line source of content for the OIC
-## Wiki page found at
+##
+## This WikiText page is the off-line source of content for the OIC
+## Specification Analysis Wiki page for ODF 1.1 section 17.7.3.
+##
+##  * The latest wiki page based on this WikiText is at
 ##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.7/17.7.3>.
-## This page is maintained in the OIC SubVersion (SVN) Repository in folder
-##     <http://tools.oasis-open.org/version-control/svn/oic
-##               /SpecAnalysis/1.1/17/17.7/17.7.3/>
+##  * This page is maintained in the OIC Subversion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/17.7.3/>
+##  * This page conforms to specification-template.txt version 0.01 at
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/specification-template.txt>
 ##
 ## WARNING: There is no automatic synchronization between the wiki page,
 ##    which can be edited directly, and the SVN page, which can be edited
@@ -26,7 +30,7 @@
            . ''[wiki:self:/Discussion Discussion of this Section]''
          * [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4 17.7.4 Encryption Data]
          * [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.5 17.7.5 Algorithm]
-         * [wiki:self:SpecAnalysis/1.1/17/17.7/17.74#a17.7.6 17.7.6 Key Derivation]
+         * [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6 17.7.6 Key Derivation]
          * [wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.7 17.7.7 Relax-NG Schema Suffix]
 
 
@@ -37,7 +41,7 @@
 
 [[Anchor(a17.7.3-p2)]][#a17.7.3-p2 ¶] Directories only receive `<manifest:file-entry>` entries if they have inherent semantics. For example, a directory that constitutes a sub-document referenced as an object from within the main document would contain a `<manifest:file-entry>` with a suitable media type. A directory for administrative or convenience purposes, such as a directory that contains various image files, would not receive an entry in the manifest file.
 
- . [[Anchor(a17.7.3-p3)]][#a17.7.3-p3 ¶]{{{#!java start=32 numbering=on
+ . [[Anchor(a17.7.3-p3)]][#a17.7.3-p3 ¶] `<manifest:file-entry>`[[BR]][wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.2-p2 ▲] `<manifest:manifest>`{{{#!java start=32 numbering=on
 <define name="file-entry">
     <element name="manifest:file-entry">
         <ref name="file-entry-attlist"/>
@@ -46,7 +50,7 @@
         </optional>
     </element>
 </define>
-}}}
+}}}[#a17.7.3.1-p2 ▼] `file-entry-attlist manifest:full-path` [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.4 ▼] `<manifest:encryption-data>`
 
 [[Anchor(a17.7.3-p4)]][#a17.7.3-p4 ¶] The attributes associated with a `<manifest:file-entry>` are as follows:
 
@@ -61,20 +65,20 @@
 
 [[Anchor(a17.7.3.1-p1)]][#a17.7.3.1-p1 ¶] The `manifest:full-path` attribute describes the location of the file within the package.
 
- . [[Anchor(a17.7.3.1-p2)]][#a17.7.3.1-p2 ¶]{{{#!java start=40 numbering=on
+ . [[Anchor(a17.7.3.1-p2)]][#a17.7.3.1-p2 ¶] `file-entry-attlist manifest:full-path`[[BR]][#a17.7.3-p3 ▲] `<manifest:file-entry>`{{{#!java start=40 numbering=on
 <define name="file-entry-attlist" combine="interleave">
     <attribute name="manifest:full-path">
         <data type="string"/>
     </attribute>
 </define>
-}}}
+}}}[#a17.7.3.2-p2 ▼] `file-entry-attlist manifest:size`
 
 [[Anchor(a17.7.3.2)]][#a17.7.3.2 §]
 == Size ==
 
 [[Anchor(a17.7.3.2-p1)]][#a17.7.3.2-p1 ¶] The `manifest:size` attribute is only present if the file is stored in an encrypted format. The reason why this attribute is required is explained in section [wiki:self:SpecAnalysis/1.1/17/3 17.3]. This attribute is only used  for encrypted files.
 
- . [[Anchor(a17.7.3.2-p2)]][#a17.7.3.2-p2 ¶]{{{#!java start=45 numbering=on
+ . [[Anchor(a17.7.3.2-p2)]][#a17.7.3.2-p2 ¶] `file-entry-attlist manifest:size`[[BR]][#a17.7.3.1-p2 ▲] `file-entry-attlist manifest:full-path` [#a17.7.3 ▲] `<manifest:file-entry>` {{{#!java start=45 numbering=on
 <define name="file-entry-attlist" combine="interleave">
     <optional>
         <attribute name="manifest:size">
@@ -82,20 +86,20 @@
         </attribute>
     </optional>
 </define>
-}}}
+}}}[#a17.7.3.3-p2 ▼] `file-entry-attlist manifest:media-type`
 
 [[Anchor(a17.7.3.3)]][#a17.7.3.3 §]
 == Media Type ==
 
 [[Anchor(a17.7.3.3-p1)]][#a17.7.3.3-p1 ¶] The `manifest:media-type` attribute specifies the mime type of the specified file. For a full list of mime types see http://www.isi.edu/in-notes/iana/assignments/media-types/media-types. As an example, all XML streams have the media type "text/xml".
 
- . [[Anchor(a17.7.3.3-p2)]][#a17.7.3.3-p2 ¶]{{{#!java start=52 numbering=on
+ . [[Anchor(a17.7.3.3-p2)]][#a17.7.3.3-p2 ¶] `file-entry-attlist manifest:media-type`[[BR]][#a17.7.3.2-p2 ▲] `file-entry-attlist manifest:size` [#a17.7.3 ▲] `<manifest:file-entry>`{{{#!java start=52 numbering=on
 <define name="file-entry-attlist" combine="interleave">
     <attribute name="manifest:media-type">
         <data type="string"/>
     </attribute>
 </define>
-}}}
+}}}[wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.4-p2 ▼] `<manifest:encryption-data>`
 
 
 
@@ -113,10 +117,17 @@ Continue to
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/17.7.3/1.1-17.7.3-wiki.txt 1.1-17.7.3-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/17.7.3/ SpecAnalysis/1.1/17/17.7/17.7.3/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/17.7.3/1.1-17.7.3-wiki.txt 1.1-17.7.3-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/17.7.3/ SpecAnalysis/1.1/17/17.7/17.7.3/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
+       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.05 2009-05-02-22:33 Retrofit the threading style that was perfected so
+##      far in sections 17.7.4-17.7.6
+## 1.04 2009-05-02-19:04 Thread the schema fragments together and to their
+##      predecessor and successor
+## 1.03 2009-05-02-15:34 Correct link in context outline for 17.7.6 to refer
+##      to the correct Wiki page and bring into template conformance
 ## 1.02 2009-03-20-13:30 Add version header and prologue, connecting in to
 ##      the current organization, style, and corresponding SVN components.
 ## 1.01 2009-02-15-22:32 Stitch in the lower-level content.

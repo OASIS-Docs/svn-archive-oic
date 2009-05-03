@@ -1,14 +1,18 @@
-## 1.1-17.7-wiki.txt 1.05            UTF-8                     dh:2009-03-20
+## 1.1-17.7-wiki.txt 1.08            UTF-8                     dh:2009-05-02
 ##
 ##                    ODF 1.1 SECTION 17.7 MANIFEST FILE
 ##                    ##################################
 ##
-## This wiki-format text file is the off-line source of content for the OIC
-## Wiki page found at
+## This WikiText page is the off-line source of content for the OIC
+## Specification Analysis Wiki page extracting the top level of ODF 1.1
+## section 17.7.
+##
+##  * The latest wiki page based on this WikiText is at
 ##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.7>.
-## This page is maintained in the OIC SubVersion (SVN) Repository in folder
-##     <http://tools.oasis-open.org/version-control/svn/oic
-##               /SpecAnalysis/1.1/17/17.7/>
+##  * This page is maintained in the OIC Subversion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/>
+##  * This page conforms to specification-template.txt version 0.01 at
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/specification-template.txt>
 ##
 ## WARNING: There is no automatic synchronization between the wiki page,
 ##    which can be edited directly, and the SVN page, which can be edited
@@ -70,14 +74,14 @@
     datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes"
 
     xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0">
-}}}
+}}}[#a17.7.2-p2 ▼ root element <manifest:manifest>]
 
 [[Anchor(a17.7.2)]][#a17.7.2 §]
 == 17.7.2 Manifest Root Element ==
 
 [[Anchor(a17.7.2-p1)]][#a17.7.2-p1 ¶] The root element is called manifest. The root element contains one fixed attribute which specifies the namespace as described above and multiple `<manifest:file-entry>` elements, each of which describes a single file in the package.
 
- . [[Anchor(a17.7.2-p2)]][#a17.7.2-p2 ¶]{{{#!java start=19 numbering=on
+ . [[Anchor(a17.7.2-p2)]][#a17.7.2-p2 ¶] [#a17.7.1-p4 ▲ <grammar> prefix]{{{#!java start=19 numbering=on
 <define name="manifest">
     <element name="manifest:manifest">
         <oneOrMore>
@@ -91,14 +95,22 @@
         <ref name="manifest"/>
     </choice>
 </start>
-}}}
+}}}[wiki:self:SpecAnalysis/1.1/17/17.7/17.7.3#a17.7.3-p3 ▼ element <manifest:file-entry>]
+
+~+'''[[Anchor(a17.7.3)]][wiki:self:SpecAnalysis/1.1/17/17.7/17.7.3#a17.7.3 ▶ 17.7.3 File Entry]'''
+
+'''[[Anchor(a17.7.4)]][wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.4 ▶ 17.7.4 Encryption Data]'''
+
+'''[[Anchor(a17.7.5)]][wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.5 ▶ 17.7.5 Algorithm]'''
+
+'''[[Anchor(a17.7.6)]][wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6 ▶ 17.7.6 Key Derivation]'''+~
 
 [[Anchor(a17.7.7)]][#a17.7.7 §]
 == 17.7.7 Relax-NG Schema Suffix ==
 
 [[Anchor(a17.7.7-p1)]][#a17.7.7-p1 ¶] ''Suffix for the normative Relax-NG Manifest schema:''
 
- . [[Anchor(a17.7.7-p2)]][#a17.7.7-p2 ¶]{{{#!java start=111 numbering=on
+ . [[Anchor(a17.7.7-p2)]][#a17.7.7-p2 ¶] [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6.3-p2 ▲ key-derivation-attlist manifest:iteration-count] {{{#!java start=111 numbering=on
 </grammar>
 }}}
 
@@ -123,10 +135,19 @@ Continue to
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/1.1-17.7-wiki.txt 1.1-17.7-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/ SpecAnalysis/1.1/17/17.7/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/1.1-17.7-wiki.txt 1.1-17.7-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/ SpecAnalysis/1.1/17/17.7/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
+       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.08 2009-05-02-18:11 Add ▲▼ up-down pointers and thread the schema
+##      fragments
+## 1.07 2009-05-02-16:50 Put in right-facing ▶ symbol for going to lower
+##      sections, saving up- and down-triangles for threading schema
+##      fragments.
+## 1.06 2009-05-02-16:35 Put in bridge for sections 17.7.3-17.7.6 and also
+##      update template conformance
 ## 1.05 2009-03-20-17:35 Correct links to 17.7.5-17.7.6 above the title.
 ## 1.04 2009-03-20-13:11 Adjust to new 17.7 wiki subfolder and clean up to
 ##      follow the current style and organization of the wiki pages.

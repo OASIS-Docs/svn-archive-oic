@@ -1,66 +1,81 @@
-# 17.7.txt 1.02                      UTF-8                     dh:2009-03-20
+# 17.7.txt 1.09                      UTF-8                     dh:2009-05-02
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
-#                         17.7 Manifest File ANALYSIS
+                          17.7 Manifest File ANALYSIS
 #                         ###########################
 
 This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/17.7 page, the
-point of expansion for the OASIS OpenDocument 1.1 Standard Section 17.7,
-Manifest File, for documents represented in ODF Packages.
+expansion of OASIS OpenDocument 1.1 Standard Section 17.7, Manifest File,
+for documents represented in ODF Packages.
+
+ * This material is maintained in the OIC SVN SpecAnalysis project
+   repository at
+   <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/>.
+
+ * The Specification Analysis wiki page corresponding to this folder is at
+   <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.7>.
 
 CONTENT
 
           17.7.txt  this description file
 
- 1.1-17.7-wiki.txt  A backup copy of the wikiText for the page that is
-                    useful for off-line editing and backup here before
-                    updating on the wiki.
+ 1.1-17.7-wiki.txt  The WikiText authoring page for off-line editing and
+                    backup of the wiki page.
 
-           17.7.1/  Relax-NG Schema (part of section 17 material)
-           17.7.2/  Manifest Root Element (included at section 17 level)
+    1.1-17.7.1-wiki.txt
+                    Redirect page for section 17.7.1 inclusion in 17.7
+
+    1.1-17.7.2-wiki.txt
+                    Redirect page for section 17.7.2 inclusion in 17.7
+
            17.7.3/  File Entry
-           17.7.4/  Encryption Data
-           17.7.5/  Algorithm (included with section 17.7.4 material)
-           17.7.6/  Key Derivation (included with section 17.7.4 material)
-           17.7.7/  Relax-NG Schema Suffix (included at section 17 level)
+
+           17.7.4/  Encryption Data (with 17.7.5 and 17.7.6)
+
+    1.1-17.7.5-wiki.txt
+                    Redirect page for section 17.7.5 to the inclusion in
+                    the 17.7.4 page
+
+    1.1-17.7.6-wiki.txt
+                    Redirect page for secction 17.7.6 to the inclusion in
+                    the 17.7.4 page
+
+    1.1-17.7.7-wiki.txt
+                    Redirect page for section 17.7.7 inclusion in the 17.7
+                    page
            sample/  The sample manifest file from the specification
 
-The wiki.txt page contains the material for section 17.7 and for subsections
-17.7.1, 17.7.2, and 17.7.7 so that the schema for the complete top-level of
-the manifest.xml document is included on the single page.
 
-On the SVN repository, this SVN page can be found at web location
-<http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/>.
-
-On the wiki, there is no folder as such.  There is a Wiki page at
-<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.7>.
 
 XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
-   * Put boilerplate on the wiki.txt so it connects back to here and to
-     the wiki context.  Follow the model on the discussion.txt, with a
-     template provided at the SpecAnalysis level.
    * Add a discussion.txt page on the model used for 17.2.  Tie it to the
      wiki page.
    * Clean up the wiki.txt page and tie to the discussion and here for more
      information on maintenance, to-do items, etc.
-   * Tie in the sample as an illustration of this level.
    * For discussion/analysis, construct a complete data-model diagram for
      this simple document.
    * Account for the difference between folders and sections here.
-   * Introduce redirects as a precaution for sections 17.7.1-.2 and 17.7.5-
-     .7.
-   * Incorporate sample as a subordinate section to this SVN folder.
    * Link [RNG] to the References
    * Thread through the schema fragments so they can be navigated
      sequentially forward and backward through the entire schema.
-   * Add a bridge to the lower-level sections in the middle between 17.7.2
-     and 17.7.7 elements.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.09 2009-05-02-16:41 Change my mind about the arrow - use right-facing ▶
+     pointer for going down to the subsections, save up and down for schema-
+     threading.
+1.08 2009-05-02-16:39 Add a bridge to sections 17.7.3-17.7.6 in the body of
+     the 17.7 top-level.  Use the ▼ symbol to show where we are heading.
+1.07 2009-05-02-15:56 Add Redirect for 17.7.6 to 17.7.4
+1.06 2009-05-02-15:52 Add Redirect for 17.7.5 to 17.7.4
+1.05 2009-05-02-15:21 Add Redirect for 17.7.7 to 17.7
+1.04 2009-05-02-15:13 Add Redirect for 17.7.2 and correct the file name in
+     the 17.7.1 redirect page first comment
+1.03 2009-04-28-09:58 Add Redirect for 17.7.1 and bring this page into the
+     basic format now used for description files
 1.02 2009-03-20-13:04 Customize for consistent style and organization, using
      wiki subfolder 17.7 and renamed files.
 1.01 2009-02-26-16:04 Change the title, add TODO item, account for all of
@@ -68,5 +83,6 @@ TODO:
 1.00 2009-02-24-21:34 Create as part of decorating the path from the top
      SpecAnalysis down to where the treatment of manifest.xml appears.
 
-#    $Id$
-#                        ### end of 17.7.txt ###
+     $Id$
+
+                         ### end of 17.7.txt ###

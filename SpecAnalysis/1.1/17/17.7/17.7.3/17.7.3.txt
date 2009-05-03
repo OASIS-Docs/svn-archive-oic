@@ -1,4 +1,4 @@
-# 17.7.3.txt 1.02                    UTF-8                     dh:2009-03-20
+# 17.7.3.txt 1.03                    UTF-8                     dh:2009-05-02
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                     17.7.3 File Item MANIFEST ANALYSIS
@@ -8,6 +8,13 @@ This folder corresponds to the OIC Wiki SpecAnalysis/1.1/17/17.7/17.7.3
 page, the point of expansion for the OASIS OpenDocument 1.1 Standard Section
 17.7.3, File Item, for documents represented in ODF Packages.
 
+ * This material is maintained in the OIC SVN SpecAnalysis project
+   repository at
+   <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/17.7.3/>.
+
+ * The Specification Analysis wiki page corresponding to this folder is at
+   <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.7/17.7.3>.
+
 CONTENT
 
           17.7.3.txt  this description file
@@ -15,13 +22,6 @@ CONTENT
  1.1-17.7.3-wiki.txt  A backup copy of the wikiText for the page that is
                       useful for off-line editing and backup here before
                       updating on the wiki.
-
-On the SVN repository, this SVN page can be found at web location
-<http://tools.oasis-open.org/version-control/svn/oic/
-                              SpecAnalysis/1.1/17/17.7/17.7.3/>.
-
-On the wiki, there is no folder as such.  There is a Wiki page at
-<http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.7/17.7.3>.
 
 XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
@@ -34,11 +34,11 @@ TODO:
      supposedly-mandatory material.  Also, OO.o does something else to
      avoid this being the same in every file entry.  This is underspecified.
      (Note this on the Encryption Data level, where this actually belongs.)
-   * Add navigation through the schema fragments
-   * Add some sort of navigation aid through the drill-down and back up
    * Call-out the bogus IANA in-line reference.
+
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.03 2009-05-02-22:47 Add threading through schema fragments
 1.02 2009-03-20-13:49 Customize the renamed 1.1-17.7.3-wiki.txt to reflect
      the new location and style for this material.
 1.01 2009-02-26-08:45 Improve the title of this page.
@@ -46,5 +46,6 @@ TODO:
      SpecAnalysis down to where the treatment of manifest file items
      appears.
 
-#    $Id$
-#                       ### end of 17.7.3.txt ###
+     $Id$
+
+                        ### end of 17.7.3.txt ###

@@ -1,4 +1,4 @@
-# 17.7.4.txt 1.02                    UTF-8                     dh:2009-03-20
+# 17.7.4.txt 1.02                    UTF-8                     dh:2009-05-02
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                      SpecAnalysis/1.1-17.7.4 ENCRYPTION
@@ -102,9 +102,12 @@ TODO:
    * Hook up a reference to [RFC2898].
    * Hook up a reference to [RFC2045] in the [#a17.7.6.2 17.7.6 Salt]
      explanation.
-   * Thread through the schema fragments
+   * I think the links to the first section should be a link to the whole
+     page, not to just the section entry.  There is too much lost context.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1.02 2009-05-02-22:15 Experiment with threading the schema fragments and
+     settle on the scheme used here.
 1.01 2009-03-20-14:28 Rename the wiki.txt to 1.1-17.7.4-wiki.txt, clean up
      up with maintenance header and trailer, and update the style and
      organization to match the current approach.  The extensive job jar
