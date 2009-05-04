@@ -32,6 +32,7 @@ TODO:
     just to be consistent with how other pages are organized.
   * Compare this manifest with actual manifests.
   * Point out the defects in this manifest.
+  * Connect the manifest example with the manifest schema
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 

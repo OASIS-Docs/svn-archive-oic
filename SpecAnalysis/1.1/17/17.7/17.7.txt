@@ -59,11 +59,14 @@ TODO:
      this simple document.
    * Account for the difference between folders and sections here.
    * Link [RNG] to the References
-   * Thread through the schema fragments so they can be navigated
-     sequentially forward and backward through the entire schema.
+   * The threading of schema fragments needs to be explained in the usage
+     information and in the construction materials.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.10 2009-05-03-09:55 Use consistent schema-threading scheme throughout
+     the <manifest:manifest> schema and verify that all of the thread links
+     work correctly.  I am pleased with how this works.
 1.09 2009-05-02-16:41 Change my mind about the arrow - use right-facing ▶
      pointer for going down to the subsections, save up and down for schema-
      threading.

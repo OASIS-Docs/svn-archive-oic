@@ -1,4 +1,4 @@
-## 1.1-17.7-wiki.txt 1.08            UTF-8                     dh:2009-05-02
+## 1.1-17.7-wiki.txt 1.09            UTF-8                     dh:2009-05-03
 ##
 ##                    ODF 1.1 SECTION 17.7 MANIFEST FILE
 ##                    ##################################
@@ -55,7 +55,7 @@
 [[Anchor(a17.7.1-p3)]][#a17.7.1-p3 ¶] ''Prefix for the normative Relax-NG Manifest schema:''
 
 
- . [[Anchor(a17.7.1-p4)]][#a17.7.1-p4 ¶]{{{#!java start=1 numbering=on
+ . [[Anchor(a17.7.1-p4)]][#a17.7.1-p4 ¶] `<grammar> prefix`{{{#!java start=1 numbering=on
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
     OASIS OpenDocument v1.1
@@ -74,14 +74,14 @@
     datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes"
 
     xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0">
-}}}[#a17.7.2-p2 ▼ root element <manifest:manifest>]
+}}}[#a17.7.2-p2 ▼] `<manifest:manifest>`
 
 [[Anchor(a17.7.2)]][#a17.7.2 §]
 == 17.7.2 Manifest Root Element ==
 
 [[Anchor(a17.7.2-p1)]][#a17.7.2-p1 ¶] The root element is called manifest. The root element contains one fixed attribute which specifies the namespace as described above and multiple `<manifest:file-entry>` elements, each of which describes a single file in the package.
 
- . [[Anchor(a17.7.2-p2)]][#a17.7.2-p2 ¶] [#a17.7.1-p4 ▲ <grammar> prefix]{{{#!java start=19 numbering=on
+ . [[Anchor(a17.7.2-p2)]][#a17.7.2-p2 ¶]  `<manifest:manifest>`[[BR]][#a17.7.1-p4 ▲] `<grammar> prefix`{{{#!java start=19 numbering=on
 <define name="manifest">
     <element name="manifest:manifest">
         <oneOrMore>
@@ -95,7 +95,7 @@
         <ref name="manifest"/>
     </choice>
 </start>
-}}}[wiki:self:SpecAnalysis/1.1/17/17.7/17.7.3#a17.7.3-p3 ▼ element <manifest:file-entry>]
+}}}[wiki:self:SpecAnalysis/1.1/17/17.7/17.7.3#a17.7.3-p3 ▼] `<manifest:file-entry>`
 
 ~+'''[[Anchor(a17.7.3)]][wiki:self:SpecAnalysis/1.1/17/17.7/17.7.3#a17.7.3 ▶ 17.7.3 File Entry]'''
 
@@ -110,7 +110,7 @@
 
 [[Anchor(a17.7.7-p1)]][#a17.7.7-p1 ¶] ''Suffix for the normative Relax-NG Manifest schema:''
 
- . [[Anchor(a17.7.7-p2)]][#a17.7.7-p2 ¶] [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6.3-p2 ▲ key-derivation-attlist manifest:iteration-count] {{{#!java start=111 numbering=on
+ . [[Anchor(a17.7.7-p2)]][#a17.7.7-p2 ¶] `</grammar> suffix`[[BR]][wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6.3-p2 ▲] `key-derivation-attlist manifest:iteration-count` [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6 ▲] `<manifest:key-derivation>` [#a17.7.1 ▲] `<grammar> prefix`{{{#!java start=111 numbering=on
 </grammar>
 }}}
 
@@ -141,6 +141,8 @@ Continue to
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.09 2009-05-03-09:50 Conform the threading of schema fragments to the
+##      style evolved in 17.7.4 and propogated back to 17.7.3 and here.
 ## 1.08 2009-05-02-18:11 Add ▲▼ up-down pointers and thread the schema
 ##      fragments
 ## 1.07 2009-05-02-16:50 Put in right-facing ▶ symbol for going to lower
@@ -163,4 +165,5 @@ Continue to
 ##      RNG-Schema lines.
 ##
 ##      $Id$
+##
 ##                    ### end of 1.1-17.7-wiki.txt ###
