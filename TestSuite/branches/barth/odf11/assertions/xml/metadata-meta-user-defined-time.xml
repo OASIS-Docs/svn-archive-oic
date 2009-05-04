@@ -7,6 +7,7 @@
 		<Shared>
 			<TestAssertionParts>
 				<Target>ODF11</Target>
+				<Target>Application</Target>
 				<NormativeSource>
 					<NormativeSourceReference>odf, 1.1, 3.2, User-defined Metadata</NormativeSourceReference>
 				</NormativeSource>
@@ -27,18 +28,18 @@
 		<TestAssertionID>odf11-metadata-meta-user-defined-time-read</TestAssertionID>
 		<Prerequisite>The document contains one or more non-empty meta:user-defined elements with meta:value-type attribute set to time.</Prerequisite>
 		<Predicate>The implementation displays the user defined duration metadata.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-meta-user-defined-time-write</TestAssertionID>
 		<Prerequisite>A new document has been created and one or more user defined duration properties have been added in PyYmMdDThHmMsS format.</Prerequisite>
 		<Predicate>For each duration property the value is stored in a separate meta:user-defined element in PyYmMdDThHmMsS format with meta:value-type attribute set to time.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-meta-user-defined-time-update</TestAssertionID>
 		<Prerequisite>An existing document with user defined duration properties has been updated and one or more user defined duration properties have been updated.</Prerequisite>
 		<Predicate>The meta:user-defined elements contain the updated duration properties in PyYmMdDThHmMsS format.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 </TestAssertionSet>

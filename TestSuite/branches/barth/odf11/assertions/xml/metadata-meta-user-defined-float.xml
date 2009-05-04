@@ -21,18 +21,18 @@
 		<TestAssertionID>odf11-metadata-meta-user-defined-float-read</TestAssertionID>
 		<Prerequisite>The document contains one or more non-empty meta:user-defined elements with meta:value-type attribute set to float.</Prerequisite>
 		<Predicate>The implementation displays the user defined float metadata.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-meta-user-defined-float-write</TestAssertionID>
 		<Prerequisite>A new document has been created and one or more user defined float properties have been added.</Prerequisite>
 		<Predicate>For each float property the value is stored in a separate meta:user-defined element with meta:value-type attribute set to float.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-meta-user-defined-float-update</TestAssertionID>
 		<Prerequisite>An existing document with user defined float properties has been updated and one or more user defined float properties have been updated.</Prerequisite>
 		<Predicate>The meta:user-defined elements contain the updated float properties.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 </TestAssertionSet>

@@ -7,6 +7,7 @@
 		<Shared>
 			<TestAssertionParts>
 				<Target>ODF11</Target>
+				<Target>Application</Target>
 				<NormativeSource>
 					<NormativeSourceReference>odf, 1.1, 3.1.10, Modification Date and Time</NormativeSourceReference>
 				</NormativeSource>
@@ -27,18 +28,18 @@
 		<TestAssertionID>odf11-metadata-dc-date-read</TestAssertionID>
 		<Prerequisite>The document contains a non-empty dc:date element in YYYY-MM-DDThh:mm:ss format</Prerequisite>
 		<Predicate>The implementation displays the date and time the document was last modified.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-dc-date-write</TestAssertionID>
 		<Prerequisite>A new document has been created and saved by a single person.</Prerequisite>
 		<Predicate>The dc:date element contains the date and time the document was saved in YYYY-MM-DDThh:mm:ss format</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-dc-date-update</TestAssertionID>
 		<Prerequisite>An existing document has been updated and saved.</Prerequisite>
 		<Predicate>The dc:date element contains the date and time the document was last saved in YYYY-MM-DDThh:mm:ss format</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 </TestAssertionSet>

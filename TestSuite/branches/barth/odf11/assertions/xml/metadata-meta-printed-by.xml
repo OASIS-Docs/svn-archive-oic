@@ -18,18 +18,18 @@
 		<TestAssertionID>odf11-metadata-meta-printed-by-read</TestAssertionID>
 		<Prerequisite>The document contains a non-empty meta:printed-by element.</Prerequisite>
 		<Predicate>The implementation displays the name of the person who printed the document.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-meta-printed-by-write</TestAssertionID>
 		<Prerequisite>A new document has been created, printed and saved.</Prerequisite>
 		<Predicate>The meta:printed-by element contains the name of the person who printed the document.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-meta-printed-by-update</TestAssertionID>
 		<Prerequisite>An existing document has been updated, printed and saved by several persons.</Prerequisite>
 		<Predicate>The meta:printed-by element contains the name of the person who last printed the document.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 </TestAssertionSet>

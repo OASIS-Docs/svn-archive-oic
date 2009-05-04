@@ -7,6 +7,7 @@
 		<Shared>
 			<TestAssertionParts>
 				<Target>ODF11</Target>
+				<Target>Application</Target>
 				<NormativeSource>
 					<NormativeSourceReference>odf, 1.1, 3.1.4, Subject</NormativeSourceReference>
 				</NormativeSource>
@@ -21,19 +22,19 @@
 		<TestAssertionID>odf11-metadata-dc-subject-read</TestAssertionID>
 		<Prerequisite>The document contains a non-empty dc:subject element.</Prerequisite>
 		<Predicate>The implementation displays the subject of the document.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-dc-subject-write</TestAssertionID>
 		<Prerequisite>A new document has been created and saved.</Prerequisite>
 		<Prerequisite>The user has provided a subject.</Prerequisite>
 		<Predicate>The dc:subject element contains the subject provided by the user.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-dc-subject-update</TestAssertionID>
 		<Prerequisite>The subject of an existing document has been updated and the document has been saved.</Prerequisite>
 		<Predicate>The document contains only one dc:subject element and it contains the new subject.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 </TestAssertionSet>

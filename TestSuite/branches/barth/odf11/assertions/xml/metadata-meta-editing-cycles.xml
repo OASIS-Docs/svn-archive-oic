@@ -7,6 +7,7 @@
 		<Shared>
 			<TestAssertionParts>
 				<Target>ODF11</Target>
+				<Target>Application</Target>
 				<NormativeSource>
 					<NormativeSourceReference>odf, 1.1, 3.1.16, Editing Cycles</NormativeSourceReference>
 				</NormativeSource>
@@ -18,19 +19,19 @@
 		<TestAssertionID>odf11-metadata-meta-editing-cycles-read</TestAssertionID>
 		<Prerequisite>The document contains a non-empty meta:editing-cycles element containing a non-negative number.</Prerequisite>
 		<Predicate>The implementation displays the number of editing cycles as a number.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-meta-editing-cycles-write</TestAssertionID>
 		<Prerequisite>A new document has been created and saved.</Prerequisite>
 		<Predicate>The meta:editing-cycles contains the value 1.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-meta-editing-cycles-update</TestAssertionID>
 		<Prerequisite>An existing document has been updated and saved.</Prerequisite>
 		<Prerequisite>The existing document already contained a non-empty meta:editing-cycles element containing a non-negative number.</Prerequisite>
 		<Predicate>The numeric value of the meta:editing-cycles element has been incremented by 1.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 </TestAssertionSet>

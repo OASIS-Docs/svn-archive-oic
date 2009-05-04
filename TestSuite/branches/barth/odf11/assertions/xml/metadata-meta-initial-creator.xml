@@ -7,6 +7,7 @@
 		<Shared>
 			<TestAssertionParts>
 				<Target>ODF11</Target>
+				<Target>Application</Target>
 				<NormativeSource>
 					<NormativeSourceReference>odf, 1.1, 3.1.6, Initial Creator</NormativeSourceReference>
 				</NormativeSource>
@@ -18,18 +19,18 @@
 		<TestAssertionID>odf11-metadata-meta-initial-creator-read</TestAssertionID>
 		<Prerequisite>The document contains a non-empty meta:initial-creator element.</Prerequisite>
 		<Predicate>The implementation displays the name of the person who initially created the document.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-initial-creator-write</TestAssertionID>
 		<Prerequisite>A new document has been created and saved by a single person.</Prerequisite>
 		<Predicate>The meta:initial-creator element contains the name of the person who created the document.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-initial-creator-update</TestAssertionID>
 		<Prerequisite>An existing document has been updated and saved by several persons.</Prerequisite>
 		<Predicate>The meta:initial-creator element still contains the name of the person who initially created the document.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 </TestAssertionSet>

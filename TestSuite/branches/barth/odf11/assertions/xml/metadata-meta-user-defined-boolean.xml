@@ -7,6 +7,7 @@
 		<Shared>
 			<TestAssertionParts>
 				<Target>ODF11</Target>
+				<Target>Application</Target>
 				<NormativeSource>
 					<NormativeSourceReference>odf, 1.1, 3.2, User-defined Metadata</NormativeSourceReference>
 				</NormativeSource>
@@ -21,18 +22,18 @@
 		<TestAssertionID>odf11-metadata-meta-user-defined-boolean-read</TestAssertionID>
 		<Prerequisite>The document contains one or more non-empty meta:user-defined elements with meta:value-type attribute set to boolean.</Prerequisite>
 		<Predicate>The implementation displays the user defined boolean metadata.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-meta-user-defined-boolean-write</TestAssertionID>
 		<Prerequisite>A new document has been created and one or more user defined boolean properties have been added.</Prerequisite>
 		<Predicate>For each boolean property the value is stored in a separate meta:user-defined element with meta:value-type attribute set to boolean.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-meta-user-defined-boolean-update</TestAssertionID>
 		<Prerequisite>An existing document with user defined boolean properties has been updated and one or more user defined boolean properties have been updated.</Prerequisite>
 		<Predicate>The meta:user-defined elements contain the updated boolean properties.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 </TestAssertionSet>

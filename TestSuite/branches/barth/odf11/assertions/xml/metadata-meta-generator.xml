@@ -7,6 +7,7 @@
 		<Shared>
 			<TestAssertionParts>
 				<Target>ODF11</Target>
+				<Target>Application</Target>
 				<NormativeSource>
 					<NormativeSourceReference>odf, 1.1, 3.1.1, Generator</NormativeSourceReference>
 				</NormativeSource>
@@ -24,18 +25,18 @@
 		<TestAssertionID>odf11-metadata-meta-generator-read</TestAssertionID>
 		<Prerequisite>The document contains a non-empty meta:generator element.</Prerequisite>
 		<Predicate>The implementation displays the implementation identifier.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-meta-generator-write</TestAssertionID>
 		<Prerequisite>A new document has been created and saved by a single person.</Prerequisite>
 		<Predicate>The meta:generator element contains the implementation identifier that was used to create the document as an rfc2616 User-Agent string.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 	<TestAssertion>
 		<TestAssertionID>odf11-metadata-meta-generator-update</TestAssertionID>
 		<Prerequisite>An existing document has been updated and saved by several different implementations.</Prerequisite>
 		<Predicate>The meta:generator element contains the implementation identifier of the last implementation that was used to save the document as an rfc2616 User-Agent string.</Predicate>
-		<PrescriptionLevel>required</PrescriptionLevel>
+		<PrescriptionLevel>interpretation</PrescriptionLevel>
 	</TestAssertion>
 </TestAssertionSet>
