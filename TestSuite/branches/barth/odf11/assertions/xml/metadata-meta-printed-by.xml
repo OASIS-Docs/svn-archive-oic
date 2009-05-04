@@ -7,6 +7,7 @@
 		<Shared>
 			<TestAssertionParts>
 				<Target>ODF11</Target>
+				<Target>implementation</Target>
 				<NormativeSource>
 					<NormativeSourceReference>odf, 1.1, 3.1.8, Printed By</NormativeSourceReference>
 				</NormativeSource>
