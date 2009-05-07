@@ -1,4 +1,4 @@
-# sample.txt 1.00                    UTF-8                     dh:2009-03-20
+# sample.txt 1.02                    UTF-8                     dh:2009-05-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                     ODF 1.1 Section 17.7 Sample Manifest
@@ -28,16 +28,19 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
-  * Add continuation material at the bottom of the Sample Manifest code
-    just to be consistent with how other pages are organized.
   * Compare this manifest with actual manifests.
   * Point out the defects in this manifest.
   * Connect the manifest example with the manifest schema
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.02 2009-05-06-18:37 Correct section number for Encryption Data in the
+     context outline
+1.01 2009-05-06-18:03 Added "Continue to" section after the sample, along
+     with putting a heading on the sample that links to the schema.
 1.00 2009-03-20-14:57 Create description page to accompany the sample
      manifest material.
 
-#    $Id$
-#                       ### end of sample.txt ###
+     $Id$
+
+                            ### end of sample.txt ###

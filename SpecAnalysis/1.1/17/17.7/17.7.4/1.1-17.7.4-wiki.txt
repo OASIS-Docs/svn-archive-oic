@@ -1,4 +1,4 @@
-## 1.1-17.7.4-wiki.txt 1.06          UTF-8                     dh:2009-05-02
+## 1.1-17.7.4-wiki.txt 1.07          UTF-8                     dh:2009-05-06
 ##
 ##                     ODF 1.1 SECTION 17.7.4 ENCRYPTION
 ##                     #################################
@@ -188,6 +188,8 @@
 </define>
 }}}[wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.7-p2 ▼] `</grammar> suffix`
 
+~+'''[[Anchor(sample)]][wiki:self:SpecAnalysis/1.1/17/17.7/sample ▶ Sample Manifest]'''+~
+
 ----
 Continue to
  . [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
@@ -207,6 +209,8 @@ Continue to
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.07 2009-05-06-18:23 Put link to the Sample Manifest so that those
+##      following the specification will know that it has moved.
 ## 1.06 2009-05-02-22:08 Thread the schema fragments and update conformance
 ##      to current template
 ## 1.05 2009-03-20-17:43 Correct schema and text of Key Derivation Name

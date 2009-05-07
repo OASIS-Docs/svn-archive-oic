@@ -1,4 +1,4 @@
-## 1.1-17.7.sample-wiki.txt 1.01     UTF-8                     dh:2009-03-20
+## 1.1-17.7.sample-wiki.txt 1.03     UTF-8                     dh:2009-05-06
 ##
 ##                   ODF 1.1 SECTION 17.7.SAMPLE MANIFEST
 ##                   ####################################
@@ -23,7 +23,7 @@
          * [wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.1 17.7.1 Relax-NG Schema]
          * [wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.2 17.7.2 Manifest Root Element]
          * [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.3 17.7.3 File Entry]
-         * [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4 17.7.5 Encryption Data]
+         * [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4 17.7.4 Encryption Data]
          * [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.5 17.7.5 Algorithm]
          * [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6 17.7.6 Key Derivation]
          * [wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.7 17.7.7 Relax-NG Schema Suffix]
@@ -34,7 +34,7 @@
 [[Anchor(a17s)]][#a17s §]
 = Sample Manifest =
 
- . [[Anchor(a17s-p1)]][#a17s-p1 ¶]{{{#!java
+ . [[Anchor(a17s-p1)]][#a17s-p1 ¶] `<manifest:manifest> sample`[[BR]][wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.2-p2 ▲] `<manifest:manifest> grammar`{{{#!java
 <manifest:manifest
     xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0">
     <manifest:file-entry
@@ -89,13 +89,40 @@
 }}}
 
 ----
+Continue to
+ . [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction]
+ . [wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure]
+ . [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]
+ . [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]
+ . [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
+ . [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]
+ . [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
+   . [wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.1 17.7.1 Relax-NG Schema]
+   . [wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.2 17.7.2 Manifest Root Element]
+   . [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.3 17.7.3 File Entry]
+   . [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4 17.7.4 Encryption Data]
+   . [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.5 17.7.5 Algorithm]
+   . [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6 17.7.6 Key Derivation]
+   . [wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.7 17.7.7 Relax-NG Schema Suffix]
+   . [wiki:self:SpecAnalysis/1.1/17/17.7/sample Sample Manifest] (here)
+ . '''[wiki:self:SpecAnalysis/1.1/A Appendices]''' (next)
+ . [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Specification Analysis] (top)
+
+
+
+----
      . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/sample/1.1-17.7.sample-wiki.txt 1.1-17.7.sample-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/sample/ SpecAnalysis/1.1/17/17.7/sample/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.03 2009-05-06-18:35 Correct incorrect 17.7.5 section number for
+##      Encryption Data in the context outline at the top of the page
+## 1.02 2009-05-06-18:00 Add standard top linkage in front of the sample
+##      XML and add a continue-to block at the bottom
 ## 1.01 2009-03-20-14:51 Add header and footer that tie in to the SVN and
 ##      the location where this material is published on the wiki.
 ## 1.00 2009-02-16-22:25 Provide listing of the Sample Manifest
 ##
 ##      $Id$
+##
 ##                 ### end of 1.1-17.7.sample-wiki.txt ###

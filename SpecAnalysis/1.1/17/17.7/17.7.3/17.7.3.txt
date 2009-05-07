@@ -35,6 +35,9 @@ TODO:
      avoid this being the same in every file entry.  This is underspecified.
      (Note this on the Encryption Data level, where this actually belongs.)
    * Call-out the bogus IANA in-line reference.
+   * The Media Type text/xml has a default USASCII encoding unless another
+     one is indicated explicitly in the XML prolog.  We need to test for
+     that.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
