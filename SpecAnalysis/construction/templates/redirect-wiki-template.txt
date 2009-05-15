@@ -1,5 +1,5 @@
 #REDIRECT SpecAnalysis/Construction/templates
-## redirect-wiki-template.txt 0.00   UTF-8                     dh:2009-04-24
+## redirect-wiki-template.txt 0.01   UTF-8                     dh:2009-05-13
 ##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##                    TEMPLATE FOR REDIRECTION WIKI PAGES
@@ -9,7 +9,7 @@
 ## of Specification Analysis Wiki pages to another page.  The primary use of
 ## this page is (1) redirection of a page with an obsolete wiki location to
 ## its replacement and (2) redirection of a wiki location for a section that
-## is kept on the same page as one for a superior level for simplicity.
+## is kept on the same page as another section for smoothness and simpliity.
 ##
 ## In the second case, the redirected wiki location is maintained so that
 ## references from other extracts do not have to all be adjusted to the
@@ -62,6 +62,8 @@
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.01 2009-05-13-12:46 Slight word-smithing on the commentary in the
+##      prologue.
 ## 0.00 2009-04-24-18:37 Simple Skeleton for a Redirect Page
 ##      Provide an annotated redirect page for use as a simple template.
 ##

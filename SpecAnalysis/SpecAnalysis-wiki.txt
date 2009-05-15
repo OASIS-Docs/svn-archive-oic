@@ -1,4 +1,4 @@
-## SpecAnalysis-wiki.txt 1.08        UTF-8                     dh:2009-04-18
+## SpecAnalysis-wiki.txt 1.09        UTF-8                     dh:2009-05-13
 ##
 ##                SPECIFICATION ANALYSIS ON THE OIC TC Wiki
 ##                #########################################
@@ -45,7 +45,7 @@
      . how this material is constructed and maintained, with the wiki tips and tricks involved
  . ''[wiki:self:/Discussion Discussion of Specification Analysis]''
    . discussion page for overall Specification Analysis
-   . (separate discussion and analysis found at individual pages)
+   . (with more-focused discussion and analysis found at individual pages)
 
 ----
      . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/SpecAnalysis-wiki.txt SpecAnalysis-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/ SpecAnalysis] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
@@ -53,6 +53,7 @@
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.09 2009-05-13-12:54 Some word-smithing.
 ## 1.08 2009-04-16-13:41 Align with overall convention for how Discussion
 ##      topic appears in a context outline.
 ## 1.07 2009-04-16-16:33 Update in alignment with Bare Wiki Template 0.06

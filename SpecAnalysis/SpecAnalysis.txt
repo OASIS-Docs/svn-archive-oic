@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.16              UTF-8                     dh:2009-04-18
+# SpecAnalysis.txt 1.17              UTF-8                     dh:2009-05-13
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                            ODF SPECIFICATION ANALYSIS
@@ -110,8 +110,6 @@ TODO:
   * Add information on the construction page that describes the procedure
     for synchronizing between the wiki version of a wikiText page and the
     SVN version of that page.
-  * Add enough of section 1.1 so we have sections 1.5 and 1.7 to discuss,
-    along with determining what minimum legal packages and XML documents are
   * Start capturing the referenced specifications that matter for
     understanding what the variability there is that the ODF specification
     does or does not constrain.  For some, ODF needed to specify how the
@@ -124,14 +122,22 @@ TODO:
   * Add a SpecAnalysis.htm hypertext-document entry here so that we can
     stitch in all of the HowTo information that is compiled under the SVN
     repository.
-  * Provide a path to the Chapter 3 Metadata treatment for line-up with the
-    test-assertion and test case materials being developed.
   * Redo Emphasis on this page and down through the construction section,
     including templates, to align with Chapter 17 style and the Chapter 17
     Discussion style.
+  * Consider changes to the context and navigation that applies the use of
+    solid and open directed triangles for identifying the kind of material.
+    The solids are for links to and among authoritative extracts.  The open
+    pointers are to annotative materials that are not part of the extracts.
+    We also need to consider when we are linking to analysis that may have
+    some authority-related standing.
+  * Do enough more of section 2 so that schema threading down to section 3
+    can be made complete all the way to back to the initial <grammar>
+    element.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.17 2009-05-13-12:55 Review and Update To Do items.
 1.16 2009-04-18-19:08 Adjust this level and the construction side to have
      consistent style for context outline placement of discussion topics.
      Add construction/ to Content and review ToDo items.
