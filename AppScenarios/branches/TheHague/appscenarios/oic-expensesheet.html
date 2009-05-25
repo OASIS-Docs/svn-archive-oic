@@ -1,0 +1,141 @@
+<html>
+<head>
+<title>Application scenario</title>
+<link href="layout.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<h1>Application scenario - Expense sheet</h1>
+
+<h2>Author</h2>
+<p>
+Bart Hanssens (bart.hanssens[at]fedict.be)
+</p>
+<h2>Description</h2>
+<p>
+An application scenario for creating and using an expense sheet
+</p>
+<h2>Scenario</h2>
+<ol>
+<li>Create document:
+	<ol>
+	<li>Open the application</li>
+	<li>Create a new empty text document</li>
+	<li>Create a new page style "oic-page"</li>
+	<li>Set page size to A4, portrait</li>
+	<li>Apply 2 cm margins</li>
+	<li>Add a 1 cm header (no spacing between header and page body)</li>
+	<li>Add a 1 cm footer (no spacing between footer and page body)</li>
+	<li>Apply "oic-page" to current page</li>
+	<li>Add a document-level metadata keyword "expense sheet"</li>
+	</ol>
+</li>
+<li>Header image:
+	<ol>
+	<li>Add a 25 high x 200 px wide 32-bit PNG image in the header</li>
+	<li>Center it horizontally and vertically</li>
+	<li>Add the alternate text "Logo of Super Duper Corp" to this picture</li>
+	</ol>
+</li>
+<li>Title:
+	<ol>
+	<li>Create a paragraph style "oic-title"</li>
+	<li>Set the text alignment for "oic-title" to align to center</li>
+	<li>Set the font for "oic-title" to Arial 14 point, Bold, black</li>
+	<li>Set the top, bottom, left and right border type for "oic-title"
+	to 3 point solid, black</li>
+	<li>Add a bottom margin of 1 cm</li>
+	<li>Set the background to 10% gray</li>
+	<li>Add the text "Expense sheet" on top of the page</li>
+	<li>Apply "oic-title" to this text</li>
+	</ol>
+</li>
+<li>Subtitle:
+	<ol>
+	<li>Create a paragraph style "oic-subtitle"</li>
+	<li>Set the font for "oic-subtitle" to Arial 13 point, single underline</li>
+	<li>Add the text "Description" on a new line</li>
+	<li>Add a top margin of 0,4cm</li>
+	<li>Apply "oic-subtitle" to this text</li>
+	</ol>
+</li>
+<li>General text:
+	<ol>
+	<li>Create a paragraph style "oic-text"</li>
+	<li>Set the font for "oic-text" to Arial 12 point</li>	
+	<li>Add the text "This is an example of an expense sheet. Fill out the 
+	paperwork and get reimbursed." on a new line</li>
+	<li>Apply "oic-text" to this text</li>
+	</ol>
+</li>
+<li>Fields:
+	<ol>
+	<li>Add the text "General info" on a new line</li>
+	<li>Apply "oic-subtitle" to this text</li>
+	<li>Add the text "From: " on a new line</li>
+	<li>Apply "oic-text" to this text</li>
+	<li>Add a (non-fixed) "current user" field on the same line, formatted as "Firstname Lastname"</li>
+	<li>Press tab twice</li>
+	<li>Add the (non-fixed) text "Date: " on the same line</li>
+	<li>Apply "oic-text" to this text</li>
+	<li>Add a "current date" field on the same line, formatted as "DD Month YYYY"</li>
+	</ol>
+</li>
+<li>Expense table:
+	<ol>
+	<li>Add the text "Expenses" on a new line</li>
+	<li>Apply "oic-subtitle" to this text</li>
+	<li>Add a 4-row x 2 column table or embed a spreadsheet</li>
+	<li>Make the columns 10 cm and 2 cm wide</li>
+	</ol>
+</li>
+<li>Table header:
+	<ol>
+	<li>Create a style "oic-table-header"</li>
+	<li>Set the font to Arial 11 point, bold, single underline</li>
+	<li>Add the text "Description" to cell A1</li>
+	<li>Add the text "Amount" to cell B1</li>
+	<li>Apply "oic-table-header" to A1 and B1</li>
+	</ol>
+</li>
+<li>Table contents:
+	<ol>
+	<li>Create a style "oic-table-content"</li>
+	<li>Set the font to Arial 10 point</li>
+	<li>Add the text "Hotel expenses" to cell A2</li>
+	<li>Add the value "150.25" to cell B2</li>
+	<li>Add the text "Restaurant expenses" to cell A3</li>
+	<li>Add the value "65.75" to cell B3</li>
+	<li>Apply "oic-table-content" to A2 to B3</li>
+	</ol>
+</li>
+<li>Table formula:
+	<ol>
+	<li>Create a style "oic-table-content"</li>
+	<li>Set the font to Arial 10 point, bold</li>
+	<li>Set the number style to currency, format "#,00 &euro;"</li>
+	<li>Add the text "Total" to cell A4</li>	
+	<li>Add a formula to cell B4, calculating B2+B3 (216,00 &euro;)</li>
+	<li>Apply "oic-table-total" to A4, B4</li>
+	</ol>
+</li>
+<li>Additional general text:
+	<ol>
+	<li>Add the text "Signature" on a new line</li>
+	<li>Apply "oic-subtitle" to this text</li>
+	</ol>
+</li>
+<li>Field in footer:
+	<ol>
+	<li>Add a "current file name" field in the footer, format "file.extension" (without path)</li>
+	<li>Align it to the center</li>
+	</ol>
+</li>
+</ol>
+
+<h2>Hints</h2>
+<p>Note down any difficulties when creating the document like features that
+are hard to use, functionality that isn't implemented etc</p>
+<hr/>
+OASIS &copy; 2009; Version $Id
+</body>
+</html>
