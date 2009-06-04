@@ -1,7 +1,33 @@
-<html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
 <head>
+<meta name="keywords" content="ODF, OASIS, OIC, Application scenario, exspense sheet"/>
 <title>Application scenario</title>
 <link href="layout.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript">
+//<![CDATA[
+	function totalPoints() {
+		return document.formFeatures.checks.length;
+	}
+	
+	function featurePoints() {
+		var checks = 0;
+		var total = totalPoints();
+		
+		for (i = 0; i < total; i++) {
+			if (document.formFeatures.checks[i].checked) {
+				checks++;
+			}
+		}
+		return checks;
+	}
+	
+	function calculate() {
+		var str = featurePoints();
+		document.getElementById("features").innerHTML = str;
+	}
+	
+//]]>
+</script>
 </head>
 <body>
 <h1>Application scenario - Expense sheet</h1>
@@ -75,7 +101,7 @@ An application scenario for creating and using an expense sheet
 	<li>Apply "oic-text" to this text</li>
 	<li>Add a (non-fixed) "current user" field on the same line, formatted as "Firstname Lastname"</li>
 	<li>Press tab twice</li>
-	<li>Add the (non-fixed) text "Date: " on the same line</li>
+	<li>Add the text "Date: " on the same line</li>
 	<li>Apply "oic-text" to this text</li>
 	<li>Add a "current date" field on the same line, formatted as "DD Month YYYY"</li>
 	</ol>
@@ -130,11 +156,42 @@ An application scenario for creating and using an expense sheet
 	<li>Align it to the center</li>
 	</ol>
 </li>
+<li>Save the document</li>
+</ol>
+
+<h2>Feature points</h2>
+<p><strong>Total: <span id="features"></span></strong></p>
+<ol>
+<li>Create document:<br/>
+<form id="formFeatures" name="formFeatures">
+<div>
+	<input name="checks" id="cconf" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cconf">Document conforms to ODF 1.1</label>
+</div>
+<div>
+	<input name="checks" id="cconf" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cconf">Page style name can be created and applied (that is: implementation not limited to hard coded styles)</label>
+</div>
+<div>
+	<input name="checks" id="cpmarg" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cpmarg">Page margins correct</label>
+</div>
+<div>
+	<input name="checks" id="cpfoothead" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cpfoothead">Header and footer correct</label>
+</div>
+<div>
+	<input name="checks" id="ckeyword" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="ckeyword">Keyword correct</label>
+</div>
+</form>
+</li>
 </ol>
 
 <h2>Hints</h2>
 <p>Note down any difficulties when creating the document like features that
 are hard to use, functionality that isn't implemented etc</p>
+
 <hr/>
 OASIS &copy; 2009; Version $Id
 </body>
