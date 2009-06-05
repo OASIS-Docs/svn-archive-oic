@@ -1,20 +1,21 @@
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<html lang="en">
 <head>
 <meta name="keywords" content="ODF, OASIS, OIC, Application scenario, exspense sheet"/>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <title>Application scenario</title>
 <link href="layout.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript">
 //<![CDATA[
 	function totalPoints() {
-		return document.formFeatures.checks.length;
+		return document.formTests.checks.length;
 	}
 	
-	function featurePoints() {
+	function testPoints() {
 		var checks = 0;
 		var total = totalPoints();
 		
 		for (i = 0; i < total; i++) {
-			if (document.formFeatures.checks[i].checked) {
+			if (document.formTests.checks[i].checked) {
 				checks++;
 			}
 		}
@@ -22,8 +23,8 @@
 	}
 	
 	function calculate() {
-		var str = featurePoints();
-		document.getElementById("features").innerHTML = str;
+		var str = testPoints();
+		document.getElementById("testPoints").innerHTML = str;
 	}
 	
 //]]>
@@ -40,137 +41,18 @@ Bart Hanssens (bart.hanssens[at]fedict.be)
 <p>
 An application scenario for creating and using an expense sheet
 </p>
-<h2>Scenario</h2>
-<ol>
-<li>Create document:
-	<ol>
-	<li>Open the application</li>
-	<li>Create a new empty text document</li>
-	<li>Create a new page style "oic-page"</li>
-	<li>Set page size to A4, portrait</li>
-	<li>Apply 2 cm margins</li>
-	<li>Add a 1 cm header (no spacing between header and page body)</li>
-	<li>Add a 1 cm footer (no spacing between footer and page body)</li>
-	<li>Apply "oic-page" to current page</li>
-	<li>Add a document-level metadata keyword "expense sheet"</li>
-	</ol>
-</li>
-<li>Header image:
-	<ol>
-	<li>Add a 25 high x 200 px wide 32-bit PNG image in the header</li>
-	<li>Center it horizontally and vertically</li>
-	<li>Add the alternate text "Logo of Super Duper Corp" to this picture</li>
-	</ol>
-</li>
-<li>Title:
-	<ol>
-	<li>Create a paragraph style "oic-title"</li>
-	<li>Set the text alignment for "oic-title" to align to center</li>
-	<li>Set the font for "oic-title" to Arial 14 point, Bold, black</li>
-	<li>Set the top, bottom, left and right border type for "oic-title"
-	to 3 point solid, black</li>
-	<li>Add a bottom margin of 1 cm</li>
-	<li>Set the background to 10% gray</li>
-	<li>Add the text "Expense sheet" on top of the page</li>
-	<li>Apply "oic-title" to this text</li>
-	</ol>
-</li>
-<li>Subtitle:
-	<ol>
-	<li>Create a paragraph style "oic-subtitle"</li>
-	<li>Set the font for "oic-subtitle" to Arial 13 point, single underline</li>
-	<li>Add the text "Description" on a new line</li>
-	<li>Add a top margin of 0,4cm</li>
-	<li>Apply "oic-subtitle" to this text</li>
-	</ol>
-</li>
-<li>General text:
-	<ol>
-	<li>Create a paragraph style "oic-text"</li>
-	<li>Set the font for "oic-text" to Arial 12 point</li>	
-	<li>Add the text "This is an example of an expense sheet. Fill out the 
-	paperwork and get reimbursed." on a new line</li>
-	<li>Apply "oic-text" to this text</li>
-	</ol>
-</li>
-<li>Fields:
-	<ol>
-	<li>Add the text "General info" on a new line</li>
-	<li>Apply "oic-subtitle" to this text</li>
-	<li>Add the text "From: " on a new line</li>
-	<li>Apply "oic-text" to this text</li>
-	<li>Add a (non-fixed) "current user" field on the same line, formatted as "Firstname Lastname"</li>
-	<li>Press tab twice</li>
-	<li>Add the text "Date: " on the same line</li>
-	<li>Apply "oic-text" to this text</li>
-	<li>Add a "current date" field on the same line, formatted as "DD Month YYYY"</li>
-	</ol>
-</li>
-<li>Expense table:
-	<ol>
-	<li>Add the text "Expenses" on a new line</li>
-	<li>Apply "oic-subtitle" to this text</li>
-	<li>Add a 4-row x 2 column table or embed a spreadsheet</li>
-	<li>Make the columns 10 cm and 2 cm wide</li>
-	</ol>
-</li>
-<li>Table header:
-	<ol>
-	<li>Create a style "oic-table-header"</li>
-	<li>Set the font to Arial 11 point, bold, single underline</li>
-	<li>Add the text "Description" to cell A1</li>
-	<li>Add the text "Amount" to cell B1</li>
-	<li>Apply "oic-table-header" to A1 and B1</li>
-	</ol>
-</li>
-<li>Table contents:
-	<ol>
-	<li>Create a style "oic-table-content"</li>
-	<li>Set the font to Arial 10 point</li>
-	<li>Add the text "Hotel expenses" to cell A2</li>
-	<li>Add the value "150.25" to cell B2</li>
-	<li>Add the text "Restaurant expenses" to cell A3</li>
-	<li>Add the value "65.75" to cell B3</li>
-	<li>Apply "oic-table-content" to A2 to B3</li>
-	</ol>
-</li>
-<li>Table formula:
-	<ol>
-	<li>Create a style "oic-table-content"</li>
-	<li>Set the font to Arial 10 point, bold</li>
-	<li>Set the number style to currency, format "#,00 &euro;"</li>
-	<li>Add the text "Total" to cell A4</li>	
-	<li>Add a formula to cell B4, calculating B2+B3 (216,00 &euro;)</li>
-	<li>Apply "oic-table-total" to A4, B4</li>
-	</ol>
-</li>
-<li>Additional general text:
-	<ol>
-	<li>Add the text "Signature" on a new line</li>
-	<li>Apply "oic-subtitle" to this text</li>
-	</ol>
-</li>
-<li>Field in footer:
-	<ol>
-	<li>Add a "current file name" field in the footer, format "file.extension" (without path)</li>
-	<li>Align it to the center</li>
-	</ol>
-</li>
-<li>Save the document</li>
-</ol>
 
-<h2>Feature points</h2>
-<p><strong>Total: <span id="features"></span></strong></p>
+<form id="formTests" name="formTests" action="">
+
+<h2>Scenario</h2>
+<strong>Test points: <span id="testPoints">0</span></strong>
+
 <ol>
-<li>Create document:<br/>
-<form id="formFeatures" name="formFeatures">
+<div class="wrap">
+<div class="checks">
 <div>
-	<input name="checks" id="cconf" onclick="javascript:calculate();" type="checkbox"/>
-	<label for="cconf">Document conforms to ODF 1.1</label>
-</div>
-<div>
-	<input name="checks" id="cconf" onclick="javascript:calculate();" type="checkbox"/>
-	<label for="cconf">Page style name can be created and applied (that is: implementation not limited to hard coded styles)</label>
+	<input name="checks" id="cpstyle" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cpstyle" title="(that is: implementation not limited to hard coded styles)">Page style name created</label>
 </div>
 <div>
 	<input name="checks" id="cpmarg" onclick="javascript:calculate();" type="checkbox"/>
@@ -184,13 +66,379 @@ An application scenario for creating and using an expense sheet
 	<input name="checks" id="ckeyword" onclick="javascript:calculate();" type="checkbox"/>
 	<label for="ckeyword">Keyword correct</label>
 </div>
-</form>
+</div>
+<div class="substeps">
+<li>Create document:
+	<ol>
+	<li>Open the application</li>
+	<li>Create a new empty text document</li>
+	<li>Create a new page style "oic-page"</li>
+	<li>Set page size to A4, portrait</li>
+	<li>Apply 2 cm margins</li>
+	<li>Add a 1 cm header (no spacing between header and page body)</li>
+	<li>Add a 1 cm footer (no spacing between footer and page body)</li>
+	<li>Apply "oic-page" to current page</li>
+	<li>Add a document-level metadata keyword "expense sheet"</li>
+	</ol>
 </li>
+</div>
+</div>
+
+<div class="wrap">
+<div class="checks">
+<div>
+	<input name="checks" id="cimage" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cimage">PNG image visible</label>
+</div>
+<div>
+	<input name="checks" id="cimhorz" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cimhorz">Image centered horizontally</label>
+</div>
+<div>
+	<input name="checks" id="cimvert" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cimvert">Image centered vertically</label>
+</div>
+<div>
+	<input name="checks" id="cimacc" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cimacc">Alternate text present</label>
+</div>
+</div>
+<div class="substeps">
+<li>Header image:
+	<ol>
+	<li>Add a 25 high x 200 px wide 32-bit PNG image in the header</li>
+	<li>Center it horizontally and vertically</li>
+	<li>Add the alternate text "Logo of Super Duper Corp" to this picture</li>
+	</ol>
+</li>
+</div>
+</div>
+
+<div class="wrap">
+<div class="checks">
+<div>
+	<input name="checks" id="ctstyle" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="ctstyle">Paragraph style created</label>
+</div>
+<div>
+	<input name="checks" id="ctalign" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="ctalign">Aligned to center</label>
+</div>
+<div>
+	<input name="checks" id="ctfont" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="ctfont" title="If the font is not available, use a similar font and make sure to add a note in the remarks section">Font is Arial 14pt, Bold, black</label>
+</div>
+<div>
+	<input name="checks" id="ctborder" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="ctborder">Borders are 3pt solid, black</label>
+</div>
+<div>
+	<input name="checks" id="ctbot" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="ctbot">Bottom margin is 1 cm</label>
+</div>
+<div>
+	<input name="checks" id="ctback" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="ctback">Background 10% gray</label>
+</div>
+<div>
+	<input name="checks" id="cttext" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cttext">Text visible</label>
+</div>
+</div>
+<div class="substeps">
+<li>Title:
+	<ol>
+	<li>Create a paragraph style "oic-title"</li>
+	<li>Set the text alignment for "oic-title" to align to center</li>
+	<li>Set the font for "oic-title" to Arial 14 point, Bold, black</li>
+	<li>Set the top, bottom, left and right border type for "oic-title" to 3 point solid, black</li>
+	<li>Add a bottom margin of 1 cm</li>
+	<li>Set the background to 10% gray</li>
+	<li>Add the text "Expense sheet" on top of the page</li>
+	<li>Apply "oic-title" to this text</li>
+	</ol>
+</li>
+</div>
+</div>
+
+<div class="wrap">
+<div class="checks">
+<div>
+	<input name="checks" id="cstunder" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cstunder">Underline is visible</label>
+</div>
+<div>
+	<input name="checks" id="csttext" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="csttext">Text visible</label>
+</div>
+<div>
+	<input name="checks" id="cstmargin" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cstmargin">Top margin is 0.4cm</label>
+</div>
+</div>
+<div class="substeps">
+<li>Subtitle:
+	<ol>
+	<li>Create a paragraph style "oic-subtitle"</li>
+	<li>Set the font for "oic-subtitle" to Arial 13 point, single underline</li>
+	<li>Add the text "Description" on a new line</li>
+	<li>Add a top margin of 0,4cm</li>
+	<li>Apply "oic-subtitle" to this text</li>
+	</ol>
+</li>
+</div>
+</div>
+
+<div class="wrap">
+<div class="substeps">
+<li>General text:
+	<ol>
+	<li>Create a paragraph style "oic-text"</li>
+	<li>Set the font for "oic-text" to Arial 12 point</li>	
+	<li>Add the text "This is an example of an expense sheet. Fill out the 
+	paperwork and get reimbursed." on a new line</li>
+	<li>Apply "oic-text" to this text</li>
+	</ol>
+</li>
+</div>
+</div>
+
+<div class="wrap">
+<div class="checks">
+<div>
+	<input name="checks" id="fielduser" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="fielduser" title="Current user or author">Author field present</label>
+</div>
+<div>
+	<input name="checks" id="fieldname" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="fieldname" title="Note down if this requires a manual update by the user">User name displayed</label>
+</div>
+<div>
+	<input name="checks" id="fieldtab" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="fieldtab">Two tabs between field and "Date"</label>
+</div>
+<div>
+	<input name="checks" id="fielddate" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="fielddate">Date field present</label>
+</div>
+<div>
+	<input name="checks" id="fielddmy" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="fielddmy">Date format DD Month YYYY</label>
+</div>
+</div>
+<div class="substeps">
+<li>Fields:
+	<ol>
+	<li>Add the text "General info" on a new line</li>
+	<li>Apply "oic-subtitle" to this text</li>
+	<li>Add the text "From: " on a new line</li>
+	<li>Apply "oic-text" to this text</li>
+	<li>Add a (non-fixed) "current user" field on the same line</li>
+	<li>Format the field value as "Firstname Lastname"</li>
+	<li>Press tab twice</li>
+	<li>Add the text "Date: " on the same line</li>
+	<li>Apply "oic-text" to this text</li>
+	<li>Add a "current date" field on the same line</li>
+	<li>Format the field as "DD Month YYYY"</li>
+	</ol>
+</li>
+</div>
+</div>
+
+<div class="wrap">
+<div class="checks">
+<div>
+	<input name="checks" id="table" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="table">Table with 4 rows and 2 columns</label>
+</div>
+<div>
+	<input name="checks" id="tablewidth" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="tablewidth">Columns are 10cm and 2cm wide</label>
+</div>
+</div>
+<div class="substeps">
+<li>Expense table:
+	<ol>
+	<li>Add the text "Expenses" on a new line</li>
+	<li>Apply "oic-subtitle" to this text</li>
+	<li>Add a 4-row x 2 column table or embed a spreadsheet</li>
+	<li>Make the columns 10 cm and 2 cm wide</li>
+	</ol>
+</li>
+</div>
+</div>
+
+<div class="wrap">
+<div class="checks">
+<div>
+	<input name="checks" id="tableheader" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="tableheader">Font is Arial 11pt bold</label>
+</div>
+<div>
+	<input name="checks" id="tableline" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="tableline">Single underline</label>
+</div>
+<div>
+	<input name="checks" id="tabletext" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="tabletext">Text visible</label>
+</div>
+</div>
+<div class="substeps">
+<li>Table header:
+	<ol>
+	<li>Create a style "oic-table-header"</li>
+	<li>Set the font to Arial 11 point, bold, single underline</li>
+	<li>Add the text "Description" to cell A1</li>
+	<li>Add the text "Amount" to cell B1</li>
+	<li>Apply "oic-table-header" to A1 and B1</li>
+	</ol>
+</li>
+</div>
+</div>
+
+<div class="wrap">
+<div class="checks">
+<div>
+	<input name="checks" id="tablevalue" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="tablevalue">Values are correct</label>
+</div>
+</div>
+<div class="substeps">
+<li>Table contents:
+	<ol>
+	<li>Create a style "oic-table-content"</li>
+	<li>Set the font to Arial 10 point</li>
+	<li>Add the text "Hotel expenses" to cell A2</li>
+	<li>Add the value "150.25" to cell B2</li>
+	<li>Add the text "Restaurant expenses" to cell A3</li>
+	<li>Add the value "65.75" to cell B3</li>
+	<li>Apply "oic-table-content" to A2 to B3</li>
+	</ol>
+</li>
+</div>
+</div>
+
+<div class="wrap">
+<div class="checks">
+<div>
+	<input name="checks" id="currency" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="currency">Numbers are currency</label>
+</div>
+<div>
+	<input name="checks" id="currfmt" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="currfmt">Format is #,00</label>
+</div>
+<div>
+	<input name="checks" id="formula" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="formula">Calculated sum is correct</label>
+</div>
+</div>
+<div class="substeps">
+<li>Table formula:
+	<ol>
+	<li>Create a style "oic-table-content"</li>
+	<li>Set the font to Arial 10 point, bold</li>
+	<li>Set the number style to currency, format "#,00 &euro;"</li>
+	<li>Add the text "Total" to cell A4</li>	
+	<li>Add a formula to cell B4, calculating B2+B3 (216,00 &euro;)</li>
+	<li>Apply "oic-table-total" to A4, B4</li>
+	</ol>
+</li>
+</div>
+</div>
+
+<div class="wrap">
+<div class="substeps">
+<li>Additional general text:
+	<ol>
+	<li>Add the text "Signature" on a new line</li>
+	<li>Apply "oic-subtitle" to this text</li>
+	</ol>
+</li>
+</div>
+</div>
+
+
+<div class="wrap">
+<div class="checks">
+<div>
+	<input name="checks" id="footerfield" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="footerfield">Filename field present</label>
+</div>
+<div>
+	<input name="checks" id="footername" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="footername">Format is file.extension</label>
+</div>
+</div>
+<div class="substeps">
+<li>Field in footer:
+	<ol>
+	<li>Add a "current file name" field in the footer, format "file.extension" (without path)</li>
+	<li>Align it to the center</li>
+	</ol>
+</li>
+</div>
+</div>
+
+<div class="wrap">
+<div class="checks">
+<div>
+	<input name="checks" id="cfname" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cfname" title="Check if spaces are ok">File name possible</label>
+</div>
+<div>
+	<input name="checks" id="cconf" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cconf">Document validates against ODF 1.1</label>
+</div>
+<div>
+	<input name="checks" id="cthumb" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cthumb">ODF contains thumbnail</label>
+</div>
+<div>
+	<input name="checks" id="cmime" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cmime">ODF contains mimetype stream</label>
+</div>
+<div>
+	<input name="checks" id="cgen" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="cgen" title="Note down if this contains version info">ODF contains meta:generator</label>
+</div>
+</div>
+<div class="substeps">
+<li>Save the document as ODF 1.1
+	<ol>
+	<li>Save the document as "Expense sheet.odt"</li>
+	</ol>
+</li>
+</div>
+</div>
+
 </ol>
 
-<h2>Hints</h2>
+<div class="wrap"></div>
+
+<h2>Tester</h2>
+<p>Some info about the tester and implementation</p>
+<div>
+	<label for="name" title="First and last name">Your name:</label>
+	<input id="name" class="context"/>
+	<label for="email">Email:</label>
+	<input id="email" class="context"/>
+</div>
+<br/>
+<div>
+	<label for="app" title="Name + version">Product:</label>
+	<input id="app" class="context"/>
+	<label for="os" title="Operating System">Platform:</label>
+	<input id="os" class="context"/>
+</div>
+
+<h2>Additional comments</h2>
 <p>Note down any difficulties when creating the document like features that
 are hard to use, functionality that isn't implemented etc</p>
+
+<textarea id="comments" rows="10"></textarea>
+
+</form>
 
 <hr/>
 OASIS &copy; 2009; Version $Id

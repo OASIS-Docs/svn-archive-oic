@@ -13,7 +13,6 @@ h2 {
 	padding-right: 5px;
 	padding-bottom: 1px;
 	margin-bottom: 1px;
-	width: 90%;
 	text-align: left;
 	font-size: medium;
 	font-family: arial;
@@ -54,4 +53,28 @@ th {
 	text-align: left;
 	font-size: medium;
 	background-color: wheat;
+}
+
+div.substeps {
+	width: 60%;
+	margin-left: 38%;
+}
+
+div.checks {
+	width: 35%;
+	float: left;
+	border-right: 1px solid gray;
+}
+
+div.wrap {
+	clear: both;
+	margin-bottom: 12px;
+}
+
+textarea {
+	width: 75%;
+}
+
+input.context {
+	width: 25%;
 }
