@@ -67,9 +67,10 @@ An application scenario for creating and using an expense sheet
 <p>
 </p>
 
-<form id="formTests" method="post" action="mailto:bart.hanssens@fedict.be">
+<form id="formTests" enctype="text/plain" method="post" action="mailto:bart.hanssens@fedict.be">
 <div>
 <input type="hidden" name="scenario" value="Expense Sheet"/>
+<input type="hidden" name="scenver" value="$Id$"/>
 </div>
 
 <h2>Scenario</h2>
@@ -160,7 +161,7 @@ Test points: <input type="text" id="testPoints" readonly="readonly" value="0"/>
 </div>
 <div>
 	<input class="checks" name="ctitlefont" id="ctitlefont" onclick="javascript:calculate();" type="checkbox"/>
-	<label for="ctitlefont" title="If the font is not available, use a similar font and make sure to add a note in the remarks section">Font is Arial 14pt, Bold, black</label>
+	<label for="ctitlefont">Font is Arial 14pt, Bold, black</label>
 </div>
 <div>
 	<input class="checks" name="ctitleborder" id="ctitleborder" onclick="javascript:calculate();" type="checkbox"/>
@@ -180,7 +181,7 @@ Test points: <input type="text" id="testPoints" readonly="readonly" value="0"/>
 <ol>
 	<li>Add the text "Expense sheet" on top of the page</li>
 	<li>Set the text alignment to align to center</li>
-	<li>Set the font to Arial 14 point, Bold, black</li>
+	<li>Set the font to Arial 14 point, Bold, black <span class="help" title="If the font is not available, use a similar font and make sure to add a note in the remarks section">[ Help ]</span></li>
 	<li>Set the top, bottom, left and right border type to 3 point solid, black</li>
 	<li>Add a bottom margin of 1 cm</li>
 	<li>Set the background to 10% gray</li>
@@ -228,11 +229,11 @@ Test points: <input type="text" id="testPoints" readonly="readonly" value="0"/>
 <div class="checks">
 <div>
 	<input class="checks" name="cfielduser" id="cfielduser" onclick="javascript:calculate();" type="checkbox"/>
-	<label for="cfielduser" title="Current user or author">Author field present</label>
+	<label for="cfielduser">Author field present</label>
 </div>
 <div>
 	<input class="checks" name="cfieldname" id="cfieldname" onclick="javascript:calculate();" type="checkbox"/>
-	<label for="cfieldname" title="Note down if this requires a manual update by the user">User name displayed</label>
+	<label for="cfieldname">User name displayed</label>
 </div>
 <div>
 	<input class="checks" name="cfieldtab" id="cfieldtab" onclick="javascript:calculate();" type="checkbox"/>
@@ -251,14 +252,14 @@ Test points: <input type="text" id="testPoints" readonly="readonly" value="0"/>
 7. Fields:
 <ol>
 	<li>Add the text "General info" on a new line</li>
-	<li>Reuse the formatting of (5.)</li>
+	<li>Match the style of (5.) permanently <span class="help" title="Typically, his is done by reusing the named style, or selecting an unnamed style from a preview">[ Help ]</span></li>
 	<li>Add the text "From: " on a new line</li>
-	<li>Reuse the formatting of (6.)</li>
+	<li>Match the style of (6.) permanently</li>
 	<li>Add a (non-fixed) "current user" field on the same line</li>
 	<li>Format the field value as "Firstname Lastname"</li>
 	<li>Press tab twice</li>
 	<li>Add the text "Date: " on the same line</li>
-	<li>Reuse the formatting of (6.)</li>
+	<li>Match the style of (6.) permanently</li>
 	<li>Add a "current date" field on the same line</li>
 	<li>Format the field as "DD Month YYYY"</li>
 </ol>
@@ -280,8 +281,8 @@ Test points: <input type="text" id="testPoints" readonly="readonly" value="0"/>
 8. Expense table:
 <ol>
 	<li>Add the text "Expenses" on a new line</li>
-	<li>Reuse the formatting of (5.)</li>
-	<li>Add a 4-row x 2 column table or embed a spreadsheet</li>
+	<li>Match the style of (5.) permanently</li>
+	<li>Add a 4-row x 2 column table with support for formulas <span class="help" title="or, embed a spreadsheet">[ Help ]</span></li>
 	<li>Make the columns 10 cm and 2 cm wide</li>
 </ol>
 </div>
@@ -334,12 +335,12 @@ Test points: <input type="text" id="testPoints" readonly="readonly" value="0"/>
 <div class="wrap">
 <div class="checks">
 <div>
-	<input class="checks" name="ccurrency" id="ccurrency" onclick="javascript:calculate();" type="checkbox"/>
-	<label for="ccurrency">Numbers are currency</label>
-</div>
-<div>
 	<input class="checks" name="ccurrfmt" id="ccurrfmt" onclick="javascript:calculate();" type="checkbox"/>
 	<label for="ccurrfmt">Format is #,00</label>
+</div>
+<div>
+	<input class="checks" name="ccurrency" id="ccurrency" onclick="javascript:calculate();" type="checkbox"/>
+	<label for="ccurrency">Numbers are currency</label>
 </div>
 <div>
 	<input class="checks" name="cformula" id="cformula" onclick="javascript:calculate();" type="checkbox"/>
@@ -350,9 +351,10 @@ Test points: <input type="text" id="testPoints" readonly="readonly" value="0"/>
 11. Table formula:
 <ol>
 	<li>Add the text "Total" to cell A4</li>	
-	<li>Add a formula to cell B4, calculating B2+B3 (216,00 &euro;)</li>
 	<li>Set the font to Arial 10 point, bold</li>
 	<li>Set the number style to currency, format "#,00 &euro;"</li>
+	<li>Add a formula to cell B4, calculating B2+B3 (216,00 &euro;)</li>
+
 </ol>
 </div>
 </div>
@@ -362,7 +364,7 @@ Test points: <input type="text" id="testPoints" readonly="readonly" value="0"/>
 12. Additional general text:
 <ol>
 	<li>Add the text "Signature" on a new line</li>
-	<li>Reuse the formatting of (5.)</li>
+	<li>Match the style of (5.) permanently</li>
 </ol>
 </div>
 </div>
@@ -467,7 +469,7 @@ are hard to use, functionality that isn't implemented etc</p>
 
 <hr/>
 <p>
-OASIS &copy; 2009; Version $Id
+OASIS &copy; 2009; Version $Id$
 </p>
 </body>
 </html>
