@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.17              UTF-8                     dh:2009-05-13
+# SpecAnalysis.txt 1.18              UTF-8                     dh:2009-06-16
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                            ODF SPECIFICATION ANALYSIS
@@ -82,8 +82,8 @@ XXX: An important case of synchronization involves bringing the expansions
 TODO:
   * Add discussion item on how labor-intensive this work is and why that
     is the case.
-  * Add the construction and contribution folders here and use in
-    repaving and expanding that material, examples, etc.
+  * Add the contribution folders here and use in repaving and expanding that
+    material, examples, etc.
   * Look at what would provide greater automated assistance in exploding
     sections out of the ODF versions of the ODF specifications.
   * Determine what kind of notice should be in the wiki texts and companion
@@ -118,25 +118,25 @@ TODO:
     fragments back to the relevant text.  There is a limitation because the
     PRE form used for code pieces in {...} doesn't allow wiki markup.
     [dh:2009-04-18-13:50 I can do this by breaking up the schema fragments
-    into sub-fragments with their own perma-links and cross-references.]
+    into sub-fragments with their own perma-links and cross-references,
+    if necessary.]
   * Add a SpecAnalysis.htm hypertext-document entry here so that we can
     stitch in all of the HowTo information that is compiled under the SVN
     repository.
-  * Redo Emphasis on this page and down through the construction section,
-    including templates, to align with Chapter 17 style and the Chapter 17
-    Discussion style.
-  * Consider changes to the context and navigation that applies the use of
-    solid and open directed triangles for identifying the kind of material.
-    The solids are for links to and among authoritative extracts.  The open
-    pointers are to annotative materials that are not part of the extracts.
-    We also need to consider when we are linking to analysis that may have
-    some authority-related standing.
   * Do enough more of section 2 so that schema threading down to section 3
     can be made complete all the way to back to the initial <grammar>
     element.
+  * Need to explain how @SIG@ is a case of an independent Wiki change and
+    bringing those back into the SVN-managed wikiText is needed.
+  * Need to explain how to tell there are more-recent changes made to the
+    Wiki.  We do not expect to see maintenance to the on-page versioning
+    and timestamps, so we need another reliable indicator.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.18 2009-06-16-21:51 Review this level and Reflect End of the Experiment
+     The outline is adjusted slightly to have the outline be reflected
+     better.  Update the discussion to reflect the end of the experiment.
 1.17 2009-05-13-12:55 Review and Update To Do items.
 1.16 2009-04-18-19:08 Adjust this level and the construction side to have
      consistent style for context outline placement of discussion topics.

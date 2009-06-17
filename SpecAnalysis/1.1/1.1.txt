@@ -1,4 +1,4 @@
-# 1.1.txt 1.07                       UTF-8                     dh:2009-04-19
+# 1.1.txt 1.08                       UTF-8                     dh:2009-06-165
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                            SpecAnalysis/1.1 SUBTREE
@@ -52,9 +52,12 @@ TODO:
   * Chapters 4-5 (Text) and 14-15 (Styles and Formatting) would appear to
     be the next important ones to have top-level coverage for selective
     deepening
+  * Redo Emphasis on this page and down through the subsections, to align
+    with Chapter 17 style and the Chapter 17 Discussion style.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.08 2009-06-16-15:56 Review TODO and Smooth Discussions Through Here
 1.07 2009-04-19-11:17 Add Chapters 1-3 and review ToDo List
 1.06 2009-03-20-09:31 Rename wiki.txt to 1.1-wiki.txt
 1.05 2009-03-17-14:36 Update this page and the wiki.txt page to cross-

@@ -1,4 +1,4 @@
-## SpecAnalysis-wiki.txt 1.09        UTF-8                     dh:2009-05-13
+## SpecAnalysis-wiki.txt 1.10        UTF-8                     dh:2009-06-16
 ##
 ##                SPECIFICATION ANALYSIS ON THE OIC TC Wiki
 ##                #########################################
@@ -24,7 +24,7 @@
  .
 
  * '''[wiki:self:/1.1 OASIS ODF 1.1 Specification Analysis]'''
-  . '''OASIS Standard ''Open Document Format for Office Applications (Open''''''Document) v1.1'', 1 February 2007'''
+   . '''OASIS Standard ''Open Document Format for Office Applications (Open''''''Document) v1.1'', 1 February 2007'''
 
  .
 
@@ -43,6 +43,9 @@
      . OIC Member contribution to these hypertext specification texts, their annotations, and analysis
    . [wiki:self:/Construction Construction of the Specification Analysis Wiki]
      . how this material is constructed and maintained, with the wiki tips and tricks involved
+
+ .
+
  . ''[wiki:self:/Discussion Discussion of Specification Analysis]''
    . discussion page for overall Specification Analysis
    . (with more-focused discussion and analysis found at individual pages)
@@ -53,6 +56,10 @@
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.10 2009-06-16-16:36 Give up experimentation with right-pointing
+##      triangles as indicators of what is specification and what
+##      is supplemental material not part of the ODF specifications.
+##      Tidy up just a little instead.
 ## 1.09 2009-05-13-12:54 Some word-smithing.
 ## 1.08 2009-04-16-13:41 Align with overall convention for how Discussion
 ##      topic appears in a context outline.

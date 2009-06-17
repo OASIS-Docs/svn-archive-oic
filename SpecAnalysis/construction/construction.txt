@@ -1,4 +1,4 @@
-# construction.txt 0.05              UTF-8                     dh:2009-04-18
+# construction.txt 0.06              UTF-8                     dh:2009-06-16
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                   OIF SPECIFICATION ANALYSIS CONSTRUCTION
@@ -65,15 +65,20 @@ TODO:
     perhaps a blend that doesn't lead to maintenance and synchronization of
     duplicate material.
   * Decide to have a SpecAnalysis.htm page, and if so, fix the anchor block
-    in all local and subordinate hypertext pages to link to it.
+    in all local and subordinate hypertext pages to link to it.  [Does this
+    apply to wiki pages or just hypertext pages on the SVN?]
   * Add web hypertext structure to the sandbox folder.
   * Consider whether it is appropriate that the SVN sandbox does not have a
     wiki counterpart, or should there be representation of wiki pages.
   * After this section wiki pages are updated and the SVN Commits are done
     for this section, update the wiki pages with the post-commitment forms.
+  * Redo Emphasis on this page and down through the section, including
+    templates, to align with Chapter 17 style and the Chapter 17 Discussion
+    style.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.06 2009-06-16-21:53 Review TODO and Blend with Discussion Insertions
 0.05 2009-04-18-19:03 Conform all content here to the Specification-
      Extract Template 0.02
 0.04 2009-04-16-16:21 Update Template Usage
