@@ -1,4 +1,4 @@
-## SpecAnalysis-wiki.txt 1.10        UTF-8                     dh:2009-06-16
+## SpecAnalysis-wiki.txt 1.12        UTF-8                     dh:2009-08-25
 ##
 ##                SPECIFICATION ANALYSIS ON THE OIC TC Wiki
 ##                #########################################
@@ -23,39 +23,46 @@
 
  .
 
- * '''[wiki:self:/1.1 OASIS ODF 1.1 Specification Analysis]'''
+ * '''[[SpecAnalysis/1.1|OASIS ODF 1.1 Specification Analysis]]'''
    . '''OASIS Standard ''Open Document Format for Office Applications (Open''''''Document) v1.1'', 1 February 2007'''
 
  .
 
- . '''[wiki:self:/What What Is OIC Specification Analysis?]'''
+ . '''[[SpecAnalysis/What|What Is OIC Specification Analysis?]]'''
 
  . '''Working with Specification Analysis'''
-   . [wiki:self:/Usage Use the Specification Analysis]
+   . [[SpecAnalysis/Usage|Use the Specification Analysis]]
      . how to explore and find particular content, how to link to and reuse the material
-   . [wiki:self:/Commenting Comment on Specification Analysis]
+   . [[SpecAnalysis/Commenting|Comment on Specification Analysis]]
      . submitting comments and discussion about Specification Analysis, the extracts, their discussions, and the analysis based on them
-   . [wiki:self:/Standardization Comment on and Contribute to Standards for OpenDocument Format]
+   . [[SpecAnalysis/Standardization|Comment on and Contribute to Standards for OpenDocument Format]]
      . submitting comments and contributions for the specifications themselves
-   . [wiki:self:/Participation Participate in Specification Analysis Discussions]
+   . [[SpecAnalysis/Participation|Participate in Specification Analysis Discussions]]
      . OIC Member contribution to the discussion pages
-   . [wiki:self:/Contribution Contribute Specification Analysis Content]
+   . [[SpecAnalysis/Contribution|Contribute Specification Analysis Content]]
      . OIC Member contribution to these hypertext specification texts, their annotations, and analysis
-   . [wiki:self:/Construction Construction of the Specification Analysis Wiki]
+   . [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]]
      . how this material is constructed and maintained, with the wiki tips and tricks involved
 
  .
 
- . ''[wiki:self:/Discussion Discussion of Specification Analysis]''
+ . ''[[SpecAnalysis/Discussion|Discussion of Specification Analysis]]''
    . discussion page for overall Specification Analysis
    . (with more-focused discussion and analysis found at individual pages)
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/SpecAnalysis-wiki.txt SpecAnalysis-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/ SpecAnalysis] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
-       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/SpecAnalysis-wiki.txt|SpecAnalysis-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/|SpecAnalysis]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.12 2009-08-25-15:51 I found the change that needs to be made.  I will
+##      put that in and then start repaving the site.  It was time I went
+##      over everything anyhow.
+## 1.11 2009-08-25-15:14 Restore this page to the Wiki and see if that cures
+##      the problems introduced with the upgrade to 1.6 there.  If not, I
+##      will need to dig deeper into whatever the changes are.  That change
+##      doesn't work and I must try something else.
 ## 1.10 2009-06-16-16:36 Give up experimentation with right-pointing
 ##      triangles as indicators of what is specification and what
 ##      is supplemental material not part of the ODF specifications.

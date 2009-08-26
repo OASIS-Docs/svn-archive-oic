@@ -1,4 +1,4 @@
-## SpecAnalysis-discussion.txt 1.11  UTF-8                     dh:2009-06-16
+## SpecAnalysis-discussion.txt 1.12  UTF-8                     dh:2009-06-17
 ##
 ##         DISCUSSION: Specification Analysis on the OIC TC Wiki
 ##         #####################################################
@@ -64,9 +64,9 @@ There is now enough experimental content to provide an appraisal of what it take
 
  * '''[#dSpecAnalysis-t5 5. Multi-Level Documentation]'''.  There is need for documentation so that working with the material requires the least amount of expertise appropriate to the situation.
 
- * '''[#dSpecAnalysis-t6 6. Tying-In OIC Content]'''.  The appropriate bridging from specification through discussion to agreed analysis and OIC guidance needs careful attention to ensure tht OASIS TC Procedures are honored.
+ * '''[#dSpecAnalysis-t6 6. Tying-In OIC Content]'''.  The appropriate bridging from specification through discussion to agreed analysis and OIC guidance needs careful attention to ensure that OASIS Technical Committee Procedures are honored.
 
-My personal recommendation is that this work be continued with accelerated transcription of more sections of the ODF 1.1 specification.  It is also time to start discussion some of the material that is there and seeing how that works. -- ["orcmid"] [[DateTime(2009-06-17T00:34:06Z)]]
+'''RECOMMENDATION: My personal recommendation is that this work be continued with accelerated transcription of more sections of the ODF 1.1 specification.'''  It is also time to start discussion some of the material that is there and seeing how that works. -- ["orcmid"] [[DateTime(2009-06-17T00:34:06Z)]]
 
 [[Anchor(dSpecAnalysis-t2)]][#dSpecAnalysis-t2 §]
 == 2. Labor-Intensive Creation ==
@@ -209,7 +209,9 @@ The easiest way to tie the Specification Analysis to OIC-delivered OASIS content
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
-## 1.12 2009-06-16-21:47 Ajust context and dependencies, adding in my
+## 1.12 2009-06-17-08:44 Added emphasis to the recommendation so that it
+##      stands out.
+## 1.11 2009-06-16-21:47 Ajust context and dependencies, adding in my
 ##      discussion of the experimental creation of the Specification
 ##      Analysis.
 ## 1.10 2009-04-18-13:35 Adjust style of Discussion topic in context outline
