@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.18              UTF-8                     dh:2009-06-16
+# SpecAnalysis.txt 1.20              UTF-8                     dh:2009-08-25
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                            ODF SPECIFICATION ANALYSIS
@@ -80,8 +80,23 @@ XXX: An important case of synchronization involves bringing the expansions
      of svn:keywords back to the wiki page.
 
 TODO:
-  * Add discussion item on how labor-intensive this work is and why that
-    is the case.
+  * EMERGENCY ********** RECOVER FROM DAMAGE DUE TO UPGRADE **************
+  * Review discussion and other pages to determine what other features have
+    had improperly-upgraded changes to deal with breaking changes in 1.6 of
+    the wiki software.  Start with templates, because they are representa- tive.
+  * If the wiki is repairable with all of its original provisions, create
+    a project for carefully working through all of the changes.
+  * If the wiki is not repairable, come up with an alternative plan.
+  * Consider going to a pure web implementation hosted on the SVN if
+    necessary as an alternative.
+  * Consider going to a MediaWiki on an off-OASIS independent site and break
+    away the Specification Analysis to a non-OIC project if necessary.
+  * POST EMERGENCY
+  * Document the breakage and the correction to the mal-upgraded elements.
+  * Document the lock-down procedure and how it can be used at any time
+    for any broken plage.
+  * END OF EMERGENCY INTERVENTION *****************************************
+
   * Add the contribution folders here and use in repaving and expanding that
     material, examples, etc.
   * Look at what would provide greater automated assistance in exploding
@@ -134,6 +149,14 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.20 2009-08-25-22:26 Complete Initial Lockdown Procedure
+     Make a lock down page that can be used in place of any damaged page
+     as a temporary construction warning.  Put the LockDown page on the wiki
+     in place of SpecAnalysis-wiki.txt for now.  We can then perform damage-
+     assessment and determine further course of action.
+1.19 2009-08-25-20:10 Got into Emergency Lock Down
+     Add To Do items for the first steps in repairing damage done to the
+     SpecAnalysis wiki as the result of upgrade of the wiki software to 1.6.
 1.18 2009-06-16-21:51 Review this level and Reflect End of the Experiment
      The outline is adjusted slightly to have the outline be reflected
      better.  Update the discussion to reflect the end of the experiment.

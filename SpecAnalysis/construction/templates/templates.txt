@@ -1,4 +1,4 @@
-# templates.txt 0.13                 UTF-8                     dh:2009-04-24
+# templates.txt 0.15                 UTF-8                     dh:2009-08-25
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                       OIC SPECIFICATION-ANALYSIS TEMPLATES
@@ -63,6 +63,13 @@ Specification Analysis activities.
                    pages in association with the pages containing
                    extracts of an ODF specification under OIC analysis
 
+  lockdown-wiki-template.txt
+                   a standard page for pasting over any OIC wiki page that
+                   has been damaged in some way, until the correction can
+                   be restored to the wiki.  Although designed and supported
+                   here, this page is usable for the same procedure else-
+                   where on the OIC Wiki.
+
   specification-template.txt
                    a customizable WikiText page for making Specification-
                    Extract Pages that comprise a hypertext version of the
@@ -77,7 +84,13 @@ Specification Analysis activities.
 
 
 TODO:
-
+  * EMERGENCY PROCEDURE ***************************************************
+  * As the repairs fan out, make additional adjustments here so we have
+    templates in sync.
+  * Before SpecAnalysis/Construction is unlocked, review this folder for
+    other changes to the templates, the descriptions, and the HTML pages
+    for use as templates in ongoing work on the OIC Specification Analysis.
+  * END EMERGENCY PROCEDURE ***********************************************
   * Make a SpecAnalysis-analysis.template.txt for the the wiki pages that
     comprise the analysis tied to the specification, the discussions, and
     other resources.
@@ -98,6 +111,16 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.15 2009-08-25-22:14 Complete LockDown Setup:
+     Upgraded to bare-wiki-template.txt 0.07 for compatibility with wiki
+     software vesion 1.6.  Added lockdown-wiki-template.txt 0.00 to the
+     directory on this page.  Added templates/lockdown-template to the
+     templates-wiki.txt page and updated SpecAnalysis/Construction/templates
+     with that change and no other.  Finally, the lockdown-wiki-template.txt
+     page was pasted into the lockdown-wiki Wiki location and confirmed.
+     The page is now available for immediate use.
+0.14 2009-08-25-20:30 Add Lock-Down Development for Templates
+     Just make the todo and get working on the lock-down template page.
 0.13 2009-04-18-18:43 Add Redirect Wiki Page Template to templates
 0.12 2009-04-18-18:53 Revamped templates and pages here to conform to them
 0.11 2009-04-18-13:03 Synchronize SVN-Wiki and also adjust the text of some

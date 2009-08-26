@@ -1,0 +1,85 @@
+## lockdown-wiki-template.txt 0.00   UTF-8                     dh:2009-08-25
+##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
+##
+##               LOCKDOWN TEMPLATE FOR SPECANALYSIS WIKI PAGES
+##               #############################################
+##
+## This wiki-format text file is a special "template" for locking-down any
+## page of the OIC Wiki.  It is supported as part of the OIC Specification
+## Analysis wikiText pages.  This page is
+##
+## The latest wiki page based on this wikiText is at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction/templates/lockdown-wiki>.
+## This page is maintained in the OIC Subversion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/>
+## This page was originally based on the bare-wiki-template.txt 0.07 at
+## <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/bare-wiki-template.txt>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+############################################################################
+####                                                                    ####
+#### TO USE THIS TEMPLATE,                                              ####
+####    1. Open the Wiki page that is to be temporarily replaced by     ####
+####       this lockdown page.  Make sure that any new content that is  ####
+####       not on the SVN version is captured.  Check it into the SVN   ####
+####       through a working folder if that expedites things. The merge ####
+####       of differences and any format correction can be dealt with   ####
+####       later.                                                       ####
+####                                                                    ####
+####    2. Select editing of the to-be-locked-down page.  Select all of ####
+####       the existing content by scrolling through the content and    ####
+####       selecting it in the edit window.  (Or just delete it all.)   ####
+####                                                                    ####
+####    3. Have this text file (not the wiki page) open an editor.      ####
+####       Select all of the file and copy it to the clipboard.         ####
+####                                                                    ####
+####    4. Paste the clipboard into the edit window of the under-edit   ####
+####       wiki page.                                                   ####
+####                                                                    ####
+####    5. Click Preview on the browser page of the being-edited wiki   ####
+####       page.  Confirm that everything appears to be in order.       ####
+####                                                                    ####
+####    6. When you are satisfied with the replacement page, Save it.   ####
+####                                                                    ####
+####    Later, when there is a replacement wikiText content available   ####
+####    for the locked-down page, and all material linked from the      ####
+####    replacement is either correct or already locked-down, you can   ####
+####    drop the new corrected page in as an update of the lockdown     ####
+####    version of the defective page.                                  ####
+####                                                                    ####
+####                                                                    ####
+#### FOR FURTHER DETAILS: Visit the Construction description at         ####
+####       <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.  ####
+####                                                                    ####
+############################################################################
+
+= THIS PAGE IS LOCKED-DOWN FOR EMERGENCY MAINTENANCE =
+
+----
+
+~+'''The page that was previously here is damaged and undergoing analysis and repair.'''+~
+
+~+'''When repairs are completed, the page will be restored in place of this notice.'''+~
+
+There may be more information about the incident being handled on the [[http://lists.oasis-open.org/archives/oic/|OIC TC List]] and in Version Control Commit messages on that list.
+
+----
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/lockdown-wiki-template.txt|lockdown-wiki-template.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates|SpecAnalysis/construction/templates]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+
+## 0.00 2009-08-25-21:56 Create Initial Lockdown Page
+##      We make a generic page that can be used immediately without too
+##      much formality.  This page can be refined later as the repaving made
+##      necessary by the upgrade to Wiki version 1.6 is under control.
+##
+##      $Id$
+##
+##                  ### end of lockdown-wiki-template.txt ###

@@ -1,4 +1,4 @@
-## templates-wiki.txt 0.06           UTF-8                     dh:2009-04-24
+## templates-wiki.txt 0.07           UTF-8                     dh:2009-08-25
 ##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##             OIC SPECIFICATION ANALYSIS CONSTRUCTION TEMPLATES
@@ -31,7 +31,8 @@
          . [wiki:self:/bare-wiki Bare Wiki Template]
          . [wiki:self:/spec-extract Specification-Extract Page Template]
          . [wiki:self:/wiki-discussion Wiki Discussion Page Template]
-         . [wiki:self:/redirect-wiki Redirect Wiki Page Template] ([http://wiki.oasis-open.org/oic/SpecAnalysis/Construction/templates/redirect-wiki?action=edit not redirected])
+         . [wiki:self:/redirect-wiki Redirect Wiki Page Template]  ([http://wiki.oasis-open.org/oic/SpecAnalysis/Construction/templates/redirect-wiki?action=edit not redirected])
+         . [[SpecAnalysis/Construction/templates/lockdown-wiki|Lockdown Wiki Template]]
 
 
 = Specification Analysis Construction Templates =
@@ -45,6 +46,10 @@
        . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.07 2009-08-25-22:07 Add lockdown-template to this page.
+##      Do not make any other corrections required by the wiki 1.6 upgrade.
+##      Just get the link to the lockdown-template page set up so we can
+##      add the page content.
 ## 0.06 2009-04-24-18:35 Add link for the Redirect Wiki Page
 ## 0.05 2009-04-18-18:51 Conform to Specification-Extract Template 0.02
 ## 0.04 2009-04-18-13:21 Reflect consistent pattern for Discussion topic of
