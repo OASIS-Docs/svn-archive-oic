@@ -1,4 +1,4 @@
-# templates.txt 0.15                 UTF-8                     dh:2009-08-25
+# templates.txt 0.18                 UTF-8                     dh:2009-08-26
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                       OIC SPECIFICATION-ANALYSIS TEMPLATES
@@ -85,12 +85,17 @@ Specification Analysis activities.
 
 TODO:
   * EMERGENCY PROCEDURE ***************************************************
+  * Update the SpecAnalysis/construction link to templates to be correct.
   * As the repairs fan out, make additional adjustments here so we have
     templates in sync.
   * Before SpecAnalysis/Construction is unlocked, review this folder for
     other changes to the templates, the descriptions, and the HTML pages
     for use as templates in ongoing work on the OIC Specification Analysis.
   * END EMERGENCY PROCEDURE ***********************************************
+  * Check the Top level to see if "Working with Specificatioh Analysis" is
+    now a linked topic, and reflect that in the discussion-template as
+    appropriate.
+  * Report that @@SIG@@ may not provide what OASIS wants it to do.
   * Make a SpecAnalysis-analysis.template.txt for the the wiki pages that
     comprise the analysis tied to the specification, the discussions, and
     other resources.
@@ -111,6 +116,19 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.18 2009-08-26-18:54 Confirm that #Redirect doesn't go to fragments
+     The redirect-wiki page was modifed to redirect to a fragment on the
+     Construction/templates page.  That failed, with the fragment suffix
+     treated as part of the page name instead.  This is the same as
+     previous behavior.
+0.17 2009-08-26-18:43 Update the Construction/templates page
+     Update the page to fully conform to wiki 1.6.  Add an anchor to test
+     whether redirection support will work with anchors or not.
+0.16 2009-08-26-18:15 Updated Templates
+     The templates were all reviewed and updated to conform to wiki 1.6.
+     The differences made by the upgrader and others that are required are
+     confirmed.  No unrepairable breaking change is detected in the
+     representative structures found in the templates.
 0.15 2009-08-25-22:14 Complete LockDown Setup:
      Upgraded to bare-wiki-template.txt 0.07 for compatibility with wiki
      software vesion 1.6.  Added lockdown-wiki-template.txt 0.00 to the

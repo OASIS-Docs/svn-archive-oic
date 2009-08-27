@@ -1,4 +1,4 @@
-## specification-template.txt 0.02   UTF-8                     dh:2009-04-18
+## specification-template.txt 0.03   UTF-8                     dh:2009-08-26
 ##
 ##          TEMPLATE FOR SPECIFICATION EXTRACTS IN THE ANALYSIS WIKI
 ##          ########################################################
@@ -14,7 +14,8 @@
 ##     <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction/templates/spec-extract>.
 ##  * This page is maintained in the OIC Subversion (SVN) Repository in folder
 ##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/>
-##  * This page customizes specification-template.txt version 0.02 at
+##  * This page originally customized specification-template.txt version
+##    0.02 at
 ##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/specification-template.txt>
 ##
 ## WARNING: There is no automatic synchronization between the wiki page,
@@ -23,52 +24,53 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [wiki:self:SpecAnalysis Specification Analysis]
+ * [[SpecAnalysis|Specification Analysis]]
    . Working with Specification Analysis
-     . [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki]
-       . [wiki:self:SpecAnalysis/Construction/templates templates]
-         . [wiki:self:SpecAnalysis/Construction/templates/bare-wiki Bare Wiki Template]
-         . '''[wiki:self:SpecAnalysis/Construction/templates/spec-extract Specification-Extract Page Template]''' (this page)
-         . [wiki:self:SpecAnalysis/Construction/templates/wiki-discussion Wiki Discussion Page Template]
+     . [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]]
+       . [[SpecAnalysis/Construction/templates|templates]]
+         . [[SpecAnalysis/Construction/templates/bare-wiki|Bare Wiki Template]]
+         . '''[[SpecAnalysis/Construction/templates/spec-extract|Specification-Extract Page Template]]''' (this page)
+         . [[SpecAnalysis/Construction/templates/wiki-discussion|Wiki Discussion Page Template]]
 
 
-[[Anchor(aSpec-Template)]][#aSpec-Template §]
+<<Anchor(aSpec-Template)>>[[#aSpec-Template|§]]
 = Specification-Extract Page Template =
 
 
-[[Anchor(aSpec-Template.1)]][#aSpec-Template.1 §]
+<<Anchor(aSpec-Template.1)>>[[#aSpec-Template.1|§]]
 == 1. Customization of the Specification-Extract Wrapper ==
 
-[[Anchor(aSpec-Template.1-p1)]][#aSpec-Template.1-p1 ¶] The page prologue and epilogue (only visible in Wiki''''''Text and not displayed on the Wiki page) are customized as part of cloning the template for use as a specific specification-extrat page.
+<<Anchor(aSpec-Template.1-p1)>>[[#aSpec-Template.1-p1|¶]] The page prologue and epilogue (only visible in Wiki''''''Text and not displayed on the Wiki page) are customized as part of cloning the template for use as a specific specification-extrat page.
 
-[[Anchor(aSpec-Template.1-p2)]][#aSpec-Template.1-p2 ¶] The page-footer information about where the page is maintained is customized to reflect the location of the new extract on the OIC SVN Specification Analysis project repository.
+<<Anchor(aSpec-Template.1-p2)>>[[#aSpec-Template.1-p2|¶]] The page-footer information about where the page is maintained is customized to reflect the location of the new extract on the OIC SVN Specification Analysis project repository.
 
-[[Anchor(aSpec-Template.2)]][#aSpec-Template.2 §]
+<<Anchor(aSpec-Template.2)>>[[#aSpec-Template.2|§]]
 == 2. Customization of the Content Body ==
 
-[[Anchor(aSpec-Template.2-p1)]][#aSpec-Template.2-p1 ¶]The visible parts in the body of this page are replaced by appropriate versions relevant to the extracted specification material:
+<<Anchor(aSpec-Template.2-p1)>>[[#aSpec-Template.2-p1|¶]] The visible parts in the body of this page are replaced by appropriate versions relevant to the extracted specification material:
 
- . [[Anchor(aSpec-Template.2-p2i1)]][#aSpec-Template.2-p2i1 ●] The context material above the page title is customized to provide context for the extracted material in its Wiki location.
+ . <<Anchor(aSpec-Template.2-p2i1)>>[[#aSpec-Template.2-p2i1|●]] The context material above the page title is customized to provide context for the extracted material in its Wiki location.
 
- . [[Anchor(aSpec-Template.2-p2i2)]][#aSpec-Template.2-p2i2 ●] The "Continue to" items in the section beyond the extraction are also customized for navigation in the context of the current extract.
+ . <<Anchor(aSpec-Template.2-p2i2)>>[[#aSpec-Template.2-p2i2|●]] The "Continue to" items in the section beyond the extraction are also customized for navigation in the context of the current extract.
 
- . [[Anchor(aSpec-Template.2-p2i3)]][#aSpec-Template.2-p2i3 ●] The content sections are replaced by a place-holder or, if available, an edited extract of selected specification portions.
+ . <<Anchor(aSpec-Template.2-p2i3)>>[[#aSpec-Template.2-p2i3|●]] The content sections are replaced by a place-holder or, if available, an edited extract of selected specification portions.
 
-[[Anchor(aSpec-Template.2-p3)]][#aSpec-Template.2-p3 ¶] Already-extracted sections serve as models for the organization and formatting of extracted specification passages.  Existing material illustrates the inclusion of diagrams, tables, and schema fragments.  Also notice how discussion and other linked material are introduced.
+<<Anchor(aSpec-Template.2-p3)>>[[#aSpec-Template.2-p3|¶]] Already-extracted sections serve as models for the organization and formatting of extracted specification passages.  Existing material illustrates the inclusion of diagrams, tables, and schema fragments.  Also notice how discussion and other linked material are introduced.
 
 ----
 Continue to
- . [wiki:self:SpecAnalysis/Construction/templates templates]
-   . [wiki:self:SpecAnalysis/Construction/templates/bare-wiki Bare Wiki Template]
-   . [wiki:self:SpecAnalysis/Construction/templates/spec-extract Specification-Extract Page Template] (here)
-   . '''[wiki:self:SpecAnalysis/Construction/templates/wiki-discussion Wiki Discussion Page Template]''' (next)
+ . [[SpecAnalysis/Construction/templates|templates]]
+   . [[SpecAnalysis/Construction/templates/bare-wiki|Bare Wiki Template]]
+   . [[SpecAnalysis/Construction/templates/spec-extract|Specification-Extract Page Template]] (here)
+   . '''[[SpecAnalysis/Construction/templates/wiki-discussion|Wiki Discussion Page Template]]''' (next)
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/specification-template.txt specification-template.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/ SpecAnalysis/construction/templates/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
-       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/specification-template.txt|specification-template.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/|SpecAnalysis/construction/templates/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.03 2009-08-26-17:41 Update to be Wiki 1.6 Compatible
 ## 0.02 2009-04-18-17:54 Adopt Chapter 17 styling of context outline as
 ##      the proper use of emphasis and indentation.
 ## 0.01 2009-04-18-13:05 Adjust Text

@@ -1,5 +1,5 @@
 #REDIRECT SpecAnalysis/Construction/templates
-## redirect-wiki-template.txt 0.01   UTF-8                     dh:2009-05-13
+## redirect-wiki-template.txt 0.04   UTF-8                     dh:2009-08-26
 ##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##                    TEMPLATE FOR REDIRECTION WIKI PAGES
@@ -22,7 +22,7 @@
 ##     <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction/templates/redirect-wiki?action=edit>.
 ## This page is maintained in the OIC Subversion (SVN) Repository in folder
 ##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/>
-## This page was created by customizing redirect template version 0.00 at
+## This page is a customization of redirect template version 0.02 at
 ## <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/redirect-wiki-template.txt>
 ##
 ## WARNING: There is no automatic synchronization between the wiki page,
@@ -37,12 +37,17 @@
 ####    1. Make a copy in the location where the derived file is to be  ####
 ####       maintained (usually by addition to an SVN Working Copy).     ####
 ####    2. Customize the #REDIRECT directive to have the desired target.####
+####       NOTE: THE REDIRECT MUST SPECIFY A PAGE-LEVEL URL.  IT IS NOT ####
+####       POSSIBLE TO REDIRECT TO AN ANCHOR WITHIN THE TARGET PAGE.    ####
+####       The #fragment suffix will be incorrectly treated as part of  ####
+####       the page name, rather than as an anchor within the fragment- ####
+####       suffixed page URL.                                           ####
 ####    3. Customize the text above this block of ####-preceded comment ####
 ####       lines.                                                       ####
 ####    4. Customize the text below this block of ####-preceded comment ####
 ####       lines.                                                       ####
 ####    4. Remove this block of ####-preceded comment lines.  There is  ####
-####       no value in providing WikiText on a redirect page.           ####
+####       no value in providing more WikiText on a redirect page.      ####
 ####    5. Add to the wiki by following a link to the not-yet-provided  ####
 ####       page and pasting the created page in place of the blank wiki ####
 ####       page that is opened for making a new page.                   ####
@@ -57,11 +62,18 @@
 ############################################################################
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/redirect-wiki-template.txt redirect-wiki-template.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates SpecAnalysis/construction/templates] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
-       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/redirect-wiki-template.txt|redirect-wiki-template.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates|SpecAnalysis/construction/templates]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-##
+## 0.04 2009-08-26-18:52 Document Redirect Limitations
+##      Wiki version 1.6 redirects under the same limitations as previous
+##      versions of the software.  That is accounted for in the instruc-
+##      tions above.
+## 0.03 2009-08-26-18:45 Attempt to redirect to a fragment in the target
+##      wiki page, SpecAnalysis/Construction/templates#aTemplates
+## 0.02 2009-08-26-18:12 Upgrade to wiki 1.6 compatibility and verify that
+##      redirections continue to work.
 ## 0.01 2009-05-13-12:46 Slight word-smithing on the commentary in the
 ##      prologue.
 ## 0.00 2009-04-24-18:37 Simple Skeleton for a Redirect Page

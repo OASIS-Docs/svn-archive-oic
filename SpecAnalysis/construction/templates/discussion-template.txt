@@ -1,4 +1,4 @@
-## discussion-template.txt 0.01      UTF-8                     dh:2009-04-18
+## discussion-template.txt 0.03      UTF-8                     dh:2009-08-26
 ##
 ##         TEMPLATE FOR SPECIFICATION ANALYSIS WIKI DISCUSSION PAGES
 ##         #########################################################
@@ -25,65 +25,76 @@
 
 
 
-[[Anchor(dDiscussion)]][#dDiscussion §]
+<<Anchor(dDiscussion)>>[[#dDiscussion|§]]
 = Discussion: Specification Analysis Discussion Template =
 
-[[Anchor(dDiscussion-context)]][#dDiscussion-context §]
+<<Anchor(dDiscussion-context)>>[[#dDiscussion-context|§]]
 == Context ==
 
- * [wiki:self:SpecAnalysis Specification Analysis]
+ * [[SpecAnalysis|Specification Analysis]]
 
    . Working with Specification Analysis
-     . [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki]
-       . [wiki:self:SpecAnalysis/Construction/templates templates]
-         . '''[wiki:self:SpecAnalysis/Construction/templates/wiki-discussion Wiki Discussion Page Template]''' (discussed on this page)
-           . '''''[wiki:self:SpecAnalysis/Construction/templates/wiki-discussion Discussion of this template]''''' (this page)
+     . [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]]
+       . [[SpecAnalysis/Construction/templates|templates]]
+         . '''[[SpecAnalysis/Construction/templates/wiki-discussion|Wiki Discussion Page Template]]''' (discussed on this page)
+           . '''''[[SpecAnalysis/Construction/templates/wiki-discussion|Discussion of this template]]''''' (this page)
 
-[[Anchor(dDiscussion-depends)]][#dDiscussion-depends §]
+<<Anchor(dDiscussion-depends)>>[[#dDiscussion-depends|§]]
 == Dependencies ==
 
 Here are other sections that contain material on which this material will depend (and vice versa):
 
- * In section [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki]
-   * [wiki:self:SpecAnalysis/Construction/templates templates]
-     * [wiki:self:SpecAnalysis/Construction/templates/bare-wiki Bare Wiki Template]
+ * In section [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]]
+   * [[SpecAnalysis/Construction/templates|templates]]
+     * [[SpecAnalysis/Construction/templates/bare-wiki|Bare Wiki Template]]
  . - and additional material there on the formatting and maintenance of Specification Analysis Wiki content
  .
  * In typical sections such as
-   * ODF 1.1 Chapter [wiki:self:SpecAnalysis/1.1/17 17 Packages]
-   * ODF 1.1 [wiki:self:SpecAnalysis/1.1/B Appendix B. References]
+   * ODF 1.1 Chapter [[SpecAnalysis/1.1/17|17 Packages]]
+   * ODF 1.1 [[SpecAnalysis/1.1/B|Appendix B. References]]
  . - for treatment of context between the specification-content page and the associated discussion page
  . - for general typography, format, and organization of discussions
 
 
-[[Anchor(dDiscussion-topics)]][#dDiscussion-topics §]
+<<Anchor(dDiscussion-topics)>>[[#dDiscussion-topics|§]]
 = Discussion Topics =
 
 ''This is where discussion topics are enumerated, each having bulleted comment items that are contributed on behalf of the discussion and alignment on an analysis.''
 
-[[Anchor(dDiscussion-t1)]][#dDiscussion-t1 §]
+<<Anchor(dDiscussion-t1)>>[[#dDiscussion-t1|§]]
 == 1. Customization of the Discussion-Page Template ==
 
  * The page prologue and epilogue (only visible in Wiki''''''Text and not displayed on the Wiki page) are customized as part of cloning the template for use as a specific discussion page.
 
- * The page-footer information about where the page is maintained is customized to reflect the location of the new discussion page on the OIC SVN Specification Analysis project repository.  -- ["orcmid"] [[DateTime(2009-04-17T03:00:40Z)]]
+ * The page-footer information about where the page is maintained is customized to reflect the location of the new discussion page on the OIC SVN Specification Analysis project repository.  -- [[orcmid]] <<DateTime(2009-04-17T03:00:40Z)>>
 
  * The visible parts in the body of this page are replaced by appropriate versions applicable to the discussion:
 
    .
 
-   * [#dDiscussion-context Context] is customized to provide context for the new discussion page in its Wiki location.
+   * [[#dDiscussion-context|Context]] is customized to provide context for the new discussion page in its Wiki location.
 
-   * [#dDiscussion-depends Dependencies] are also introduced as guidance to related material that may have interdependencies with the portion of the specification the discussion is focused on.
+   * [[#dDiscussion-depends|Dependencies]] are also introduced as guidance to related material that may have interdependencies with the portion of the specification the discussion is focused on.
 
-   * [#dDiscussion-topics Discussion Topics] are replaced by a place-holder or, if available, an expandable list of initial topics.
+   * [[#dDiscussion-topics|Discussion Topics]] are replaced by a place-holder or, if available, an expandable list of initial topics.
+
+ * Under discussion topics, nested bullet lists are made as comments are added as various commenters add to the discussion.  To have the different voices and the sequence of remarks be understandable, the @''''''SIG''''''@ variable is used to add the user name and a timestamp in the wikiText: -- [[orcmid]] <<DateTime(2009-08-27T00:20:53Z)>>
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/discussion-template.txt discussion-template.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/ SpecAnalysis/construction/templates/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
-       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/discussion-template.txt|discussion-template.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/|SpecAnalysis/construction/templates/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.03 2009-08-26-17:19 Add another bullet to customization to indicate
+##      what a typical bullet is, the organization, and show @@SIG@@ working
+##      under wiki 1.6 to verify whether there are important differences or
+##      not.  Yes, it changed to @SIG@.  [Did I have this wrong?]
+## 0.02 2009-08-26-16:22 Update to compensate for breaking changes in wiki
+##      1.6 update.  Verify anchors, permalinks, and other special features
+##      have upgraded forms that work.  Same-page fragment references,
+##      user-ID links, anchor creation, and date-time macros are all
+##      upgraded and demonstrated here.
 ## 0.01 2009-04-18-13:05 Adjust Text
 ##      When synchronizing 0.00 with the wiki, review, correct, and adjust
 ##      the text to work better

@@ -1,4 +1,4 @@
-## templates-wiki.txt 0.07           UTF-8                     dh:2009-08-25
+## templates-wiki.txt 0.08           UTF-8                     dh:2009-08-26
 ##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##             OIC SPECIFICATION ANALYSIS CONSTRUCTION TEMPLATES
@@ -12,7 +12,7 @@
 ##  * This page is maintained in the OIC Subversion (SVN) Repository in
 ## folder
 ##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/>
-##  * This page conforms to Specification-Extract Template 0.06 at
+##  * This page conforms to Specification-Extract Template 0.03 at
 ##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/specification-template.txt>
 ##
 ## WARNING: There is no automatic synchronization between the wiki page,
@@ -22,19 +22,19 @@
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
 
- * [wiki:self:SpecAnalysis Specification Analysis]
+ * [[SpecAnalysis|Specification Analysis]]
 
    . Working with Specification Analysis
 
-     . [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki]
-       . '''[wiki:self:SpecAnalysis/Construction/templates templates]''' (this page)
-         . [wiki:self:/bare-wiki Bare Wiki Template]
-         . [wiki:self:/spec-extract Specification-Extract Page Template]
-         . [wiki:self:/wiki-discussion Wiki Discussion Page Template]
-         . [wiki:self:/redirect-wiki Redirect Wiki Page Template]  ([http://wiki.oasis-open.org/oic/SpecAnalysis/Construction/templates/redirect-wiki?action=edit not redirected])
+     . [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]]
+       . '''[[SpecAnalysis/Construction/templates|templates]]''' (this page)
+         . [[SpecAnalysis/Construction/templates/bare-wiki|Bare Wiki Template]]
+         . [[SpecAnalysis/Construction/templates/spec-extract|Specification-Extract Page Template]]
+         . [[SpecAnalysis/Construction/templates/wiki-discussion|Wiki Discussion Page Template]]
+         . [[SpecAnalysis/Construction/templates/redirect-wiki|Redirect Wiki Page Template]]  ([[http://wiki.oasis-open.org/oic/SpecAnalysis/Construction/templates/redirect-wiki?action=edit|not redirected]])
          . [[SpecAnalysis/Construction/templates/lockdown-wiki|Lockdown Wiki Template]]
 
-
+<<Anchor(aTemplates)>>[[#aTemplates|§]]
 = Specification Analysis Construction Templates =
 
  * This is a placeholder page to provide a link target and linkage to the available templates.
@@ -42,10 +42,13 @@
  * Further content will be added as documentation is developed on the construction of the OIC Specification Analysis wiki.
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/templates-wiki.txt templates-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates SpecAnalysis/construction/templates] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
-       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/templates-wiki.txt|templates-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates|SpecAnalysis/construction/templates]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.08 2009-08-26-18:41 Upgrade for wiki 1.6
+##      Upgrade this page for wiki 1.6 compatibility.  Add an anchor so that
+##      redirection to an anchor can be tested.
 ## 0.07 2009-08-25-22:07 Add lockdown-template to this page.
 ##      Do not make any other corrections required by the wiki 1.6 upgrade.
 ##      Just get the link to the lockdown-template page set up so we can
