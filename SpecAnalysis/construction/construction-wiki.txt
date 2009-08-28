@@ -1,4 +1,4 @@
-## construction-wiki.txt 0.09        UTF-8                     dh:2009-04-18
+## construction-wiki.txt 0.10        UTF-8                     dh:2009-08-27
 ##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##                  SPECIFICATION ANALYSIS CONSTRUCTION PAGE
@@ -23,41 +23,42 @@
 
 
 
- * [wiki:self:SpecAnalysis Specification Analysis]
+ * [[self:SpecAnalysis|Specification Analysis]]
    . Working with Specification Analysis
-     . '''[wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki]''' (this page)
-       . [wiki:self:SpecAnalysis/Construction/templates templates]
+     . '''[[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]]''' (this page)
+       . [[self:SpecAnalysis/Construction/templates|templates]]
 
 
-[[Anchor(Construction)]][#Construction §]
+<<Anchor(Construction)>>[[#Construction|§]]
 = Construction of the Specification Analysis Wiki =
 
  . '''Provisional Material.'''  This material is parked here until it can be organized in a more-coherent structure.
 
-[[Anchor(p1)]][#p1 ¶] This section provides information on the organization, construction, and maintenance of Specification Analysis materials.
+<<Anchor(p1)>>[[#p1|¶]] This section provides information on the organization, construction, and maintenance of Specification Analysis materials.
 
-[[Anchor(p2)]][#p2 ¶] A specification analysis consists of a hypertext structure that breaks a specification down into its component parts.  It can be seen as an explosion of the linear specification content into a hierarchy of wiki-organized web pages.  The fragments are cross-linked in a way that permits the entire structure to be navigated as a hypertext.  The cross-references in the original specification are also preserved.
+<<Anchor(p2)>>[[#p2|¶]] A specification analysis consists of a hypertext structure that breaks a specification down into its component parts.  It can be seen as an explosion of the linear specification content into a hierarchy of wiki-organized web pages.  The fragments are cross-linked in a way that permits the entire structure to be navigated as a hypertext.  The cross-references in the original specification are also preserved.
 
-[[Anchor(p3)]][#p3 ¶] An important feature of the hypertext is the provision of permalinks (also known as "purple numbers") by which any particular entry can be referenced directly from other hypertexts that provide commentary, analysis, issues, and other separate annotations.  Permalinks are provided down to the paragraph and list-item level.  They appear as clickable links starting with one of three symbols: § ¶ ● .  (A larger-than-usual "list bullet" is used so that it is recognizable and easily clicked.)
+<<Anchor(p3)>>[[#p3|¶]] An important feature of the hypertext is the provision of permalinks (also known as "purple numbers") by which any particular entry can be referenced directly from other hypertexts that provide commentary, analysis, issues, and other separate annotations.  Permalinks are provided down to the paragraph and list-item level.  They appear as clickable links starting with one of three symbols: § ¶ ● .  (A larger-than-usual "list bullet" is used so that it is recognizable and easily clicked.)
 
-[[Anchor(p4)]][#p4 ¶] In order to find out what the permalink URL is, simply click on one while viewing any page of the hypertext.  When the permalink is clicked, the browser will scroll closer to the link (unless already near the bottom of that page).  The address bar in the browser will show the exact URL to use when cross-referencing to the permalinked passage from another document or web page.  There are also special relative URL forms used in the wikiText to cross-reference to permalinks from within the same page and to other pages of the same specification analysis.
+<<Anchor(p4)>>[[#p4|¶]] In order to find out what the permalink URL is, simply click on one while viewing any page of the hypertext.  When the permalink is clicked, the browser will scroll closer to the link (unless already near the bottom of that page).  The address bar in the browser will show the exact URL to use when cross-referencing to the permalinked passage from another document or web page.  There are also special relative URL forms used in the wikiText to cross-reference to permalinks from within the same page and to other pages of the same specification analysis.
 
-[[Anchor(p5)]][#p5 ¶] There is also provision in the hypertext pages that carry specification text to cross-reference to material that discusses the particular text.
+<<Anchor(p5)>>[[#p5|¶]] There is also provision in the hypertext pages that carry specification text to cross-reference to material that discusses the particular text.
 
-[[Anchor(p6)]][#p6 ¶] All of this cross-referencing also creates a requirement for preserving the referential integrity of the specification material and the associated analysis materials.  These matters required some disciplined practice beyond what can be achieved by automated means.  This section of the Specification Analysis material provides the details that must be observed to preserve the integrity of the analysis materials.
+<<Anchor(p6)>>[[#p6|¶]] All of this cross-referencing also creates a requirement for preserving the referential integrity of the specification material and the associated analysis materials.  These matters required some disciplined practice beyond what can be achieved by automated means.  This section of the Specification Analysis material provides the details that must be observed to preserve the integrity of the analysis materials.
 
-[[Anchor(p7)]][#p7 ¶] It is not necessary to understand the technical complexities of the construction in order to make use of the hypertext and annotate the material with commentary at the places provided.  Cross references are relatively easy to preserve if some simple rules are followed.  The basic practices for contributing to the material are sketched in the section on [wiki:self:SpecAnalysis/Contributing Contributing].
+<<Anchor(p7)>>[[#p7|¶]] It is not necessary to understand the technical complexities of the construction in order to make use of the hypertext and annotate the material with commentary at the places provided.  Cross references are relatively easy to preserve if some simple rules are followed.  The basic practices for contributing to the material are sketched in the section on [[self:SpecAnalysis/Contributing|Contributing]].
 
-[[Anchor(p8)]][#p8 ¶] One way to obtain a sense of how this organization is managed is to open a page for editing and look at the wikiText markup that is used.  Remember to cancel the edit unless you want to add some annotations or corrections.  You may also find useful material at the overall [wiki:self:SpecAnalysis/Discussion Specification Analysis Discussion] section.
+<<Anchor(p8)>>[[#p8|¶]] One way to obtain a sense of how this organization is managed is to open a page for editing and look at the wikiText markup that is used.  Remember to cancel the edit unless you want to add some annotations or corrections.  You may also find useful material at the overall [[self:SpecAnalysis/Discussion|Specification Analysis Discussion]] section.
 
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction-wiki.txt construction-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/ SpecAnalysis/construction/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
-       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction-wiki.txt|construction-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/|SpecAnalysis/construction/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.10 2009-08-27-21:31 Synchronized from the 1.6 upgrade page on the wiki
 ## 0.09 2009-04-18-18:59 Conform to Specification-Extract Template 0.02
 ## 0.08 2009-04-18-13:30 Adjust nesting and style of the Discussion entry in
 ##      the top-level outline
@@ -79,4 +80,3 @@
 ##      $Id$
 ##
 ##                    ### end of construction-wiki.txt ###
-

@@ -1,4 +1,4 @@
-# B.txt 1.04                         UTF-8                     dh:2009-03-30
+# B.txt 1.05                         UTF-8                     dh:2009-08-27
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                       Appendix B: References ANALYSIS
@@ -42,6 +42,9 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
+  * EMERGENCY MAINTENANCE **************************************************
+  * Repair [[self: links in synchronized 1.1-B-wiki.txt file.
+  * END EMERGENCY MAINTENANCE
   * Adjust all of the entries referenced from Chapter 17, Packages, to have
     anchors and permalinks for easy reference from other pages of the
     specification
@@ -58,6 +61,8 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.05 2009-08-27-22:05 Synchronize with wiki 1.6 updated pages
+     1.1-B-wiki.txt 1.04 is the synchronized version
 1.04 2009-03-30-21:48 Rearrange the discussion page so the information about
      anchors and permalinks is moved after the discussion, but the existing
      anchors are preserved (in the unlikely case some one has bookmarked

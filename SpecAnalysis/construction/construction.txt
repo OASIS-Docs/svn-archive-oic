@@ -1,4 +1,4 @@
-# construction.txt 0.07              UTF-8                     dh:2009-08-25
+# construction.txt 0.09              UTF-8                     dh:2009-08-27
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                   OIF SPECIFICATION ANALYSIS CONSTRUCTION
@@ -59,11 +59,11 @@ XXX: The Subversion Id keyword is usually behind one or more revisions when
 
 TODO:
   * EMERGENCY REPAIRS *****************************************************
+  * Upgrade [[self: items in the synchronized construction-wiki.txt page.
+  * Review the sandbox for any final changes needed.
+  * Review the templates folder for any final changes needed.
   * Lock down the SpecAnalysis/Construction page before removing the lock-
     down on the SpecAnalysis Wiki page.
-  * Use repair of the templates pages as confirmation that there are
-    remedies for all of the breaking changes made in upgrading the wiki to
-    version 1.6.
   * Complete repairs on these pages, the sandbox, and the templates folder
     after the main content pages are repaired.
   * Look at construction.htm and see if there is anything that should be
@@ -91,6 +91,14 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.09 2009-08-27-21:46 Synchronized construction-wiki.txt from the wiki
+     Also add TODO items for final touch-up of sandbox and templates folders
+0.08 2009-08-27-21:03 Confirmed Repairs with Templates
+     The Template pages were manually repaired and it was determined that
+     all changes between wiki 1.5 and 1.6 can be upgraded for.  The auto-
+     matic upgrades will be committed in this SVN so long as the related
+     wiki page has not been manipulated here since.  We start the process
+     here in the construction folder.
 0.07 2009-08-25-22:22 Develop a template for wiki-page lockdown.  Place
      that in use.  Add TODO items for returning later to clean up this
      section and cleaning it up too.

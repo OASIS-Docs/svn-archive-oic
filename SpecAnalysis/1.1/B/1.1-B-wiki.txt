@@ -1,4 +1,4 @@
-## 1.1-B-wiki.txt 1.03               UTF-8                     dh:2009-03-20
+## 1.1-B-wiki.txt 1.04               UTF-8                     dh:2009-08-27
 ##
 ##                        ODF 1.1 CHAPTER 17 PACKAGES
 ##                        ###########################
@@ -16,12 +16,12 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
-* [wiki:self:SpecAnalysis Specification Analysis]
-  * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
-    * '''[wiki:self:SpecAnalysis/1.1/B Appendix B. References]''' (this page)
-      . [wiki:self:/Discussion Discussion of this Appendix]
+* [[self:SpecAnalysis|Specification Analysis]]
+  * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+    * '''[[self:SpecAnalysis/1.1/B|Appendix B. References]]''' (this page)
+      . [[self:/Discussion|Discussion of this Appendix]]
 
-[[Anchor(aB)]][#aB §]
+<<Anchor(aB)>>[[#aB|§]]
 
 = Appendix B. References =
 
@@ -49,7 +49,7 @@
 
 [MIMETYPES]	, List of registered MIME types, ftp://ftp.isi.edu/in-notes/iana/assignments/media-types/, IANA, .
 
- . '''[''''''[[Anchor(rOLE)]][#rOLE OLE]'''''']''' Kraig Brockschmidt, Inside OLE, Microsoft Press, 1995, ISBN: 1-55615-843-2
+ . '''[''''''<<Anchor(rOLE)>>[[#rOLE|OLE]]'''''']''' Kraig Brockschmidt, Inside OLE, Microsoft Press, 1995, ISBN: 1-55615-843-2
 
 [OOo]	, OpenOffice.org XML File Format 1.0 Technical Reference Manual, http://xml.openoffice.org/xml_specification.pdf, Sun Microsystems, Inc., 2002.
 
@@ -61,7 +61,7 @@
 
 [RFC2616]	IETF,  Hypertext Transfer Protocol -- HTTP/1.1, http://www.ietf.org/rfc/rfc2616.txt, IETF, 1999.
 
- . '''[''''''[[Anchor(rRFC2898)]][#rRFC2898 RFC2898]'''''']''' B. Kaliski, PKCS #5: Password-Based Cryptography Specification Version 2.0, http://www.ietf.org/rfc/rfc2898, IETF, 2000.
+ . '''[''''''<<Anchor(rRFC2898)>>[[#rRFC2898|RFC2898]]'''''']''' B. Kaliski, PKCS #5: Password-Based Cryptography Specification Version 2.0, http://www.ietf.org/rfc/rfc2898, IETF, 2000.
 
 [RFC3066]	H. Alvestrand, Tags for the Identification of Languages, http://www.ietf.org/rfc/rfc3066.txt, IETF, 2001.
 
@@ -97,25 +97,26 @@
 
 [XSLT2]	Michael Kay, XSL Transformations (XSLT) Version 2.0, http://www.w3.org/TR/2003/WD-xslt20-20031112/, W3C, 2003.
 
- . '''[''''''[[Anchor(rZIP)]][#rZIP ZIP]'''''']''' Info-ZIP Application Note 970311, [ftp://ftp.uu.net/pub/archiving/zip/doc/appnote-970311-iz.zip ftp://ftp.uu.net/pub/archiving/zip/doc/appnote-970311-iz.zip], 1997
+ . '''[''''''<<Anchor(rZIP)>>[[#rZIP|ZIP]]'''''']''' Info-ZIP Application Note 970311, [[ftp://ftp.uu.net/pub/archiving/zip/doc/appnote-970311-iz.zip|ftp://ftp.uu.net/pub/archiving/zip/doc/appnote-970311-iz.zip]], 1997
 
 ----
 Continue to
- . [wiki:self:SpecAnalysis/1.1/A Appendix A. Strict Relax NG Schema] (previous)
- . [wiki:self:SpecAnalysis/1.1/B Appendix B. References] (here)
- . [wiki:self:SpecAnalysis/1.1/C Appendix C. MIME Types and File Name Extensions (Non Normative)]
- . [wiki:self:SpecAnalysis/1.1/D Appendix D. Core Feture Sets (Non Normative)]
- . [wiki:self:SpecAnalysis/1.1/E Appendix E. Accessibility Guidelines (Non Normative)]
- . [wiki:self:SpecAnalysis/1.1/F Appendix F. Bidirectional (BiDi) Scripts, Numeric Digits Presentation and Calendars (Non Normative)]
- . [wiki:self:SpecAnalysis/1.1/G Appendix G. Changes From Previous Specification Versions (Non Normative)]
- . [wiki:self:SpecAnalysis/1/1/H Appendix H. Acknowledgments (Non Normative)]
+ . [[self:SpecAnalysis/1.1/A|Appendix A. Strict Relax NG Schema]] (previous)
+ . [[self:SpecAnalysis/1.1/B|Appendix B. References]] (here)
+ . [[self:SpecAnalysis/1.1/C|Appendix C. MIME Types and File Name Extensions (Non Normative)]]
+ . [[self:SpecAnalysis/1.1/D|Appendix D. Core Feture Sets (Non Normative)]]
+ . [[self:SpecAnalysis/1.1/E|Appendix E. Accessibility Guidelines (Non Normative)]]
+ . [[self:SpecAnalysis/1.1/F|Appendix F. Bidirectional (BiDi) Scripts, Numeric Digits Presentation and Calendars (Non Normative)]]
+ . [[self:SpecAnalysis/1.1/G|Appendix G. Changes From Previous Specification Versions (Non Normative)]]
+ . [[self:SpecAnalysis/1/1/H|Appendix H. Acknowledgments (Non Normative)]]
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/1.1-B-wiki.txt 1.1-B-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/ SpecAnalysis/1.1/B/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/1.1-B-wiki.txt|1.1-B-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/|SpecAnalysis/1.1/B/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.04 2009-08-27-22:02 Synchronize from the wiki 1.6 updated content
 ## 1.03 2009-03-20-17:06 Clean up to match the style and organization under
 ##      the refactoring just applied to the rest of SpecAnalysis.
 ## 1.02 2009-02-12-21:17 Go to alternative scheme for the permalinks that

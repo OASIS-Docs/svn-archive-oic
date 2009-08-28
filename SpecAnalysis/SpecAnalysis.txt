@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.20              UTF-8                     dh:2009-08-25
+# SpecAnalysis.txt 1.21              UTF-8                     dh:2009-08-26
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                            ODF SPECIFICATION ANALYSIS
@@ -81,22 +81,19 @@ XXX: An important case of synchronization involves bringing the expansions
 
 TODO:
   * EMERGENCY ********** RECOVER FROM DAMAGE DUE TO UPGRADE **************
-  * Review discussion and other pages to determine what other features have
-    had improperly-upgraded changes to deal with breaking changes in 1.6 of
-    the wiki software.  Start with templates, because they are representa- tive.
-  * If the wiki is repairable with all of its original provisions, create
-    a project for carefully working through all of the changes.
-  * If the wiki is not repairable, come up with an alternative plan.
-  * Consider going to a pure web implementation hosted on the SVN if
-    necessary as an alternative.
-  * Consider going to a MediaWiki on an off-OASIS independent site and break
-    away the Specification Analysis to a non-OIC project if necessary.
+  * Restore SpecAnalysis-wiki.txt after the levels below have been cleaned
+    up.  This is basically the construction structure and the 1.1 structure.
+  * SpecAnalysis-discussion.txt was touched for some reason.  I don't know
+    why.  This page should be either diffed with the 1.6 upgraded page or
+    it should simply be upgraded by hand.
   * POST EMERGENCY
   * Document the breakage and the correction to the mal-upgraded elements.
   * Document the lock-down procedure and how it can be used at any time
     for any broken plage.
   * END OF EMERGENCY INTERVENTION *****************************************
-
+  * Line up on whether the Working with Specification Analysis is to be a
+    wiki page that provides an overall view or not.  I think it should and
+    the context menus that have it need to then have the link to it.
   * Add the contribution folders here and use in repaving and expanding that
     material, examples, etc.
   * Look at what would provide greater automated assistance in exploding
@@ -149,6 +146,12 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.21 2009-08-27-21:00 Prepared for Synchronization of Updated Materials
+     The automatically-updated wiki pages will be committed to SVN.  Any
+     pages that have more than automated updates will be noted and added
+     to the relevant TODO for revisiting and editing.  As we commit the
+     1.6 upgraded pages, we'll add review to the TODO along with any notes
+     about required review.  That process was started at this level.
 1.20 2009-08-25-22:26 Complete Initial Lockdown Procedure
      Make a lock down page that can be used in place of any damaged page
      as a temporary construction warning.  Put the LockDown page on the wiki

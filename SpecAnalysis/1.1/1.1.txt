@@ -33,6 +33,18 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
+  * EMERGENCY MAINTENANCE
+  * Review [[self: links in the synchronized 1.1-wiki.txt
+  * Synchronize Chapter 1
+  * Synchronize Chapter 2
+  * Synchronize Chapter 3
+  * Synchronize Chapter 17
+  * Review Chapter 1 for cleanups following synchronization
+  * Review Chapter 2 for cleanups following synchronization
+  * Review Chapter 3 for cleanups following synchronization
+  * Review Chapter 17 for cleanups following synchronization
+  * Review Appendix B for cleanups following synchronization
+  * END EMERGENCY MAINTENANCE
   * Expand with additional parts of the table of contents thar are (to be)
     reflected on the wiki.  Figure out what to do with chapters that have
     significant tables-of-content just for their material.
@@ -57,6 +69,10 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.10 2009-08-27-22:06 Synchronize Sub-Folders under 1.1
+     Appendix B synchronized
+1.09 2009-08-27-21:57 Synchronize from the wiki 1.6 upgraded page.
+     Add job jar items for reviewing the page and the subordinate sections.
 1.08 2009-06-16-15:56 Review TODO and Smooth Discussions Through Here
 1.07 2009-04-19-11:17 Add Chapters 1-3 and review ToDo List
 1.06 2009-03-20-09:31 Rename wiki.txt to 1.1-wiki.txt

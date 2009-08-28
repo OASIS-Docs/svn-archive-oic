@@ -1,4 +1,4 @@
-# templates.txt 0.18                 UTF-8                     dh:2009-08-26
+# templates.txt 0.19                 UTF-8                     dh:2009-08-27
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                       OIC SPECIFICATION-ANALYSIS TEMPLATES
@@ -85,9 +85,6 @@ Specification Analysis activities.
 
 TODO:
   * EMERGENCY PROCEDURE ***************************************************
-  * Update the SpecAnalysis/construction link to templates to be correct.
-  * As the repairs fan out, make additional adjustments here so we have
-    templates in sync.
   * Before SpecAnalysis/Construction is unlocked, review this folder for
     other changes to the templates, the descriptions, and the HTML pages
     for use as templates in ongoing work on the OIC Specification Analysis.
@@ -95,7 +92,7 @@ TODO:
   * Check the Top level to see if "Working with Specificatioh Analysis" is
     now a linked topic, and reflect that in the discussion-template as
     appropriate.
-  * Report that @@SIG@@ may not provide what OASIS wants it to do.
+  * Report that @SIG@ may not provide what OASIS wants it to do.
   * Make a SpecAnalysis-analysis.template.txt for the the wiki pages that
     comprise the analysis tied to the specification, the discussions, and
     other resources.
@@ -116,6 +113,7 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.19 2009-08-27-21:41 Prune TODO of items done or no longer needed.
 0.18 2009-08-26-18:54 Confirm that #Redirect doesn't go to fragments
      The redirect-wiki page was modifed to redirect to a fragment on the
      Construction/templates page.  That failed, with the fragment suffix
