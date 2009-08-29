@@ -1,4 +1,4 @@
-# 3.txt 0.01                         UTF-8                     dh:2009-04-26
+# 3.txt 0.02                         UTF-8                     dh:2009-08-29
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                      Chapter 3, Metadata Elements ANALYSIS
@@ -26,12 +26,18 @@ CONTENT
                     skeletion of 3.1 Pre-Defined Metadata Elements.
 
               3.1/  Folder with redirect of 3.1 to the Chapter page and with
-                    subfolders for subsections 3.1.1, etc.
+                    subfolders for subsections 3.1.1, etc.  See 3.1.txt
+                    there for specific details
 
 XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
+  * EMERGENCY MAINTENANCE
+  * Repair breaking upgrade changes in the 3.1 folder
+  * Repair broken [[self: upgrades in the Chapter 3 content page
+  * Review the Chapter 3 content page for any additional repairs required
+  * END EMERGENCY MAINTENANCE
   * Add Discussion for the overall conditions on the Metadata element,
     tied back to the optionality of meta.xml, the omission of <office:meta>
     and the general rules around elements therein.
@@ -40,6 +46,9 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.02 2009-08-29-12:04 Conduct Emergency Synchronization with 1.6 upgrades
+     Synchronized Chapter 3 content page with 1.6 upgrader results on wiki
+     Synchronized 3.1 folder
 0.01 2009-04-26-13:39 Reflect addition of 3.1 folder with redirect and
      subpages
 0.00 2009-04-18-16:21 Create initial skeleton for Chapter 3 material.

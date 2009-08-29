@@ -1,4 +1,4 @@
-## 1.1-3-wiki.txt 0.00               UTF-8                     dh:2009-04-18
+## 1.1-3-wiki.txt 0.01               UTF-8                     dh:2009-08-29
 ##
 ##                    ODF 1.1 CHAPTER 3 METADATA ELEMENTS
 ##                    ###################################
@@ -20,59 +20,60 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [wiki:self:SpecAnalysis Specification Analysis]
-   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
-     * '''[wiki:self:SpecAnalysis/1.1/3 3 Metadata Elements]''' (this page)
-       . ''[wiki:self:/Discussion Discussion of this Chapter]''
-       * '''[#a3.1 3.1 Pre-Defined Metadata Elements]''' (on this page)
-       * [wiki:self:/3.2 3.2 User-Defined Metadata]
-       * [wiki:self:/3.3 3.3 Custom Metadata]
+ * [[self:SpecAnalysis|Specification Analysis]]
+   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * '''[[self:SpecAnalysis/1.1/3|3 Metadata Elements]]''' (this page)
+       . ''[[self:/Discussion|Discussion of this Chapter]]''
+       * '''[[#a3.1|3.1 Pre-Defined Metadata Elements]]''' (on this page)
+       * [[self:/3.2|3.2 User-Defined Metadata]]
+       * [[self:/3.3|3.3 Custom Metadata]]
 
 
 
-[[Anchor(a3)]][#a3 §]
+<<Anchor(a3)>>[[#a3|§]]
 = 3 Metadata Elements =
 
-[[Anchor(a3-p1)]][#a3-p1 ¶] The metadata elements borrow heavily upon the metadata standards developed by the Dublin Core Metadata Initiative (http://www.dublincore.org). Metadata elements drawn directly from the Dublin Core work use its namespace prefix (see section [wiki:self:SpecAnalysis/1.1/1/1.3 1.3]).
+<<Anchor(a3-p1)>>[[#a3-p1|¶]] The metadata elements borrow heavily upon the metadata standards developed by the Dublin Core Metadata Initiative (http://www.dublincore.org). Metadata elements drawn directly from the Dublin Core work use its namespace prefix (see section [[self:SpecAnalysis/1.1/1/1.3|1.3]]).
 
 
-[[Anchor(a3.1)]][#a3.1 §]
+<<Anchor(a3.1)>>[[#a3.1|§]]
 == 3.1 Pre-Defined Metadata Elements ==
 
-[[Anchor(a3.1-p1)]][#a3.1-p1 ¶] There is a set of pre-defined metadata elements which should be processed and updated by the applications. Metadata elements may be omitted or occur multiple times. It is application-specific how to update multiple instances of the same elements.
+<<Anchor(a3.1-p1)>>[[#a3.1-p1|¶]] There is a set of pre-defined metadata elements which should be processed and updated by the applications. Metadata elements may be omitted or occur multiple times. It is application-specific how to update multiple instances of the same elements.
 
 
 ----
 Continue to
- . [#a3.1 3.1 Pre-Defined Metadata Elements] (here)
-   . '''[wiki:self:/3.1/3.1.1 3.1.1 Generator]''' (next)
-   . [wiki:self:/3.1/3.1.2 3.1.2 Title]
-   . [wiki:self:/3.1/3.1.3 3.1.3 Description]
-   . [wiki:self:/3.1/3.1.4 3.1.4 Subject]
-   . [wiki:self:/3.1/3.1.5 3.1.5 Keywords]
-   . [wiki:self:/3.1/3.1.6 3.1.6 Initial Creator]
-   . [wiki:self:/3.1/3.1.7 3.1.7 Creator]
-   . [wiki:self:/3.1/3.1.8 3.1.8 Printed By]
-   . [wiki:self:/3.1/3.1.9 3.1.9 Creation Date and Time]
-   . [wiki:self:/3.1/3.1.10 3.1.10 Modification Date and Time]
-   . [wiki:self:/3.1/3.1.11 3.1.11 Print Date and Time]
-   . [wiki:self:/3.1/3.1.12 3.1.12 Document Template]
-   . [wiki:self:/3.1/3.1.13 3.1.13 Automatic Reload]
-   . [wiki:self:/3.1/3.1.14 3.1.14 Hyperlink Behavior]
-   . [wiki:self:/3.1/3.1.15 3.1.15 Language]
-   . [wiki:self:/3.1/3.1.16 3.1.16 Editing Cycles]
-   . [wiki:self:/3.1/3.1.17 3.1.17 Editing Duration]
-   . [wiki:self:/3.1/3.1.18 3.1.18 Document Statistics]
- . [wiki:self:/3.2 3.2 User-Defined Metadata]
- . [wiki:self:/3.3 3.3 Custom Metadata]
+ . [[#a3.1|3.1 Pre-Defined Metadata Elements]] (here)
+   . '''[[self:/3.1/3.1.1|3.1.1 Generator]]''' (next)
+   . [[self:/3.1/3.1.2|3.1.2 Title]]
+   . [[self:/3.1/3.1.3|3.1.3 Description]]
+   . [[self:/3.1/3.1.4|3.1.4 Subject]]
+   . [[self:/3.1/3.1.5|3.1.5 Keywords]]
+   . [[self:/3.1/3.1.6|3.1.6 Initial Creator]]
+   . [[self:/3.1/3.1.7|3.1.7 Creator]]
+   . [[self:/3.1/3.1.8|3.1.8 Printed By]]
+   . [[self:/3.1/3.1.9|3.1.9 Creation Date and Time]]
+   . [[self:/3.1/3.1.10|3.1.10 Modification Date and Time]]
+   . [[self:/3.1/3.1.11|3.1.11 Print Date and Time]]
+   . [[self:/3.1/3.1.12|3.1.12 Document Template]]
+   . [[self:/3.1/3.1.13|3.1.13 Automatic Reload]]
+   . [[self:/3.1/3.1.14|3.1.14 Hyperlink Behavior]]
+   . [[self:/3.1/3.1.15|3.1.15 Language]]
+   . [[self:/3.1/3.1.16|3.1.16 Editing Cycles]]
+   . [[self:/3.1/3.1.17|3.1.17 Editing Duration]]
+   . [[self:/3.1/3.1.18|3.1.18 Document Statistics]]
+ . [[self:/3.2|3.2 User-Defined Metadata]]
+ . [[self:/3.3|3.3 Custom Metadata]]
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/3/1.1-3-wiki.txt 1.1-3-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/3/ SpecAnalysis/1.1/3/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
-       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/3/1.1-3-wiki.txt|1.1-3-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/3/|SpecAnalysis/1.1/3/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.01 2009-08-29-11:47 Synchronize with 1.6 upgrader results on the wiki
 ## 0.00 2009-04-18-16:13 Create initial skeleton page and confirm the
 ##      proper determination of section 3.1.x Wiki Links
 ##

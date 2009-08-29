@@ -1,4 +1,4 @@
-# 3.1.1.txt 0.00                     UTF-8                     dh:2009-04-24
+# 3.1.1.txt 0.01                     UTF-8                     dh:2009-08-29
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                             Section 3.1.1 Generator
@@ -24,6 +24,10 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
+ * EMERGENCY MAINTENANCE
+ * Repair broken [[self: upgrades in the 3.1.1 content
+ * Review and repair any other failed-upgrade cases in 3.1.1 content
+ * END EMERGENCY MAINTENANCE
  * Add Discussion for this section
  * Report experience of inspections for this element
  * Report requirement of the HTTP definition that is appealed to here.
@@ -40,6 +44,8 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.01 2009-08-29-12:01 Initiate Emergency Maintenance
+     Synchronized 3.1.1 content with 1.6 upgraded content on the wiki
 0.00 2009-04-26-13:36 Create initial draft materials
 
      $Id$

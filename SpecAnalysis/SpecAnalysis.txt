@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.21              UTF-8                     dh:2009-08-26
+# SpecAnalysis.txt 1.22              UTF-8                     dh:2009-08-29
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                            ODF SPECIFICATION ANALYSIS
@@ -81,12 +81,17 @@ XXX: An important case of synchronization involves bringing the expansions
 
 TODO:
   * EMERGENCY ********** RECOVER FROM DAMAGE DUE TO UPGRADE **************
+  * Synchronize 1.1 subtree with 1.6 upgrades from the wiki
+  * Repair 1.1 subtree
+  * Complete repairs of construction subtree
   * Restore SpecAnalysis-wiki.txt after the levels below have been cleaned
     up.  This is basically the construction structure and the 1.1 structure.
   * SpecAnalysis-discussion.txt was touched for some reason.  I don't know
     why.  This page should be either diffed with the 1.6 upgraded page or
     it should simply be upgraded by hand.
   * POST EMERGENCY
+  * Upgrade the HTML pages of the construction materials to be consistent
+    with the upgraded wiki and the relevant procedures
   * Document the breakage and the correction to the mal-upgraded elements.
   * Document the lock-down procedure and how it can be used at any time
     for any broken plage.
@@ -146,6 +151,9 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.22 2009-08-29-12:15 Emergency Maintenance Underway
+     The construction subtree has been synchronized and also partially
+     repaired.  The 1.1 subtree synchronization is in progress.
 1.21 2009-08-27-21:00 Prepared for Synchronization of Updated Materials
      The automatically-updated wiki pages will be committed to SVN.  Any
      pages that have more than automated updates will be noted and added
