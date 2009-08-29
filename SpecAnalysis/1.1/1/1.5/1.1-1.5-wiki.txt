@@ -1,4 +1,4 @@
-## 1.1-1.5-wiki.txt 0.00             UTF-8                     dh:2009-04-22
+## 1.1-1.5-wiki.txt 0.01             UTF-8                     dh:2009-08-28
 ##
 ##          ODF 1.1 SECTION 1.5 DOCUMENT PROCESSING AND CONFORMANCE
 ##          #######################################################
@@ -20,42 +20,42 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [wiki:self:SpecAnalysis Specification Analysis]
-   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
-     * [wiki:self:SpecAnalysis/1.1/1 1 Introduction]
-       * [wiki:self:SpecAnalysis/1.1/1#a1.1 1.1 Introduction]
-       * [wiki:self:SpecAnalysis/1.1/1#a1.2 1.2 Notation]
-       * [wiki:self:SpecAnalysis/1.1/1/1.3 1.3 Namespaces]
-       * [wiki:self:SpecAnalysis/1.1/1/1.4 1.4 Relax-NG Schema]
-       * '''[wiki:self:SpecAnalysis/1.1/1/1.5 1.5 Document Processing and Conformance]''' (this page)
-         . ''[wiki:self:/Discussion Discussion of this Section]''
-       * [wiki:self:SpecAnalysis/1.1/1/1.6 1.6 White-Space Processing and EOL Handling]
-       * [wiki:self:SpecAnalysis/1.1/1/1.7 1.7 MIME Types and File Name Extensions]
+ * [[self:SpecAnalysis|Specification Analysis]]
+   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * [[self:SpecAnalysis/1.1/1|1 Introduction]]
+       * [[self:SpecAnalysis/1.1/1#a1.1|1.1 Introduction]]
+       * [[self:SpecAnalysis/1.1/1#a1.2|1.2 Notation]]
+       * [[self:SpecAnalysis/1.1/1/1.3|1.3 Namespaces]]
+       * [[self:SpecAnalysis/1.1/1/1.4|1.4 Relax-NG Schema]]
+       * '''[[self:SpecAnalysis/1.1/1/1.5|1.5 Document Processing and Conformance]]''' (this page)
+         . ''[[self:/Discussion|Discussion of this Section]]''
+       * [[self:SpecAnalysis/1.1/1/1.6|1.6 White-Space Processing and EOL Handling]]
+       * [[self:SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]]
 
 
 
-[[Anchor(a1.5)]][#a1.5 §]
+<<Anchor(a1.5)>>[[#a1.5|§]]
 = 1.5 Document Processing and Conformance =
 
-[[Anchor(a1.5-p1)]][#a1.5-p1 ¶] Documents that conform to the Open''''''Document specification '''may''' contain elements and attributes not specified within the Open''''''Document schema. Such elements and attributes must not be part of a namespace that is defined within this specification and are called foreign elements and attributes.
+<<Anchor(a1.5-p1)>>[[#a1.5-p1|¶]] Documents that conform to the Open''''''Document specification '''may''' contain elements and attributes not specified within the Open''''''Document schema. Such elements and attributes must not be part of a namespace that is defined within this specification and are called foreign elements and attributes.
 
-[[Anchor(a1.5-p2)]][#a1.5-p2 ¶] Conforming applications either '''shall''' read documents that are valid against the Open''''''Document schema if all foreign elements and attributes are removed before validation takes place, or '''shall''' write documents that are valid against the Open''''''Document schema if all foreign elements and attributes are removed before validation takes place.
+<<Anchor(a1.5-p2)>>[[#a1.5-p2|¶]] Conforming applications either '''shall''' read documents that are valid against the Open''''''Document schema if all foreign elements and attributes are removed before validation takes place, or '''shall''' write documents that are valid against the Open''''''Document schema if all foreign elements and attributes are removed before validation takes place.
 
-[[Anchor(a1.5-p3)]][#a1.5-p3 ¶] Conforming applications that read and write documents '''may''' preserve foreign elements and attributes.
+<<Anchor(a1.5-p3)>>[[#a1.5-p3|¶]] Conforming applications that read and write documents '''may''' preserve foreign elements and attributes.
 
-[[Anchor(a1.5-p4)]][#a1.5-p4 ¶] In addition to this, conforming applications should preserve meta information and the content of styles. This means:
+<<Anchor(a1.5-p4)>>[[#a1.5-p4|¶]] In addition to this, conforming applications should preserve meta information and the content of styles. This means:
 
- . [[Anchor(a1.5-p5i1)]][#a1.5-p5i1 ●] The various `<style:*-properties>` elements (see [wiki:self:SpecAnalysis/1.1/15 section 15]) '''may''' have arbitrary attributes attached and '''may''' have arbitrary element content. All attributes attached to these elements and elements contained within these elements '''should''' be preserved (see [wiki:self:SpecAnalysis/1.1/15/15.1#a15.1.3 section 15.1.3]);
+ . <<Anchor(a1.5-p5i1)>>[[#a1.5-p5i1|●]] The various `<style:*-properties>` elements (see [[self:SpecAnalysis/1.1/15|section 15]]) '''may''' have arbitrary attributes attached and '''may''' have arbitrary element content. All attributes attached to these elements and elements contained within these elements '''should''' be preserved (see [[self:SpecAnalysis/1.1/15/15.1#a15.1.3|section 15.1.3]]);
 
- . [[Anchor(a1.5-p5i2)]][#a1.5-p5i2 ●] elements contained within the `<office:meta>` element '''may''' have arbitrary element content and '''should''' be preserved (see [wiki:self:SpecAnalysis/1.1/2/2.2#a2.2.1 section 2.2.1]).
+ . <<Anchor(a1.5-p5i2)>>[[#a1.5-p5i2|●]] elements contained within the `<office:meta>` element '''may''' have arbitrary element content and '''should''' be preserved (see [[self:SpecAnalysis/1.1/2/2.2#a2.2.1|section 2.2.1]]).
 
-[[Anchor(a1.5-p6)]][#a1.5-p6 ¶] Foreign elements '''may''' have an `office:process-content` attribute attached that has the value `true` or `false`. If the attribute's value is `true`, or if the attribute does not exist, the element's content '''should''' be processed by conforming applications. Otherwise conforming applications '''should not''' process the element's content, but '''may''' only preserve its content. If the element's content should be processed, the document itself '''shall''' be valid against the Open''''''Document schema if the unknown element is replaced with its content only.
+<<Anchor(a1.5-p6)>>[[#a1.5-p6|¶]] Foreign elements '''may''' have an `office:process-content` attribute attached that has the value `true` or `false`. If the attribute's value is `true`, or if the attribute does not exist, the element's content '''should''' be processed by conforming applications. Otherwise conforming applications '''should not''' process the element's content, but '''may''' only preserve its content. If the element's content should be processed, the document itself '''shall''' be valid against the Open''''''Document schema if the unknown element is replaced with its content only.
 
-[[Anchor(a1.5-p7)]][#a1.5-p7 ¶] Conforming applications '''shall''' read documents containing processing instructions and '''should''' preserve them.
+<<Anchor(a1.5-p7)>>[[#a1.5-p7|¶]] Conforming applications '''shall''' read documents containing processing instructions and '''should''' preserve them.
 
-[[Anchor(a1.5-p8)]][#a1.5-p8 ¶] There are no rules regarding the elements and attributes that actually have to be supported by conforming applications, except that applications should not use foreign elements and attributes for features defined in the Open''''''Document schema. See also [wiki:self:SpecAnalysis/1.1/D appendix D].
+<<Anchor(a1.5-p8)>>[[#a1.5-p8|¶]] There are no rules regarding the elements and attributes that actually have to be supported by conforming applications, except that applications should not use foreign elements and attributes for features defined in the Open''''''Document schema. See also [[self:SpecAnalysis/1.1/D|appendix D]].
 
- . [[Anchor(a1.5-p9)]][#a1.5-p9 ¶]{{{#!java start=43 numbering=on
+ . <<Anchor(a1.5-p9)>>[[#a1.5-p9|¶]]{{{#!java start=43 numbering=on
 <define name="office-process-content">
     <optional>
         <attribute name="office:process-content" a:defaultValue="true">
@@ -67,21 +67,22 @@
 
 ----
 Continue to
- . [wiki:self:SpecAnalysis/1.1/1#a1.1 1.1 Introduction]
- . [wiki:self:SpecAnalysis/1.1/1#a1.2 1.2 Notation]
- . [wiki:self:SpecAnalysis/1.1/1/1.3 1.3 Namespaces]
- . [wiki:self:SpecAnalysis/1.1/1/1.4 1.4 Relax-NG Schema]
- . [wiki:self:SpecAnalysis/1.1/1/1.5 1.5 Document Processing and Conformance] (here)
- . '''[wiki:self:SpecAnalysis/1.1/1/1.6 1.6 White-Space Processing and EOL Handling]''' (next)
- . [wiki:self:SpecAnalysis/1.1/1/1.7 1.7 MIME Types and File Name Extensions]
+ . [[self:SpecAnalysis/1.1/1#a1.1|1.1 Introduction]]
+ . [[self:SpecAnalysis/1.1/1#a1.2|1.2 Notation]]
+ . [[self:SpecAnalysis/1.1/1/1.3|1.3 Namespaces]]
+ . [[self:SpecAnalysis/1.1/1/1.4|1.4 Relax-NG Schema]]
+ . [[self:SpecAnalysis/1.1/1/1.5|1.5 Document Processing and Conformance]] (here)
+ . '''[[self:SpecAnalysis/1.1/1/1.6|1.6 White-Space Processing and EOL Handling]]''' (next)
+ . [[self:SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]]
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.5/1.1-1.5-wiki.txt 1.1-1.5-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.5/ SpecAnalysis/1.1/1/1.5/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
-       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.5/1.1-1.5-wiki.txt|1.1-1.5-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.5/|SpecAnalysis/1.1/1/1.5/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.01 2009-08-26-17:46 Synchronization of 1.6 upgrader changes
 ## 0.00 2009-04-22-18:08 Create initial extract of ODF 1.1 Section 1.5.
 ##
 ##      $Id$

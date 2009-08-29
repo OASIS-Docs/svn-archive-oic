@@ -1,5 +1,5 @@
 #REDIRECT SpecAnalysis/1.1/1
-## 1.1-1.2-wiki.txt 0.00             UTF-8                     dh:2009-04-24
+## 1.1-1.2-wiki.txt 0.01             UTF-8                     dh:2009-08-28
 ##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##                        REDIRECTION OF 1.2 Notation
@@ -23,11 +23,12 @@
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.1-1.2-wiki.txt 1.1-1.2-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/ SpecAnalysis/1.1/1/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
-       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.1-1.2-wiki.txt|1.1-1.2-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/|SpecAnalysis/1.1/1/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.01 2009-08-28-17:07 Synchronize from the 1.6 upgrade page on the wiki
 ## 0.00 2009-04-24-20:40 Redirect 1.2 Notation to the Chapter 1 page
 ##
 ##      $Id$

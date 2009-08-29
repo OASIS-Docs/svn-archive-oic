@@ -1,4 +1,4 @@
-# templates.txt 0.19                 UTF-8                     dh:2009-08-27
+# templates.txt 0.20                 UTF-8                     dh:2009-08-28
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                       OIC SPECIFICATION-ANALYSIS TEMPLATES
@@ -110,9 +110,11 @@ TODO:
     exemplars and construction guidance on text-structure, permalinks,
     paragraphs, lists, diagrams, tables, schema fragments, and links to
     discussion and other cross-referenced material.
+  * Incorporate templates.htm in the index on this page.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.20 2009-08-28-16:59 Review TODO, make additions
 0.19 2009-08-27-21:41 Prune TODO of items done or no longer needed.
 0.18 2009-08-26-18:54 Confirm that #Redirect doesn't go to fragments
      The redirect-wiki page was modifed to redirect to a fragment on the
