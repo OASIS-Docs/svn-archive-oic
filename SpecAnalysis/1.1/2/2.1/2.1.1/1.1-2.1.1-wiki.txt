@@ -1,4 +1,4 @@
-## 1.1-2.1.1-wiki.txt 0.00           UTF-8                     dh:2009-04-24
+## 1.1-2.1.1-wiki.txt 0.01           UTF-8                     dh:2009-08-29
 ##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##        ODF 1.1 SECTION 2.1.1 DOCUMENT ROOT ELEMENT CONTENT MODELS
@@ -21,38 +21,38 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [wiki:self:SpecAnalysis Specification Analysis]
-   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
-     * [wiki:self:SpecAnalysis/1.1/2 2 Document Structure]
-       * [wiki:self:SpecAnalysis/1.1/2/2.1 2.1 Document Roots]
-         * '''[wiki:self:SpecAnalysis/1.1/2/2.1/2.1.1 2.1.1 Document Root Element Content Models]''' (this page)
-           . ''[wiki:self:/Discussion Discussion of this Section]''
-         * [wiki:self:SpecAnalysis/1.1/2/2.1/2.1.2 2.1.2 Document Root Attributes]
-       * [wiki:self:SpecAnalysis/1.1/2/2.2 2.2 Document Metadata]
-       * [wiki:self:SpecAnalysis/1.1/2/2.3 2.3 Body Element and Document Types]
-       * [wiki:self:SpecAnalysis/1.1/2/2.4 2.4 Application Settings]
-       * [wiki:self:SpecAnalysis/1.1/2/2.5 2.5 Scripts]
-       * [wiki:self:SpecAnalysis/1.1/2/2.6 2.6 Font Face Declarations]
-       * [wiki:self:SpecAnalysis/1.1/2/2.7 2.7 Styles]
-       * [wiki:self:SpecAnalysis/1.1/2/2.8 2.8 Page Styles and Layout]
+ * [[self:SpecAnalysis|Specification Analysis]]
+   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * [[self:SpecAnalysis/1.1/2|2 Document Structure]]
+       * [[self:SpecAnalysis/1.1/2/2.1|2.1 Document Roots]]
+         * '''[[self:SpecAnalysis/1.1/2/2.1/2.1.1|2.1.1 Document Root Element Content Models]]''' (this page)
+           . ''[[self:/Discussion|Discussion of this Section]]''
+         * [[self:SpecAnalysis/1.1/2/2.1/2.1.2|2.1.2 Document Root Attributes]]
+       * [[self:SpecAnalysis/1.1/2/2.2|2.2 Document Metadata]]
+       * [[self:SpecAnalysis/1.1/2/2.3|2.3 Body Element and Document Types]]
+       * [[self:SpecAnalysis/1.1/2/2.4|2.4 Application Settings]]
+       * [[self:SpecAnalysis/1.1/2/2.5|2.5 Scripts]]
+       * [[self:SpecAnalysis/1.1/2/2.6|2.6 Font Face Declarations]]
+       * [[self:SpecAnalysis/1.1/2/2.7|2.7 Styles]]
+       * [[self:SpecAnalysis/1.1/2/2.8|2.8 Page Styles and Layout]]
 
 
-[[Anchor(a2.1.1)]][#a2.1.1 §]
+<<Anchor(a2.1.1)>>[[#a2.1.1|§]]
 = 2.1.1 Document Root Element Content Models =
 
-[[Anchor(a2.1.1-p1)]][#a2.1.1-p1 ¶] The content models of the five root elements is summarized in the following table. Note that `<office:document>` may contain all supported top-level elements. None of the four subdocument root elements contain the complete data, but four combined do.
+<<Anchor(a2.1.1-p1)>>[[#a2.1.1-p1|¶]] The content models of the five root elements is summarized in the following table. Note that `<office:document>` may contain all supported top-level elements. None of the four subdocument root elements contain the complete data, but four combined do.
 
 
-||<tablestyle="width:100%" style="border-width:0">[[Anchor(a2.1.1-t1)]][#a2.1.1-t1 ¶] ||<:>'''''Root Element'''''||<:>'''''meta-data'''''||<:>'''''app. sett.'''''||<:>'''''script'''''||<:>'''''font decls'''''||<:>'''''style'''''||<:>'''''auto style'''''||<:>'''''mast style'''''||<:>'''''body'''''||
-||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a2.1.1-t1r1)]]'''[#a2.1.1-t1r1 ·]'''||<^>`<office:document>`||<:>✓||<:>✓||<:>✓||<:>✓||<:>✓||<:>✓||<:>✓||<:>✓||
-||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a2.1.1-t1r2)]]'''[#a2.1.1-t1r2 ·]'''||<^>`<office:document-content>`||<^>||<^>||<:>✓||<:>✓||<^>||<:>✓||<^>||<:>✓||
-||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a2.1.1-t1r3)]]'''[#a2.1.1-t1r3 ·]'''||<^>`<office:document-styles>`||<^>||<^>||<^>||<:>✓||<:>✓||<:>✓||<:>✓||<^>||
-||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a2.1.1-t1r4)]]'''[#a2.1.1-t1r4 ·]'''||<^>`<office:document-meta>`||<:>✓||<^>||<^>||<^>||<^>||<^>||<^>||<^>||
-||<style="border-width:0;text-align:right;vertical-align:top">[[Anchor(a2.1.1-t1r5)]]'''[#a2.1.1-t1r5 ·]'''||<^>`<office:document-settings>`||<^>||<:>✓||<^>||<^>||<^>||<^>||<^>||<^>||
+||<tablestyle="width:100%" style="border-width:0"><<Anchor(a2.1.1-t1)>>[[#a2.1.1-t1|¶]] ||<:>'''''Root Element'''''||<:>'''''meta-data'''''||<:>'''''app. sett.'''''||<:>'''''script'''''||<:>'''''font decls'''''||<:>'''''style'''''||<:>'''''auto style'''''||<:>'''''mast style'''''||<:>'''''body'''''||
+||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a2.1.1-t1r1)>>'''[[#a2.1.1-t1r1|·]]'''||<^>`<office:document>`||<:>✓||<:>✓||<:>✓||<:>✓||<:>✓||<:>✓||<:>✓||<:>✓||
+||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a2.1.1-t1r2)>>'''[[#a2.1.1-t1r2|·]]'''||<^>`<office:document-content>`||<^>||<^>||<:>✓||<:>✓||<^>||<:>✓||<^>||<:>✓||
+||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a2.1.1-t1r3)>>'''[[#a2.1.1-t1r3|·]]'''||<^>`<office:document-styles>`||<^>||<^>||<^>||<:>✓||<:>✓||<:>✓||<:>✓||<^>||
+||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a2.1.1-t1r4)>>'''[[#a2.1.1-t1r4|·]]'''||<^>`<office:document-meta>`||<:>✓||<^>||<^>||<^>||<^>||<^>||<^>||<^>||
+||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a2.1.1-t1r5)>>'''[[#a2.1.1-t1r5|·]]'''||<^>`<office:document-settings>`||<^>||<:>✓||<^>||<^>||<^>||<^>||<^>||<^>||
 
-[[Anchor(a2.1.1-p2)]][#a2.1.1-p2 ¶] The `<office:document>` root contains a complete document:
+<<Anchor(a2.1.1-p2)>>[[#a2.1.1-p2|¶]] The `<office:document>` root contains a complete document:
 
- . [[Anchor(a2.1.1-p3)]][#a2.1-p3 ¶]{{{#!java start=59 numbering=on
+ . <<Anchor(a2.1.1-p3)>>[[#a2.1-p3|¶]]{{{#!java start=59 numbering=on
 <define name="office-document">
     <element name="office:document">
         <ref name="office-document-attrs"/>
@@ -69,9 +69,9 @@
 </define>
 }}}
 
-[[Anchor(a2.1.1-p4)]][#a2.1.1-p4 ¶] The `<office:document-content>` root contains only the document content, along with the automatic styles needed for the document content:
+<<Anchor(a2.1.1-p4)>>[[#a2.1.1-p4|¶]] The `<office:document-content>` root contains only the document content, along with the automatic styles needed for the document content:
 
- . [[Anchor(a2.1.1-p5)]][#a2.1-p5 ¶]{{{#!java start=73 numbering=on
+ . <<Anchor(a2.1.1-p5)>>[[#a2.1-p5|¶]]{{{#!java start=73 numbering=on
 <define name="office-document-content">
     <element name="office:document-content">
         <ref name="office-document-common-attrs"/>
@@ -83,9 +83,9 @@
 </define>
 }}}
 
-[[Anchor(a2.1.1-p6)]][#a2.1.1-p6 ¶] The `<office:document-styles>` root contains all named styles of a document, along with the automatic styles needed for the named styles:
+<<Anchor(a2.1.1-p6)>>[[#a2.1.1-p6|¶]] The `<office:document-styles>` root contains all named styles of a document, along with the automatic styles needed for the named styles:
 
- . [[Anchor(a2.1.1-p7)]][#a2.1-p7 ¶]{{{#!java start=82 numbering=on
+ . <<Anchor(a2.1.1-p7)>>[[#a2.1-p7|¶]]{{{#!java start=82 numbering=on
 <define name="office-document-styles">
     <element name="office:document-styles">
         <ref name="office-document-common-attrs"/>
@@ -97,9 +97,9 @@
 </define>
 }}}
 
-[[Anchor(a2.1.1-p8)]][#a2.1.1-p8 ¶] The `<office:document-meta>` root contains the meta information about a document.
+<<Anchor(a2.1.1-p8)>>[[#a2.1.1-p8|¶]] The `<office:document-meta>` root contains the meta information about a document.
 
- . [[Anchor(a2.1.1-p9)]][#a2.1-p9 ¶]{{{#!java start=91 numbering=on
+ . <<Anchor(a2.1.1-p9)>>[[#a2.1-p9|¶]]{{{#!java start=91 numbering=on
 <define name="office-document-meta">
     <element name="office:document-meta">
         <ref name="office-document-common-attrs"/>
@@ -108,9 +108,9 @@
 </define>
 }}}
 
-[[Anchor(a2.1.1-p10)]][#a2.1.1-p10 ¶] The `<office:document-settings>` root contains application specific settings to be applied when processing this document.
+<<Anchor(a2.1.1-p10)>>[[#a2.1.1-p10|¶]] The `<office:document-settings>` root contains application specific settings to be applied when processing this document.
 
- . [[Anchor(a2.1.1-p11)]][#a2.1-p11 ¶]{{{#!java start=97 numbering=on
+ . <<Anchor(a2.1.1-p11)>>[[#a2.1-p11|¶]]{{{#!java start=97 numbering=on
 <define name="office-document-settings">
     <element name="office:document-settings">
         <ref name="office-document-common-attrs"/>
@@ -122,24 +122,25 @@
 
 ----
 Continue to
- . [wiki:self:SpecAnalysis/1.1/2/2.1 2.1 Document Roots]
-   . [wiki:self:SpecAnalysis/1.1/2/2.1/2.1.1 2.1.1 Document Root Element Content Models] (here)
-   . '''[wiki:self:SpecAnalysis/1.1/2/2.1/2.1.2 2.1.2 Document Root Attributes]''' (next)
- . [wiki:self:SpecAnalysis/1.1/2/2.2 2.2 Document Metadata]
- . [wiki:self:SpecAnalysis/1.1/2/2.3 2.3 Body Element and Document Types]
- . [wiki:self:SpecAnalysis/1.1/2/2.4 2.4 Application Settings]
- . [wiki:self:SpecAnalysis/1.1/2/2.5 2.5 Scripts]
- . [wiki:self:SpecAnalysis/1.1/2/2.6 2.6 Font Face Declarations]
- . [wiki:self:SpecAnalysis/1.1/2/2.7 2.7 Styles]
- . [wiki:self:SpecAnalysis/1.1/2/2.8 2.8 Page Styles and Layout]
+ . [[self:SpecAnalysis/1.1/2/2.1|2.1 Document Roots]]
+   . [[self:SpecAnalysis/1.1/2/2.1/2.1.1|2.1.1 Document Root Element Content Models]] (here)
+   . '''[[self:SpecAnalysis/1.1/2/2.1/2.1.2|2.1.2 Document Root Attributes]]''' (next)
+ . [[self:SpecAnalysis/1.1/2/2.2|2.2 Document Metadata]]
+ . [[self:SpecAnalysis/1.1/2/2.3|2.3 Body Element and Document Types]]
+ . [[self:SpecAnalysis/1.1/2/2.4|2.4 Application Settings]]
+ . [[self:SpecAnalysis/1.1/2/2.5|2.5 Scripts]]
+ . [[self:SpecAnalysis/1.1/2/2.6|2.6 Font Face Declarations]]
+ . [[self:SpecAnalysis/1.1/2/2.7|2.7 Styles]]
+ . [[self:SpecAnalysis/1.1/2/2.8|2.8 Page Styles and Layout]]
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.1/2.1.1/1.1-2.1.1-wiki.txt 1.1-2.1.1-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.1/2.1.1/ SpecAnalysis/1.1/2/2.1/2.1.1/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
-       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.1/2.1.1/1.1-2.1.1-wiki.txt|1.1-2.1.1-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.1/2.1.1/|SpecAnalysis/1.1/2/2.1/2.1.1/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.01 2009-08-29-11:06 Synchronize with 1.6 upgraded content on the wiki
 ## 0.00 2009-04-24-16:28 Extract first-draft of section 2.1.1.
 ##
 ##      $Id$

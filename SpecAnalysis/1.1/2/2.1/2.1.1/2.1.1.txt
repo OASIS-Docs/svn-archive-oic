@@ -1,4 +1,4 @@
-# 2.1.1.txt 0.00                     UTF-8                     dh:2009-04-24
+# 2.1.1.txt 0.01                     UTF-8                     dh:2009-08-29
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
          Section 2.1.1  Document Root Element Content Models ANALYSIS
@@ -28,11 +28,16 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
+ * EMERGENCY MAINTENANCE
+ * Repair all [[self: damaged links from the upgrade
+ * Review for repair of any special usages on this page
+ * END EMERGENCY MAINTENANCE
  * Add Discussion Page for this material
  * Determine how to thread the various schema refs, elements, and attributes
    in a way where the schema can be navigated in a comprehensive way.
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.01 2009-08-29-11:06 Synchronize content with 1.6 upgrades from the wiki
 0.00 2009-04-24-17:03 Create initial draft for section 2.1.1 extraction.
 
      $Id$

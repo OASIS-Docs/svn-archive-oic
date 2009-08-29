@@ -1,4 +1,4 @@
-## 1.1-2.2-wiki.txt 0.01             UTF-8                     dh:2009-04-24
+## 1.1-2.2-wiki.txt 0.01             UTF-8                     dh:2009-08-29
 ##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##                   ODF 1.1 SECTION 2.2 DOCUMENT METADATA
@@ -21,29 +21,29 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [wiki:self:SpecAnalysis Specification Analysis]
-   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
-     * [wiki:self:SpecAnalysis/1.1/2 2 Document Structure]
+ * [[self:SpecAnalysis|Specification Analysis]]
+   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * [[self:SpecAnalysis/1.1/2|2 Document Structure]]
 
-       * [wiki:self:SpecAnalysis/1.1/2/2.1 2.1 Document Roots]
-       * '''[wiki:self:SpecAnalysis/1.1/2/2.2 2.2 Document Metadata]''' (this page)
-         . ''[wiki:self:/Discussion Discussion of this Section]''
-         * '''[#a2.2.1 2.2.1 Pre-Defined vs. Custom Metadata]''' (this page)
-         * '''[#a2.2.2 2.2.2 Sample Metadata]''' (this page)
-       * [wiki:self:SpecAnalysis/1.1/2/2.3 2.3 Body Element and Document Types]
-       * [wiki:self:SpecAnalysis/1.1/2/2.4 2.4 Application Settings]
-       * [wiki:self:SpecAnalysis/1.1/2/2.5 2.5 Scripts]
-       * [wiki:self:SpecAnalysis/1.1/2/2.6 2.6 Font Face Declarations]
-       * [wiki:self:SpecAnalysis/1.1/2/2.7 2.7 Styles]
-       * [wiki:self:SpecAnalysis/1.1/2/2.8 2.8 Page Styles and Layout]
+       * [[self:SpecAnalysis/1.1/2/2.1|2.1 Document Roots]]
+       * '''[[self:SpecAnalysis/1.1/2/2.2|2.2 Document Metadata]]''' (this page)
+         . ''[[self:/Discussion|Discussion of this Section]]''
+         * '''[[#a2.2.1|2.2.1 Pre-Defined vs. Custom Metadata]]''' (this page)
+         * '''[[#a2.2.2|2.2.2 Sample Metadata]]''' (this page)
+       * [[self:SpecAnalysis/1.1/2/2.3|2.3 Body Element and Document Types]]
+       * [[self:SpecAnalysis/1.1/2/2.4|2.4 Application Settings]]
+       * [[self:SpecAnalysis/1.1/2/2.5|2.5 Scripts]]
+       * [[self:SpecAnalysis/1.1/2/2.6|2.6 Font Face Declarations]]
+       * [[self:SpecAnalysis/1.1/2/2.7|2.7 Styles]]
+       * [[self:SpecAnalysis/1.1/2/2.8|2.8 Page Styles and Layout]]
 
 
-[[Anchor(a2.2)]][#a2.2 §]
+<<Anchor(a2.2)>>[[#a2.2|§]]
 = 2.2 Document Metadata =
 
-[[Anchor(a2.2-p1)]][#a2.2-p1 ¶] Metadata is general information about a document. In the Open''''''Document format, all of the metadata elements are contained in an `<office:meta>` element, usually located at start of the document. Metadata elements may be omitted or occur multiple times. It is application-specific how to update multiple instances of the same elements.
+<<Anchor(a2.2-p1)>>[[#a2.2-p1|¶]] Metadata is general information about a document. In the Open''''''Document format, all of the metadata elements are contained in an `<office:meta>` element, usually located at start of the document. Metadata elements may be omitted or occur multiple times. It is application-specific how to update multiple instances of the same elements.
 
- . [[Anchor(a2.2-p2)]][#a2.2-p2 ¶]{{{#!java start=115 numbering=on
+ . <<Anchor(a2.2-p2)>>[[#a2.2-p2|¶]]{{{#!java start=115 numbering=on
 <define name="office-meta">
     <optional>
         <element name="office:meta">
@@ -63,21 +63,21 @@
 </define>
 }}}
 
-[[Anchor(a2.2.1)]][#a2.2.1 §]
+<<Anchor(a2.2.1)>>[[#a2.2.1|§]]
 == 2.2.1 Pre-Defined vs. Custom Metadata ==
 
-[[Anchor(a2.2.1-p1)]][#a2.2.1-p1 ¶] In the Open''''''Document schema the metadata is comprised of pre-defined metadata elements, user defined metadata, as well as custom metadata elements. The pre-defined metadata elements have defined semantics. They '''should''' be processed and updated by editing applications. They can be referenced from within the document through the use of suitable text fields.
+<<Anchor(a2.2.1-p1)>>[[#a2.2.1-p1|¶]] In the Open''''''Document schema the metadata is comprised of pre-defined metadata elements, user defined metadata, as well as custom metadata elements. The pre-defined metadata elements have defined semantics. They '''should''' be processed and updated by editing applications. They can be referenced from within the document through the use of suitable text fields.
 
-[[Anchor(a2.2.1-p2)]][#a2.2.1-p2 ¶] User-defined metadata is a more generic mechanism which specifies a triplet of name, type, and value. Supporting applications can present these value to the user, making use of the supplied data type. The user-defined metadata can be referenced from within the document through the use of suitable text fields.
+<<Anchor(a2.2.1-p2)>>[[#a2.2.1-p2|¶]] User-defined metadata is a more generic mechanism which specifies a triplet of name, type, and value. Supporting applications can present these value to the user, making use of the supplied data type. The user-defined metadata can be referenced from within the document through the use of suitable text fields.
 
-[[Anchor(a2.2.1-p3)]][#a2.2.1-p3 ¶] Custom metadata are arbitrary elements inside `<office:meta>`. Since their semantics is not defined in this specification, conforming applications in general cannot process or display this data. Applications '''should''' preserve this data when editing the document.
+<<Anchor(a2.2.1-p3)>>[[#a2.2.1-p3|¶]] Custom metadata are arbitrary elements inside `<office:meta>`. Since their semantics is not defined in this specification, conforming applications in general cannot process or display this data. Applications '''should''' preserve this data when editing the document.
 
-[[Anchor(a2.2.2)]][#a2.2.2 §]
+<<Anchor(a2.2.2)>>[[#a2.2.2|§]]
 == 2.2.2 Sample Metadata ==
 
-[[Anchor(a2.2.2-p1)]][#a2.2.2-p1 ¶] '''Example: Sample metadata of a document in Open''''''Document format'''
+<<Anchor(a2.2.2-p1)>>[[#a2.2.2-p1|¶]] '''Example: Sample metadata of a document in Open''''''Document format'''
 
- . [[Anchor(a2.2.2-p2)]][#a2.2.2-p2 ¶]{{{#!java start=1 numbering=off
+ . <<Anchor(a2.2.2-p2)>>[[#a2.2.2-p2|¶]]{{{#!java start=1 numbering=off
 <office:meta>
     <dc:title>Title of the document</dc:title>
     <dc:description>Description/Comment for the document</dc:description>
@@ -110,24 +110,23 @@
 
 ----
 Continue to
- . [wiki:self:SpecAnalysis/1.1/2/2.1 2.1 Document Roots]
- . [wiki:self:SpecAnalysis/1.1/2/2.2 2.2 Document Metadata] (here)
- . '''[wiki:self:SpecAnalysis/1.1/2/2.3 2.3 Body Element and Document Types]''' (next)
- . [wiki:self:SpecAnalysis/1.1/2/2.4 2.4 Application Settings]
- . [wiki:self:SpecAnalysis/1.1/2/2.5 2.5 Scripts]
- . [wiki:self:SpecAnalysis/1.1/2/2.6 2.6 Font Face Declarations]
- . [wiki:self:SpecAnalysis/1.1/2/2.7 2.7 Styles]
- . [wiki:self:SpecAnalysis/1.1/2/2.8 2.8 Page Styles and Layout]
+ . [[self:SpecAnalysis/1.1/2/2.1|2.1 Document Roots]]
+ . [[self:SpecAnalysis/1.1/2/2.2|2.2 Document Metadata]] (here)
+ . '''[[self:SpecAnalysis/1.1/2/2.3|2.3 Body Element and Document Types]]''' (next)
+ . [[self:SpecAnalysis/1.1/2/2.4|2.4 Application Settings]]
+ . [[self:SpecAnalysis/1.1/2/2.5|2.5 Scripts]]
+ . [[self:SpecAnalysis/1.1/2/2.6|2.6 Font Face Declarations]]
+ . [[self:SpecAnalysis/1.1/2/2.7|2.7 Styles]]
+ . [[self:SpecAnalysis/1.1/2/2.8|2.8 Page Styles and Layout]]
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.2/1.1-2.2-wiki.txt 1.1-2.2-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.2/ SpecAnalysis/1.1/2/2.2/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
-       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/1.1-2.2-wiki.txt|1.1-2.2-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.2/|SpecAnalysis/1.1/2/2.2/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
-## 0.01 2009-04-24-12:10 Correct links in the footer to find the correct
-##      locations and files
+## 0.01 2009-08-29-11:28 Synchronize with 1.6 updated content on the wiki
 ## 0.00 2009-04-23-18:37 Create Initial Draft for Section 2.2 for connection
 ##      with the Metadata Chapter.
 ##

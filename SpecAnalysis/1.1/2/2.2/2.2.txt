@@ -1,4 +1,4 @@
-# 2.2.txt 0.02                       UTF-8                     dh:2009-04-24
+# 2.2.txt 0.03                       UTF-8                     dh:2009-08-29
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                      Section 2.2 Document Metadata ANALYSIS
@@ -30,10 +30,20 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
+ * EMERGENCY MAINTENANCE
+ * Repair 2.2.1 [[self: broken upgrades
+ * Repair 2.2.2 [[self: broken upgrades
+ * Repair [[self: broken upgrades on 2.2 page content
+ * Review 2.2 page content for any other broken upgrades of used features
+ * END EMERGENCY MAINTENANCE
  * Add Discussion Page for this material
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.03 2009-08-29-11:33 Synchronize with the 1.6 upgrades from the wiki
+     Synchronized the 2.2 content page
+     Synchronized the 2.2.1 redirect page
+     Synchronized the 2.2.2 redirect page
 0.02 2009-04-24-20:58 Add redirections for 2.2.1 and 2.2.2 up to 2.2.
 0.01 2009-04-24-12:03 Correct the Section number in the heading of this
      file.

@@ -1,4 +1,4 @@
-# 2.txt 0.02                         UTF-8                     dh:2009-04-24
+# 2.txt 0.03                         UTF-8                     dh:2009-08-28
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                      Chapter 2, Document Structure ANALYSIS
@@ -31,10 +31,21 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
+ * EMERGENCY MAINTENANCE **************************************************
+ * Repair [[self: update errors in the content for this page
+ * Repair any other defects in special content of this page
+ * Repair Section 2.1
+ * Repair Section 2.2
+ * END EMERGENCY MAINTENANCE **********************************************
  * Link the schema fragments together from Section 1 through here.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.04 2009-08-29-11:34 Complete Synchronization with 1.6 wiki upgrades
+     Section 2.1 folder synchronized
+     Section 2.2 folder synchronized
+0.03 2009-08-28-18:35 Initiate Emergency Maintenance
+     Synchronize the Chapter 2 page with 1.6 upgrader changes to the wiki
 0.02 2009-04-24-12:59 Add section 2.1 on Document Roots, so that we have
      continuity down through the Metadata structure
 0.01 2009-04-23-18:48 Add Section 2.2 on Document Metadata first, so that we

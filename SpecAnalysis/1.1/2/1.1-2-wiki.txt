@@ -1,11 +1,11 @@
-## 1.1-2-wiki.txt 0.00               UTF-8                     dh:2009-04-18
+## 1.1-2-wiki.txt 0.01               UTF-8                     dh:2009-08-28
 ##
 ##                    ODF 1.1 CHAPTER 2 DOCUMENT STRUCTURE
 ##                    ####################################
 ##
 ## This WikiText page is the off-line source of content for the OIC
 ## Specification Analysis Wiki page corresponding to the top level of
-## ODF 1.1 Chapter 2, Document Structure.
+## OF 1.1 Chapter 2, Document Structure.
 ##
 ##  * The latest wiki page based on this WikiText is at
 ##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/2>.
@@ -20,57 +20,58 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [wiki:self:SpecAnalysis Specification Analysis]
-   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
-     * '''[wiki:self:SpecAnalysis/1.1/2 2 Document Structure]''' (this page)
-       . ''[wiki:self:/Discussion Discussion of this Chapter]''
-       * [wiki:self:/2.1 2.1 Document Roots]
-       * [wiki:self:/2.2 2.2 Document Metadata]
-       * [wiki:self:/2.3 2.3 Body Element and Document Types]
-       * [wiki:self:/2.4 2.4 Application Settings]
-       * [wiki:self:/2.5 2.5 Scripts]
-       * [wiki:self:/2.6 2.6 Font Face Declarations]
-       * [wiki:self:/2.7 2.7 Styles]
-       * [wiki:self:/2.8 2.8 Page Styles and Layout]
+ * [[self:SpecAnalysis|Specification Analysis]]
+   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * '''[[self:SpecAnalysis/1.1/2|2 Document Structure]]''' (this page)
+       . ''[[self:/Discussion|Discussion of this Chapter]]''
+       * [[self:/2.1|2.1 Document Roots]]
+       * [[self:/2.2|2.2 Document Metadata]]
+       * [[self:/2.3|2.3 Body Element and Document Types]]
+       * [[self:/2.4|2.4 Application Settings]]
+       * [[self:/2.5|2.5 Scripts]]
+       * [[self:/2.6|2.6 Font Face Declarations]]
+       * [[self:/2.7|2.7 Styles]]
+       * [[self:/2.8|2.8 Page Styles and Layout]]
 
 
-[[Anchor(a2)]][#a2 §]
+<<Anchor(a2)>>[[#a2|§]]
 = 2 Document Structure =
 
-[[Anchor(a2-p1)]][#a2-p1 ¶] This chapter introduces the structure of the Open''''''Document format. The chapter contains the following sections:
+<<Anchor(a2-p1)>>[[#a2-p1|¶]] This chapter introduces the structure of the Open''''''Document format. The chapter contains the following sections:
 
- . [[Anchor(a2-p2i1)]][#a2-p2i1 ●] [wiki:self:/2.1 Document Roots]
- . [[Anchor(a2-p2i2)]][#a2-p2i2 ●] [wiki:self:/2.2 Document Metadata]
- . [[Anchor(a2-p2i3)]][#a2-p2i3 ●] [wiki:self:/2.3 Body Element and Document Types]
- . [[Anchor(a2-p2i4)]][#a2-p2i4 ●] [wiki:self:/2.4 Application Settings]
- . [[Anchor(a2-p2i5)]][#a2-p2i5 ●] [wiki:self:/2.5 Scripts]
- . [[Anchor(a2-p2i6)]][#a2-p2i6 ●] [wiki:self:/2.6 Font Face Declarations]
- . [[Anchor(a2-p2i7)]][#a2-p2i7 ●] [wiki:self:/2.7 Styles]
- . [[Anchor(a2-p2i8)]][#a2-p2i8 ●] [wiki:self:/2.8 Page Styles and Layout]
+ . <<Anchor(a2-p2i1)>>[[#a2-p2i1|●]] [[self:/2.1|Document Roots]]
+ . <<Anchor(a2-p2i2)>>[[#a2-p2i2|●]] [[self:/2.2|Document Metadata]]
+ . <<Anchor(a2-p2i3)>>[[#a2-p2i3|●]] [[self:/2.3|Body Element and Document Types]]
+ . <<Anchor(a2-p2i4)>>[[#a2-p2i4|●]] [[self:/2.4|Application Settings]]
+ . <<Anchor(a2-p2i5)>>[[#a2-p2i5|●]] [[self:/2.5|Scripts]]
+ . <<Anchor(a2-p2i6)>>[[#a2-p2i6|●]] [[self:/2.6|Font Face Declarations]]
+ . <<Anchor(a2-p2i7)>>[[#a2-p2i7|●]] [[self:/2.7|Styles]]
+ . <<Anchor(a2-p2i8)>>[[#a2-p2i8|●]] [[self:/2.8|Page Styles and Layout]]
 
 
-[[Anchor(a2-p3)]][#a2-p3 ¶] In the Open''''''Document format, each structural component is represented by an '''element''', with associated '''attributes'''. The structure of a document in Open''''''Document format applies to all document types. There is no difference between a text document, a spreadsheet or a drawing, apart from the content. Also, all document types may contain different styles. Document content that is common to all document types can be exchanged from one type of document to another.
+<<Anchor(a2-p3)>>[[#a2-p3|¶]] In the Open''''''Document format, each structural component is represented by an '''element''', with associated '''attributes'''. The structure of a document in Open''''''Document format applies to all document types. There is no difference between a text document, a spreadsheet or a drawing, apart from the content. Also, all document types may contain different styles. Document content that is common to all document types can be exchanged from one type of document to another.
 
 
 ----
 Continue to
- . '''[wiki:self:/2.1 2.1 Document Roots] (next)'''
- . [wiki:self:/2.2 2.2 Document Metadata]
- . [wiki:self:/2.3 2.3 Body Element and Document Types]
- . [wiki:self:/2.4 2.4 Application Settings]
- . [wiki:self:/2.5 2.5 Scripts]
- . [wiki:self:/2.6 2.6 Font Face Declarations]
- . [wiki:self:/2.7 2.7 Styles]
- . [wiki:self:/2.8 2.8 Page Styles and Layout]
+ . '''[[self:/2.1|2.1 Document Roots]] (next)'''
+ . [[self:/2.2|2.2 Document Metadata]]
+ . [[self:/2.3|2.3 Body Element and Document Types]]
+ . [[self:/2.4|2.4 Application Settings]]
+ . [[self:/2.5|2.5 Scripts]]
+ . [[self:/2.6|2.6 Font Face Declarations]]
+ . [[self:/2.7|2.7 Styles]]
+ . [[self:/2.8|2.8 Page Styles and Layout]]
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/1.1-2-wiki.txt 1.1-2-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/ SpecAnalysis/1.1/2/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
-       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/1.1-2-wiki.txt|1.1-2-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/|SpecAnalysis/1.1/2/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
-## 0.00 2009-04-18-19:50 Create Top-Level page ready for additional content
+## 0.01 2009-08-28-18:37 Synchronize with 1.6 upgrader content from wiki
+## 0.00 2009-04-18-19:46 Create Top-Level page ready for additional content
 ##
 ##      $Id$
 ##
