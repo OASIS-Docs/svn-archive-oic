@@ -1,4 +1,4 @@
-## 1.1-17-wiki.txt 1.09              UTF-8                     dh:2009-04-18
+## 1.1-17-wiki.txt 1.10              UTF-8                     dh:2009-08-30
 ##
 ##                        ODF 1.1 CHAPTER 17 PACKAGES
 ##                        ###########################
@@ -20,57 +20,58 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [wiki:self:SpecAnalysis Specification Analysis]
-   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
-     * '''[wiki:self:SpecAnalysis/1.1/17 17 Packages]''' (this page)
-       . ''[wiki:self:/Discussion Discussion of this Chapter]''
-       * '''[#a17.1 17.1 Introduction]''' (on this page)
-       * [wiki:self:/17.2 17.2 Zip File Structure]
-       * [wiki:self:/17.3 17.3 Encryption]
-       * [wiki:self:/17.4 17.4 MIME Type Stream]
-       * [wiki:self:/17.5 17.5 Usage of IRIs Within Packages]
-       * [wiki:self:/17.6 17.6 Preview Image]
-       * [wiki:self:/17.7 17.7 Manifest File]
+ * [[self:SpecAnalysis|Specification Analysis]]
+   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * '''[[self:SpecAnalysis/1.1/17|17 Packages]]''' (this page)
+       . ''[[self:/Discussion|Discussion of this Chapter]]''
+       * '''[[#a17.1|17.1 Introduction]]''' (on this page)
+       * [[self:/17.2|17.2 Zip File Structure]]
+       * [[self:/17.3|17.3 Encryption]]
+       * [[self:/17.4|17.4 MIME Type Stream]]
+       * [[self:/17.5|17.5 Usage of IRIs Within Packages]]
+       * [[self:/17.6|17.6 Preview Image]]
+       * [[self:/17.7|17.7 Manifest File]]
 
 
-[[Anchor(a17)]][#a17 §]
+<<Anchor(a17)>>[[#a17|§]]
 = 17 Packages =
 
-[[Anchor(a17-p1)]][#a17-p1 ¶] This Chapter describes the package format that optionally can be used in Open''''''Document.  It contains the following sections:
+<<Anchor(a17-p1)>>[[#a17-p1|¶]] This Chapter describes the package format that optionally can be used in Open''''''Document.  It contains the following sections:
 
- . [[Anchor(a17-p2i1)]][#a17-p2i1 ●] [#a17.1 Introduction]
- . [[Anchor(a17-p2i2)]][#a17-p2i2 ●] [wiki:self:/17.2 Zip File Structure]
- . [[Anchor(a17-p2i3)]][#a17-p2i3 ●] [wiki:self:/17.3 Encryption]
- . [[Anchor(a17-p2i4)]][#a17-p2i4 ●] [wiki:self:/17.6 Preview Image]
- . [[Anchor(a17-p2i5)]][#a17-p2i5 ●] [wiki:self:/17.7 Manifest File]
+ . <<Anchor(a17-p2i1)>>[[#a17-p2i1|●]] [[#a17.1|Introduction]]
+ . <<Anchor(a17-p2i2)>>[[#a17-p2i2|●]] [[self:/17.2|Zip File Structure]]
+ . <<Anchor(a17-p2i3)>>[[#a17-p2i3|●]] [[self:/17.3|Encryption]]
+ . <<Anchor(a17-p2i4)>>[[#a17-p2i4|●]] [[self:/17.6|Preview Image]]
+ . <<Anchor(a17-p2i5)>>[[#a17-p2i5|●]] [[self:/17.7|Manifest File]]
 
-[[Anchor(a17.1)]][#a17.1 §]
+<<Anchor(a17.1)>>[[#a17.1|§]]
 == 17.1 Introduction ==
 
-[[Anchor(a17.1-p1)]][#a17.1-p1 ¶] As XML has no native support for binary objects such as images, [''''''[wiki:self:SpecAnalysis/1.1/B#rOLE OLE]''''''] objects, or other media types, and because uncompressed XML files can get very large, Open''''''Document uses a package file to store the XML content of a document together with its associated binary data, and to optionally compress the XML content.  This package is a standard Zip file, whose structure is discussed below.
+<<Anchor(a17.1-p1)>>[[#a17.1-p1|¶]] As XML has no native support for binary objects such as images, [''''''[[self:SpecAnalysis/1.1/B#rOLE|OLE]]''''''] objects, or other media types, and because uncompressed XML files can get very large, Open''''''Document uses a package file to store the XML content of a document together with its associated binary data, and to optionally compress the XML content.  This package is a standard Zip file, whose structure is discussed below.
 
-[[Anchor(a17.1-p2)]][#a17.1-p2 ¶] Information about the files contained in the package is stored in an XML file called the manifest file.  The manifest file is always stored at the pathname META-INF/manifest.xml.  The main pieces of information stored in the manifest are as follows:
+<<Anchor(a17.1-p2)>>[[#a17.1-p2|¶]] Information about the files contained in the package is stored in an XML file called the manifest file.  The manifest file is always stored at the pathname META-INF/manifest.xml.  The main pieces of information stored in the manifest are as follows:
 
- . [[Anchor(a17.1-p3i1)]][#a17.1-p3i1 ●] A list of all the files in the package
- . [[Anchor(a17.1-p3i2)]][#a17.1-p3i2 ●] The media type of each file in the package
- . [[Anchor(a17.1-p3i3)]][#a17.1-p3i3 ●] If a file stored in the package is encrypted, the information required to decrypt the file is stored in the manifest.
+ . <<Anchor(a17.1-p3i1)>>[[#a17.1-p3i1|●]] A list of all the files in the package
+ . <<Anchor(a17.1-p3i2)>>[[#a17.1-p3i2|●]] The media type of each file in the package
+ . <<Anchor(a17.1-p3i3)>>[[#a17.1-p3i3|●]] If a file stored in the package is encrypted, the information required to decrypt the file is stored in the manifest.
 
 ----
 Continue to
- . [#a17.1 17.1 Introduction] (here)
- . '''[wiki:self:/17.2 17.2 Zip File Structure]''' (next)
- . [wiki:self:/17.3 17.3 Encryption]
- . [wiki:self:/17.4 17.4 MIME Type Stream]
- . [wiki:self:/17.5 17.5 Usage of IRIs Within Packages]
- . [wiki:self:/17.6 17.6 Preview Image]
- . [wiki:self:/17.7 17.7 Manifest File]
+ . [[#a17.1|17.1 Introduction]] (here)
+ . '''[[self:/17.2|17.2 Zip File Structure]]''' (next)
+ . [[self:/17.3|17.3 Encryption]]
+ . [[self:/17.4|17.4 MIME Type Stream]]
+ . [[self:/17.5|17.5 Usage of IRIs Within Packages]]
+ . [[self:/17.6|17.6 Preview Image]]
+ . [[self:/17.7|17.7 Manifest File]]
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/1.1-17-wiki.txt 1.1-17-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/ SpecAnalysis/1.1/17/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
-       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/1.1-17-wiki.txt|1.1-17-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/|SpecAnalysis/1.1/17/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.30 2009-08-30-13:53 Synchronize with 1.6 upgrader content on the wiki
 ## 1.09 2009-04-18-20:51 Correct lingering references to the old sub-pages.
 ## 1.08 2009-04-18-19:16 Identify conformance to Specification-Extract
 ##      Template 0.02

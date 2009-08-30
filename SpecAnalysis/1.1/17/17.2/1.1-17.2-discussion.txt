@@ -1,4 +1,4 @@
-## 1.1-17.2-discussion.txt 1.05      UTF-8                     dh:2009-03-20
+## 1.1-17.2-discussion.txt 1.07      UTF-8                     dh:2009-08-30
 ##
 ##             DISCUSSION: ODF 1.1 SECTION 17.2 ZIP FILE STRUCTURE
 ##             ###################################################
@@ -17,65 +17,65 @@
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
 
-[[Anchor(d17.2)]][#d17.2 §]
+<<Anchor(d17.2)>>[[#d17.2|§]]
 = Discussion: 17.2 Zip File Structure =
 
 == Context ==
 
- * [wiki:self:SpecAnalysis Specification Analysis]
-   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
-     * [wiki:self:SpecAnalysis/1.1/17 17 Packages] (discussed [wiki:self:SpecAnalysis/1.1/17/Discussion here])
-       * [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction] (discussed [wiki:self:SpecAnalysis/1.1/17/Discussion here])
-       * '''[wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure]'''
-         . '''''[wiki:self:SpecAnalysis/1.1/17/17.2/Discussion Discussion of this section]''''' (this page)
-       * [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]
-       * [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]
-       * [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
-       * [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]
-       * [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
+ * [[self:SpecAnalysis|Specification Analysis]]
+   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * [[self:SpecAnalysis/1.1/17|17 Packages]] (discussed [[self:SpecAnalysis/1.1/17/Discussion|here]])
+       * [[self:SpecAnalysis/1.1/17/17.1|17.1 Introduction]] (discussed [[self:SpecAnalysis/1.1/17/Discussion|here]])
+       * '''[[self:SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]'''
+         . '''''[[self:SpecAnalysis/1.1/17/17.2/Discussion|Discussion of this section]]''''' (this page)
+       * [[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
+       * [[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
+       * [[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
+       * [[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
+       * [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
 
-[[Anchor(d17.2-depends)]][#d17.2-depends §]
+<<Anchor(d17.2-depends)>>[[#d17.2-depends|§]]
 == Dependencies ==
 
 Here are other sections that contain material on which analysis of Section 17.2 will depend (and vice versa):
 
- * In section [wiki:self:SpecAnalysis/1.1/1 1, Introduction]
-   * [wiki:self:SpecAnalysis/1.1/1/1.7 1.7 MIME Types and File Name Extensions]
+ * In section [[self:SpecAnalysis/1.1/1|1, Introduction]]
+   * [[self:SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]]
 
- * In section [wiki:self:SpecAnalysis/1.1/2 2, Document Structure]
-   * [wiki:self:SpecAnalysis/1.1/2/2.1 2.1 Document Roots]
-     * [wiki:self:SpecAnalysis/1.1/2/2.1/2.1.1 2.1.1 Document Root Element Content Model]
+ * In section [[self:SpecAnalysis/1.1/2|2, Document Structure]]
+   * [[self:SpecAnalysis/1.1/2/2.1|2.1 Document Roots]]
+     * [[self:SpecAnalysis/1.1/2/2.1/2.1.1|2.1.1 Document Root Element Content Model]]
        . relationship to required package components is applicable here
-     * [wiki:self:SpecAnalysis/1.1/2/2.1/2.1.2 2.1.2 Document Root Attributes]
+     * [[self:SpecAnalysis/1.1/2/2.1/2.1.2|2.1.2 Document Root Attributes]]
        . where determination of version may be significant for package conformance
-   * [wiki:self:SpecAnalysis/1.1/2/2.2 2.2 Document Metadata]
-   * [wiki:self:SpecAnalysis/1.1/2/2.3 2.3 Body Element and Document Types]
+   * [[self:SpecAnalysis/1.1/2/2.2|2.2 Document Metadata]]
+   * [[self:SpecAnalysis/1.1/2/2.3|2.3 Body Element and Document Types]]
 
- * In section [wiki:self:SpecAnalysis/1.1/17 17, Packages]
+ * In section [[self:SpecAnalysis/1.1/17|17, Packages]]
    * The overall section and its discussion including the companion subsections:
-   * [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction]
-   * [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]
-   * [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]
-   * [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
-   * [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]
-   * [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
+   * [[self:SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
+   * [[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
+   * [[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
+   * [[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
+   * [[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
+   * [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
 
- * [wiki:self:SpecAnalysis/1.1/B Appendix B. References]
+ * [[self:SpecAnalysis/1.1/B|Appendix B. References]]
 
- * [wiki:self:SpecAnalysis/1.1/C Appendix C. MIME Types and File Name Extensions (Non Normative)]
+ * [[self:SpecAnalysis/1.1/C|Appendix C. MIME Types and File Name Extensions (Non Normative)]]
 
  * Other places in the specification where Zip and packages are mentioned
 
 Analysis here may need to be checked against those materials in order to establish the complete picture of the interdependency between the Zip format, the overall package specification, other portions of the specification.
 
 
-[[Anchor(d17.2-topics)]][#d17.2-topics §]
+<<Anchor(d17.2-topics)>>[[#d17.2-topics|§]]
 = Discussion Topics =
 
-[[Anchor(d17.2t1)]][#d17.2t1 §]
+<<Anchor(d17.2t1)>>[[#d17.2t1|§]]
 == 1. Situating Zip Packages ==
 
-There are a number of considerations around how Zip files show up in media, what they are as media (themselves), and what they are when used as carriers of a new media type (e.g., one of those established for ODF Documents).  Here's what I notice about that -- ["orcmid"] [[DateTime(2009-02-22T21:46:16Z)]]
+There are a number of considerations around how Zip files show up in media, what they are as media (themselves), and what they are when used as carriers of a new media type (e.g., one of those established for ODF Documents).  Here's what I notice about that -- [[orcmid]] <<DateTime(2009-02-22T21:46:16Z)>>
 
  * There are Zip files that occur as data streams and that occur as sequences of octets, possibly with an associated MIME Type.
 
@@ -83,48 +83,48 @@ There are a number of considerations around how Zip files show up in media, what
    * Sometimes the term folder is used
    * The term full-path used here is not consistent with what that means in a file system that contains a Zip file as one of its individual data streams
    * The filename may employ a file extension for determining the software program, if any, that is the default association for automatic processing of the data stream
-   * There may also be an assocated MIME Type for the individual stream (as on a web site or in a repository system such as SVN) or for all files having the same extension as part of their names in the file system.  -- ["orcmid"] [[DateTime(2009-02-20T05:53:02Z)]]
+   * There may also be an assocated MIME Type for the individual stream (as on a web site or in a repository system such as SVN) or for all files having the same extension as part of their names in the file system.  -- [[orcmid]] <<DateTime(2009-02-20T05:53:02Z)>>
 
  * Zip-format streams for ODF packages provide additional information on what their intended format is:
    * The mimetype item specifies an (optional) ODF-specified MIME Type.
    * The META-INF/manifest.xml item specifies a MIME Type for the "/" full-path package element
-   * These need to be nailed down a little better -- ["orcmid"] [[DateTime(2009-02-20T05:53:02Z)]]
+   * These need to be nailed down a little better -- [[orcmid]] <<DateTime(2009-02-20T05:53:02Z)>>
 
- * Some operating systems and additions to them provide Zip files to be viewed as extensions of the file system folder scheme.  The Zip file appears as a folder and its content appears as a nest of folders and individual "files."  -- ["orcmid"] [[DateTime(2009-02-22T21:46:16Z)]]
+ * Some operating systems and additions to them provide Zip files to be viewed as extensions of the file system folder scheme.  The Zip file appears as a folder and its content appears as a nest of folders and individual "files."  -- [[orcmid]] <<DateTime(2009-02-22T21:46:16Z)>>
    * This has been around in Windows since Windows 2000, evidently.
    * This does not apply to Zip packages that are not identified as Zip files, so the file system (actually, the Windows Explorer function) does not attempt to view an ODF package as a folder in the file system.
 
- * The use of Zip file format as a carrier for multiple components of an ODF Document representation is separated from the use of a Zip file as an archive of a file system folder-hierarchy and its (selected) content. -- ["orcmid"] [[DateTime(2009-02-22T21:46:16Z)]]
+ * The use of Zip file format as a carrier for multiple components of an ODF Document representation is separated from the use of a Zip file as an archive of a file system folder-hierarchy and its (selected) content. -- [[orcmid]] <<DateTime(2009-02-22T21:46:16Z)>>
    * We must contend with the ODF package as a file-system artifact and a stream
    * It seems inappropriate to suppose that an ODF package be literally a reflection of an actual file system's folder hierarchy and content
    * When I refer to a hypothetical file system, it is for purposes of explanation and not presumption that there is any such file system or that the ODF package is constrained to reflect some actual file system in the way content items are named.
    * That also means that more explanation of what is required and what mappings there are must be explicit.
 
-[[Anchor(d17.2t2)]][#d17.2t2 §]
+<<Anchor(d17.2t2)>>[[#d17.2t2|§]]
 == 2. "Sequence of Files,"  Streams, Sub-Files, and other Nomenclature ==
 
- * The sequence-of-files is not exactly right.  Use the PKware nomenclature to see what is intended.  Also, although there is compressed and uncompressed (what is raw, precisely), there is also encrypted [as discussed in section 17.3].  Finally, the diagram does not indicate any case but compressed and is loose in other regards. -- ["orcmid"] [[DateTime(2009-02-20T05:53:02Z)]]
+ * The sequence-of-files is not exactly right.  Use the PKware nomenclature to see what is intended.  Also, although there is compressed and uncompressed (what is raw, precisely), there is also encrypted [as discussed in section 17.3].  Finally, the diagram does not indicate any case but compressed and is loose in other regards. -- [[orcmid]] <<DateTime(2009-02-20T05:53:02Z)>>
 
-[[Anchor(d17.2t3)]][#d17.2t3 §]
+<<Anchor(d17.2t3)>>[[#d17.2t3|§]]
 == 3. Local Header in the Zip ==
 
- * The informal discussion of the local header is also terribly imprecise.  This is the only place structure of the Zip File is discussed, and it is very inadequate in terms of (1) what the exact structure is and (2) what in all of the variations discussed in [ZIP] SHALL be used, what SHALL NOT be used, and what if anything MAY and what NEED NOT.  I really, really, really want to rewrite this for 1.2 so we don't have this problem.  -- ["orcmid"] [[DateTime(2009-02-20T05:53:02Z)]]
+ * The informal discussion of the local header is also terribly imprecise.  This is the only place structure of the Zip File is discussed, and it is very inadequate in terms of (1) what the exact structure is and (2) what in all of the variations discussed in [ZIP] SHALL be used, what SHALL NOT be used, and what if anything MAY and what NEED NOT.  I really, really, really want to rewrite this for 1.2 so we don't have this problem.  -- [[orcmid]] <<DateTime(2009-02-20T05:53:02Z)>>
 
-[[Anchor(d17.2t4)]][#d17.2t4 §]
+<<Anchor(d17.2t4)>>[[#d17.2t4|§]]
 == 4. Names of Content Items and the Full-Path Notion ==
 
- * The character-set encoding for the names of content items is nowhere specified in the ODF specification.  -- ["orcmid"] [[DateTime(2009-02-20T06:20:58Z)]]
+ * The character-set encoding for the names of content items is nowhere specified in the ODF specification.  -- [[orcmid]] <<DateTime(2009-02-20T06:20:58Z)>>
 
- * The relationship between character-set encodings of the XML documents within the package and the character-set encodings of the names of content items is neither mentioned nor reconciled in the ODF specification.  This creates a problem with regard to the interpretation of full-path names in the metadata.xml file and in IRIs that make relative reference to content items in IRIs occuring elsewhere within package content. -- ["orcmid"] [[DateTime(2009-02-20T06:20:58Z)]]
+ * The relationship between character-set encodings of the XML documents within the package and the character-set encodings of the names of content items is neither mentioned nor reconciled in the ODF specification.  This creates a problem with regard to the interpretation of full-path names in the metadata.xml file and in IRIs that make relative reference to content items in IRIs occuring elsewhere within package content. -- [[orcmid]] <<DateTime(2009-02-20T06:20:58Z)>>
 
- * There is no concept of folder or path in the Zip specification.   The use of "/" as a path separator and the correspondence with path segments in file systems is a convention employed by Zip-package implementations and it is platform dependent.  In particular, the constraints on path segments and on the character set (and case sensitivity) of path segments and the name of a path-located file is restricted by individual platforms. -- ["orcmid"] [[DateTime(2009-02-20T06:20:58Z)]]
+ * There is no concept of folder or path in the Zip specification.   The use of "/" as a path separator and the correspondence with path segments in file systems is a convention employed by Zip-package implementations and it is platform dependent.  In particular, the constraints on path segments and on the character set (and case sensitivity) of path segments and the name of a path-located file is restricted by individual platforms. -- [[orcmid]] <<DateTime(2009-02-20T06:20:58Z)>>
 
- * There is more when we get to the discussion of URI/IRI references in the XML content that refer to or through URL segments that are mapped into fragments of the Zip item name.  There is also an interdependency with the "full-path" names of the Zip content items.  These matters do not depend on an external file system or an actual requirement that the Zip be extractable into a file system and be valid.  The folder and path discussion with regard to naming of content items for an ODF document need have nothing to do with file system requirements.  The presumption of folder organization is a hypothetical one that is manifest by manipulations of the "full-path" names so that a relative IRI reference from one to another can be traced.  This is left to the imagination, however. -- ["orcmid"] [[DateTime(2009-02-20T06:20:58Z)]]
+ * There is more when we get to the discussion of URI/IRI references in the XML content that refer to or through URL segments that are mapped into fragments of the Zip item name.  There is also an interdependency with the "full-path" names of the Zip content items.  These matters do not depend on an external file system or an actual requirement that the Zip be extractable into a file system and be valid.  The folder and path discussion with regard to naming of content items for an ODF document need have nothing to do with file system requirements.  The presumption of folder organization is a hypothetical one that is manifest by manipulations of the "full-path" names so that a relative IRI reference from one to another can be traced.  This is left to the imagination, however. -- [[orcmid]] <<DateTime(2009-02-20T06:20:58Z)>>
 
-[[Anchor(d17.2t5)]][#d17.2t5 §]
+<<Anchor(d17.2t5)>>[[#d17.2t5|§]]
 == 5. Headers, Data Descriptors, and Central Directory ==
 
- * The last sentence in the [wiki:self:SpecAnalysis/1.1/17/17.2#a17.2-p1 first paragraph] makes no sense: "If these details were included, the data descriptor can be skipped."  Skipped ''by whom'' comes to mind.
+ * The last sentence in the [[self:SpecAnalysis/1.1/17/17.2#a17.2-p1|first paragraph]] makes no sense: "If these details were included, the data descriptor can be skipped."  Skipped ''by whom'' comes to mind.
 
  * It would be useful to leave out these incomplete characterizations and use of different nomenclature than in the Zip format documentation, such as it is.  It would be better to rely on the Zip specification and its terminology, indicating any customization of thta terminology and specification for the ODF package format.
   * The specific placement of the mimetype item is one such specialization
@@ -132,7 +132,7 @@ There are a number of considerations around how Zip files show up in media, what
   * Those elements and special header and descriptor types that are not required to be processed or preserved in an ODF Document.
   * Any prohibitions (such as encryption and digital signatures via PKware techniques rather than the ones specified in the ODF specification).
 
-[[Anchor(d17.2t6)]][#d17.2t6 §]
+<<Anchor(d17.2t6)>>[[#d17.2t6|§]]
 == 6. Practical Realities ==
 
  * While it is valuable to notice all of these considerations around how Zip is applied for ODF Document representation and what needs to be specified or understood about that
@@ -149,24 +149,25 @@ There are a number of considerations around how Zip files show up in media, what
 
 == Sandbox for the Image ==
 
-I am using this as a sandbox right now, experimenting with the possibility of uploading an image to a Wiki page.  -- ["orcmid"] [[DateTime(2009-02-13T03:20:25Z)]]
+I am using this as a sandbox right now, experimenting with the possibility of uploading an image to a Wiki page.  -- [[orcmid]] <<DateTime(2009-02-13T03:20:25Z)>>
 
 The method I settled on is to use an Image''''''Link macro and fetch the image off of the oic SVN repository.  This prevents cluttering of the document list for the TC and provides a reliable (even version-controlled) location for the image that is used.
 
 The image is in a folder of the oic SVN repository that corresponds to this Wiki "folder."  The image works fine from that location:
 
-{{{ . [[Anchor(a17.2-f1)]][[ImageLink(http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/a17.2-f1.png,http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.2#a17.2-f1,alt=Figure 17.2-1 Zip File Structure)]]
+{{{ . <<Anchor(a17.2-f1)>>[[http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.2#a17.2-f1|{{http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/a17.2-f1.png|Figure 17.2-1 Zip File Structure}}]]
 }}}
 
- . [[Anchor(a17.2-f1)]][[ImageLink(http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/a17.2-f1.png,http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.2#a17.2-f1,alt=Figure 17.2-1 Zip File Structure)]]
+ . <<Anchor(a17.2-f1)>>[[http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.2#a17.2-f1|{{http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/a17.2-f1.png|Figure 17.2-1 Zip File Structure}}]]
 
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/1.1-17.2-discussion.txt 1.1-17.2-discussion.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/ SpecAnalysis/1.1/17/17.2/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/1.1-17.2-discussion.txt|1.1-17.2-discussion.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/|SpecAnalysis/1.1/17/17.2/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.07 2009-08-30-14:34 Synchronized with 1.6 upgrader changes on wiki
 ## 1.06 2009-03-20-11:03 Rename discussion.txt to 1.1-17.2-discussion.txt
 ## 1.05 2009-03-19-17:10 Review and adjust while adding to the new section
 ##      17.2 location on the wiki

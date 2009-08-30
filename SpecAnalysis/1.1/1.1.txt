@@ -35,7 +35,6 @@ XXX: When making off-line edits to the wiki content via this structure, be
 TODO:
   * EMERGENCY MAINTENANCE
   * Review [[self: links in the synchronized 1.1-wiki.txt
-  * Synchronize Chapter 3
   * Synchronize Chapter 17
   * Review Chapter 1 for cleanups following synchronization
   * Review Chapter 2 for cleanups following synchronization

@@ -1,4 +1,4 @@
-## 1.1-17-discussion.txt 1.06        UTF-8                     dh:2009-03-20
+## 1.1-17-discussion.txt 1.07        UTF-8                     dh:2009-08-30
 ##
 ##        DISCUSSION: SpecAnalysis of ODF 1.1 Chapter 17 Packages
 ##        #######################################################
@@ -16,94 +16,95 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
-[[Anchor(d17)]][#d17 §]
+<<Anchor(d17)>>[[#d17|§]]
 = Discussion: ODF 1.1 Chapter 17, Packages =
 
 == Context ==
 
- * [wiki:self:SpecAnalysis Specification Analysis]
-   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
-     * '''[wiki:self:SpecAnalysis/1.1/17 17 Packages]''' (discussed on this page)
-       . '''''[wiki:self:SpecAnalysis/1.1/17/Discussion Discussion of this Chapter]''''' (this page)
-       * '''[wiki:self:SpecAnalysis/1.1/17#a17.1 17.1 Introduction]''' (also discussed on this page)
-       * [wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure] (discussed [wiki:self:SpecAnalysis/1.1/17/17.2/Discussion here])
-       * [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]
-       * [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]
-       * [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
-       * [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]
-       * [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
+ * [[self:SpecAnalysis|Specification Analysis]]
+   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * '''[[self:SpecAnalysis/1.1/17|17 Packages]]''' (discussed on this page)
+       . '''''[[self:SpecAnalysis/1.1/17/Discussion|Discussion of this Chapter]]''''' (this page)
+       * '''[[self:SpecAnalysis/1.1/17#a17.1|17.1 Introduction]]''' (also discussed on this page)
+       * [[self:SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]] (discussed [[self:SpecAnalysis/1.1/17/17.2/Discussion|here]])
+       * [[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
+       * [[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
+       * [[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
+       * [[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
+       * [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
 
 
-[[Anchor(d17-depends)]][#d17-depends §]
+<<Anchor(d17-depends)>>[[#d17-depends|§]]
 == Dependencies ==
 
 Here are other sections that contain material on which analysis of Chapter 17 will depend (and vice versa):
 
- * In section [wiki:self:SpecAnalysis/1.1/1 1, Introduction]
-   * [wiki:self:SpecAnalysis/1.1/1/1.3 1.3 Namespaces]
-   * [wiki:self:SpecAnalysis/1.1/1/1.5 1.5 Document Processing and      Conformance]
-   * [wiki:self:SpecAnalysis/1.1/1/1.7 1.7 MIME Types and File Name      Extensions]
- * In section [wiki:self:SpecAnalysis/1.1/2 2, Document Structure]
-   * [wiki:self:SpecAnalysis/1.1/2/2.1 2.1 Document Roots]
-     * [wiki:self:SpecAnalysis/1.1/2/2.1/2.1.1 2.1.1 Document Root Element Content Model]
+ * In section [[self:SpecAnalysis/1.1/1|1, Introduction]]
+   * [[self:SpecAnalysis/1.1/1/1.3|1.3 Namespaces]]
+   * [[self:SpecAnalysis/1.1/1/1.5|1.5 Document Processing and      Conformance]]
+   * [[self:SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name      Extensions]]
+ * In section [[self:SpecAnalysis/1.1/2|2, Document Structure]]
+   * [[self:SpecAnalysis/1.1/2/2.1|2.1 Document Roots]]
+     * [[self:SpecAnalysis/1.1/2/2.1/2.1.1|2.1.1 Document Root Element Content Model]]
        . relationship to schema important here
-     * [wiki:self:SpecAnalysis/1.1/2/2.1/2.1.2 2.1.2 Document Root Attributes]
-   * [wiki:self:SpecAnalysis/1.1/2/2.2 2.2 Document Metadata]
-   * [wiki:self:SpecAnalysis/1.1/2/2.3 2.3 Body Element and Document Types]
- * [wiki:self:SpecAnalysis/1.1/B Appendix B. References]
- * [wiki:self:SpecAnalysis/1.1/C Appendix C. MIME Types and File Name    Extensions (Non Normative)]
- * [wiki:self:SpecAnalysis/1.1/D Appendix D. Core Features Sets (Non Normative)]
+     * [[self:SpecAnalysis/1.1/2/2.1/2.1.2|2.1.2 Document Root Attributes]]
+   * [[self:SpecAnalysis/1.1/2/2.2|2.2 Document Metadata]]
+   * [[self:SpecAnalysis/1.1/2/2.3|2.3 Body Element and Document Types]]
+ * [[self:SpecAnalysis/1.1/B|Appendix B. References]]
+ * [[self:SpecAnalysis/1.1/C|Appendix C. MIME Types and File Name    Extensions (Non Normative)]]
+ * [[self:SpecAnalysis/1.1/D|Appendix D. Core Features Sets (Non Normative)]]
    . tangentially relevant
  * Other places in the specification where Zip and packages are mentioned
 
 The analysis here may need to be checked against those materials (including references cited in Chapter 17) in order to establish the complete picture of the interdependency between the Packages chapter and other portions of the specification.
 
-[[Anchor(d17-topics)]][#d17-topics §]
+<<Anchor(d17-topics)>>[[#d17-topics|§]]
 = Discussion Topics =
 
-[[Anchor(d17t1)]][#d17t1 §]
+<<Anchor(d17t1)>>[[#d17t1|§]]
 == 1. Requirement for Packages ==
 
- * Most (if not all) ODF-applications are using packages, although they are  optional, maybe the spec should be changed so that ODF-applications SHALL  support packages, but MAY support single-XML documents --  [mailto:bart.hanssens@fedic.be bart.hanssens]  [[DateTime(2009-01-21T08:29:55Z)]]
+ * Most (if not all) ODF-applications are using packages, although they are  optional, maybe the spec should be changed so that ODF-applications SHALL  support packages, but MAY support single-XML documents --  [[mailto:bart.hanssens@fedic.be|bart.hanssens]]  <<DateTime(2009-01-21T08:29:55Z)>>
 
- * The optionality is provided descriptively (as is so much here), in the    [wiki:self:SpecAnalysis/1.1/17#a17-p1 first sentence] of the chapter.    Normative language is not used.  The current drafts for ODF 1.2 do have    the normative provision that Bart suggests.  For me, I think we want to    also verify exactly what the situation is for ODF 1.1 (-- ["orcmid"]    [[DateTime(2009-02-17T04:02:27Z)]]):
+ * The optionality is provided descriptively (as is so much here), in the    [[self:SpecAnalysis/1.1/17#a17-p1|first sentence]] of the chapter.    Normative language is not used.  The current drafts for ODF 1.2 do have    the normative provision that Bart suggests.  For me, I think we want to    also verify exactly what the situation is for ODF 1.1 (-- [[orcmid]]    <<DateTime(2009-02-17T04:02:27Z)>>):
    * What the normative situation is here, taking into account possible      inconsistency with other portions of the specification
    * What the practice is, as Bart observes
    * How to confirm support for ODF packages and what tests might be used to      accomplish that
    * What recommendations there might be to the ODF TC
    * What we might say in terms of a core profile that seems to lie at the      heart of ODF (1.1) support
 
-[[Anchor(d17t2)]][#d17t2 §]
+<<Anchor(d17t2)>>[[#d17t2|§]]
 == 2. Rationale for Packages ==
 
- * [tbd] There is some confusion in the first paragraph of 17.1 in    attempting to provide a rationale for packages.  It is merely    descriptive, but it would be nice to have a better explanation for    ourselves as part of the analysis. -- ["orcmid"]    [[DateTime(2009-02-17T04:57:37Z)]]
+ * [tbd] There is some confusion in the first paragraph of 17.1 in    attempting to provide a rationale for packages.  It is merely    descriptive, but it would be nice to have a better explanation for    ourselves as part of the analysis. -- [[orcmid]]    <<DateTime(2009-02-17T04:57:37Z)>>
 
-[[Anchor(d17t3)]][#d17t3 §]
+<<Anchor(d17t3)>>[[#d17t3|§]]
 == 3. Normative Use of Zip, [ZIP], etc. ==
 
- * In the first paragraph of 17.1, the mention of "standard Zip" is    inappropriate although the descriptive use here is without normative    force in any case. -- ["orcmid"] [[DateTime(2009-02-17T05:03:15Z)]]
+ * In the first paragraph of 17.1, the mention of "standard Zip" is    inappropriate although the descriptive use here is without normative    force in any case. -- [[orcmid]] <<DateTime(2009-02-17T05:03:15Z)>>
 
-[[Anchor(d17t4)]][#d17t4 §]
+<<Anchor(d17t4)>>[[#d17t4|§]]
 == 4. Use of File and Directory/Folder Nomenclature ==
 
  * The first and second paragraph of 17.1 mention files and, elsewhere,   there are mentions of streams and sometimes subfiles.  There is also    mention of folders.  None of these match the description of the Zip    format, which make reconciliation of dependencies with other    specifications used normatively (e.g., for IRIs, XML documents, and Zip    packages in particular) unclear.  In particular, there is no folder    structure within a Zip file and the content items are not refered to as    files.
 
- * I am not clear how much clarification of this is needed to explain the    intepretation and normative characteristic of ODF packages, but we must    be on the alert about that.  -- ["orcmid"]    [[DateTime(2009-02-17T05:03:15Z)]]
+ * I am not clear how much clarification of this is needed to explain the    intepretation and normative characteristic of ODF packages, but we must    be on the alert about that.  -- [[orcmid]]    <<DateTime(2009-02-17T05:03:15Z)>>
 
-[[Anchor(d17t5)]][#d17t5 §]
+<<Anchor(d17t5)>>[[#d17t5|§]]
 == 5. Oversimplifications and Imprecision ==
 
- * Account for the inaccuracies and oversimplifications in statements here.    We need a better explanation to ourselves so we can make sure we    understand the coverage of the subject and its elements, even though    there is weak normative reliance on them.  We will also need to reconcile  with statements that are made elsewhere in the specification that collide   with and/or reinforce the statements here. -- ["orcmid"]    [[DateTime(2009-02-17T05:18:24Z)]]
+ * Account for the inaccuracies and oversimplifications in statements here.    We need a better explanation to ourselves so we can make sure we    understand the coverage of the subject and its elements, even though    there is weak normative reliance on them.  We will also need to reconcile  with statements that are made elsewhere in the specification that collide   with and/or reinforce the statements here. -- [[orcmid]]    <<DateTime(2009-02-17T05:18:24Z)>>
 
- * Section 17.1 is merely descriptive and has no normative power.  Discuss   this and include in the analysis.  -- ["orcmid"]    [[DateTime(2009-02-16T16:44:43Z)]]
+ * Section 17.1 is merely descriptive and has no normative power.  Discuss   this and include in the analysis.  -- [[orcmid]]    <<DateTime(2009-02-16T16:44:43Z)>>
 
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/1.1-17-discussion.txt 1.1-17-discussion.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/ SpecAnalysis/1.1/17/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/1.1-17-discussion.txt|1.1-17-discussion.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/|SpecAnalysis/1.1/17/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.07 2009-08-30-14:04 Synchronize with 1.6 upgrader changes on the wiki
 ## 1.06 2009-03-20-10:48 Rename from discussion.txt to 1.1-17-discussion.txt
 ## 1.05 2009-03-17-17:34 Simplify further to separate construction material
 ##      from the discussions.  Remove the incorrect appearance of the sample
@@ -126,4 +127,3 @@ The analysis here may need to be checked against those materials (including refe
 ##
 ##      $Id$
 ##             ### end of 1.1-17-discussion.txt ###
-

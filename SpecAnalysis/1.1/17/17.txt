@@ -1,4 +1,4 @@
-# 17.txt 1.35                        UTF-8                     dh:2009-04-18
+# 17.txt 1.36                        UTF-8                     dh:2009-08-30
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                        Chapter 17, Packages ANALYSIS
@@ -59,6 +59,21 @@ XXX: Construction and Editing Notes (UPDATE AND MOVE TO APPROPRIATE PLACE)
 
 
 TODO:
+  * EMERGENCY MAINTENANCE *************************************************
+  * Synchronize 17.5 folder with 1.6 upgrade changes on the wiki
+  * Synchronize 17.6 folder with 1.6 upgrade changes on the wiki
+  * Synchronize 17.7 folder with 1.6 upgrade changes on the wiki
+  * Repair 1.1-17-wiki.txt broken [[schema: updates
+  * Repair 1.1-17-discussion.txt broken [[schema: updates
+  * Review and repair any other Chapter 17 content and discussion breakage
+  * Review and Repair folder 17.1
+  * Review and Repair folder 17.2
+  * Review and Repair folder 17.3
+  * Review and Repair folder 17.4
+  * Review and Repair folder 17.5
+  * Review and Repair folder 17.6
+  * Review and Repair folder 17.7
+  * END EMERGENCY MAINTENANCE **********************************************
   * Discuss the problem of redirects and the selective combination of
     material on the same wiki page to avoid excessive fragmentation of the
     treatment.
@@ -100,6 +115,13 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.36 2009-08-30-15:01 Began Emergency Maintenance of SpecAnalysis Chapter 17
+     Synchronized 1.1-17-wiki.txt with 1.6 upgrade changes on the wiki
+     Synchronized 1.1-17-discussion.text with 1.6 upgrade wiki changes
+     Synchronized 17.1 folder with 1.6 upgrade changes on the wiki
+     Synchronized 17.2 folder with 1.6 upgrade changes on the wiki
+     Synchronized 17.3 folder with 1.6 upgrade changes on the wiki
+     Synchronized 17.4 folder with 1.6 upgrade changes on the wiki
 1.35 2009-04-18-20:57 Touch up 1.1-17-wiki one more time to eliminate the
      references to obsolete sub-pages in the bulleted list at the top of the
      chapter.

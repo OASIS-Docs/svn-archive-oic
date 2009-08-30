@@ -1,4 +1,4 @@
-# 17.2.txt 1.13                      UTF-8                     dh:2009-03-20
+# 17.2.txt 1.14                      UTF-8                     dh:2009-08-30
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                      17.2 Zip File Structure ANALYSIS
@@ -40,6 +40,10 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
+   * EMERGENCY MAINTENANCE ************************************************
+   * Repair broken [[self: links from the 1.6 upgrader
+   * Review and repair any other breakage from the 1.6 upgrader
+   * END EMERGENCY MAINTENANCE
    * Add analysis around what the actual Zip file structure is, what needs
      to be profiled around that, and also how one can inspect/verify the
      use of proper structure.  Focus on the physical structure of the Zip
@@ -51,6 +55,10 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.14 2009-08-30-14:35 BEGAN EMERGENCY MAINTENANCE CHANGES
+     Synchronize 1.1-17.2-wiki.txt with 1.6 upgraded changes on wiki
+     Captured changes to how image links are done after 1.6
+     Synchronized 1.1-17.2-discussion.txt with 1.6 upgraded changes on wiki
 1.13 2009-03-20-11:08 Rename the discussion.txt and wiki.txt files to have
      prefix "1.1-17.2-"
 1.12 2009-03-19-17:11 Move the wiki.txt and discussion.txt files to the new

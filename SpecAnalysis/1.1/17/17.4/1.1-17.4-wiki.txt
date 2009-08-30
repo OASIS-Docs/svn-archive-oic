@@ -1,4 +1,4 @@
-## 1.1-17.4-wiki.txt 1.02            UTF-8                     dh:2009-03-20
+## wiki.txt 1.02                     UTF-8                     dh:2009-08-30
 ##
 ##                   ODF 1.1 SECTION 17.4 MIME TYPE STREAM
 ##                   #####################################
@@ -16,47 +16,47 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [wiki:self:SpecAnalysis Specification Analysis]
-   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
-     * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
-       * [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction]
-       * [wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure]
-       * [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]
-       * '''[wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]''' (this section)
-         . ''[wiki:self:/Discussion Discussion of this Section]''
-       * [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
-       * [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]
-       * [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
+ * [[self:SpecAnalysis|Specification Analysis]]
+   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * [[self:SpecAnalysis/1.1/17|17 Packages]]
+       * [[self:SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
+       * [[self:SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]
+       * [[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
+       * '''[[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]''' (this section)
+         . ''[[self:/Discussion|Discussion of this Section]]''
+       * [[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
+       * [[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
+       * [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
 
-[[Anchor(a17.4)]][#a17.4 §]
+<<Anchor(a17.4)>>[[#a17.4|§]]
 = 17.4 MIME Type Stream =
 
-[[Anchor(a17.4-p1)]][#a17.4-p1 ¶] If a MIME type for a document that makes use of packages is existing, then the package '''should''' contain a stream called "mimetype". This stream '''should''' be first stream of the package's zip file, it '''shall not''' be compressed, and it '''shall not''' use an 'extra field' in its header (see [ZIP]).
+<<Anchor(a17.4-p1)>>[[#a17.4-p1|¶]] If a MIME type for a document that makes use of packages is existing, then the package '''should''' contain a stream called "mimetype". This stream '''should''' be first stream of the package's zip file, it '''shall not''' be compressed, and it '''shall not''' use an 'extra field' in its header (see [ZIP]).
 
-[[Anchor(a17.4-p2)]][#a17.4-p2 ¶] The purpose is to allow packaged files to be identified through 'magic number' mechanisms, such as Unix's file/magic utility. If a ZIP file contains a stream at the beginning of the file that is uncompressed, and has no extra data in the header, then the stream name and the stream content can be found at fixed positions. More specifically, one will find:
+<<Anchor(a17.4-p2)>>[[#a17.4-p2|¶]] The purpose is to allow packaged files to be identified through 'magic number' mechanisms, such as Unix's file/magic utility. If a ZIP file contains a stream at the beginning of the file that is uncompressed, and has no extra data in the header, then the stream name and the stream content can be found at fixed positions. More specifically, one will find:
 
- . [[Anchor(a17.4-p3i1)]][#a17.4-p3i1 ●] a string 'PK' at position 0 of all zip files
+ . <<Anchor(a17.4-p3i1)>>[[#a17.4-p3i1|●]] a string 'PK' at position 0 of all zip files
 
- . [[Anchor(a17.4-p3i2)]][#a17.4-p3i2 ●] a string 'mimetype' at position 30 of all such package files
+ . <<Anchor(a17.4-p3i2)>>[[#a17.4-p3i2|●]] a string 'mimetype' at position 30 of all such package files
 
- . [[Anchor(a17.4-p3i3)]][#a17.4-p3i3 ●] the mimetype itself at position 38 of such a package.
+ . <<Anchor(a17.4-p3i3)>>[[#a17.4-p3i3|●]] the mimetype itself at position 38 of such a package.
 
 ----
 Continue to
- . [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction]
- . [wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure]
- . [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]  (previous)
- . [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]  (here)
- . '''[wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]''' (next)
- . [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]
- . [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]
+ . [[self:SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
+ . [[self:SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]
+ . [[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]  (previous)
+ . [[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]  (here)
+ . '''[[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]''' (next)
+ . [[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
+ . [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.4/1.1-17.4-wiki.txt 1.1-17.4-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.4/ SpecAnalysis/1.1/17/17.4/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.4/wiki.txt|wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.4/|SpecAnalysis/1.1/17/17.4/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
-## 1.02 2009-03-20-11:24 Rename from wiki.txt to 1.1-17.4-wiki.txt
+## 1.02 2009-08-30-14:58 Synchronized with 1.6 upgraded changes on the wiki
 ## 1.01 2009-03-19-17:59 Repave for the latest style, organization, and
 ##      location in the 17.4 subfolder.
 ## 1.00 2009-02-13-19:36 Make initial placeholder to stitch into the
@@ -65,4 +65,4 @@ Continue to
 ##      experimented with and possibly reconsidered.
 ##
 ##      $Id$
-##                    ### end of 1.1-17.4-wiki.txt ###
+##                         ### end of wiki.txt ###
