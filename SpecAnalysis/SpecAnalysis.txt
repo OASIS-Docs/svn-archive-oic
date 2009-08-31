@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.22              UTF-8                     dh:2009-08-29
+# SpecAnalysis.txt 1.23              UTF-8                     dh:2009-08-31
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                            ODF SPECIFICATION ANALYSIS
@@ -81,7 +81,6 @@ XXX: An important case of synchronization involves bringing the expansions
 
 TODO:
   * EMERGENCY ********** RECOVER FROM DAMAGE DUE TO UPGRADE **************
-  * Synchronize 1.1 subtree with 1.6 upgrades from the wiki
   * Repair 1.1 subtree
   * Complete repairs of construction subtree
   * Restore SpecAnalysis-wiki.txt after the levels below have been cleaned
@@ -151,6 +150,8 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.23 2009-08-31-15:25 Completed Synchronization Stage of Maintenance
+     Synchronized 1.1 subtree with 1.6 upgrades from the wiki.
 1.22 2009-08-29-12:15 Emergency Maintenance Underway
      The construction subtree has been synchronized and also partially
      repaired.  The 1.1 subtree synchronization is in progress.

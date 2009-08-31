@@ -1,4 +1,4 @@
-# 17.txt 1.36                        UTF-8                     dh:2009-08-30
+# 17.txt 1.37                        UTF-8                     dh:2009-08-31
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                        Chapter 17, Packages ANALYSIS
@@ -60,9 +60,6 @@ XXX: Construction and Editing Notes (UPDATE AND MOVE TO APPROPRIATE PLACE)
 
 TODO:
   * EMERGENCY MAINTENANCE *************************************************
-  * Synchronize 17.5 folder with 1.6 upgrade changes on the wiki
-  * Synchronize 17.6 folder with 1.6 upgrade changes on the wiki
-  * Synchronize 17.7 folder with 1.6 upgrade changes on the wiki
   * Repair 1.1-17-wiki.txt broken [[schema: updates
   * Repair 1.1-17-discussion.txt broken [[schema: updates
   * Review and repair any other Chapter 17 content and discussion breakage
@@ -115,6 +112,10 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.37 2009-08-31-15:22 Completed Synchronization with 1.6 upgrades on wiki
+     Synchronized 17.5 folder with 1.6 upgraded content on the wiki.
+     Synchronized 17.6 folder with 1.6 upgrade changes on the wiki.
+     Synchronized 17.7 folder with 1.6 upgrade changes on the wiki.
 1.36 2009-08-30-15:01 Began Emergency Maintenance of SpecAnalysis Chapter 17
      Synchronized 1.1-17-wiki.txt with 1.6 upgrade changes on the wiki
      Synchronized 1.1-17-discussion.text with 1.6 upgrade wiki changes

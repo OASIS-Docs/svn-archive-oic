@@ -1,4 +1,4 @@
-# sample.txt 1.02                    UTF-8                     dh:2009-05-20
+# sample.txt 1.03                    UTF-8                     dh:2009-08-31
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                     ODF 1.1 Section 17.7 Sample Manifest
@@ -28,12 +28,19 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
+  * EMERGENCY MAINTENANCE
+  * Repair broken [[self: links created by 1.6 upgrader
+  * Review and repair any other breakage from the 1.6 upgrader
+  * END EMERGENCY MAINTENANCE
   * Compare this manifest with actual manifests.
   * Point out the defects in this manifest.
   * Connect the manifest example with the manifest schema
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.03 2009-08-31-15:19 Begin emergency repairs to 1.6 upgrader breakage
+     Added TODO Items.
+     Synchronized 1.1-17.7.sample-wiki.txt with 1.6 upgraded wiki content.
 1.02 2009-05-06-18:37 Correct section number for Encryption Data in the
      context outline
 1.01 2009-05-06-18:03 Added "Continue to" section after the sample, along

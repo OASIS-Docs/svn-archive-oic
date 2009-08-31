@@ -1,4 +1,4 @@
-# 17.7.3.txt 1.03                    UTF-8                     dh:2009-05-02
+# 17.7.3.txt 1.04                    UTF-8                     dh:2009-08-31
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                     17.7.3 File Item MANIFEST ANALYSIS
@@ -27,6 +27,10 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
+   * EMERGENCY MAINTENANCE
+   * Repair broken [[self: links from the 1.6 upgrader
+   * Review and repair 1.1-17.7.3-wiki.txt for any other upgrader breakage.
+   * END EMERGENCY MAINTENANCE
    * Add a discussion.txt page on the model used for 17.2.  Tie it to the
      wiki page.
    * In the analysis, point out that carrying the digest of the password is
@@ -41,6 +45,9 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.04 2009-08-31-15:00 Begin Emergency Maintenance after 1.6 upgrade
+     Added TODO Items.
+     Synchronized 1.1-17.7.3-wiki.txt with 1.6 upgraded wiki content.
 1.03 2009-05-02-22:47 Add threading through schema fragments
 1.02 2009-03-20-13:49 Customize the renamed 1.1-17.7.3-wiki.txt to reflect
      the new location and style for this material.

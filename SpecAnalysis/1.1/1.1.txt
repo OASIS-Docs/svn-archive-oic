@@ -1,4 +1,4 @@
-# 1.1.txt 1.13                       UTF-8                     dh:2009-08-29
+# 1.1.txt 1.14                       UTF-8                     dh:2009-08-31
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                            SpecAnalysis/1.1 SUBTREE
@@ -35,7 +35,6 @@ XXX: When making off-line edits to the wiki content via this structure, be
 TODO:
   * EMERGENCY MAINTENANCE
   * Review [[self: links in the synchronized 1.1-wiki.txt
-  * Synchronize Chapter 17
   * Review Chapter 1 for cleanups following synchronization
   * Review Chapter 2 for cleanups following synchronization
   * Review Chapter 3 for cleanups following synchronization
@@ -66,6 +65,8 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.14 2009-08-31-15:23 Complete Synchronization of 1.1 subfolders
+     Synchronized Chapter 17
 1.13 2009-08-29-12:05 Chapter 3 synchronized with 1.6 upgrades on the wiki
 1.12 2009-08-29-11:37 Chapter 2 synchronized with 1.6 upgrades on the wiki
 1.11 2009-08-28-17:59 Chapter 1 Synchronized

@@ -1,4 +1,4 @@
-## 1.1-17.7-wiki.txt 1.09            UTF-8                     dh:2009-05-03
+## 1.1-17.7-wiki.txt 1.10            UTF-8                     dh:2009-08-31
 ##
 ##                    ODF 1.1 SECTION 17.7 MANIFEST FILE
 ##                    ##################################
@@ -20,42 +20,42 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [wiki:self:SpecAnalysis Specification Analysis]
-   * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Organization]
-     * [wiki:self:SpecAnalysis/1.1/17 17 Packages]
-       * [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction]
-       * [wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure]
-       * [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]
-       * [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]
-       * [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
-       * [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]
-       * '''[wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]''' (this section)
-           . ''[wiki:self:/Discussion Discussion of this Section]''
-         * '''[#a17.7.1 17.7.1 Relax-NG Schema]''' (here)
-         * '''[#a17.7.2 17.7.2 Manifest Root Element]''' (here)
-         * [wiki:self:/17.7.3 17.7.3 File Entry]
-         * [wiki:self:/17.7.4 17.7.4 Encryption Data]
-         * [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.5 17.7.5 Algorithm]
-         * [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6 17.7.6 Key Derivation]
-         * '''[#a17.7.7 17.7.7 Relax-NG Schema Suffix]''' (here)
-         * [wiki:self:/sample Sample Manifest]
+ * [[self:SpecAnalysis|Specification Analysis]]
+   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * [[self:SpecAnalysis/1.1/17|17 Packages]]
+       * [[self:SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
+       * [[self:SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]
+       * [[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
+       * [[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
+       * [[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
+       * [[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
+       * '''[[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]''' (this section)
+           . ''[[self:/Discussion|Discussion of this Section]]''
+         * '''[[#a17.7.1|17.7.1 Relax-NG Schema]]''' (here)
+         * '''[[#a17.7.2|17.7.2 Manifest Root Element]]''' (here)
+         * [[self:/17.7.3|17.7.3 File Entry]]
+         * [[self:/17.7.4|17.7.4 Encryption Data]]
+         * [[self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.5|17.7.5 Algorithm]]
+         * [[self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6|17.7.6 Key Derivation]]
+         * '''[[#a17.7.7|17.7.7 Relax-NG Schema Suffix]]''' (here)
+         * [[self:/sample|Sample Manifest]]
 
-[[Anchor(a17.7)]][#a17.7 §]
+<<Anchor(a17.7)>>[[#a17.7|§]]
 = 17.7 Manifest File =
 
-[[Anchor(a17.7-p1)]][#a17.7-p1 ¶] The elements and attributes in the manifest file are in the namespace: urn:oasis:names:tc:opendocument:xmlns:manifest:1.0.
+<<Anchor(a17.7-p1)>>[[#a17.7-p1|¶]] The elements and attributes in the manifest file are in the namespace: urn:oasis:names:tc:opendocument:xmlns:manifest:1.0.
 
-[[Anchor(a17.7.1)]][#a17.7.1 §]
+<<Anchor(a17.7.1)>>[[#a17.7.1|§]]
 == 17.7.1 Relax-NG Schema ==
 
-[[Anchor(a17.7.1-p1)]][#a17.7.1-p1 ¶] The normative XML Schema for Open''''''Document Manifest files is embedded within this specification. It can be obtained from the specification document by concatenating all schema fragments contained in this chapters. All schema fragments have a gray background color and line numbers.
+<<Anchor(a17.7.1-p1)>>[[#a17.7.1-p1|¶]] The normative XML Schema for Open''''''Document Manifest files is embedded within this specification. It can be obtained from the specification document by concatenating all schema fragments contained in this chapters. All schema fragments have a gray background color and line numbers.
 
-[[Anchor(a17.7.1-p2)]][#a17.7.1-p2 ¶] The schema language used within this specification is Relax-NG (see [RNG]).
+<<Anchor(a17.7.1-p2)>>[[#a17.7.1-p2|¶]] The schema language used within this specification is Relax-NG (see [RNG]).
 
-[[Anchor(a17.7.1-p3)]][#a17.7.1-p3 ¶] ''Prefix for the normative Relax-NG Manifest schema:''
+<<Anchor(a17.7.1-p3)>>[[#a17.7.1-p3|¶]] ''Prefix for the normative Relax-NG Manifest schema:''
 
 
- . [[Anchor(a17.7.1-p4)]][#a17.7.1-p4 ¶] `<grammar> prefix`{{{#!java start=1 numbering=on
+ . <<Anchor(a17.7.1-p4)>>[[#a17.7.1-p4|¶]] `<grammar> prefix`{{{#!java start=1 numbering=on
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
     OASIS OpenDocument v1.1
@@ -76,12 +76,12 @@
     xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0">
 }}}[#a17.7.2-p2 ▼] `<manifest:manifest>`
 
-[[Anchor(a17.7.2)]][#a17.7.2 §]
+<<Anchor(a17.7.2)>>[[#a17.7.2|§]]
 == 17.7.2 Manifest Root Element ==
 
-[[Anchor(a17.7.2-p1)]][#a17.7.2-p1 ¶] The root element is called manifest. The root element contains one fixed attribute which specifies the namespace as described above and multiple `<manifest:file-entry>` elements, each of which describes a single file in the package.
+<<Anchor(a17.7.2-p1)>>[[#a17.7.2-p1|¶]] The root element is called manifest. The root element contains one fixed attribute which specifies the namespace as described above and multiple `<manifest:file-entry>` elements, each of which describes a single file in the package.
 
- . [[Anchor(a17.7.2-p2)]][#a17.7.2-p2 ¶]  `<manifest:manifest>`[[BR]][#a17.7.1-p4 ▲] `<grammar> prefix`{{{#!java start=19 numbering=on
+ . <<Anchor(a17.7.2-p2)>>[[#a17.7.2-p2|¶]]  `<manifest:manifest>`<<BR>>[[#a17.7.1-p4|▲]] `<grammar> prefix`{{{#!java start=19 numbering=on
 <define name="manifest">
     <element name="manifest:manifest">
         <oneOrMore>
@@ -97,50 +97,51 @@
 </start>
 }}}[wiki:self:SpecAnalysis/1.1/17/17.7/17.7.3#a17.7.3-p3 ▼] `<manifest:file-entry>`
 
-~+'''[[Anchor(a17.7.3)]][wiki:self:SpecAnalysis/1.1/17/17.7/17.7.3#a17.7.3 ▶ 17.7.3 File Entry]'''
+~+'''<<Anchor(a17.7.3)>>[[self:SpecAnalysis/1.1/17/17.7/17.7.3#a17.7.3|▶ 17.7.3 File Entry]]'''
 
-'''[[Anchor(a17.7.4)]][wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.4 ▶ 17.7.4 Encryption Data]'''
+'''<<Anchor(a17.7.4)>>[[self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.4|▶ 17.7.4 Encryption Data]]'''
 
-'''[[Anchor(a17.7.5)]][wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.5 ▶ 17.7.5 Algorithm]'''
+'''<<Anchor(a17.7.5)>>[[self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.5|▶ 17.7.5 Algorithm]]'''
 
-'''[[Anchor(a17.7.6)]][wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6 ▶ 17.7.6 Key Derivation]'''+~
+'''<<Anchor(a17.7.6)>>[[self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6|▶ 17.7.6 Key Derivation]]'''+~
 
-[[Anchor(a17.7.7)]][#a17.7.7 §]
+<<Anchor(a17.7.7)>>[[#a17.7.7|§]]
 == 17.7.7 Relax-NG Schema Suffix ==
 
-[[Anchor(a17.7.7-p1)]][#a17.7.7-p1 ¶] ''Suffix for the normative Relax-NG Manifest schema:''
+<<Anchor(a17.7.7-p1)>>[[#a17.7.7-p1|¶]] ''Suffix for the normative Relax-NG Manifest schema:''
 
- . [[Anchor(a17.7.7-p2)]][#a17.7.7-p2 ¶] `</grammar> suffix`[[BR]][wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6.3-p2 ▲] `key-derivation-attlist manifest:iteration-count` [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6 ▲] `<manifest:key-derivation>` [#a17.7.1 ▲] `<grammar> prefix`{{{#!java start=111 numbering=on
+ . <<Anchor(a17.7.7-p2)>>[[#a17.7.7-p2|¶]] `</grammar> suffix`<<BR>>[[self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6.3-p2|▲]] `key-derivation-attlist manifest:iteration-count` [[self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6|▲]] `<manifest:key-derivation>` [[#a17.7.1|▲]] `<grammar> prefix`{{{#!java start=111 numbering=on
 </grammar>
 }}}
 
 ----
 Continue to
- . [wiki:self:SpecAnalysis/1.1/17/17.1 17.1 Introduction]
- . [wiki:self:SpecAnalysis/1.1/17/17.2 17.2 Zip File Structure]
- . [wiki:self:SpecAnalysis/1.1/17/17.3 17.3 Encryption]
- . [wiki:self:SpecAnalysis/1.1/17/17.4 17.4 MIME Type Stream]
- . [wiki:self:SpecAnalysis/1.1/17/17.5 17.5 Usage of IRIs Within Packages]
- . [wiki:self:SpecAnalysis/1.1/17/17.6 17.6 Preview Image]   (previous)
- . [wiki:self:SpecAnalysis/1.1/17/17.7 17.7 Manifest File]   (here)
-   . [#a17.7.1 17.7.1 Relax-NG Schema] (here)
-   . [#a17.7.2 17.7.2 Manifest Root Element] (here)
-   . '''[wiki:self:/17.7.3 17.7.3 File Entry]''' (next)
-   . [wiki:self:/17.7.4 17.7.4 Encryption Data]
-   . [wiki:self:/17.7.4#a17.7.5 17.7.5 Algorithm]
-   . [wiki:self:/17.7.4#a17.7.6 17.7.6 Key Derivation]
-   . [#a17.7.7 17.7.7 Relax-NG Schema Suffix] (here)
-   . [wiki:self:/sample Sample Manifest]
+ . [[self:SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
+ . [[self:SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]
+ . [[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
+ . [[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
+ . [[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
+ . [[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]   (previous)
+ . [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]   (here)
+   . [[#a17.7.1|17.7.1 Relax-NG Schema]] (here)
+   . [[#a17.7.2|17.7.2 Manifest Root Element]] (here)
+   . '''[[self:/17.7.3|17.7.3 File Entry]]''' (next)
+   . [[self:/17.7.4|17.7.4 Encryption Data]]
+   . [[self:/17.7.4#a17.7.5|17.7.5 Algorithm]]
+   . [[self:/17.7.4#a17.7.6|17.7.6 Key Derivation]]
+   . [[#a17.7.7|17.7.7 Relax-NG Schema Suffix]] (here)
+   . [[self:/sample|Sample Manifest]]
 
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/1.1-17.7-wiki.txt 1.1-17.7-wiki.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/ SpecAnalysis/1.1/17/17.7/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
-       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/1.1-17.7-wiki.txt|1.1-17.7-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/|SpecAnalysis/1.1/17/17.7/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.10 2009-08-31-14:32 Synchronize with 1.6 upgraded content on the wiki
 ## 1.09 2009-05-03-09:50 Conform the threading of schema fragments to the
 ##      style evolved in 17.7.4 and propogated back to 17.7.3 and here.
 ## 1.08 2009-05-02-18:11 Add ▲▼ up-down pointers and thread the schema

@@ -1,4 +1,4 @@
-# 17.7.4.txt 1.03                    UTF-8                     dh:2009-05-06
+# 17.7.4.txt 1.04                    UTF-8                     dh:2009-08-31
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                      SpecAnalysis/1.1-17.7.4 ENCRYPTION
@@ -28,6 +28,10 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
+   * EMERGENCY MAINTENANCE
+   * Repair broken [[self: links from the 1.6 upgrading
+   * Review and repair any other breakage from the 1.6 upgrading
+   * END EMERGENCY MAINTENANCE
    * Add a discussion.txt page on the model used for 17.2.  Tie it to the
      wiki page.
    * In the analysis, find the missing information that explains how the
@@ -101,6 +105,9 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.04 2009-08-31-15:09 Begin emergency repair of 1.6 upgrader breakage
+     Added TODO items.
+     Synchronized 1.1-17.7.4-wiki.txt with 1.6 upgraded changes on the wiki.
 1.03 2009-05-06-18:33 Added direct link to the Sample Manifest at the end of
      17.7.6 so that there is a tie-in where the sample appears in the ODF
      1.1 specification.
@@ -109,7 +116,7 @@ TODO:
 1.01 2009-03-20-14:28 Rename the wiki.txt to 1.1-17.7.4-wiki.txt, clean up
      up with maintenance header and trailer, and update the style and
      organization to match the current approach.  The extensive job jar
-     is moved here for consideratin in creation of discussion content.
+     is moved here for consideration in creation of discussion content.
 1.00 2009-02-24-21:42 Create as part of decorating the path from the top
      SpecAnalysis down to where the treatment of manifest file-item
      encryption information appears.
