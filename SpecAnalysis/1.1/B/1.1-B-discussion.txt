@@ -1,4 +1,4 @@
-## 1.1-B-discussion.txt 1.04         UTF-8                     dh:2009-03-30
+## 1.1-B-discussion.txt 1.05         UTF-8                     dh:2009-09-02
 ##
 ##                 DISCUSSION: ODF 1.1 APPENDIX B, REFERENCES
 ##                 ##########################################
@@ -16,57 +16,57 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
-[[Anchor(dB)]][#dB §]
+<<Anchor(dB)>>[[#dB|§]]
 = Discussion: ODF 1.1 Appendix B, References =
 
 == Context ==
 
- * [wiki:self:SpecAnalysis Specification Analysis] (discussed [wiki:self:SpecAnalysis/Discussion here])
-   * [wiki:self:SpecAnalysis/1.1 ODF 1.1 Organization]
+ * [[SpecAnalysis|Specification Analysis]] (discussed [[SpecAnalysis/Discussion|here]])
+   * [[SpecAnalysis/1.1|ODF 1.1 Organization]]
        . '''Appendices'''
-     * '''[wiki:self:SpecAnalysis/1.1/B B. References]''' (discussed on this page)
-       . '''''[wiki:self:SpecAnalysis/1.1/B/Discussion Discussion of this Appendix]''''' (this page)
+     * '''[[SpecAnalysis/1.1/B|B. References]]''' (discussed on this page)
+       . '''''[[SpecAnalysis/1.1/B/Discussion|Discussion of this Appendix]]''''' (this page)
 
 
 
-[[Anchor(dB-depends)]][#dB-depends §]
+<<Anchor(dB-depends)>>[[#dB-depends|§]]
 == Dependencies ==
 
  * Specific dependencies on individual reference citations are expressed throughout the specification.
-   * The references often appear in the form of bracketted links (e.g., [''''''[wiki:self:SpecAnalysis/1.1/B#rZIP ZIP]'''''']).
+   * The references often appear in the form of bracketted links (e.g., [''''''[[SpecAnalysis/1.1/B#rZIP|ZIP]]'''''']).
    * There are occassional implicit references in the specification narrative (e.g., mention of "Zip files" and "Zip packages").  These may be directed toward the same reference or to sections of the specification where the referenced material is relied upon in some way.
  .
  * Some citations are made directly in the specification text without use of a citation in the References appendix.
-   * The citation may be accomplished by a web link, such as the reference to the "Thumbnail Managing Standard at www.freedesktop.org" in [wiki:self:SpecAnalysis/1.1/17/17.6#a17.6-p5 section 17.6].
-   * There may be no specific citation, with appeal to external knowledge by off-hand mentions in the narrative, as when mentioning "Blowfish algorithm in cipher-feedback (CFB) mode" in [wiki:self:SpecAnalysis/1.1/17/17.3#a17.3-p2i5 section 17.3] and in [wiki:self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.5.1-p1 section 17.7.5 (Algorithm Name)].
+   * The citation may be accomplished by a web link, such as the reference to the "Thumbnail Managing Standard at www.freedesktop.org" in [[SpecAnalysis/1.1/17/17.6#a17.6-p5|section 17.6]].
+   * There may be no specific citation, with appeal to external knowledge by off-hand mentions in the narrative, as when mentioning "Blowfish algorithm in cipher-feedback (CFB) mode" in [[SpecAnalysis/1.1/17/17.3#a17.3-p2i5|section 17.3]] and in [[SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.5.1-p1|section 17.7.5 (Algorithm Name)]].
 
  * In order to establish the interdependencies on implicitly-cited and explicitly-cited material, both kinds of dependencies will be captured in the Specification Analysis.
    * The dependencies on each cited source will be identified throughout the specification and attached with other supporting material to the entries in the References appendix.
    * Material that is relied upon implicitly is identified in a companion Implicit Dependencies page where the location of authoritative material and the specific dependency can be analyzed in the same way as citations in the References appendix.
 
-[[Anchor(dB-topics)]][#dB-topics §]
+<<Anchor(dB-topics)>>[[#dB-topics|§]]
 = Discussion Topics =
 
-[[Anchor(dB-t3)]][[Anchor(db-t1a)]][#dB-t1a §]
+<<Anchor(dB-t3)>><<Anchor(db-t1a)>>[[#dB-t1a|§]]
 == 1. Ambiguous Citations ==
 
  * There are ambiguous citations, where a specific specification is identified, but the accompanying link is the one used to access the latest edition of the specification.  This needs to be resolved on an individual-case basis, although the tendency is to rely on the most-specific citation as the one that is intended.
 
- * There are other citations where the material or its location is not an authoritative source (e.g., [''''''[wiki:self:SpecAnalysis/1.1/B#rOLE OLE]'''''']).  When the referenced material is not being relied upon as a normative source, there may be little harm.  These cases need to be resolved on an individual basis.
+ * There are other citations where the material or its location is not an authoritative source (e.g., [''''''[[SpecAnalysis/1.1/B#rOLE|OLE]]'''''']).  When the referenced material is not being relied upon as a normative source, there may be little harm.  These cases need to be resolved on an individual basis.
 
-[[Anchor(dB-construction)]][#dB-construction §]
+<<Anchor(dB-construction)>>[[#dB-construction|§]]
 = Construction Notes: About Permalink Citation and Creation =
 
 Because there is a special practice around creation and use of permalinks to the [reference] items, this information is provided here for now.  It may
-be consolidated with the overall construction and usage material at a later date. -- ["orcmid"] [[DateTime(2009-03-30T04:46:22Z)]]
+be consolidated with the overall construction and usage material at a later date. -- [[orcmid]] <<DateTime(2009-03-30T04:46:22Z)>>
 
-[[Anchor(dB-t1)]][[Anchor(dB-c1)]][#dB-c1 §]
+<<Anchor(dB-t1)>><<Anchor(dB-c1)>>[[#dB-c1|§]]
 == c1. Creating Citation Permalinks ==
 
 Because brackets are used in the labels for citations, there is a special layout for the creation of citations for references:
 
 {{{
- . '''[''''''[[Anchor(rREF)]][#rREF REF]'''''']''' von Clueless, H. Citation
+ . '''[''''''<<Anchor(rREF)>>[[#rREF|REF]'''''']]''' von Clueless, H. Citation
  Permalinks in ODF 1.1 Specification Analysis.  Discussion: ODF 1.1 Appendix
  B, References.  Available at
  <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B/Discussion#dB-t1>.
@@ -74,34 +74,34 @@ Because brackets are used in the labels for citations, there is a special layout
 
 is the wikiText formatting for this citation entry:
 
-   . '''[''''''[[Anchor(rREF)]][#rREF REF]'''''']''' von Clueless, H. Citation Permalinks in ODF 1.1 Specification Analysis.  Discussion: ODF 1.1 Appendix B, References.  Available at <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B/Discussion#dB-t1>.
+   . '''[''''''<<Anchor(rREF)>>[[#rREF|REF]]'''''']''' von Clueless, H. Citation Permalinks in ODF 1.1 Specification Analysis.  Discussion: ODF 1.1 Appendix B, References.  Available at <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B/Discussion#dB-t1>.
  .
  * For a citation with label '''[''''''REF'''''']''', an anchor with name "rREF" is established.  The prefix "r" is used to distinguish a reference-citation anchor from other uses of anchors in the Specification Analysis.  The anchor can be used as a fragment identifier (#rREF) in references to the citation from any web pages, including pages of the Specification Analysis in the OIC TC wiki.
- * The label on the citation itself is made into a permalink, '''[''''''[#rREF REF]'''''']'''.  The permalink refers to the citation itself via the anchoring fragment identifier.  Selecting this link while browsing the page having the citation will show the URL required to reference the citation from any other web page link.
+ * The label on the citation itself is made into a permalink, '''[''''''[[#rREF|REF]]'''''']'''.  The permalink refers to the citation itself via the anchoring fragment identifier.  Selecting this link while browsing the page having the citation will show the URL required to reference the citation from any other web page link.
  * All of the extra '-s prevent the surrounding '''[''' ... ''']''' from being interpreted as special wikiText macro notation.
 
-[[Anchor(dB-t2)]][[Anchor(dB-c2)]][#dB-c2 §]
+<<Anchor(dB-t2)>><<Anchor(dB-c2)>>[[#dB-c2|§]]
 == c2. Linking to Citations ==
 
 References to citations from within the same page or a separate page is accomplished with a wikiText link to the citation, using the anchor-established fragment identifier.  For example, the link text
 
- . {{{[''''''[wiki:self:SpecAnalysis/1.1/B#rZIP ZIP]'''''']}}}
+ . {{{[''''''[[SpecAnalysis/1.1/B#rZIP|ZIP]]'''''']}}}
  .
-is for the reference [''''''[wiki:self:SpecAnalysis/1.1/B#rZIP ZIP]''''''], and
+is for the reference [''''''[[SpecAnalysis/1.1/B#rZIP|ZIP]]''''''], and
 
- . {{{[''''''[[#rREF REF]'''''']}}}
+ . {{{[''''''[[#rREF|REF]]'''''']}}}
  .
 
-is for the reference  [''''''[#rREF REF]''''''].
+is for the reference  [''''''[[#rREF|REF]]''''''].
 
 These special forms work for reference to anchors on the same wiki page and on different pages of the OIC Wiki.
 
 When making reference to the Specification Analysis citations (and other permalinked content) from different sites, it is necessary to employ the web URL of the destination, as with
 
- . {{{[''''''[http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B#rZIP ZIP]'''''']}}}
+ . {{{[''''''[[http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B#rZIP|ZIP]]'''''']}}}
  .
 
-also a reference to  [''''''[http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B#rZIP ZIP]''''''].
+also a reference to  [''''''[[http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B#rZIP|ZIP]]''''''].
 
 The special use of '-s shown here is only relevant when there are cross-references from wikiText of the kind employed for the OIC wiki.  When incorporated in HTML or other special link notations, the requirements of those formats for creating links apply.
 
@@ -109,40 +109,45 @@ To find the proper cross-reference URL, the easiest way to obtain it is by navig
 
 
 
-[[Anchor(dB-c3)]][#dB-c3 §]
+<<Anchor(dB-c3)>>[[#dB-c3|§]]
 == c3. Updating Permalinks ==
 
-On accasion, it may be necessary to revise permalinks.  This will be rare for [reference] entries, but it is possible, especially if the reference label is changed.  (In fact, there is a URL reference to [#dB-c2 section c1] within that section using its original {{{#dB-t1}}} fragment.)
+On accasion, it may be necessary to revise permalinks.  This will be rare for [reference] entries, but it is possible, especially if the reference label is changed.  (In fact, there is a URL reference to [[#dB-c2|section c1]] within that section using its original {{{#dB-t1}}} fragment.)
 
 Revised permalinks are more likely in pages such as this one where sections may be rearranged.  In either case, the original anchor stays with the material (or the most-appropriate portion if there is a split).  However, a second anchor is created and the permalink is changed to refer to the new anchor's fragment ID.  If the new anchor would conflict with one that already exists, a suffix is used to differentiate the new one from the existing one.
 
 For example, the first topic in the discussion notes was previously the third topic.  The anchors and permalink preceding the title are now provided by the wikiText
 
 {{{
- [[Anchor(dB-t3)]][[Anchor(dB-t1a)]][#dB-t1a §]
+ <<Anchor(dB-t3)>><<Anchor(dB-t1a)>>[[#dB-t1a|§]]
  == 1. Ambiguous Citations ==
  }}}
 
 
-Notice that the anchor reflecting the new position is {{{dB-t1a}}} because {{{dB-t1}}} is still in use.  The current [#dB-c1 section c1] was originally [#dB-t1 topic 1], and its anchors and permalink preceding the title are now provided by the wikiText
+Notice that the anchor reflecting the new position is {{{dB-t1a}}} because {{{dB-t1}}} is still in use.  The current [[#dB-c1|section c1]] was originally [[#dB-t1|topic 1]], and its anchors and permalink preceding the title are now provided by the wikiText
 
 {{{
- [[Anchor(dB-t1)]][[Anchor(db-c1)]][#dB-c1 §]
+ <<Anchor(dB-t1)>><<Anchor(db-c1)>>[[#dB-c1|§]]
  == c1. Creating Citation Permalinks ==
  }}}
 
 
-Although it is extremely unlikely that there have been bookmarks to these sections prior to the rearrangement (except for the one originally included as part of the example in [#dB-c1 section c1]), it serves as an useful opportunity to demonstrate the default permalink updating procedure.
+Although it is extremely unlikely that there have been bookmarks to these sections prior to the rearrangement (except for the one originally included as part of the example in [[#dB-c1|section c1]]), it serves as an useful opportunity to demonstrate the default permalink updating procedure.
 
 Because, in general, we do not know whether a bookmark to an existing permalink has ever been created, this procedure is a valuable practice for never unnecessarily breaking links that people may have already created.
 
 
  ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/1.1-B-discussion.txt 1.1-B-discussion.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/ SpecAnalysis/1.1/B/] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/1.1-B-discussion.txt|1.1-B-discussion.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/|SpecAnalysis/1.1/B/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.05 2009-09-02-18:55 Synchronize from the 1.6 upgraded page on the wiki
+##      Correct the [[self: breakage, update the footer format to the latest
+##      style, and make further adjustments needed in the text to explain
+##      references using the post-1.6 formatting, not the previous forms.
 ## 1.04 2009-03-30-21:46 Expand section c2 a little to clarify how the
 ##      permalinks are used to find URLs.
 ## 1.03 2009-03-30-21:30 Move the information about the creation of anchors

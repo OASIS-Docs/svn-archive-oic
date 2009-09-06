@@ -1,4 +1,4 @@
-## 1.1-B-wiki.txt 1.04               UTF-8                     dh:2009-08-27
+## 1.1-B-wiki.txt 1.05               UTF-8                     dh:2009-09-02
 ##
 ##                        ODF 1.1 CHAPTER 17 PACKAGES
 ##                        ###########################
@@ -16,10 +16,10 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
-* [[self:SpecAnalysis|Specification Analysis]]
-  * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
-    * '''[[self:SpecAnalysis/1.1/B|Appendix B. References]]''' (this page)
-      . [[self:/Discussion|Discussion of this Appendix]]
+* [[SpecAnalysis|Specification Analysis]]
+  * [[SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+    * '''[[SpecAnalysis/1.1/B|Appendix B. References]]''' (this page)
+      . [[SpecAnalysis/1.1/B/Discussion|Discussion of this Appendix]]
 
 <<Anchor(aB)>>[[#aB|§]]
 
@@ -101,21 +101,25 @@
 
 ----
 Continue to
- . [[self:SpecAnalysis/1.1/A|Appendix A. Strict Relax NG Schema]] (previous)
- . [[self:SpecAnalysis/1.1/B|Appendix B. References]] (here)
- . [[self:SpecAnalysis/1.1/C|Appendix C. MIME Types and File Name Extensions (Non Normative)]]
- . [[self:SpecAnalysis/1.1/D|Appendix D. Core Feture Sets (Non Normative)]]
- . [[self:SpecAnalysis/1.1/E|Appendix E. Accessibility Guidelines (Non Normative)]]
- . [[self:SpecAnalysis/1.1/F|Appendix F. Bidirectional (BiDi) Scripts, Numeric Digits Presentation and Calendars (Non Normative)]]
- . [[self:SpecAnalysis/1.1/G|Appendix G. Changes From Previous Specification Versions (Non Normative)]]
- . [[self:SpecAnalysis/1/1/H|Appendix H. Acknowledgments (Non Normative)]]
+ . [[SpecAnalysis/1.1/A|Appendix A. Strict Relax NG Schema]] (previous)
+ . [[SpecAnalysis/1.1/B|Appendix B. References]] (here)
+ . [[SpecAnalysis/1.1/C|Appendix C. MIME Types and File Name Extensions (Non Normative)]]
+ . [[SpecAnalysis/1.1/D|Appendix D. Core Feture Sets (Non Normative)]]
+ . [[SpecAnalysis/1.1/E|Appendix E. Accessibility Guidelines (Non Normative)]]
+ . [[SpecAnalysis/1.1/F|Appendix F. Bidirectional (BiDi) Scripts, Numeric Digits Presentation and Calendars (Non Normative)]]
+ . [[SpecAnalysis/1.1/G|Appendix G. Changes From Previous Specification Versions (Non Normative)]]
+ . [[SpecAnalysis/1/1/H|Appendix H. Acknowledgments (Non Normative)]]
 
 
 ----
-     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/1.1-B-wiki.txt|1.1-B-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/|SpecAnalysis/1.1/B/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.-~
+----
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/1.1-B-wiki.txt|1.1-B-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/B/|SpecAnalysis/1.1/B/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.05 2009-09-02-18:28 Repair [[self: breakage and update the footer
+##      information block to match the latest template
 ## 1.04 2009-08-27-22:02 Synchronize from the wiki 1.6 updated content
 ## 1.03 2009-03-20-17:06 Clean up to match the style and organization under
 ##      the refactoring just applied to the rest of SpecAnalysis.
