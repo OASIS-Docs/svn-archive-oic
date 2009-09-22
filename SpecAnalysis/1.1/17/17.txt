@@ -1,4 +1,4 @@
-# 17.txt 1.37                        UTF-8                     dh:2009-08-31
+# 17.txt 1.38                        UTF-8                     dh:2009-09-21
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                        Chapter 17, Packages ANALYSIS
@@ -60,9 +60,6 @@ XXX: Construction and Editing Notes (UPDATE AND MOVE TO APPROPRIATE PLACE)
 
 TODO:
   * EMERGENCY MAINTENANCE *************************************************
-  * Repair 1.1-17-wiki.txt broken [[schema: updates
-  * Repair 1.1-17-discussion.txt broken [[schema: updates
-  * Review and repair any other Chapter 17 content and discussion breakage
   * Review and Repair folder 17.1
   * Review and Repair folder 17.2
   * Review and Repair folder 17.3
@@ -112,6 +109,11 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.38 2009-09-21-22:43 Perform Corrections of 1.6 upgrade breakage
+     Repaired 1.1-17-wiki.txt broken [[schema: updates.
+     Repaired 1.1-17-discussion.txt broken [[schema: updates.
+     Reviewed and repaired any other Chapter 17 content and discussion
+     breakage (current page-footer style
 1.37 2009-08-31-15:22 Completed Synchronization with 1.6 upgrades on wiki
      Synchronized 17.5 folder with 1.6 upgraded content on the wiki.
      Synchronized 17.6 folder with 1.6 upgrade changes on the wiki.

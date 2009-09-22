@@ -1,4 +1,4 @@
-## 1.1-17-discussion.txt 1.07        UTF-8                     dh:2009-08-30
+## 1.1-17-discussion.txt 1.08        UTF-8                     dh:2009-09-21
 ##
 ##        DISCUSSION: SpecAnalysis of ODF 1.1 Chapter 17 Packages
 ##        #######################################################
@@ -21,17 +21,17 @@
 
 == Context ==
 
- * [[self:SpecAnalysis|Specification Analysis]]
-   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
-     * '''[[self:SpecAnalysis/1.1/17|17 Packages]]''' (discussed on this page)
-       . '''''[[self:SpecAnalysis/1.1/17/Discussion|Discussion of this Chapter]]''''' (this page)
-       * '''[[self:SpecAnalysis/1.1/17#a17.1|17.1 Introduction]]''' (also discussed on this page)
-       * [[self:SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]] (discussed [[self:SpecAnalysis/1.1/17/17.2/Discussion|here]])
-       * [[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
-       * [[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
-       * [[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
-       * [[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
-       * [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
+ * [[SpecAnalysis|Specification Analysis]]
+   * [[SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * '''[[SpecAnalysis/1.1/17|17 Packages]]''' (discussed on this page)
+       . '''''[[SpecAnalysis/1.1/17/Discussion|Discussion of this Chapter]]''''' (this page)
+       * '''[[SpecAnalysis/1.1/17#a17.1|17.1 Introduction]]''' (also discussed on this page)
+       * [[SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]] (discussed [[SpecAnalysis/1.1/17/17.2/Discussion|here]])
+       * [[SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
+       * [[SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
+       * [[SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
+       * [[SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
+       * [[SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
 
 
 <<Anchor(d17-depends)>>[[#d17-depends|§]]
@@ -39,20 +39,20 @@
 
 Here are other sections that contain material on which analysis of Chapter 17 will depend (and vice versa):
 
- * In section [[self:SpecAnalysis/1.1/1|1, Introduction]]
-   * [[self:SpecAnalysis/1.1/1/1.3|1.3 Namespaces]]
-   * [[self:SpecAnalysis/1.1/1/1.5|1.5 Document Processing and      Conformance]]
-   * [[self:SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name      Extensions]]
- * In section [[self:SpecAnalysis/1.1/2|2, Document Structure]]
-   * [[self:SpecAnalysis/1.1/2/2.1|2.1 Document Roots]]
-     * [[self:SpecAnalysis/1.1/2/2.1/2.1.1|2.1.1 Document Root Element Content Model]]
+ * In section [[SpecAnalysis/1.1/1|1, Introduction]]
+   * [[SpecAnalysis/1.1/1/1.3|1.3 Namespaces]]
+   * [[SpecAnalysis/1.1/1/1.5|1.5 Document Processing and      Conformance]]
+   * [[SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name      Extensions]]
+ * In section [[SpecAnalysis/1.1/2|2, Document Structure]]
+   * [[SpecAnalysis/1.1/2/2.1|2.1 Document Roots]]
+     * [[SpecAnalysis/1.1/2/2.1/2.1.1|2.1.1 Document Root Element Content Model]]
        . relationship to schema important here
-     * [[self:SpecAnalysis/1.1/2/2.1/2.1.2|2.1.2 Document Root Attributes]]
-   * [[self:SpecAnalysis/1.1/2/2.2|2.2 Document Metadata]]
-   * [[self:SpecAnalysis/1.1/2/2.3|2.3 Body Element and Document Types]]
- * [[self:SpecAnalysis/1.1/B|Appendix B. References]]
- * [[self:SpecAnalysis/1.1/C|Appendix C. MIME Types and File Name    Extensions (Non Normative)]]
- * [[self:SpecAnalysis/1.1/D|Appendix D. Core Features Sets (Non Normative)]]
+     * [[SpecAnalysis/1.1/2/2.1/2.1.2|2.1.2 Document Root Attributes]]
+   * [[SpecAnalysis/1.1/2/2.2|2.2 Document Metadata]]
+   * [[SpecAnalysis/1.1/2/2.3|2.3 Body Element and Document Types]]
+ * [[SpecAnalysis/1.1/B|Appendix B. References]]
+ * [[SpecAnalysis/1.1/C|Appendix C. MIME Types and File Name    Extensions (Non Normative)]]
+ * [[SpecAnalysis/1.1/D|Appendix D. Core Features Sets (Non Normative)]]
    . tangentially relevant
  * Other places in the specification where Zip and packages are mentioned
 
@@ -66,7 +66,7 @@ The analysis here may need to be checked against those materials (including refe
 
  * Most (if not all) ODF-applications are using packages, although they are  optional, maybe the spec should be changed so that ODF-applications SHALL  support packages, but MAY support single-XML documents --  [[mailto:bart.hanssens@fedic.be|bart.hanssens]]  <<DateTime(2009-01-21T08:29:55Z)>>
 
- * The optionality is provided descriptively (as is so much here), in the    [[self:SpecAnalysis/1.1/17#a17-p1|first sentence]] of the chapter.    Normative language is not used.  The current drafts for ODF 1.2 do have    the normative provision that Bart suggests.  For me, I think we want to    also verify exactly what the situation is for ODF 1.1 (-- [[orcmid]]    <<DateTime(2009-02-17T04:02:27Z)>>):
+ * The optionality is provided descriptively (as is so much here), in the    [[SpecAnalysis/1.1/17#a17-p1|first sentence]] of the chapter.    Normative language is not used.  The current drafts for ODF 1.2 do have    the normative provision that Bart suggests.  For me, I think we want to    also verify exactly what the situation is for ODF 1.1 (-- [[orcmid]]    <<DateTime(2009-02-17T04:02:27Z)>>):
    * What the normative situation is here, taking into account possible      inconsistency with other portions of the specification
    * What the practice is, as Bart observes
    * How to confirm support for ODF packages and what tests might be used to      accomplish that
@@ -100,10 +100,14 @@ The analysis here may need to be checked against those materials (including refe
 
 
 ----
-     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/1.1-17-discussion.txt|1.1-17-discussion.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/|SpecAnalysis/1.1/17/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/1.1-17-discussion.txt|1.1-17-discussion.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/|SpecAnalysis/1.1/17/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
+
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.08 2009-09-21-16:00 Repair 1.6-upgrader breaking changes.
+##      Improve the footer to match the latest practice and template.
 ## 1.07 2009-08-30-14:04 Synchronize with 1.6 upgrader changes on the wiki
 ## 1.06 2009-03-20-10:48 Rename from discussion.txt to 1.1-17-discussion.txt
 ## 1.05 2009-03-17-17:34 Simplify further to separate construction material
