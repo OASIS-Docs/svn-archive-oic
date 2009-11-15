@@ -1,7 +1,7 @@
-## 1.1-B-wiki.txt 1.05               UTF-8                     dh:2009-09-02
+## 1.1-B-wiki.txt 1.06               UTF-8                     dh:2009-11-15
 ##
-##                        ODF 1.1 CHAPTER 17 PACKAGES
-##                        ###########################
+##                       ODF 1.1 APPENDIX B REFERENCES
+##                       #############################
 ##
 ## This wiki-format text file is the off-line source of content for the OIC
 ## Wiki page found at
@@ -55,47 +55,47 @@
 
 [PNG]	Thomas Boutell, PNG (Portable Network Graphics) Specification, http://www.w3.org/TR/REC-png-multi.html, W3C, 1996.
 
-[RFC2045]	N. Freed and N. Borenstein, Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies, http://www.ietf.org/rfc/rfc2045.txt, IETF, 1996.
+ . '''[''''''<<Anchor(rRFC2045)>>[[#rRFC2045|RFC2045]]'''''']''' N. Freed and N. Borenstein, Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies, http://www.ietf.org/rfc/rfc2045.txt, IETF, 1996.
 
-[RFC2048]	N. Freed, J. Klensin, J. Postel, Multipurpose Internet Mail Extensions (MIME) Part Four: Registration Procedures, http://www.ietf.org/rfc/rfc2048.txt, IETF, 1996.
+ . '''[''''''<<Anchor(rRFC2048)>>[[#rRFC2048|RFC2048]]'''''']''' N. Freed, J. Klensin, J. Postel, Multipurpose Internet Mail Extensions (MIME) Part Four: Registration Procedures, http://www.ietf.org/rfc/rfc2048.txt, IETF, 1996.
 
-[RFC2616]	IETF,  Hypertext Transfer Protocol -- HTTP/1.1, http://www.ietf.org/rfc/rfc2616.txt, IETF, 1999.
+ . '''[''''''<<Anchor(rRFC2616)>>[[#rRFC2616|RFC2616]]'''''']''' IETF,  Hypertext Transfer Protocol -- HTTP/1.1, http://www.ietf.org/rfc/rfc2616.txt, IETF, 1999.
 
  . '''[''''''<<Anchor(rRFC2898)>>[[#rRFC2898|RFC2898]]'''''']''' B. Kaliski, PKCS #5: Password-Based Cryptography Specification Version 2.0, http://www.ietf.org/rfc/rfc2898, IETF, 2000.
 
-[RFC3066]	H. Alvestrand, Tags for the Identification of Languages, http://www.ietf.org/rfc/rfc3066.txt, IETF, 2001.
+ . '''[''''''<<Anchor(rRFC3066)>>[[#rRFC3066|RFC3066]]'''''']''' H. Alvestrand, Tags for the Identification of Languages, http://www.ietf.org/rfc/rfc3066.txt, IETF, 2001.
 
-[RFC3987]	M. Duerst, M. Suignard, Internationalized Resource Identifiers (IRIs), http://www.ietf.org/rfc/rfc3987.txt, IETF, 2005.
+ . '''[''''''<<Anchor(rRFC3987)>>[[#rRFC3987|RFC3987]]'''''']''' M. Duerst, M. Suignard, Internationalized Resource Identifiers (IRIs), http://www.ietf.org/rfc/rfc3987.txt, IETF, 2005.
 
-[RNG]	ISO/IEC 19757-2 Document Schema Definition Language (DSDL) -- Part 2: Regular-grammar-based validation -- RELAX NG, 2003
+ . '''[''''''<<Anchor(rRNG)>>[[#rRNG|RNG]]'''''']''' ISO/IEC 19757-2 Document Schema Definition Language (DSDL) -- Part 2: Regular-grammar-based validation -- RELAX NG, 2003
 
-[RNG-Compat]	James Clark, MURATA Makoto, RELAX NG DTD Compatibility, http://www.oasis-open.org/committees/relax-ng/compatibility-20011203.html, OASIS, 2001.
+ . '''[''''''<<Anchor(rRNG-Compat)>>[[#rRNG-Compat|RNG-Compat]]'''''']''' James Clark, MURATA Makoto, RELAX NG DTD Compatibility, http://www.oasis-open.org/committees/relax-ng/compatibility-20011203.html, OASIS, 2001.
 
-[SMIL20]	W3C, Synchronized Multimedia Integration Language 2.0 (SMIL 2.0), http://www.w3.org/TR/smil20/, W3C, 2001.
+ . '''[''''''<<Anchor(rSMIL20)>>[[#rSMIL20|SMIL20]]'''''']''' W3C, Synchronized Multimedia Integration Language 2.0 (SMIL 2.0), http://www.w3.org/TR/smil20/, W3C, 2001.
 
-[SVG]	Jon Ferraiolo, 藤沢 淳 (FUJISAWA Jun), Dean Jackson, Scalable Vector Graphics (SVG) 1.1, http://www.w3.org/TR/2003/REC-SVG11-20030114/, W3C, 2003.
+ . '''[''''''<<Anchor(rSVG)>>[[#rSVG|SVG]]'''''']''' Jon Ferraiolo, 藤沢 淳 (FUJISAWA Jun), Dean Jackson, Scalable Vector Graphics (SVG) 1.1, http://www.w3.org/TR/2003/REC-SVG11-20030114/, W3C, 2003.
 
-[UAX9]	Mark Davis, Unicode Standard Annex #9: The Bidirectional Algorithm, Version 15 or later, http://www.unicode.org/reports/tr9/tr9-15.html, 2005
+ . '''[''''''<<Anchor(rUAX9)>>[[#rUAX9|UAX9]]'''''']''' Mark Davis, Unicode Standard Annex #9: The Bidirectional Algorithm, Version 15 or later, http://www.unicode.org/reports/tr9/tr9-15.html, 2005
 
-[UNICODE]	The Unicode Consortium. The Unicode Standard, Version 4.0.0, defined by: The Unicode Standard, Version 4.0 (Boston, MA, Addison-Wesley, 2003. ISBN 0-321-18578-1)
+ . '''[''''''<<Anchor(rUNICODE)>>[[#rUNICODE|UNICODE]]'''''']''' The Unicode Consortium. The Unicode Standard, Version 4.0.0, defined by: The Unicode Standard, Version 4.0 (Boston, MA, Addison-Wesley, 2003. ISBN 0-321-18578-1)
 
-[UTR20]	Martin Dürst and Asmus Freytag, Unicode Technical Report #20: Unicode in XML and other Markup Languages, http://www.unicode.org/reports/tr20/, 2003
+ . '''[''''''<<Anchor(rUTR20)>>[[#rUTR20|UTR20]]'''''']'''Martin Dürst and Asmus Freytag, Unicode Technical Report #20: Unicode in XML and other Markup Languages, http://www.unicode.org/reports/tr20/, 2003
 
-[XForms]	W3C, XForms, http://www.w3.org/TR/xforms/, W3C, 2004.
+ . '''[''''''<<Anchor(rXForms)>>[[#rXForms|XForms]]'''''']''' W3C, XForms, http://www.w3.org/TR/xforms/, W3C, 2004.
 
-[XLink]	Steve DeRose, Eve Maler, David Orchard, XML Linking Language, http://www.w3c.org/TR/xlink/, W3C, 2001.
+ . '''[''''''<<Anchor(rXLink)>>[[#rXLink|XLink]]'''''']''' Steve DeRose, Eve Maler, David Orchard, XML Linking Language, http://www.w3c.org/TR/xlink/, W3C, 2001.
 
-[xml-names]	Tim Bray, Dave Hollander, Andrew Layman, Namespaces in XML, http://www.w3.org/TR/REC-xml-names/, W3C, 1999.
+ . '''[''''''<<Anchor(rxml-names)>>[[#rxml-names|xml-names]]'''''']''' Tim Bray, Dave Hollander, Andrew Layman, Namespaces in XML, http://www.w3.org/TR/REC-xml-names/, W3C, 1999.
 
-[XML1.0]	Tim Bray, Jean Paoli, C. M. Sperberg-McQueen, Eve Maler, François Yergeau , Extensible Markup Language (XML) 1.0 (Third Edition), http://www.w3.org/TR/2004/REC-xml-20040204, W3C, 2004.
+ . '''[''''''<<Anchor(rXML1.0)>>[[#rXML1.0|XML1.0]]'''''']''' Tim Bray, Jean Paoli, C. M. Sperberg-McQueen, Eve Maler, François Yergeau , Extensible Markup Language (XML) 1.0 (Third Edition), http://www.w3.org/TR/2004/REC-xml-20040204, W3C, 2004.
 
-[xmlschema-2]	Paul V. Biron, Ashok Malhotra, XML Schema Part 2: Datatypes Second Edition, http://www.w3.org/TR/2004/REC-xmlschema-2-20041028/, W3C, 2004.
+ . '''[''''''<<Anchor(rxmlschema-2)>>[[#rxmlschema-2|xmlschema-2]]'''''']''' Paul V. Biron, Ashok Malhotra, XML Schema Part 2: Datatypes Second Edition, http://www.w3.org/TR/2004/REC-xmlschema-2-20041028/, W3C, 2004.
 
-[XSL]	W3C, Extensible Stylesheet Language (XSL), http://www.w3.org/TR/2001/REC-xsl-20011015/, W3C, 2001.
+ . '''[''''''<<Anchor(rXSL)>>[[#rXSL|XSL]]'''''']''' W3C, Extensible Stylesheet Language (XSL), http://www.w3.org/TR/2001/REC-xsl-20011015/, W3C, 2001.
 
-[XSLT]	James Clark, XSL Transformations (XSLT) Version 1.0, http://www.w3.org/TR/1999/REC-xslt-19991116, W3C, 1999.
+ . '''[''''''<<Anchor(rXSLT)>>[[#rXSLT|XSLT]]'''''']''' James Clark, XSL Transformations (XSLT) Version 1.0, http://www.w3.org/TR/1999/REC-xslt-19991116, W3C, 1999.
 
-[XSLT2]	Michael Kay, XSL Transformations (XSLT) Version 2.0, http://www.w3.org/TR/2003/WD-xslt20-20031112/, W3C, 2003.
+ . '''[''''''<<Anchor(rXSLT2)>>[[#rXSLT2|XSLT2]]'''''']''' Michael Kay, XSL Transformations (XSLT) Version 2.0, http://www.w3.org/TR/2003/WD-xslt20-20031112/, W3C, 2003.
 
  . '''[''''''<<Anchor(rZIP)>>[[#rZIP|ZIP]]'''''']''' Info-ZIP Application Note 970311, [[ftp://ftp.uu.net/pub/archiving/zip/doc/appnote-970311-iz.zip|ftp://ftp.uu.net/pub/archiving/zip/doc/appnote-970311-iz.zip]], 1997
 
@@ -117,7 +117,8 @@ Continue to
        . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-##
+## 1.06 2009-11-15-09:30 Make Permalinks for letters R S U and X
+##      The title of this page is also corrected in the commented prologue.
 ## 1.05 2009-09-02-18:28 Repair [[self: breakage and update the footer
 ##      information block to match the latest template
 ## 1.04 2009-08-27-22:02 Synchronize from the wiki 1.6 updated content

@@ -1,4 +1,4 @@
-# B.txt 1.06                         UTF-8                     dh:2009-09-02
+# B.txt 1.07                         UTF-8                     dh:2009-11-15
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                       Appendix B: References ANALYSIS
@@ -42,6 +42,7 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
+  * Make sure that context and continuation links are properly-absolute.
   * Adjust all of the entries referenced from Chapter 17, Packages, to have
     anchors and permalinks for easy reference from other pages of the
     specification
@@ -51,6 +52,8 @@ TODO:
   * There may need to be a companion/shadow bibliography for references
     that surface and are used as part of the analysis.
   * Provide anchors and permalinks in each of the reference [...] prefixes.
+    Do this systematically through the letters:
+    C D H I J M O P
   * Organize in lists such that we can easily add sublists under the entries
     for links to further analysis, conformance considerations,
     interoperability scenarios, and other information.
@@ -58,6 +61,7 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.07 2009-11-15-09:32 Add Permalinks for Letters R S U and X
 1.06 2009-09-02-19:01 Repair broken [[self: links on 1.1-B-wiki.txt
      Synchronize overlooked 1.1-B-discussion and add to the TODO.
      Repair broken [[self: links in 1.1-B-discussion.txt
