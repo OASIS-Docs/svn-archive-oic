@@ -1,4 +1,4 @@
-## 1.1-B-wiki.txt 1.06               UTF-8                     dh:2009-11-15
+## 1.1-B-wiki.txt 1.07               UTF-8                     dh:2009-11-15
 ##
 ##                       ODF 1.1 APPENDIX B REFERENCES
 ##                       #############################
@@ -25,35 +25,35 @@
 
 = Appendix B. References =
 
-[CSS2]	Bert Bos, Håkon Wium Lie, Chris Lilley, Ian Jacobs, Cascading Style Sheets, level 2, http://www.w3.org/TR/1998/REC-CSS2-19980512, W3C, 1998.
+ . '''[''''''<<Anchor(rCSS2)>>[[#rCSS2|CSS2]]'''''']''' Bert Bos, Håkon Wium Lie, Chris Lilley, Ian Jacobs, Cascading Style Sheets, level 2, http://www.w3.org/TR/1998/REC-CSS2-19980512, W3C, 1998.
 
-[CSS3Text]	Michel Suignard, CSS3 Text Module, http://www.w3.org/TR/2003/CR-css3-text-20030514, W3C, 2003.
+ . '''[''''''<<Anchor(rCSS3Text)>>[[#rCSS3Text|CSS3Text]]'''''']''' Michel Suignard, CSS3 Text Module, http://www.w3.org/TR/2003/CR-css3-text-20030514, W3C, 2003.
 
-[DAISY]	ANSI/NISO Z39.86-2005 Specifications for the Digital Talking Book, http://www.niso.org/standards/resources/Z39-86-2005.html, 2005
+ . '''[''''''<<Anchor(rDAISY)>>[[#rDAISY|DAISY]]'''''']''' ANSI/NISO Z39.86-2005 Specifications for the Digital Talking Book, http://www.niso.org/standards/resources/Z39-86-2005.html, 2005
 
-[DCMI]	-, Dublin Core Metadata Element Set, Version 1.1: Reference Description, http://www.dublincore.org/documents/dces/, Dublin Core Metadata Initiative, 2003.
+ . '''[''''''<<Anchor(rDCMI)>>[[#rDCMI|DCMI]]'''''']''' -, Dublin Core Metadata Element Set, Version 1.1: Reference Description, http://www.dublincore.org/documents/dces/, Dublin Core Metadata Initiative, 2003.
 
-[DOM2]	W3C, Document Object Model Level 2 Core Specification, http://www.w3.org/TR/2000/REC-DOM-Level-2-Core-20001113, W3C, 2000.
+ . '''[''''''<<Anchor(rDOM2)>>[[#rDOM2|DOM2]]'''''']''' W3C, Document Object Model Level 2 Core Specification, http://www.w3.org/TR/2000/REC-DOM-Level-2-Core-20001113, W3C, 2000.
 
-[DOMEvents2]	Tom Pixley, Document Object Model (DOM) Level 2 Events Specification, http://www.w3.org/TR/2000/REC-DOM-Level-2-Events-20001113, W3C, 2000.
+ . '''[''''''<<Anchor(rDOMEvents2)>>[[#rDOMEvents2|DOMEvents2]]'''''']''' Tom Pixley, Document Object Model (DOM) Level 2 Events Specification, http://www.w3.org/TR/2000/REC-DOM-Level-2-Events-20001113, W3C, 2000.
 
-[DOMEvents3]	Philippe Le Hégaret, Tom Pixley, Document Object Model (DOM) Level 3 Events Specification, http://www.w3.org/TR/DOM-Level-3-Events/, W3C, 2003.
+ . '''[''''''<<Anchor(rDOMEvents3)>>[[#rDOMEvents3|DOMEvents3]]'''''']''' Philippe Le Hégaret, Tom Pixley, Document Object Model (DOM) Level 3 Events Specification, http://www.w3.org/TR/DOM-Level-3-Events/, W3C, 2003.
 
-[HTML4]	Dave Raggett, Arnoud Le Hors, Ian Jacobs, HTML 4.01 Specification, http://www.w3.org/TR/1999/REC-html401-19991224, W3C, 1999.
+ . '''[''''''<<Anchor(rHTML4)>>[[#rHTML4|HTML4]]'''''']''' Dave Raggett, Arnoud Le Hors, Ian Jacobs, HTML 4.01 Specification, http://www.w3.org/TR/1999/REC-html401-19991224, W3C, 1999.
 
-[ISO/IEC Directives]	ISO/IEC Directives, Part 2 Rules for the structure and drafting of International Standards, 2004
+ . '''[''''''<<Anchor(rISO-IEC-Directives)>>[[#rISO-IEC-Directives|ISO/IEC Directives]]'''''']''' ISO/IEC Directives, Part 2 Rules for the structure and drafting of International Standards, 2004
 
-[JDBC]	Jon Ellis, Linda Ho, Maydene Fisher, JDBC 3.0 Specification, http://java.sun.com/products/jdbc/, Sun Microsystems, Inc., 2001.
+ . '''[''''''<<Anchor(rJDBC)>>[[#rJDBC|JDBC]]'''''']''' Jon Ellis, Linda Ho, Maydene Fisher, JDBC 3.0 Specification, http://java.sun.com/products/jdbc/, Sun Microsystems, Inc., 2001.
 
-[MathML]	David Carlisle, Patrick Ion, Robert Miner, Nico Poppelier, Mathematical Markup Language (MathML) Version 2.0 (Second Edition), http://www.w3.org/TR/2003/REC-MathML2-20031021/, W3C, 2003.
+ . '''[''''''<<Anchor(rMathML)>>[[#rMathML|MathML]]'''''']''' David Carlisle, Patrick Ion, Robert Miner, Nico Poppelier, Mathematical Markup Language (MathML) Version 2.0 (Second Edition), http://www.w3.org/TR/2003/REC-MathML2-20031021/, W3C, 2003.
 
-[MIMETYPES]	, List of registered MIME types, ftp://ftp.isi.edu/in-notes/iana/assignments/media-types/, IANA, .
+ . '''[''''''<<Anchor(rMIMETYPES)>>[[#rMIMETYPES|MIMETYPES]]'''''']''' , List of registered MIME types, ftp://ftp.isi.edu/in-notes/iana/assignments/media-types/, IANA, .
 
  . '''[''''''<<Anchor(rOLE)>>[[#rOLE|OLE]]'''''']''' Kraig Brockschmidt, Inside OLE, Microsoft Press, 1995, ISBN: 1-55615-843-2
 
-[OOo]	, OpenOffice.org XML File Format 1.0 Technical Reference Manual, http://xml.openoffice.org/xml_specification.pdf, Sun Microsystems, Inc., 2002.
+ . '''[''''''<<Anchor(rOOo)>>[[#rOOo|OOo]]'''''']''' , OpenOffice.org XML File Format 1.0 Technical Reference Manual, http://xml.openoffice.org/xml_specification.pdf, Sun Microsystems, Inc., 2002.
 
-[PNG]	Thomas Boutell, PNG (Portable Network Graphics) Specification, http://www.w3.org/TR/REC-png-multi.html, W3C, 1996.
+ . '''[''''''<<Anchor(rPNG)>>[[#rPNG|PNG]]'''''']''' Thomas Boutell, PNG (Portable Network Graphics) Specification, http://www.w3.org/TR/REC-png-multi.html, W3C, 1996.
 
  . '''[''''''<<Anchor(rRFC2045)>>[[#rRFC2045|RFC2045]]'''''']''' N. Freed and N. Borenstein, Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies, http://www.ietf.org/rfc/rfc2045.txt, IETF, 1996.
 
@@ -117,6 +117,8 @@ Continue to
        . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+## 1.07 2009-11-15-10:09 Make Permalinks for letters C D H I J M O and P
+##      completing the provision of permalinks on all bibliographic entries.
 ## 1.06 2009-11-15-09:30 Make Permalinks for letters R S U and X
 ##      The title of this page is also corrected in the commented prologue.
 ## 1.05 2009-09-02-18:28 Repair [[self: breakage and update the footer

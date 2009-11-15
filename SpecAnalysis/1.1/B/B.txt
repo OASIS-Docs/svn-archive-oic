@@ -1,4 +1,4 @@
-# B.txt 1.07                         UTF-8                     dh:2009-11-15
+# B.txt 1.08                         UTF-8                     dh:2009-11-15
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                       Appendix B: References ANALYSIS
@@ -51,9 +51,6 @@ TODO:
     references, especially the normative ones.
   * There may need to be a companion/shadow bibliography for references
     that surface and are used as part of the analysis.
-  * Provide anchors and permalinks in each of the reference [...] prefixes.
-    Do this systematically through the letters:
-    C D H I J M O P
   * Organize in lists such that we can easily add sublists under the entries
     for links to further analysis, conformance considerations,
     interoperability scenarios, and other information.
@@ -61,6 +58,8 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.08 2009-11-15-10:10 Add Permalinks for Letters C D H I J M O and P
+     completing addition of permalinks for each entry.
 1.07 2009-11-15-09:32 Add Permalinks for Letters R S U and X
 1.06 2009-09-02-19:01 Repair broken [[self: links on 1.1-B-wiki.txt
      Synchronize overlooked 1.1-B-discussion and add to the TODO.
