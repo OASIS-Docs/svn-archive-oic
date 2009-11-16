@@ -1,4 +1,4 @@
-## 1.1-wiki.txt 1.05                 UTF-8                     dh:2009-08-27
+## 1.1-wiki.txt 1.06                 UTF-8                     dh:2009-11-16
 ##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##                  ODF 1.1 SPECIFICATION ANALYSIS OIC WIKI
@@ -21,8 +21,8 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [[self:SpecAnalysis|Specification Analysis]]
-   * '''[[self:SpecAnalysis/1.1|OASIS ODF 1.1 Specification Analysis]]''' (this page)
+ * [[SpecAnalysis|Specification Analysis]]
+   * '''[[SpecAnalysis/1.1|OASIS ODF 1.1 Specification Analysis]]''' (this page)
 
 = OASIS ODF 1.1 Specification Analysis =
 == OASIS Standard Open Document Format for Office Documents (OpenDocument) v1.1, 1 Feb 2007 ==
@@ -38,44 +38,46 @@
 
 === Organization ===
 
- . [[self:/FrontMatter|Front Matter]]
- . [[self:/toc|Table of Contents]]
+ . [[SpecAnalysis/1.1/FrontMatter|Front Matter]]
+ . [[SpecAnalysis/1.1/toc|Table of Contents]]
 
- . [[self:/1|1 Introduction]]
- . [[self:/2|2 Document Structure]]
- . [[self:/3|3 Metadata Elements]]
- . [[self:/4|4 Text Content]]
- . [[self:/5|5 Paragraph Elements Content]]
- . [[self:/6|6 Text Fields]]
- . [[self:/7|7 Text Indices]]
- . [[self:/8|8 Tables]]
- . [[self:/9|9 Graphic Content]]
- . [[self:/10|10 Chart Content]]
- . [[self:/11|11 Form Content]]
- . [[self:/12|12 Common Content]]
- . [[self:/13|13 SMIL Animations]]
- . [[self:/14|14 Styles]]
- . [[self:/15|15 Formatting Properties]]
- . [[self:/16|16 Data Types and Schema Definitions]]
- . [[self:/17|17 Packages]]
+ . [[SpecAnalysis/1.1/1|1 Introduction]]
+ . [[SpecAnalysis/1.1/2|2 Document Structure]]
+ . [[SpecAnalysis/1.1/3|3 Metadata Elements]]
+ . [[SpecAnalysis/1.1/4|4 Text Content]]
+ . [[SpecAnalysis/1.1/5|5 Paragraph Elements Content]]
+ . [[SpecAnalysis/1.1/6|6 Text Fields]]
+ . [[SpecAnalysis/1.1/7|7 Text Indices]]
+ . [[SpecAnalysis/1.1/8|8 Tables]]
+ . [[SpecAnalysis/1.1/9|9 Graphic Content]]
+ . [[SpecAnalysis/1.1/10|10 Chart Content]]
+ . [[SpecAnalysis/1.1/11|11 Form Content]]
+ . [[SpecAnalysis/1.1/12|12 Common Content]]
+ . [[SpecAnalysis/1.1/13|13 SMIL Animations]]
+ . [[SpecAnalysis/1.1/14|14 Styles]]
+ . [[SpecAnalysis/1.1/15|15 Formatting Properties]]
+ . [[SpecAnalysis/1.1/16|16 Data Types and Schema Definitions]]
+ . [[SpecAnalysis/1.1/17|17 Packages]]
  .
    . '''Appendices'''
- . [[self:/A|A. Strict Relax-NG Schema Suffix]]
- . [[self:/B|B. References]]
- . [[self:/C|C. MIME Types and File Name Extensions (Non Normative)]]
- . [[self:/D|D. Core Feature Sets (Non Normative)]]
- . [[self:/E|E. Accessibility Guidelines (Non Normative)]]
- . [[self:/F|F. Bidirectional (BiDi) Scripts, Numeric Digits Presentation and Calendars (Non Normative)]]
- . [[self:/G|G. Changes From Previous Specification Versions (Non Normative)]]
- . [[self:/H|H. Acknowledgments (Non Normative)]]
+ . [[SpecAnalysis/1.1/A|A. Strict Relax-NG Schema Suffix]]
+ . [[SpecAnalysis/1.1/B|B. References]]
+ . [[SpecAnalysis/1.1/C|C. MIME Types and File Name Extensions (Non Normative)]]
+ . [[SpecAnalysis/1.1/D|D. Core Feature Sets (Non Normative)]]
+ . [[SpecAnalysis/1.1/E|E. Accessibility Guidelines (Non Normative)]]
+ . [[SpecAnalysis/1.1/F|F. Bidirectional (BiDi) Scripts, Numeric Digits Presentation and Calendars (Non Normative)]]
+ . [[SpecAnalysis/1.1/G|G. Changes From Previous Specification Versions (Non Normative)]]
+ . [[SpecAnalysis/1.1/H|H. Acknowledgments (Non Normative)]]
 
 
 ----
      . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1.1-wiki.txt|1.1-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/|SpecAnalysis/1.1]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
-       . See also: [[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.06 2009-11-16-09:33 Correct all broken [[self:... entries from the
+##      wiki 1.6 upgrade version.
 ## 1.05 2009-08-27-21:53 Synchronized from the wiki 1.6 upgrade version
 ## 1.04 2009-04-18-14:08 Align with Bare Wiki Template 0.06
 ## 1.03 2009-03-20-09:29 Rename to 1.1-wiki.txt as part of having more
