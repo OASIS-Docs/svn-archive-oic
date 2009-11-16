@@ -1,4 +1,4 @@
-## 1.1-B-wiki.txt 1.07               UTF-8                     dh:2009-11-15
+## 1.1-B-wiki.txt 1.08               UTF-8                     dh:2009-11-16
 ##
 ##                       ODF 1.1 APPENDIX B REFERENCES
 ##                       #############################
@@ -51,7 +51,7 @@
 
  . '''[''''''<<Anchor(rOLE)>>[[#rOLE|OLE]]'''''']''' Kraig Brockschmidt, Inside OLE, Microsoft Press, 1995, ISBN: 1-55615-843-2
 
- . '''[''''''<<Anchor(rOOo)>>[[#rOOo|OOo]]'''''']''' , OpenOffice.org XML File Format 1.0 Technical Reference Manual, http://xml.openoffice.org/xml_specification.pdf, Sun Microsystems, Inc., 2002.
+ . '''[''''''<<Anchor(rOOo)>>[[#rOOo|OOo]]'''''']''' , Open''''''Office.org XML File Format 1.0 Technical Reference Manual, http://xml.openoffice.org/xml_specification.pdf, Sun Microsystems, Inc., 2002.
 
  . '''[''''''<<Anchor(rPNG)>>[[#rPNG|PNG]]'''''']''' Thomas Boutell, PNG (Portable Network Graphics) Specification, http://www.w3.org/TR/REC-png-multi.html, W3C, 1996.
 
@@ -83,11 +83,11 @@
 
  . '''[''''''<<Anchor(rXForms)>>[[#rXForms|XForms]]'''''']''' W3C, XForms, http://www.w3.org/TR/xforms/, W3C, 2004.
 
- . '''[''''''<<Anchor(rXLink)>>[[#rXLink|XLink]]'''''']''' Steve DeRose, Eve Maler, David Orchard, XML Linking Language, http://www.w3c.org/TR/xlink/, W3C, 2001.
+ . '''[''''''<<Anchor(rXLink)>>[[#rXLink|XLink]]'''''']''' Steve De''''''Rose, Eve Maler, David Orchard, XML Linking Language, http://www.w3c.org/TR/xlink/, W3C, 2001.
 
  . '''[''''''<<Anchor(rxml-names)>>[[#rxml-names|xml-names]]'''''']''' Tim Bray, Dave Hollander, Andrew Layman, Namespaces in XML, http://www.w3.org/TR/REC-xml-names/, W3C, 1999.
 
- . '''[''''''<<Anchor(rXML1.0)>>[[#rXML1.0|XML1.0]]'''''']''' Tim Bray, Jean Paoli, C. M. Sperberg-McQueen, Eve Maler, François Yergeau , Extensible Markup Language (XML) 1.0 (Third Edition), http://www.w3.org/TR/2004/REC-xml-20040204, W3C, 2004.
+ . '''[''''''<<Anchor(rXML1.0)>>[[#rXML1.0|XML1.0]]'''''']''' Tim Bray, Jean Paoli, C. M. Sperberg-Mc''''''Queen, Eve Maler, François Yergeau , Extensible Markup Language (XML) 1.0 (Third Edition), http://www.w3.org/TR/2004/REC-xml-20040204, W3C, 2004.
 
  . '''[''''''<<Anchor(rxmlschema-2)>>[[#rxmlschema-2|xmlschema-2]]'''''']''' Paul V. Biron, Ashok Malhotra, XML Schema Part 2: Datatypes Second Edition, http://www.w3.org/TR/2004/REC-xmlschema-2-20041028/, W3C, 2004.
 
@@ -117,6 +117,9 @@ Continue to
        . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+## 1.08 2009-11-16-09:00 Repair all inadvertent wikiWords in the References.
+##      E.g, make OpenOffice into Open''''''Office to avoid wikiWord use.
+##      The other cases are DeRose and McQueen.
 ## 1.07 2009-11-15-10:09 Make Permalinks for letters C D H I J M O and P
 ##      completing the provision of permalinks on all bibliographic entries.
 ## 1.06 2009-11-15-09:30 Make Permalinks for letters R S U and X

@@ -1,4 +1,4 @@
-# B.txt 1.08                         UTF-8                     dh:2009-11-15
+# B.txt 1.10                         UTF-8                     dh:2009-11-16
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                       Appendix B: References ANALYSIS
@@ -42,10 +42,6 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
-  * Make sure that context and continuation links are properly-absolute.
-  * Adjust all of the entries referenced from Chapter 17, Packages, to have
-    anchors and permalinks for easy reference from other pages of the
-    specification
   * Add subordinate material for capture of references themselves and
     analysis that supports the dependency of the ODF specification on those
     references, especially the normative ones.
@@ -54,12 +50,18 @@ TODO:
   * Organize in lists such that we can easily add sublists under the entries
     for links to further analysis, conformance considerations,
     interoperability scenarios, and other information.
-  * Review all entries for suppression of accidental Wiki''''''Words.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.10 2009-11-16-09:14 Correct bad href created in the [REF] entry on the
+     Discussion Page.  Those context references are also verified to be
+     followable directly without provoking a refresh requirement.
+1.09 2009-11-16-09:03 Repair inadvertent wikiWords in the Text.  The context
+     and continuation references are verified to be followable directly with
+     no refresh requirement.
 1.08 2009-11-15-10:10 Add Permalinks for Letters C D H I J M O and P
-     completing addition of permalinks for each entry.
+     completing addition of permalinks for each entry.  This now means that
+     references from all other sections can be made into links.
 1.07 2009-11-15-09:32 Add Permalinks for Letters R S U and X
 1.06 2009-09-02-19:01 Repair broken [[self: links on 1.1-B-wiki.txt
      Synchronize overlooked 1.1-B-discussion and add to the TODO.

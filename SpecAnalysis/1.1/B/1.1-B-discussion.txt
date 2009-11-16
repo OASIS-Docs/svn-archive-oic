@@ -1,4 +1,4 @@
-## 1.1-B-discussion.txt 1.05         UTF-8                     dh:2009-09-02
+## 1.1-B-discussion.txt 1.06         UTF-8                     dh:2009-11-16
 ##
 ##                 DISCUSSION: ODF 1.1 APPENDIX B, REFERENCES
 ##                 ##########################################
@@ -74,7 +74,7 @@ Because brackets are used in the labels for citations, there is a special layout
 
 is the wikiText formatting for this citation entry:
 
-   . '''[''''''<<Anchor(rREF)>>[[#rREF|REF]]'''''']''' von Clueless, H. Citation Permalinks in ODF 1.1 Specification Analysis.  Discussion: ODF 1.1 Appendix B, References.  Available at <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B/Discussion#dB-t1>.
+   . '''[''''''<<Anchor(rREF)>>[[#rREF|REF]]'''''']''' von Clueless, H. Citation Permalinks in ODF 1.1 Specification Analysis.  Discussion: ODF 1.1 Appendix B, References.  Available at <[[http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/B/Discussion#dB-t1]]>.
  .
  * For a citation with label '''[''''''REF'''''']''', an anchor with name "rREF" is established.  The prefix "r" is used to distinguish a reference-citation anchor from other uses of anchors in the Specification Analysis.  The anchor can be used as a fragment identifier (#rREF) in references to the citation from any web pages, including pages of the Specification Analysis in the OIC TC wiki.
  * The label on the citation itself is made into a permalink, '''[''''''[[#rREF|REF]]'''''']'''.  The permalink refers to the citation itself via the anchoring fragment identifier.  Selecting this link while browsing the page having the citation will show the URL required to reference the citation from any other web page link.
@@ -144,6 +144,8 @@ Because, in general, we do not know whether a bookmark to an existing permalink 
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.06 2009-11-16-09:09 Correct an href that improperly includes the trail-
+##      ing ">" of the surrounding bracketing
 ## 1.05 2009-09-02-18:55 Synchronize from the 1.6 upgraded page on the wiki
 ##      Correct the [[self: breakage, update the footer format to the latest
 ##      style, and make further adjustments needed in the text to explain

@@ -1,4 +1,4 @@
-# 1.1.txt 1.15                       UTF-8                     dh:2009-09-02
+# 1.1.txt 1.16                       UTF-8                     dh:2009-11-16
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                            SpecAnalysis/1.1 SUBTREE
@@ -39,7 +39,6 @@ TODO:
   * Review Chapter 2 for cleanups following synchronization
   * Review Chapter 3 for cleanups following synchronization
   * Review Chapter 17 for cleanups following synchronization
-  * Review Appendix B for cleanups following synchronization
   * END EMERGENCY MAINTENANCE
   * Expand with additional parts of the table of contents thar are (to be)
     reflected on the wiki.  Figure out what to do with chapters that have
@@ -65,6 +64,9 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.16 2009-11-16-09:15 Appendix B and its discussion brought complete so that
+     entries can be linked from citations anywhere in other text and over
+     the internet from other material.
 1.15 2009-09-02-19:01 Appendix B cleaned-up following synchronization.  Done
      in this order so that work on behalf of other chapters can proceed.
 1.14 2009-08-31-15:23 Complete Synchronization of 1.1 subfolders
