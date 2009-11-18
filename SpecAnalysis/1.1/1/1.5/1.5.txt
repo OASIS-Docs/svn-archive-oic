@@ -1,4 +1,4 @@
-# 1.5.txt 0.01                       UTF-8                     dh:2009-08-28
+# 1.5.txt 0.02                       UTF-8                     dh:2009-11-17
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
            Section 1.5, Document Processing and Conformance ANALYSIS
@@ -27,13 +27,10 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
- * EMERGENCY MAINTENANCE
- * Repair [[self: links on the updated page
- * Review for other breakage in special features of this page
- * END EMERGENCY MAINTENANCE
  * Find the arrow symbols for connecting the schema bits and being able to
    thread through them.
- * Add the discussion page that is needed here.
+ * Add the discussion page that is needed here.  Move the comments below
+   to appropriate discussion items.
  * Section 1.5-p4 is odd with regard to preservation of meta information and
    the content of styles.
  * Section 1.5-p2 does not make it clear that purifying a document with
@@ -47,6 +44,8 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.02 2009-11-17-20:57 Repair [[self: breakage and review for any other
+     needed adjustments.
 0.01 2009-08-28-17:47 Synchronize content from the 1.6 update on the wiki
 0.00 2009-04-22-18:18 Create initial draft of the section 1.5 material.
 

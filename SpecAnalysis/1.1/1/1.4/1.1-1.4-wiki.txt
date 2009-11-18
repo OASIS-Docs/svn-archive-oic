@@ -1,4 +1,4 @@
-## 1.1-1.4-wiki.txt 0.01             UTF-8                     dh:2009-08-28
+## 1.1-1.4-wiki.txt 0.02             UTF-8                     dh:2009-11-17
 ##
 ##                    ODF 1.1 SECTION 1.4 RELAX-NG SCHEMA
 ##                    ###################################
@@ -20,17 +20,17 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [[self:SpecAnalysis|Specification Analysis]]
-   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
-     * [[self:SpecAnalysis/1.1/1|1 Introduction]]
-       * [[self:SpecAnalysis/1.1/1#a1.1|1.1 Introduction]]
-       * [[self:SpecAnalysis/1.1/1#a1.2|1.2 Notation]]
-       * [[self:SpecAnalysis/1.1/1/1.3|1.3 Namespaces]]
-       * '''[[self:SpecAnalysis/1.1/1/1.4|1.4 Relax-NG Schema]]''' (this page)
-         . ''[[self:/Discussion|Discussion of this Section]]''
-       * [[self:SpecAnalysis/1.1/1/1.5|1.5 Document Processing and Conformance]]
-       * [[self:SpecAnalysis/1.1/1/1.6|1.6 White-Space Processing and EOL Handling]]
-       * [[self:SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]]
+ * [[SpecAnalysis|Specification Analysis]]
+   * [[SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * [[SpecAnalysis/1.1/1|1 Introduction]]
+       * [[SpecAnalysis/1.1/1#a1.1|1.1 Introduction]]
+       * [[SpecAnalysis/1.1/1#a1.2|1.2 Notation]]
+       * [[SpecAnalysis/1.1/1/1.3|1.3 Namespaces]]
+       * '''[[SpecAnalysis/1.1/1/1.4|1.4 Relax-NG Schema]]''' (this page)
+         . ''[[SpecAnalysis/1.1/1/1.4/Discussion|Discussion of this Section]]''
+       * [[SpecAnalysis/1.1/1/1.5|1.5 Document Processing and Conformance]]
+       * [[SpecAnalysis/1.1/1/1.6|1.6 White-Space Processing and EOL Handling]]
+       * [[SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]]
 
 
 
@@ -39,9 +39,9 @@
 
 <<Anchor(a1.4-p1)>>[[#a1.4-p1|¶]] The normative XML Schema for the Open''''''Document format is embedded within this specification. It can be obtained from the specification document by concatenating all schema fragments contained in chapters 1 to 16. All schema fragments have a gray background color and line numbers.
 
-<<Anchor(a1.4-p2)>>[[#a1.4-p2|¶]] The schema language used within this specification is Relax-NG (see [RNG]). The attribute default value feature specified in [RNG-Compat] is used to provide attribute default values.
+<<Anchor(a1.4-p2)>>[[#a1.4-p2|¶]] The schema language used within this specification is Relax-NG (see [''''''[[SpecAnalysis/1.1/B#rRNG|RNG]]'''''']). The attribute default value feature specified in [''''''[[SpecAnalysis/1.1/B#rRNG-Compat|RNG-Compat]]''''''] is used to provide attribute default values.
 
-<<Anchor(a1.4-p3)>>[[#a1.4-p3|¶]] The schema provided in this specification permits arbitrary content within meta information elements and formatting properties elements as described in [[self:SpecAnalysis/1.1/1/1.5|section 1.5]]. [[self:SpecAnalysis/1.1/A|Appendix A]] contains a schema that restricts the content within these elements to the attributes and elements defined in this specification.
+<<Anchor(a1.4-p3)>>[[#a1.4-p3|¶]] The schema provided in this specification permits arbitrary content within meta information elements and formatting properties elements as described in [[SpecAnalysis/1.1/1/1.5|section 1.5]]. [[SpecAnalysis/1.1/A|Appendix A]] contains a schema that restricts the content within these elements to the attributes and elements defined in this specification.
 
 <<Anchor(a1.4-p4)>>[[#a1.4-p4|¶]] ''Prefix for the normative Relax-NG schema:''
 
@@ -92,21 +92,24 @@
 
 ----
 Continue to
- . [[self:SpecAnalysis/1.1/1#a1.1|1.1 Introduction]]
- . [[self:SpecAnalysis/1.1/1#a1.2|1.2 Notation]]
- . [[self:SpecAnalysis/1.1/1/1.3|1.3 Namespaces]]
- . [[self:SpecAnalysis/1.1/1/1.4|1.4 Relax-NG Schema]] (here)
- . '''[[self:SpecAnalysis/1.1/1/1.5|1.5 Document Processing and Conformance]]''' (next)
- . [[self:SpecAnalysis/1.1/1/1.6|1.6 White-Space Processing and EOL Handling]]
- . [[self:SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]]
+ . [[SpecAnalysis/1.1/1#a1.1|1.1 Introduction]]
+ . [[SpecAnalysis/1.1/1#a1.2|1.2 Notation]]
+ . [[SpecAnalysis/1.1/1/1.3|1.3 Namespaces]]
+ . [[SpecAnalysis/1.1/1/1.4|1.4 Relax-NG Schema]] (here)
+ . '''[[SpecAnalysis/1.1/1/1.5|1.5 Document Processing and Conformance]]''' (next)
+ . [[SpecAnalysis/1.1/1/1.6|1.6 White-Space Processing and EOL Handling]]
+ . [[SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]]
 
 
 ----
      . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.4/1.1-1.4-wiki.txt|1.1-1.4-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.4/|SpecAnalysis/1.1/1/1.4/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
-       . See also: [[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.02 2009-11-17-20:45 Repair all wiki 1.6 upgrade breakage
+##      Add hyperlinks in all citations to references.  Review for overall
+##      correctness after the breakage repair.
 ## 0.01 2009-08-28-17:30 Synchronized version after 1.6 upgrading
 ## 0.00 2009-04-19-16:50 Create initial extract of ODF 1.1 Section 1.4.
 ##

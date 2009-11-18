@@ -1,4 +1,4 @@
-# 1.txt 0.07                         UTF-8                     dh:2009-08-28
+# 1.txt 0.10                         UTF-8                     dh:2009-11-17
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                         Chapter 1, Introduction ANALYSIS
@@ -33,28 +33,30 @@ CONTENT
 
               1.5/  Section 1.5 Document Processing and Conformance
 
-              1.6   Section 1.6 White-Space Processing and EOL Handling
+              1.6/  Section 1.6 White-Space Processing and EOL Handling
 
-              1.7   Section 1.7 MIME Types and File Name Extensions
+              1.7/  Section 1.7 MIME Types and File Name Extensions
 
 XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
- * EMERGENCY MAINTENANCE ***************************************************
- * Repair 1.1-1-wiki.txt update breakage
- * Repair 1.1-1.1-wiki.txt update breakage
- * Repair 1.1-1.2-wiki.txt update breakage
- * Repair folder 1.3 update breakage
- * Repair folder 1.4 update breakage
- * Repair folder 1.5 update breakage
- * Repair folder 1.6 update breakage
- * Repair folder 1.7 update breakage
- * END EMERGENCY MAINTENANCE ***********************************************
- * Fill in the reference to the ISO/IEC Procedures in section 1.2
+ * Make Discussion section for this level and consider format changes that
+   are required for a 1.1 edition 2 and 1.2.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.10 2009-11-17-21:20 Complete repairs of 1.6 wiki update breakage.
+     Repair folder 1.3 breakage and make citations hyperlinked
+     Repair folder 1.4 breakage, review, and make citations hyperlinked
+     Repair folder 1.5 breakage and review for any other adjustments
+     Repair folder 1.6 breakage, review, and make citations hyperlinked
+     Repair folder 1.7 breakage, review, and make citations hyperlinked
+0.09 2009-11-17-12:22 Make link in [ISO/IEC Directives] citation.
+0.08 2009-11-17-12:11 Repair 1.6 update breakage in this folder
+     1.1-1-wiki.txt breakage repaired
+     1.1-1.1-wiki.txt breakage repaired (in edit view)
+     1.1-1.2-wiki.txt breakage repaired (in edit view)
 0.07 2009-08-28-17:58 Synchronize more pages of this folder
      1.1-1.1-wiki.txt redirect page synchronized from the site
      1.1-1.2-wiki.txt redirect page synchronized from the site

@@ -1,4 +1,4 @@
-## 1.1-1.7-wiki.txt 0.01             UTF-8                     dh:2009-08-28
+## 1.1-1.7-wiki.txt 0.02             UTF-8                     dh:2009-11-17
 ##
 ##          ODF 1.1 SECTION 1.7 MIME TYPES AND FILE NAME EXTENSIONS
 ##          #######################################################
@@ -20,51 +20,53 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [[self:SpecAnalysis|Specification Analysis]]
-   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
-     * [[self:SpecAnalysis/1.1/1|1 Introduction]]
-       * [[self:SpecAnalysis/1.1/1#a1.1|1.1 Introduction]]
-       * [[self:SpecAnalysis/1.1/1#a1.2|1.2 Notation]]
-       * [[self:SpecAnalysis/1.1/1/1.3|1.3 Namespaces]]
-       * [[self:SpecAnalysis/1.1/1/1.4|1.4 Relax-NG Schema]]
-       * [[self:SpecAnalysis/1.1/1/1.5|1.5 Document Processing and Conformance]]
-       * [[self:SpecAnalysis/1.1/1/1.6|1.6 White-Space Processing and EOL Handling]]
-       * '''[[self:SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]]''' (this page)
-         . ''[[self:/Discussion|Discussion of this Section]]''
+ * [[SpecAnalysis|Specification Analysis]]
+   * [[SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * [[SpecAnalysis/1.1/1|1 Introduction]]
+       * [[SpecAnalysis/1.1/1#a1.1|1.1 Introduction]]
+       * [[SpecAnalysis/1.1/1#a1.2|1.2 Notation]]
+       * [[SpecAnalysis/1.1/1/1.3|1.3 Namespaces]]
+       * [[SpecAnalysis/1.1/1/1.4|1.4 Relax-NG Schema]]
+       * [[SpecAnalysis/1.1/1/1.5|1.5 Document Processing and Conformance]]
+       * [[SpecAnalysis/1.1/1/1.6|1.6 White-Space Processing and EOL Handling]]
+       * '''[[SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]]''' (this page)
+         . ''[[SpecAnalysis/1.1/1/1.7/Discussion|Discussion of this Section]]''
 
 
 
 <<Anchor(a1.7)>>[[#a1.7|§]]
 = 1.7 MIME Types and File Name Extensions =
 
-<<Anchor(a1.7-p1)>>[[#a1.7-p1|¶]] [[self:SpecAnalysis/1.1/C|Appendix C]] contains a list of MIME types and file name extensions to be used for office documents that conform to this specification and that are contained in a package (see [[self:SpecAnalysis/1.1/2/2.1|section 2.1]]). This MIME types and extensions either have been registered following the procedures described in [RFC2048], or a registration is in progress.
+<<Anchor(a1.7-p1)>>[[#a1.7-p1|¶]] [[SpecAnalysis/1.1/C|Appendix C]] contains a list of MIME types and file name extensions to be used for office documents that conform to this specification and that are contained in a package (see [[SpecAnalysis/1.1/2/2.1|section 2.1]]). This MIME types and extensions either have been registered following the procedures described in [''''''[[SpecAnalysis/1.1/B#rRFC2048|RFC2048]]''''''], or a registration is in progress.
 
 <<Anchor(a1.7-p2)>>[[#a1.7-p2|¶]] Office documents that conform to this specification but are not contained in a package '''should''' use the MIME type `text/xml`.
 
-<<Anchor(a1.7-p3)>>[[#a1.7-p3|¶]] Only MIME types and extensions that have been registered according to [RFC2048] '''should''' used for office documents that conform to this specification. The MIME types and extensions listed in appendix C '''should''' be used where appropriate.
+<<Anchor(a1.7-p3)>>[[#a1.7-p3|¶]] Only MIME types and extensions that have been registered according to [''''''[[SpecAnalysis/1.1/B#rRFC2048|RFC2048]]''''''] '''should''' used for office documents that conform to this specification. The MIME types and extensions listed in appendix C '''should''' be used where appropriate.
 
 
 ----
 Continue to
- . [[self:SpecAnalysis/1.1/1#a1.1|1.1 Introduction]]
- . [[self:SpecAnalysis/1.1/1#a1.2|1.2 Notation]]
- . [[self:SpecAnalysis/1.1/1/1.3|1.3 Namespaces]]
- . [[self:SpecAnalysis/1.1/1/1.4|1.4 Relax-NG Schema]]
- . [[self:SpecAnalysis/1.1/1/1.5|1.5 Document Processing and Conformance]]
- . [[self:SpecAnalysis/1.1/1/1.6|1.6 White-Space Processing and EOL Handling]]
- . [[self:SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]] (here)
+ . [[SpecAnalysis/1.1/1#a1.1|1.1 Introduction]]
+ . [[SpecAnalysis/1.1/1#a1.2|1.2 Notation]]
+ . [[SpecAnalysis/1.1/1/1.3|1.3 Namespaces]]
+ . [[SpecAnalysis/1.1/1/1.4|1.4 Relax-NG Schema]]
+ . [[SpecAnalysis/1.1/1/1.5|1.5 Document Processing and Conformance]]
+ . [[SpecAnalysis/1.1/1/1.6|1.6 White-Space Processing and EOL Handling]]
+ . [[SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]] (here)
 
  .
 
- . '''[[self:SpecAnalysis/1.1/2|2 Document Structure]]''' (next)
+ . '''[[SpecAnalysis/1.1/2|2 Document Structure]]''' (next)
 
 
 ----
      . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.7/1.1-1.7-wiki.txt|1.1-1.7-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.7/|SpecAnalysis/1.1/1/1.7/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
-       . See also: [[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.02 2009-11-17-21:17 Repair 1.6 wiki upgrade breakage, review, and
+##      make citations hyperlinks
 ## 0.01 2009-08-28-17:55 Synchronize with 1.6 upgraded content on site
 ## 0.00 2009-04-22-20:09 Create initial extract of ODF 1.1 Section 1.7.
 ##

@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.23              UTF-8                     dh:2009-08-31
+# SpecAnalysis.txt 1.24              UTF-8                     dh:2009-11-16
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                            ODF SPECIFICATION ANALYSIS
@@ -89,6 +89,8 @@ TODO:
     why.  This page should be either diffed with the 1.6 upgraded page or
     it should simply be upgraded by hand.
   * POST EMERGENCY
+  * Review construction subtree and everything not in the 1.1 subtree to
+    make sure no in-wiki links provoke page-refresh requirements.
   * Upgrade the HTML pages of the construction materials to be consistent
     with the upgraded wiki and the relevant procedures
   * Document the breakage and the correction to the mal-upgraded elements.
@@ -150,6 +152,8 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.24 2009-11-16-10:18 Add TODO review to make sure in-Wiki links made as
+     part of 1.6 version upgrade remediation do not provoke refresh dialogs.
 1.23 2009-08-31-15:25 Completed Synchronization Stage of Maintenance
      Synchronized 1.1 subtree with 1.6 upgrades from the wiki.
 1.22 2009-08-29-12:15 Emergency Maintenance Underway

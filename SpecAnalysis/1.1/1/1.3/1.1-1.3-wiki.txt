@@ -1,4 +1,4 @@
-## 1.1-1.3-wiki.txt 0.07             UTF-8                     dh:2009-08-28
+## 1.1-1.3-wiki.txt 0.08             UTF-8                     dh:2009-11-17
 ##
 ##                       ODF 1.1 SECTION 1.3 NAMESPACES
 ##                       ##############################
@@ -20,24 +20,24 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [[self:SpecAnalysis|Specification Analysis]]
-   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
-     * [[self:SpecAnalysis/1.1/1|1 Introduction]]
-       * [[self:SpecAnalysis/1.1/1#a1.1|1.1 Introduction]]
-       * [[self:SpecAnalysis/1.1/1#a1.2|1.2 Notation]]
-       * '''[[self:SpecAnalysis/1.1/1/1.3|1.3 Namespaces]]''' (this page)
-         . ''[[self:/Discussion|Discussion of this Section]]''
-       * [[self:SpecAnalysis/1.1/1/1.4|1.4 Relax-NG Schema]]
-       * [[self:SpecAnalysis/1.1/1/1.5|1.5 Document Processing and Conformance]]
-       * [[self:SpecAnalysis/1.1/1/1.6|1.6 White-Space Processing and EOL Handling]]
-       * [[self:SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]]
+ * [[SpecAnalysis|Specification Analysis]]
+   * [[SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * [[SpecAnalysis/1.1/1|1 Introduction]]
+       * [[SpecAnalysis/1.1/1#a1.1|1.1 Introduction]]
+       * [[SpecAnalysis/1.1/1#a1.2|1.2 Notation]]
+       * '''[[SpecAnalysis/1.1/1/1.3|1.3 Namespaces]]''' (this page)
+         . ''[[SpecAnalysis/1.1/1/1.3/Discussion|Discussion of this Section]]''
+       * [[SpecAnalysis/1.1/1/1.4|1.4 Relax-NG Schema]]
+       * [[SpecAnalysis/1.1/1/1.5|1.5 Document Processing and Conformance]]
+       * [[SpecAnalysis/1.1/1/1.6|1.6 White-Space Processing and EOL Handling]]
+       * [[SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]]
 
 
 
 <<Anchor(a1.3)>>[[#a1.3|§]]
 = 1.3 Namespaces =
 
-<<Anchor(a1.3-p1)>>[[#a1.3-p1|¶]] Table 1 lists the namespaces that are defined by the Open''''''Document format and their default prefixes. For more information about XML namespaces, please refer to the Namespaces in XML specification [xml-names].
+<<Anchor(a1.3-p1)>>[[#a1.3-p1|¶]] Table 1 lists the namespaces that are defined by the Open''''''Document format and their default prefixes. For more information about XML namespaces, please refer to the Namespaces in XML specification [''''''[[SpecAnalysis/1.1/B#rxml-names|xml-names]]''''''].
 
  . <<Anchor(a1.3-t1)>>[[#a1.3-t1|¶]] ''Table 1: XML Namespaces defined by the Open''''''Document schema''
 ||<tablestyle="width:100%" style="border-width:0">||<:>'''''Prefix'''''||<:>'''''Description'''''||<:>'''''Namespace'''''||
@@ -61,38 +61,40 @@
 
  . <<Anchor(a1.3-t2)>>[[#a1.3-t2|¶]] ''Table 2: XML Namespaces defined by the  Open''''''Document schema that include elements and attributes that are compatible to elements and attributes of other standards.''
 ||<tablestyle="width:100%" style="border-width:0">||<:>'''''Prefix'''''||<:>'''''Description'''''||<:>'''''Namespace'''''||
-||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a1.3-t2r1)>>'''[[#a1.3-t2r1|·]]'''||<^>fo||<^>For attributes that are compatible to attributes defined in [XSL].||<^>urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0||
-||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a1.3-t2r2)>>'''[[#a1.3-t2r2|·]]'''||<^>svg||<^>For elements and attributes that are compatible to elements or attributes defined in [SVG].||<^>urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0||
-||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a1.3-t2r3)>>'''[[#a1.3-t2r3|·]]'''||<^>smil||<^>For attributes that are compatible to attributes defined in [SMIL20].||<^>urn:oasis:names:tc:opendocument:xmlns:smil-compatible:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a1.3-t2r1)>>'''[[#a1.3-t2r1|·]]'''||<^>fo||<^>For attributes that are compatible to attributes defined in [''''''[[SpecAnalysis/1.1/B#rXSL|XSL]]''''''].||<^>urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a1.3-t2r2)>>'''[[#a1.3-t2r2|·]]'''||<^>svg||<^>For elements and attributes that are compatible to elements or attributes defined in [''''''[[SpecAnalysis/1.1/B#rSVG|SVG]]''''''].||<^>urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0||
+||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a1.3-t2r3)>>'''[[#a1.3-t2r3|·]]'''||<^>smil||<^>For attributes that are compatible to attributes defined in [''''''[[SpecAnalysis/1.1/B#rSMIL20|SMIL20]]''''''].||<^>urn:oasis:names:tc:opendocument:xmlns:smil-compatible:1.0||
 
 <<Anchor(a1.3-p3)>>[[#a1.3-p3|¶]] Table 3 lists the namespaces that are imported into the Open''''''Document format and their default prefixes.
 
  . <<Anchor(a1.3-t3)>>[[#a1.3-t3|¶]] ''Table 3: XML Namespaces used by the  Open''''''Document schema''
 ||<tablestyle="width:100%" style="border-width:0"> ||<:>'''''Prefix'''''||<:>'''''Description'''''||<:>'''''Namespace'''''||
-||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a1.3-t3r1)>>'''[[#a1.3-t3r1|·]]'''||<^>dc||<^>The Dublin Core Namespace (see [DCMI]).||<^>ht''''''tp://purl.org/dc/elements/1.1/||
-||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a1.3-t3r2)>>'''[[#a1.3-t3r2|·]]'''||<^>xlink||<^>The XLink namespace (see [XLink]).||<^>ht''''''tp://www.w3.org/1999/xlink||
-||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a1.3-t3r3)>>'''[[#a1.3-t3r3|·]]'''||<^>math||<^>MathML Namespace (see [MathML])||<^>ht''''''tp://www.w3.org/1998/Math/MathML||
-||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a1.3-t3r4)>>'''[[#a1.3-t3r4|·]]'''||<^>xforms||<^>The XForms namespace (see [XForms]).||<^>ht''''''tp://www.w3.org/2002/xforms||
+||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a1.3-t3r1)>>'''[[#a1.3-t3r1|·]]'''||<^>dc||<^>The Dublin Core Namespace (see [''''''[[SpecAnalysis/1.1/B#rDCMI|DCMI]]'''''']).||<^>ht''''''tp://purl.org/dc/elements/1.1/||
+||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a1.3-t3r2)>>'''[[#a1.3-t3r2|·]]'''||<^>xlink||<^>The XLink namespace (see [''''''[[SpecAnalysis/1.1/B#rXLink|XLink]]'''''']).||<^>ht''''''tp://www.w3.org/1999/xlink||
+||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a1.3-t3r3)>>'''[[#a1.3-t3r3|·]]'''||<^>math||<^>MathML Namespace (see [''''''[[SpecAnalysis/1.1/B#rMathML|MathML]]''''''])||<^>ht''''''tp://www.w3.org/1998/Math/MathML||
+||<style="border-width:0;text-align:right;vertical-align:top"><<Anchor(a1.3-t3r4)>>'''[[#a1.3-t3r4|·]]'''||<^>xforms||<^>The XForms namespace (see [''''''[[SpecAnalysis/1.1/B#rXForms|XForms]]'''''']).||<^>ht''''''tp://www.w3.org/2002/xforms||
 
 
 
 ----
 Continue to
- . [[self:SpecAnalysis/1.1/1#a1.1|1.1 Introduction]]
- . [[self:SpecAnalysis/1.1/1#a1.2|1.2 Notation]]
- . [[self:SpecAnalysis/1.1/1/1.3|1.3 Namespaces]] (here)
- . '''[[self:SpecAnalysis/1.1/1/1.4|1.4 Relax-NG Schema]]''' (next)
- . [[self:SpecAnalysis/1.1/1/1.5|1.5 Document Processing and Conformance]]
- . [[self:SpecAnalysis/1.1/1/1.6|1.6 White-Space Processing and EOL Handling]]
- . [[self:SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]]
+ . [[SpecAnalysis/1.1/1#a1.1|1.1 Introduction]]
+ . [[SpecAnalysis/1.1/1#a1.2|1.2 Notation]]
+ . [[SpecAnalysis/1.1/1/1.3|1.3 Namespaces]] (here)
+ . '''[[SpecAnalysis/1.1/1/1.4|1.4 Relax-NG Schema]]''' (next)
+ . [[SpecAnalysis/1.1/1/1.5|1.5 Document Processing and Conformance]]
+ . [[SpecAnalysis/1.1/1/1.6|1.6 White-Space Processing and EOL Handling]]
+ . [[SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]]
 
 
 ----
      . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.3/1.1-1.3-wiki.txt|1.1-1.3-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/1/1.3/|SpecAnalysis/1.1/1/1.3/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
-       . See also: [[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.08 2009-11-17-13:00 Repair breakage from 1.6 wiki upgrade and review
+##      Add hypertext links into all of the citations
 ## 0.07 2009-08-26-17:24 Synchronize with wiki 1.6 upgrading of content page
 ## 0.06 2009-04-19-20:48 Change Table 1 to use the new permalink layout,
 ##      completing introduction of the new format.

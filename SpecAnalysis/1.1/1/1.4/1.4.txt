@@ -1,4 +1,4 @@
-# 1.4.txt 0.01                       UTF-8                     dh:2009-08-28
+# 1.4.txt 0.02                       UTF-8                     dh:2009-11-17
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                      Section 1.4, Relax-NG Schema ANALYSIS
@@ -26,11 +26,6 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
- * EMERGENCY MAINTENANCE
- * Repair all [[self: links on the page
- * Review for other changes in the schema fragments, etc.
- * END EMERGENCY MAINTENANCE
- * Link to [RNG] and [RNG-Compat] in the Bibliographic References.
  * Add a note that says the format is different, after the first paragraph.
  * Verify the namespaces shown in the <grammar>
  * Check the namespace declarations against section 1.3 and, in the
@@ -42,6 +37,9 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.02 2009-11-17-20:49 Repair all breakage and link up properly
+     Repair all [[self: links on the page.  Review for other changes.
+     Link to [RNG] and [RNG-Compat] in the Bibliographic References.
 0.01 2009-08-28-17:31 Synchronize page with the 1.6 upgraded one
 0.00 2009-04-22-18:04 Create initial draft of the section 1.4 material.
 

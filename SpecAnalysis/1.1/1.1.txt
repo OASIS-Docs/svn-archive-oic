@@ -1,4 +1,4 @@
-# 1.1.txt 1.17                       UTF-8                     dh:2009-11-16
+# 1.1.txt 1.18                       UTF-8                     dh:2009-11-17
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                            SpecAnalysis/1.1 SUBTREE
@@ -20,7 +20,7 @@ This tree is located at
      1.1-wiki.txt  a copy of the wiki page for off-line editing and
                    development.  See the SpecAnalysis level for guidance.
 
-               1/  Chatper 1, Introduction
+               1/  Chapter 1, Introduction
                2/  Chapter 2, Document Structure
                3/  Chapter 3, Metadata Elements
 
@@ -34,7 +34,6 @@ XXX: When making off-line edits to the wiki content via this structure, be
 
 TODO:
   * EMERGENCY MAINTENANCE
-  * Review Chapter 1 for cleanups following synchronization
   * Review Chapter 2 for cleanups following synchronization
   * Review Chapter 3 for cleanups following synchronization
   * Review Chapter 17 for cleanups following synchronization
@@ -63,6 +62,8 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.18 2009-11-17-21:23 Chapter 1 breakage repaired, citations hyperlinked,
+     and other review for possible breakage completed.
 1.17 2009-11-16-09:38 The top-level ODF 1.1 Organization page is updated to
      1.06 with all [[self:... links broken by the wiki 1.6 upgraded to be
      correct wiki-relative references instead.
