@@ -1,4 +1,4 @@
-# 2.1.txt 0.03                       UTF-8                     dh:2009-08-29
+# 2.1.txt 0.04                       UTF-8                     dh:2009-11-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                       Section 2.1 Document Roots ANALYSIS
@@ -30,16 +30,17 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
- * EMERGENCY MAINTENANCE
- * Repair 2.1.1 folder
- * Repair 2.1.2 folder
- * Repair all [[self: broken upgrades on this page
- * Review for repair of other special content on this page
- * EMERGENCY MAINTENANCE END
  * Add Discussion Page for this material
+ * Stitch Schema into previous, subordinate, and following threads for it
+ * Consider linking Root element entries in the table to their schema
+   expansions
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.04 2009-11-20-10:03 Correct 1.6 wiki update breakage
+     Repair and review the section 2.1 page
+     Repair 2.1.1 subfolder
+     Repair 2.1.2 subfolder
 0.03 2009-08-29-11:12 Synchronize content from the 1.6 upgraded wiki
      Section 2.1 content page synchronized
      Section 2.1.1 folder synchronized

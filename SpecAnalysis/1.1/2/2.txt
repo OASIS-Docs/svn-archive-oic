@@ -1,4 +1,4 @@
-# 2.txt 0.03                         UTF-8                     dh:2009-08-28
+# 2.txt 0.05                         UTF-8                     dh:2009-11-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                      Chapter 2, Document Structure ANALYSIS
@@ -31,16 +31,23 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
- * EMERGENCY MAINTENANCE **************************************************
- * Repair [[self: update errors in the content for this page
- * Repair any other defects in special content of this page
- * Repair Section 2.1
- * Repair Section 2.2
- * END EMERGENCY MAINTENANCE **********************************************
  * Link the schema fragments together from Section 1 through here.
+ * Add 2.3 Body Element and Document Types
+ * Have the Appendix on MIME Types available for reference
+ * Add 2.4 Applictaion Settings
+ * Add 2.5 Scripts
+ * Add 2.6 Font Face Declarations
+ * Add 2.7 Styles
+ * Add 2.8 Page Styles and Layout
+ * Add discussion page for this Chapter Level
+ * Get the Schema blocking and threading approach from Section 17 and
+   follow it (ideally documented in the construction section).
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.04 2009-11-10-10:38 Repair 1.6 upgrade breakage and related defects
+     Review for any other defects on the Chapter 2 page.
+     Repair Section 2.1 and Section 2.2 with review other issues
 0.04 2009-08-29-11:34 Complete Synchronization with 1.6 wiki upgrades
      Section 2.1 folder synchronized
      Section 2.2 folder synchronized

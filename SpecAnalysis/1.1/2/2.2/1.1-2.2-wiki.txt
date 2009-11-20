@@ -1,4 +1,4 @@
-## 1.1-2.2-wiki.txt 0.01             UTF-8                     dh:2009-08-29
+## 1.1-2.2-wiki.txt 0.02             UTF-8                     dh:2009-11-20
 ##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##                   ODF 1.1 SECTION 2.2 DOCUMENT METADATA
@@ -21,21 +21,21 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [[self:SpecAnalysis|Specification Analysis]]
-   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
-     * [[self:SpecAnalysis/1.1/2|2 Document Structure]]
+ * [[SpecAnalysis|Specification Analysis]]
+   * [[SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * [[SpecAnalysis/1.1/2|2 Document Structure]]
 
-       * [[self:SpecAnalysis/1.1/2/2.1|2.1 Document Roots]]
-       * '''[[self:SpecAnalysis/1.1/2/2.2|2.2 Document Metadata]]''' (this page)
-         . ''[[self:/Discussion|Discussion of this Section]]''
+       * [[SpecAnalysis/1.1/2/2.1|2.1 Document Roots]]
+       * '''[[SpecAnalysis/1.1/2/2.2|2.2 Document Metadata]]''' (this page)
+         . ''[[SpecAnalysis/1.1/2/2.2/Discussion|Discussion of this Section]]''
          * '''[[#a2.2.1|2.2.1 Pre-Defined vs. Custom Metadata]]''' (this page)
          * '''[[#a2.2.2|2.2.2 Sample Metadata]]''' (this page)
-       * [[self:SpecAnalysis/1.1/2/2.3|2.3 Body Element and Document Types]]
-       * [[self:SpecAnalysis/1.1/2/2.4|2.4 Application Settings]]
-       * [[self:SpecAnalysis/1.1/2/2.5|2.5 Scripts]]
-       * [[self:SpecAnalysis/1.1/2/2.6|2.6 Font Face Declarations]]
-       * [[self:SpecAnalysis/1.1/2/2.7|2.7 Styles]]
-       * [[self:SpecAnalysis/1.1/2/2.8|2.8 Page Styles and Layout]]
+       * [[SpecAnalysis/1.1/2/2.3|2.3 Body Element and Document Types]]
+       * [[SpecAnalysis/1.1/2/2.4|2.4 Application Settings]]
+       * [[SpecAnalysis/1.1/2/2.5|2.5 Scripts]]
+       * [[SpecAnalysis/1.1/2/2.6|2.6 Font Face Declarations]]
+       * [[SpecAnalysis/1.1/2/2.7|2.7 Styles]]
+       * [[SpecAnalysis/1.1/2/2.8|2.8 Page Styles and Layout]]
 
 
 <<Anchor(a2.2)>>[[#a2.2|§]]
@@ -110,22 +110,23 @@
 
 ----
 Continue to
- . [[self:SpecAnalysis/1.1/2/2.1|2.1 Document Roots]]
- . [[self:SpecAnalysis/1.1/2/2.2|2.2 Document Metadata]] (here)
- . '''[[self:SpecAnalysis/1.1/2/2.3|2.3 Body Element and Document Types]]''' (next)
- . [[self:SpecAnalysis/1.1/2/2.4|2.4 Application Settings]]
- . [[self:SpecAnalysis/1.1/2/2.5|2.5 Scripts]]
- . [[self:SpecAnalysis/1.1/2/2.6|2.6 Font Face Declarations]]
- . [[self:SpecAnalysis/1.1/2/2.7|2.7 Styles]]
- . [[self:SpecAnalysis/1.1/2/2.8|2.8 Page Styles and Layout]]
+ . [[SpecAnalysis/1.1/2/2.1|2.1 Document Roots]]
+ . [[SpecAnalysis/1.1/2/2.2|2.2 Document Metadata]] (here)
+ . '''[[SpecAnalysis/1.1/2/2.3|2.3 Body Element and Document Types]]''' (next)
+ . [[SpecAnalysis/1.1/2/2.4|2.4 Application Settings]]
+ . [[SpecAnalysis/1.1/2/2.5|2.5 Scripts]]
+ . [[SpecAnalysis/1.1/2/2.6|2.6 Font Face Declarations]]
+ . [[SpecAnalysis/1.1/2/2.7|2.7 Styles]]
+ . [[SpecAnalysis/1.1/2/2.8|2.8 Page Styles and Layout]]
 
 
 ----
      . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/1.1-2.2-wiki.txt|1.1-2.2-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/2/2.2/|SpecAnalysis/1.1/2/2.2/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
-       . See also: [[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 0.02 2009-11-20-10:09 Repair 1.6 wiki upgrade breakage and review more
 ## 0.01 2009-08-29-11:28 Synchronize with 1.6 updated content on the wiki
 ## 0.00 2009-04-23-18:37 Create Initial Draft for Section 2.2 for connection
 ##      with the Metadata Chapter.

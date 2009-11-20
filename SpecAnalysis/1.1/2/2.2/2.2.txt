@@ -1,4 +1,4 @@
-# 2.2.txt 0.03                       UTF-8                     dh:2009-08-29
+# 2.2.txt 0.04                       UTF-8                     dh:2009-11-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                      Section 2.2 Document Metadata ANALYSIS
@@ -30,16 +30,18 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
- * EMERGENCY MAINTENANCE
- * Repair 2.2.1 [[self: broken upgrades
- * Repair 2.2.2 [[self: broken upgrades
- * Repair [[self: broken upgrades on 2.2 page content
- * Review 2.2 page content for any other broken upgrades of used features
- * END EMERGENCY MAINTENANCE
  * Add Discussion Page for this material
+ * Thread the schema blocks in this material
+ * Fix indenting in the Sample metadata <meta:template>,
+   <meta:auto-reload> and <meta:user-defined>
+ * Discuss use of QName extension mechanism and limiting to NCNames for
+   enumerative values.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.04 2009-11-20-10:37 Repair 1.6 wiki update breakage and review further
+     Also repair the 2.2.1 redirect page (edit view) breakage
+     and the 2.2.2 redirect page (edit view) breakage
 0.03 2009-08-29-11:33 Synchronize with the 1.6 upgrades from the wiki
      Synchronized the 2.2 content page
      Synchronized the 2.2.1 redirect page

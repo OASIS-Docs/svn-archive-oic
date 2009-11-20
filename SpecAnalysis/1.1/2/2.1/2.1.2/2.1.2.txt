@@ -1,4 +1,4 @@
-# 2.1.2.txt 0.01                     UTF-8                     dh:2009-08-29
+# 2.1.2.txt 0.02                     UTF-8                     dh:2009-11-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
            Section 2.1.2  Document Root Element Attributes ANALYSIS
@@ -28,16 +28,13 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
- * EMERGENCY MAINTENANCE
- * Repair all [[self: damaged upgrades on this page
- * Review for repair of any special usage that failed upgrade
- * EMERGENCY MAINTENANCE
  * Add Discussion Page for this material
  * Determine how to thread the various schema refs, elements, and attributes
    in a way where the schema can be navigated in a comprehensive way.
  * Also figure out how to thread to those refs that correspond to types
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.02 2009-11-20-10:00 Repair 1.6 wiki upgrade breakage and review for more
 0.01 2009-08-29-11:11 Synchronize content with 1.6 upgrades on the wiki
 0.00 2009-04-24-17:02 Create initial draft for section 2.1.2 extraction.
 
