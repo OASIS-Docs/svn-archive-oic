@@ -1,4 +1,4 @@
-# 3.txt 0.02                         UTF-8                     dh:2009-08-29
+# 3.txt 0.03                         UTF-8                     dh:2009-11-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                      Chapter 3, Metadata Elements ANALYSIS
@@ -33,19 +33,18 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
-  * EMERGENCY MAINTENANCE
-  * Repair breaking upgrade changes in the 3.1 folder
-  * Repair broken [[self: upgrades in the Chapter 3 content page
-  * Review the Chapter 3 content page for any additional repairs required
-  * END EMERGENCY MAINTENANCE
   * Add Discussion for the overall conditions on the Metadata element,
     tied back to the optionality of meta.xml, the omission of <office:meta>
     and the general rules around elements therein.
+  * Fixe reference to Dublin Core Metadata Initiative to not have the
+    reference in-line
   * Add section 3.2
   * Add section 3.3
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.03 2009-11-20-11:26 Repair 1.6 wiki breakage with review for other issues.
+     Repair the section 3.1 sub-folder.
 0.02 2009-08-29-12:04 Conduct Emergency Synchronization with 1.6 upgrades
      Synchronized Chapter 3 content page with 1.6 upgrader results on wiki
      Synchronized 3.1 folder

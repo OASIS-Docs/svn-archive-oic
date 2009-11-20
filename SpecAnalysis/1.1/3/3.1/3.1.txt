@@ -1,4 +1,4 @@
-# 3.1.txt 0.02                       UTF-8                     dh:2009-08-29
+# 3.1.txt 0.03                       UTF-8                     dh:2009-11-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                    Section 3.1 Pre-Defined Metadata Elements
@@ -29,10 +29,6 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
- * EMERGENCY MAINTENANCE
- * Repair 3.1.1 content
- * Repair broken [[self: upgrades on the redirect page
- * END EMERGENCY MAINTENANCE
  * Add section 3.1.2 Title
  * Add section 3.1.3 Description
  * Add section 3.1.4 Subject
@@ -55,7 +51,10 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-0.02 2009-08-29-12:03 Initiate Synchronizatin for Emergency Maintenance
+0.03 2009-11-20-11:25 Repair 1.6 wiki upgrade breakage and review for more
+     Repair the redirect (edit view) for section 3.1.
+     Repair the section 3.1.1 content and add citation hyperlink
+0.02 2009-08-29-12:03 Initiate Synchronization for Emergency Maintenance
      Synchronized 3.1 redirect with the 1.6 upgraded content on the wiki
      Synchronized 3.1.1 folder
 0.01 2009-04-26-13:38 Addition of folder for section 3.1.1 analysis.

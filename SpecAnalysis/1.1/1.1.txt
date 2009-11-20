@@ -1,4 +1,4 @@
-# 1.1.txt 1.19                       UTF-8                     dh:2009-11-20
+# 1.1.txt 1.20                       UTF-8                     dh:2009-11-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                            SpecAnalysis/1.1 SUBTREE
@@ -34,7 +34,6 @@ XXX: When making off-line edits to the wiki content via this structure, be
 
 TODO:
   * EMERGENCY MAINTENANCE
-  * Review Chapter 3 for cleanups following synchronization
   * Review Chapter 17 for cleanups following synchronization
   * END EMERGENCY MAINTENANCE
   * Expand with additional parts of the table of contents thar are (to be)
@@ -61,6 +60,7 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.20 2009-11-29-11:27 Chapter 3 breakage repaired along with quick review
 1.19 2009-11-20-10:39 Chapter 2 breakage repaired along with quick review
      for any additional issues.
 1.18 2009-11-17-21:23 Chapter 1 breakage repaired, citations hyperlinked,

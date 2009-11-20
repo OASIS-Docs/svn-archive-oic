@@ -1,4 +1,4 @@
-# 3.1.1.txt 0.01                     UTF-8                     dh:2009-08-29
+# 3.1.1.txt 0.02                     UTF-8                     dh:2009-11-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                             Section 3.1.1 Generator
@@ -24,10 +24,6 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
- * EMERGENCY MAINTENANCE
- * Repair broken [[self: upgrades in the 3.1.1 content
- * Review and repair any other failed-upgrade cases in 3.1.1 content
- * END EMERGENCY MAINTENANCE
  * Add Discussion for this section
  * Report experience of inspections for this element
  * Report requirement of the HTTP definition that is appealed to here.
@@ -36,14 +32,16 @@ TODO:
  * Consider its strong advisability so that there can be agreement on
    workarounds, and advisories on workarounds for deviations encountered
    with an identified implementation.
- * Add [RFC2616] Fragment ID and entry in the References (Appendix B).  Find
-   the precise passage in section 14.43 and the other portions that impact
-   this particular string.
+ * Find the precise passage in section 14.43 and the other portions that
+   impact this particular attribute-value format.
  * Time to do something about string types or at least connect to the
    definitions of types.
+ * Link schema threads through here.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.02 2009-11-20-11:24 Repair 1.6 wiki update breakage and review for other
+     issues.  Introduce a hyperlink in the [RFC2616] citation.
 0.01 2009-08-29-12:01 Initiate Emergency Maintenance
      Synchronized 3.1.1 content with 1.6 upgraded content on the wiki
 0.00 2009-04-26-13:36 Create initial draft materials
