@@ -1,4 +1,4 @@
-# 17.7.3.txt 1.04                    UTF-8                     dh:2009-08-31
+# 17.7.3.txt 1.05                    UTF-8                     dh:2009-11-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                     17.7.3 File Item MANIFEST ANALYSIS
@@ -38,6 +38,9 @@ TODO:
      supposedly-mandatory material.  Also, OO.o does something else to
      avoid this being the same in every file entry.  This is underspecified.
      (Note this on the Encryption Data level, where this actually belongs.)
+   * NOTE PLEASE: It is not the password that is digested, it is the
+     compressed but unencrypted original file.  That is an exposure too, but
+     now we know how and why they vary.
    * Call-out the bogus IANA in-line reference.
    * The Media Type text/xml has a default USASCII encoding unless another
      one is indicated explicitly in the XML prolog.  We need to test for
@@ -45,6 +48,7 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.05 2009-11-20-19:32 Repair 1.6 wiki update breakage and review
 1.04 2009-08-31-15:00 Begin Emergency Maintenance after 1.6 upgrade
      Added TODO Items.
      Synchronized 1.1-17.7.3-wiki.txt with 1.6 upgraded wiki content.

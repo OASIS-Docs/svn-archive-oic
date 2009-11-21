@@ -1,4 +1,4 @@
-# 17.txt 1.38                        UTF-8                     dh:2009-09-21
+# 17.txt 1.39                        UTF-8                     dh:2009-11-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                        Chapter 17, Packages ANALYSIS
@@ -59,15 +59,6 @@ XXX: Construction and Editing Notes (UPDATE AND MOVE TO APPROPRIATE PLACE)
 
 
 TODO:
-  * EMERGENCY MAINTENANCE *************************************************
-  * Review and Repair folder 17.1
-  * Review and Repair folder 17.2
-  * Review and Repair folder 17.3
-  * Review and Repair folder 17.4
-  * Review and Repair folder 17.5
-  * Review and Repair folder 17.6
-  * Review and Repair folder 17.7
-  * END EMERGENCY MAINTENANCE **********************************************
   * Discuss the problem of redirects and the selective combination of
     material on the same wiki page to avoid excessive fragmentation of the
     treatment.
@@ -109,11 +100,19 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.39 2009-11-20-21:38 Continue Repair of 1.6 wiki upgrade breakage
+     Confirmed 17.1 repairs are complete
+     Repaired 17.2 breakage and introduced now-standard page footer
+     Repaired 17.3 breakage and introduced now-standard page footer
+     Repaired 17.4 breakage and introduced now-standard page footer
+     Repaired 17.5 breakage and page footer, other review changes
+     Repaired 17.6 breakage and page footer
+     Review and Repair folder 17.7
 1.38 2009-09-21-22:43 Perform Corrections of 1.6 upgrade breakage
      Repaired 1.1-17-wiki.txt broken [[schema: updates.
      Repaired 1.1-17-discussion.txt broken [[schema: updates.
      Reviewed and repaired any other Chapter 17 content and discussion
-     breakage (current page-footer style
+     breakage (top level to current page-footer style)
 1.37 2009-08-31-15:22 Completed Synchronization with 1.6 upgrades on wiki
      Synchronized 17.5 folder with 1.6 upgraded content on the wiki.
      Synchronized 17.6 folder with 1.6 upgrade changes on the wiki.

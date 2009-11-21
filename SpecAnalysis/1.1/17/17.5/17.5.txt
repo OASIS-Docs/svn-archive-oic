@@ -1,4 +1,4 @@
-# 17.5.txt 1.03                      UTF-8                     dh:2009-08-31
+# 17.5.txt 1.04                      UTF-8                     dh:2009-11-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                      17.5 Usage of IRIs Within Packages
@@ -26,11 +26,6 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
-   * EMERGENCY MAINTENANCE ***********************************************
-   * Synchronize 1.1-17.5-wiki.txt from 1.6 upgraded wiki content
-   * Repair broken [[self: links from the 1.6 upgrade
-   * Review and repair any other breakage from the 1.6 upgrade
-   * END EMERGENCY MAINTENANCE
    * Add a discussion.txt page on the model used for 17.2.  Tie it to the
      wiki page.
    * Add an errata.txt page to account for the Errata and Defects against
@@ -38,11 +33,13 @@ TODO:
    * For analysis, tie this into the discussion of what the RFC requires,
      especially with regard to media-dependent mapping of IRIs and how that
      goes against the "full-path" interpretation of Zip content item names.
-   * Hook up the [RFC3987] reference.
    * Tie to the defect reports and discussion of this section at the ODF TC
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.04 2009-11-20-16:56 Repair 1.6 wiki update breakage, make [RFC3987] hyper-
+     link, and provide correct page bottom style and content.  Adjust the
+     "http:" occurrence so the wiki does not make a hyperlink of it.
 1.03 2009-08-31-14:11 Begin Emergency Repairs
      Add TODOs for emergency maintenance.
      Synchronized 1.1-17.5-wiki.txt from 1.6 upgraded content on the wiki.

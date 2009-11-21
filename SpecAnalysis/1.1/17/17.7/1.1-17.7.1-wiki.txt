@@ -1,5 +1,5 @@
 #REDIRECT SpecAnalysis/1.1/17/17.7
-## 1.1-17.1.1-wiki.txt 0.02          UTF-8                     dh:2009-08-31
+## 1.1-17.1.1-wiki.txt 0.03          UTF-8                     dh:2009-11-20
 ##--|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 ##
 ##                   REDIRECTION OF 17.7.1 Relax-NG Schema
@@ -24,10 +24,10 @@
 
 ----
      . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/1.1-17.7.1-wiki.txt|1.1-17.7.1-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/|SpecAnalysis/1.1/17/17.7/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
-       . See also: [[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-##
+## 0.03 2009-11-20-17:56 Repair 1.6 wiki update breakage (edit view)
 ## 0.02 2009-08-31-14:34 Synchronize with 1.6 updated content on the wiki
 ## 0.01 2009-05-02-15:10 Correct name of this file in the initial line.
 ## 0.00 2009-04-28-09:55 Redirect 17.7.1 Relax-NG Schema to Section 17.7

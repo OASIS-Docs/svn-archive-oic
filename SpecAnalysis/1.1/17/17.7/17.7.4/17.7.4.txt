@@ -1,4 +1,4 @@
-# 17.7.4.txt 1.04                    UTF-8                     dh:2009-08-31
+# 17.7.4.txt 1.05                    UTF-8                     dh:2009-11-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                      SpecAnalysis/1.1-17.7.4 ENCRYPTION
@@ -28,10 +28,6 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
-   * EMERGENCY MAINTENANCE
-   * Repair broken [[self: links from the 1.6 upgrading
-   * Review and repair any other breakage from the 1.6 upgrading
-   * END EMERGENCY MAINTENANCE
    * Add a discussion.txt page on the model used for 17.2.  Tie it to the
      wiki page.
    * In the analysis, find the missing information that explains how the
@@ -71,7 +67,6 @@ TODO:
      encrypted by the other.
    * The mojo level of underspecification and undefined methodology and
      terms in these subsections is awesome.
-   * Hook up the [RFC2045] reference in 17.7.4.
    * Architecturally, the manifest:size attribute should be in 17.7.4 as
      part of `<mainfest:encryption-data>`, since it is required for this
      element and it is irrelevant when this element is not present.
@@ -97,14 +92,14 @@ TODO:
      much about this being a symmetric key technique involving an
      user-provided password (the known key) that is used to make the key
      that the encryption process uses for encryption and decryption.
-   * Hook up a reference to [RFC2898].
-   * Hook up a reference to [RFC2045] in the [#a17.7.6.2 17.7.6 Salt]
-     explanation.
    * I think the links to the first section should be a link to the whole
      page, not to just the section entry.  There is too much lost context.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.05 2009-11-20-21:15 Repair 1.6 wiki update breakage and other defects
+     Elements skipped by the upgrader are upgraded manually.
+     Hyperlinks are incorporated in citations.
 1.04 2009-08-31-15:09 Begin emergency repair of 1.6 upgrader breakage
      Added TODO items.
      Synchronized 1.1-17.7.4-wiki.txt with 1.6 upgraded changes on the wiki.

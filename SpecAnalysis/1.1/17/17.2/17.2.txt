@@ -1,4 +1,4 @@
-# 17.2.txt 1.14                      UTF-8                     dh:2009-08-30
+# 17.2.txt 1.15                      UTF-8                     dh:2009-11-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                      17.2 Zip File Structure ANALYSIS
@@ -40,10 +40,6 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
-   * EMERGENCY MAINTENANCE ************************************************
-   * Repair broken [[self: links from the 1.6 upgrader
-   * Review and repair any other breakage from the 1.6 upgrader
-   * END EMERGENCY MAINTENANCE
    * Add analysis around what the actual Zip file structure is, what needs
      to be profiled around that, and also how one can inspect/verify the
      use of proper structure.  Focus on the physical structure of the Zip
@@ -52,10 +48,16 @@ TODO:
    * Bring other items from 17.txt that belong here as 17.2.txt items.
    * Move the discussion.txt construction note and image experimentation
      from here to some other place where construction is accounted for.
+   * Catch the CRC being undefined in the discussion.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-1.14 2009-08-30-14:35 BEGAN EMERGENCY MAINTENANCE CHANGES
+1.15 2009-11-20-13:40 Complete Emergency Maintenance Procedure
+     Repair 1.6 wiki update breakage and review for other corrections.
+     Correct the SVN filename and format of the page footer to be current.
+     Repair Discussion 1.6 wiki update breakage and review for other issues.
+     Bring the Discussion page footer current in style and content.
+1.14 2009-08-30-14:35 Begin Emergency Maintenance Procedure
      Synchronize 1.1-17.2-wiki.txt with 1.6 upgraded changes on wiki
      Captured changes to how image links are done after 1.6
      Synchronized 1.1-17.2-discussion.txt with 1.6 upgraded changes on wiki

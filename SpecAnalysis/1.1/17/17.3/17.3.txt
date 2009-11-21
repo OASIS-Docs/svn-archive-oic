@@ -1,4 +1,4 @@
-# 17.3.txt 1.05                      UTF-8                     dh:2009-08-30
+# 17.3.txt 1.06                      UTF-8                     dh:2009-11-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                      17.3 Encryption PACKAGE ANALYSIS
@@ -51,6 +51,8 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.06 2009-11-20-13:55 Repair 1.6 wiki update breakage.  Review.  Update
+     the page footer to the lastest style.
 1.05 2009-08-30-14:54 Begin Emergency Maintenance
      Add TODO List items
      Synchronize Content with the 1.6 upgraded changes on the wiki

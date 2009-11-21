@@ -1,4 +1,4 @@
-## 1.1-17.7.4-wiki.txt 1.08          UTF-8                     dh:2009-08-31
+## 1.1-17.7.4-wiki.txt 1.09          UTF-8                     dh:2009-11-20
 ##
 ##                     ODF 1.1 SECTION 17.7.4 ENCRYPTION
 ##                     #################################
@@ -19,19 +19,19 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [[self:SpecAnalysis|Specification Analysis]]
-   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
-     * [[self:SpecAnalysis/1.1/17|17 Packages]]
-       * [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
-         * [[self:SpecAnalysis/1.1/17/17.7#a17.7.1|17.7.1 Relax-NG Schema]]
-         * [[self:SpecAnalysis/1.1/17/17.7#a17.7.2|17.7.2 Manifest Root Element]]
-         * [[self:SpecAnalysis/1.1/17/17.7/17.7.3|17.7.3 File Entry]]
+ * [[SpecAnalysis|Specification Analysis]]
+   * [[SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * [[SpecAnalysis/1.1/17|17 Packages]]
+       * [[SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
+         * [[SpecAnalysis/1.1/17/17.7#a17.7.1|17.7.1 Relax-NG Schema]]
+         * [[SpecAnalysis/1.1/17/17.7#a17.7.2|17.7.2 Manifest Root Element]]
+         * [[SpecAnalysis/1.1/17/17.7/17.7.3|17.7.3 File Entry]]
          * '''[[#a17.7.4|17.7.4 Encryption Data]]''' (here)
-           . ''[[self:/Discussion|Discussion of these Sections]]''
+           . ''[[SpecAnalysis/1.1/17/17.7/17.7.4/Discussion|Discussion of these Sections]]''
          * '''[[#a17.7.5|17.7.5 Algorithm]]''' (here)
          * '''[[#a17.7.6|17.7.6 Key Derivation]]''' (here)
-         * [[self:SpecAnalysis/1.1/17/17.7#a17.7.7|17.7.7 Relax-NG Schema Suffix]]
-         * [[self:SpecAnalysis/1.1/17/17.7/sample|Sample Manifest]]
+         * [[SpecAnalysis/1.1/17/17.7#a17.7.7|17.7.7 Relax-NG Schema Suffix]]
+         * [[SpecAnalysis/1.1/17/17.7/sample|Sample Manifest]]
 
 
 <<Anchor(a17.7.4)>>[[#a17.7.4|§]]
@@ -39,7 +39,7 @@
 
 <<Anchor(a17.7.4-p1)>>[[#a17.7.4-p1|¶]] The `<manifest:encryption-data>` element contains all of the information required to decrypt the file.
 
- . <<Anchor(a17.7.4-p2)>>[[#a17.7.4-p2|¶]] `<manifest:encryption-data>`<<BR>>[[self:SpecAnalysis/1.1/17/17.7/17.7.3#a17.7.3.3-p2|▲]] `file-entry-attlist manifest:media-type` [[self:SpecAnalysis/1.1/17/17.7/17.7.3#a17.7.3|▲]] `<manifest:file-entry>`{{{#!java start=57 numbering=on
+ . <<Anchor(a17.7.4-p2)>>[[#a17.7.4-p2|¶]] `<manifest:encryption-data>`<<BR>>[[SpecAnalysis/1.1/17/17.7/17.7.3#a17.7.3.3-p2|▲]] `file-entry-attlist manifest:media-type` [[SpecAnalysis/1.1/17/17.7/17.7.3#a17.7.3|▲]] `<manifest:file-entry>`{{{#!java start=57 numbering=on
 <define name="encryption-data">
     <element name="manifest:encryption-data">
         <ref name="encryption-data-attlist"/>
@@ -47,7 +47,7 @@
         <ref name="key-derivation"/>
     </element>
 </define>
-}}}[#a17.7.4.1-p2 ▼] `encryption-data-attlist manifest:checksum-type` [#a17.7.5 ▼] `<manifest:algorithm>` [#a17.7.6 ▼] `<manifest:key-derivation>`
+}}}[[#a17.7.4.1-p2|▼]] `encryption-data-attlist manifest:checksum-type` [[#a17.7.5|▼]] `<manifest:algorithm>` [[#a17.7.6|▼]] `<manifest:key-derivation>`
 
 <<Anchor(a17.7.4-p3)>>[[#a17.7.4-p3|¶]] The `<encryption-data>` element contains the following elements:
 
@@ -66,12 +66,12 @@
         <data type="string"/>
     </attribute>
 </define>
-}}}[#a17.7.4.2-p2 ▼] `encryption-data-attlist manifest:checksum`
+}}}[[#a17.7.4.2-p2|▼]] `encryption-data-attlist manifest:checksum`
 
 <<Anchor(a17.7.4.2)>>[[#a17.7.4.2|§]]
 == Checksum ==
 
-<<Anchor(a17.7.4.2-p1)>>[[#a17.7.4.2-p1|¶]] The `manifest:checksum` attribute specifies the digest in BASE64 encoding  (as defined in [RFC2045]) that can be used to detect password correctness as specified within `manifest:checksum-type` attribute.
+<<Anchor(a17.7.4.2-p1)>>[[#a17.7.4.2-p1|¶]] The `manifest:checksum` attribute specifies the digest in BASE64 encoding  (as defined in [''''''[[SpecAnalysis/1.1/B#rRFC2045|RFC2045]]'''''']) that can be used to detect password correctness as specified within `manifest:checksum-type` attribute.
 
  . <<Anchor(a17.7.4.2-p2)>>[[#a17.7.4.2-p2|¶]] `encryption-data-attlist manifest:checksum`<<BR>>[[#a17.7.4.1-p2|▲]] `encryption-data-attlist manifest:checksum-type` [[#a17.7.4-p2|▲]] `<manifest:encryption-data>`{{{#!java start=69 numbering=on
 <define name="encryption-data-attlist" combine="interleave">
@@ -79,7 +79,7 @@
         <data type="base64Binary"/>
     </attribute>
 </define>
-}}}[#a17.7.5-p2 ▼] `<manifest:algorithm>`
+}}}[[#a17.7.5-p2|▼]] `<manifest:algorithm>`
 
 <<Anchor(a17.7.5)>>[[#a17.7.5|§]]
 = 17.7.5 Algorithm =
@@ -93,7 +93,7 @@
         <empty/>
     </element>
 </define>
-}}}[#a17.7.5.1-p2 ▼] `algorithm-attlist manifest:algorithm-name`
+}}}[[#a17.7.5.1-p2|▼]] `algorithm-attlist manifest:algorithm-name`
 
 <<Anchor(a17.7.5-p3)>>[[#a17.7.5-p3|¶]] The attributes associated with `<manifest:algorithm>` are as follows:
 
@@ -112,12 +112,12 @@
     <data type="string"/>
     </attribute>
 </define>
-}}}[#a17.7.5.2-p2 ▼] `algorithm-attlist manifest:initialisation-vector`
+}}}[[#a17.7.5.2-p2|▼]] `algorithm-attlist manifest:initialisation-vector`
 
 <<Anchor(a17.7.5.2)>>[[#a17.7.5.2|§]]
 == Initialization Vector ==
 
-<<Anchor(a17.7.5.2-p1)>>[[#a17.7.5.2-p1|¶]] The `manifest:initialisation-vector` attribute specifies the 8 bytes used as an initialization vector to the stream cipher. The initialization vector is an 8 byte binary sequence, and so is encoded in BASE64 (as defined in [RFC2045]) when written to the manifest file.
+<<Anchor(a17.7.5.2-p1)>>[[#a17.7.5.2-p1|¶]] The `manifest:initialisation-vector` attribute specifies the 8 bytes used as an initialization vector to the stream cipher. The initialization vector is an 8 byte binary sequence, and so is encoded in BASE64 (as defined in [''''''[[SpecAnalysis/1.1/B#rRFC2045|RFC2045]]'''''']) when written to the manifest file.
 
  . <<Anchor(a17.7.5.2-p2)>>[[#a17.7.5.2-p2|¶]] `algorithm-attlist manifest:initialisation-vector`<<BR>>[[#a17.7.5.1-p2|▲]] `algorithm-attlist manifest:algorithm-name`[[#a17.7.5-p2|▲]] `<manifest:algorithm>`{{{#!java start=85 numbering=on
 <define name="algorithm-attlist" combine="interleave">
@@ -125,7 +125,7 @@
         <data type="base64Binary"/>
     </attribute>
 </define>
-}}}[#a17.7.6-p2 ▼] `<manifest:key-derivation>`
+}}}[[#a17.7.6-p2|▼]] `<manifest:key-derivation>`
 
 <<Anchor(a17.7.6)>>[[#a17.7.6|§]]
 = 17.7.6 Key Derivation =
@@ -139,7 +139,7 @@
         <empty/>
     </element>
 </define>
-}}}[#a17.7.6.1-p2 ▼] `key-derivation-attlist manifest:key-derivation-name`
+}}}[[#a17.7.6.1-p2|▼]] `key-derivation-attlist manifest:key-derivation-name`
 
 <<Anchor(a17.7.6-p3)>>[[#a17.7.6-p3|¶]] The attributes associated with the `<manifest:key-derivation>` element are as follows:
 
@@ -152,7 +152,7 @@
 <<Anchor(a17.7.6.1)>>[[#a17.7.6.1|§]]
 == Key Derivation Name ==
 
-<<Anchor(a17.7.6.1-p1)>>[[#a17.7.6.1-p1|¶]] The `manifest:key-derivation-name` attribute specifies the name of the algorithm used to derive the name. At this time, the packages only supports the use of the PBKDF2 key derivation method. For  further details see [RFC2898].
+<<Anchor(a17.7.6.1-p1)>>[[#a17.7.6.1-p1|¶]] The `manifest:key-derivation-name` attribute specifies the name of the algorithm used to derive the name. At this time, the packages only supports the use of the PBKDF2 key derivation method. For  further details see [''''''[[SpecAnalysis/1.1/B#rRFC2898|RFC2898]]''''''].
 
  . <<Anchor(a17.7.6.1-p2)>>[[#a17.7.6.1-p2|¶]] `key-derivation-attlist manifest:key-derivation-name`<<BR>>[[#a17.7.6-p2|▲]] `<manifest:key-derivation>`{{{#!java start=96 numbering=on
 <define name="key-derivation-attlist" combine="interleave">
@@ -160,12 +160,12 @@
         <data type="string"/>
     </attribute>
 </define>
-}}}[#a17.7.6.2-p2 ▼] `key-derivation-attlist manifest:salt`
+}}}[[#a17.7.6.2-p2|▼]] `key-derivation-attlist manifest:salt`
 
 <<Anchor(a17.7.6.2)>>[[#a17.7.6.2|§]]
 == Salt ==
 
-<<Anchor(a17.7.6.2-p1)>>[[#a17.7.6.2-p1|¶]] The `manifest:salt` attribute specifies the 16-byte sequence used as the 'salt' by the key derivation algorithm. The salt is a 16-byte binary sequence, and thus is encoded in BASE64 (as defined in [RFC2045]) before being written to the manifest file.
+<<Anchor(a17.7.6.2-p1)>>[[#a17.7.6.2-p1|¶]] The `manifest:salt` attribute specifies the 16-byte sequence used as the 'salt' by the key derivation algorithm. The salt is a 16-byte binary sequence, and thus is encoded in BASE64 (as defined in [''''''[[SpecAnalysis/1.1/B#rRFC2045|RFC2045]]'''''']) before being written to the manifest file.
 
  . <<Anchor(a17.7.6.2-p2)>>[[#a17.7.6.2-p2|¶]] `key-derivation-attlist manifest:salt`<<BR>>[[#a17.7.6.1-p2|▲]] `key-derivation-attlist manifest:key-derivation-name`[[#a17.7.6|▲]] `<manifest:key-derivation>`{{{#!java start=101 numbering=on
 <define name="key-derivation-attlist" combine="interleave">
@@ -173,7 +173,7 @@
         <data type="base64Binary"/>
     </attribute>
 </define>
-}}}[#a17.7.6.3-p2 ▼] `key-derivation-attlist manifest:iteration-count`
+}}}[[#a17.7.6.3-p2|▼]] `key-derivation-attlist manifest:iteration-count`
 
 <<Anchor(a17.7.6.3)>>[[#a17.7.6.3|§]]
 == Iteration Count ==
@@ -186,29 +186,32 @@
             <data type="nonNegativeInteger"/>
         </attribute>
 </define>
-}}}[wiki:self:SpecAnalysis/1.1/17/17.7#a17.7.7-p2 ▼] `</grammar> suffix`
+}}}[[SpecAnalysis/1.1/17/17.7#a17.7.7-p2|▼]] `</grammar> suffix`
 
-~+'''<<Anchor(sample)>>[[self:SpecAnalysis/1.1/17/17.7/sample|▶ Sample Manifest]]'''+~
+~+'''<<Anchor(sample)>>[[SpecAnalysis/1.1/17/17.7/sample|▶ Sample Manifest]]'''+~
 
 ----
 Continue to
- . [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
-   . [[self:SpecAnalysis/1.1/17/17.7#a17.7.1|17.7.1 Relax-NG Schema]]
-   . [[self:SpecAnalysis/1.1/17/17.7#a17.7.2|17.7.2 Manifest Root Element]]
-   . [[self:SpecAnalysis/1.1/17/17.7/17.7.3|17.7.3 File Entry]]
+ . [[SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
+   . [[SpecAnalysis/1.1/17/17.7#a17.7.1|17.7.1 Relax-NG Schema]]
+   . [[SpecAnalysis/1.1/17/17.7#a17.7.2|17.7.2 Manifest Root Element]]
+   . [[SpecAnalysis/1.1/17/17.7/17.7.3|17.7.3 File Entry]]
    . [[#a17.7.4|17.7.4 Encryption Data]] (here)
    . [[#a17.7.5|17.7.5 Algorithm]] (here)
    . [[#a17.7.6|17.7.6 Key Derivation]] (here)
-   . [[self:SpecAnalysis/1.1/17/17.7#a17.7.7|17.7.7 Relax-NG Schema Suffix]]
-   . '''[[self:SpecAnalysis/1.1/17/17.7/sample|Sample Manifest]]''' (next)
+   . [[SpecAnalysis/1.1/17/17.7#a17.7.7|17.7.7 Relax-NG Schema Suffix]]
+   . '''[[SpecAnalysis/1.1/17/17.7/sample|Sample Manifest]]''' (next)
 
 
 ----
      . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/17.7.4/1.1-17.7.4-wiki.txt|1.1-17.7.4-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/17.7.4/|SpecAnalysis/1.1/17/17.7/17.7.4/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
-       . See also: [[self:SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.09 2009-11-20-21:09 Repair 1.6 wiki upgrade breakage and review for
+##      other issues: fix references missed by the upgrader.  Make hyper-
+##      links in [RFC2045] and [RFC2898] citations.
 ## 1.08 2009-08-31-15:08 Synchronize with 1.6 upgraded changes on the wiki
 ## 1.07 2009-05-06-18:23 Put link to the Sample Manifest so that those
 ##      following the specification will know that it has moved.

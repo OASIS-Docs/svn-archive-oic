@@ -1,4 +1,4 @@
-## 1.1-17.6-wiki.txt 1.02            UTF-8                     dh:2009-08-31
+## 1.1-17.6-wiki.txt 1.03            UTF-8                     dh:2009-11-20
 ##
 ##                    ODF 1.1 SECTION 17.6 PREVIEW IMAGE
 ##                    ##################################
@@ -17,17 +17,17 @@
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
 
- * [[self:SpecAnalysis|Specification Analysis]]
-   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
-     * [[self:SpecAnalysis/1.1/17|17 Packages]]
-       * [[self:SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
-       * [[self:SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]
-       * [[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
-       * [[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
-       * [[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
-       * '''[[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]''' (this section)
-         . ''[[self:/Discussion|Discussion of this Section]]''
-       * [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
+ * [[SpecAnalysis|Specification Analysis]]
+   * [[SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * [[SpecAnalysis/1.1/17|17 Packages]]
+       * [[SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
+       * [[SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]
+       * [[SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
+       * [[SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
+       * [[SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
+       * '''[[SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]''' (this section)
+         . ''[[SpecAnalysis/1.1/17/17.6/Discussion|Discussion of this Section]]''
+       * [[SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
 
 <<Anchor(a17.6)>>[[#a17.6|§]]
 = 17.6 Preview Image =
@@ -44,19 +44,22 @@
 
 ----
 Continue to
- . [[self:SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
- . [[self:SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]
- . [[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
- . [[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
- . [[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]  (previous)
- . [[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]  (here)
- . '''[[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]''' (next)
+ . [[SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
+ . [[SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]
+ . [[SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
+ . [[SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
+ . [[SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]  (previous)
+ . [[SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]  (here)
+ . '''[[SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]''' (next)
 
 ----
-     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.6/1.1-17.6-wiki.txt|1.1-17.6-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.6/|SpecAnalysis/1.1/17/17.6/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.6/1.1-17.6-wiki.txt|1.1-17.6-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.6/|SpecAnalysis/1.1/17/17.6/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.03 2009-11-20-17:36 Repair 1.6 wicki upgrade breakage.  Use current
+##      page-bottom information.
 ## 1.02 2009-08-31-14:16 Synchronized with 1.6 upgraded content on wiki
 ## 1.01 2009-03-20-12:18 Renamed to 1.1-17.6-wiki.txt on SVN and adjusted
 ##      to conform to current style and format

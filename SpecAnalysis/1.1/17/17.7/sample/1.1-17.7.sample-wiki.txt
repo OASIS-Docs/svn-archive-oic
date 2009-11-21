@@ -1,4 +1,4 @@
-## 1.1-17.7.sample-wiki.txt 1.04     UTF-8                     dh:2009-08-31
+## 1.1-17.7.sample-wiki.txt 1.05     UTF-8                     dh:2009-11-20
 ##
 ##                   ODF 1.1 SECTION 17.7.SAMPLE MANIFEST
 ##                   ####################################
@@ -16,25 +16,25 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [[self:SpecAnalysis|Specification Analysis]]
-   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
-     * [[self:SpecAnalysis/1.1/17|17 Packages]]
-       * [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
-         * [[self:SpecAnalysis/1.1/17/17.7#a17.7.1|17.7.1 Relax-NG Schema]]
-         * [[self:SpecAnalysis/1.1/17/17.7#a17.7.2|17.7.2 Manifest Root Element]]
-         * [[self:SpecAnalysis/1.1/17/17.7/17.7.3|17.7.3 File Entry]]
-         * [[self:SpecAnalysis/1.1/17/17.7/17.7.4|17.7.4 Encryption Data]]
-         * [[self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.5|17.7.5 Algorithm]]
-         * [[self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6|17.7.6 Key Derivation]]
-         * [[self:SpecAnalysis/1.1/17/17.7#a17.7.7|17.7.7 Relax-NG Schema Suffix]]
-         * '''[[self:SpecAnalysis/1.1/17/17.7/sample|Sample Manifest]]''' (here)
-           . ''[[self:/Discussion|Discussion of this Section]]''
+ * [[SpecAnalysis|Specification Analysis]]
+   * [[SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * [[SpecAnalysis/1.1/17|17 Packages]]
+       * [[SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
+         * [[SpecAnalysis/1.1/17/17.7#a17.7.1|17.7.1 Relax-NG Schema]]
+         * [[SpecAnalysis/1.1/17/17.7#a17.7.2|17.7.2 Manifest Root Element]]
+         * [[SpecAnalysis/1.1/17/17.7/17.7.3|17.7.3 File Entry]]
+         * [[SpecAnalysis/1.1/17/17.7/17.7.4|17.7.4 Encryption Data]]
+         * [[SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.5|17.7.5 Algorithm]]
+         * [[SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6|17.7.6 Key Derivation]]
+         * [[SpecAnalysis/1.1/17/17.7#a17.7.7|17.7.7 Relax-NG Schema Suffix]]
+         * '''[[SpecAnalysis/1.1/17/17.7/sample|Sample Manifest]]''' (here)
+           . ''[[SpecAnalysis/1.1/17/17.7/sample/Discussion|Discussion of this Section]]''
 
 
 <<Anchor(a17s)>>[[#a17s|§]]
 = Sample Manifest =
 
- . <<Anchor(a17s-p1)>>[[#a17s-p1|¶]] `<manifest:manifest> sample`<<BR>>[[self:SpecAnalysis/1.1/17/17.7#a17.7.2-p2|▲]] `<manifest:manifest> grammar`{{{#!java
+ . <<Anchor(a17s-p1)>>[[#a17s-p1|¶]] `<manifest:manifest> sample`<<BR>>[[SpecAnalysis/1.1/17/17.7#a17.7.2-p2|▲]] `<manifest:manifest> grammar`{{{#!java
 <manifest:manifest
     xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0">
     <manifest:file-entry
@@ -90,31 +90,34 @@
 
 ----
 Continue to
- . [[self:SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
- . [[self:SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]
- . [[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
- . [[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
- . [[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
- . [[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
- . [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
-   . [[self:SpecAnalysis/1.1/17/17.7#a17.7.1|17.7.1 Relax-NG Schema]]
-   . [[self:SpecAnalysis/1.1/17/17.7#a17.7.2|17.7.2 Manifest Root Element]]
-   . [[self:SpecAnalysis/1.1/17/17.7/17.7.3|17.7.3 File Entry]]
-   . [[self:SpecAnalysis/1.1/17/17.7/17.7.4|17.7.4 Encryption Data]]
-   . [[self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.5|17.7.5 Algorithm]]
-   . [[self:SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6|17.7.6 Key Derivation]]
-   . [[self:SpecAnalysis/1.1/17/17.7#a17.7.7|17.7.7 Relax-NG Schema Suffix]]
-   . [[self:SpecAnalysis/1.1/17/17.7/sample|Sample Manifest]] (here)
- . '''[[self:SpecAnalysis/1.1/A|Appendices]]''' (next)
- . [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Specification Analysis]] (top)
+ . [[SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
+ . [[SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]
+ . [[SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
+ . [[SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
+ . [[SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
+ . [[SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
+ . [[SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
+   . [[SpecAnalysis/1.1/17/17.7#a17.7.1|17.7.1 Relax-NG Schema]]
+   . [[SpecAnalysis/1.1/17/17.7#a17.7.2|17.7.2 Manifest Root Element]]
+   . [[SpecAnalysis/1.1/17/17.7/17.7.3|17.7.3 File Entry]]
+   . [[SpecAnalysis/1.1/17/17.7/17.7.4|17.7.4 Encryption Data]]
+   . [[SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.5|17.7.5 Algorithm]]
+   . [[SpecAnalysis/1.1/17/17.7/17.7.4#a17.7.6|17.7.6 Key Derivation]]
+   . [[SpecAnalysis/1.1/17/17.7#a17.7.7|17.7.7 Relax-NG Schema Suffix]]
+   . [[SpecAnalysis/1.1/17/17.7/sample|Sample Manifest]] (here)
+ . '''[[SpecAnalysis/1.1/A|Appendices]]''' (next)
+ . [[SpecAnalysis/1.1|OASIS ODF 1.1 Specification Analysis]] (top)
 
 
 
 ----
-     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/sample/1.1-17.7.sample-wiki.txt|1.1-17.7.sample-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/sample/|SpecAnalysis/1.1/17/17.7/sample/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/sample/1.1-17.7.sample-wiki.txt|1.1-17.7.sample-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.7/sample/|SpecAnalysis/1.1/17/17.7/sample/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.05 2009-11-20-21:31 Repair 1.6 wiki upgrade breakage and review.
+##      Correct the page-bottom content.
 ## 1.04 2009-08-31-15:19 Synchronize with 1.6 upgrader changes on the wiki
 ## 1.03 2009-05-06-18:35 Correct incorrect 17.7.5 section number for
 ##      Encryption Data in the context outline at the top of the page

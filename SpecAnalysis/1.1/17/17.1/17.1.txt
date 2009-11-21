@@ -1,4 +1,4 @@
-# 17.1.txt 1.04                      UTF-8                     dh:2009-08-30
+# 17.1.txt 1.05                      UTF-8                     dh:2009-11-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                     Section 17.1 Packages Introduction
@@ -34,14 +34,14 @@ XXX: It is not possible to visit this page when viewing and navigating the
      http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.1?action=edit
 
 TODO:
- * EMERGENCY MAINTENANCE **************************************************
- * Repair broken [[schema: links from the 1.6 upgrader
- * END EMERGENCY MAINTENANCE **********************************************
- * Bring the page footer into alignment with the current template
+   * [0-TODO bounce!!   Nothing to do here.  Move along.]
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-1.04 2009-08-30-14:06 BEGIN EMERGENCY MAINTENANCE
+1.05 2009-11-20-12:59 Repair 1.6 update breakage (edit view) and review,
+     correcting the footer filename and the prolog boilerplate in the
+     1.1-17.1-wiki.txt file.
+1.04 2009-08-30-14:06 Begin Emergency Maintenance
      Add TODO Items for the emergency maintenance
      Synchronized 1.1-17.1-wiki.txt with 1.6 upgrader changes on the wiki
 1.03 2009-03-20-10:59 Rename wiki.txt to 1.1-17.1-wiki.txt

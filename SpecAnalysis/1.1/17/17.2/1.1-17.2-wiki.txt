@@ -1,4 +1,4 @@
-## wiki.txt 1.07                     UTF-8                     dh:2009-08-30
+## wiki.txt 1.08                     UTF-8                     dh:2009-11-20
 ##
 ##                  ODF 1.1 SECTION 17.2 ZIP FILE STRUCTURE
 ##                  #######################################
@@ -15,17 +15,17 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
- * [[self:SpecAnalysis|Specification Analysis]]
-   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
-     * [[self:SpecAnalysis/1.1/17|17 Packages]]
-       * [[self:SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
-       * '''[[self:SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]''' (this section)
-         . ''[[self:/Discussion|Discussion for this Section]]''
-       * [[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
-       * [[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
-       * [[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
-       * [[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
-       * [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
+ * [[SpecAnalysis|Specification Analysis]]
+   * [[SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * [[SpecAnalysis/1.1/17|17 Packages]]
+       * [[SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
+       * '''[[SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]''' (this section)
+         . ''[[SpecAnalysis/1.1/17/17.2/Discussion|Discussion for this Section]]''
+       * [[SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
+       * [[SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
+       * [[SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
+       * [[SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
+       * [[SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
 
 
 <<Anchor(a17.2)>>[[#a17.2|§]]
@@ -38,28 +38,31 @@
  . <<Anchor(a17.2-f1)>>[[http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.2#a17.2-f1|{{http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/a17.2-f1.png|Figure 17.2-1 Zip File Structure}}]]
 
 
-<<Anchor(a17.2-p3)>>[[#a17.2-p3|¶]] For more details about the Zip file format, see [''''''[[self:SpecAnalysis/1.1/B#rZIP|ZIP]]''''''].
+<<Anchor(a17.2-p3)>>[[#a17.2-p3|¶]] For more details about the Zip file format, see [''''''[[SpecAnalysis/1.1/B#rZIP|ZIP]]''''''].
 
 
 
 ----
 Continue to
- . [[self:SpecAnalysis/1.1/17/17.1|17.1 Introduction]] (previous)
- . [[self:SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]] (here)
- . '''[[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]''' (next)
- . [[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
- . [[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
- . [[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
- . [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
+ . [[SpecAnalysis/1.1/17/17.1|17.1 Introduction]] (previous)
+ . [[SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]] (here)
+ . '''[[SpecAnalysis/1.1/17/17.3|17.3 Encryption]]''' (next)
+ . [[SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
+ . [[SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
+ . [[SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
+ . [[SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
 
 
 
 ----
-     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/wiki.txt|wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/|SpecAnalysis/1.1/17/17.2/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/1.1-17.2-wiki.txt|1.1-17.2-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/|SpecAnalysis/1.1/17/17.2/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
-## 1.07 2009-08-30-14:41 Synchronize with 1.6 upgraded changes on the wiki
+## 1.08 2009-11-20-13:20 Repair 1.6 wiki update breakage and correct footer
+##      to align with current file name and format.
+## 1.07 2009-08-30-14:41 Synchronize with 1.6 upgraded changes on the wiki.
 ## 1.06 2009-03-19-16:50 Correct the link in the image to permalink to this
 ##      page, not the previous location.
 ## 1.05 2009-03-19-16:46 Correct top-level list so that Specification

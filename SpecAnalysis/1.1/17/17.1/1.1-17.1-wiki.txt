@@ -1,35 +1,35 @@
 #REDIRECT SpecAnalysis/1.1/17
-## wiki.txt 1.02                     UTF-8                     dh:2009-08-30
+## wiki.txt 1.03                     UTF-8                     dh:2009-11-20
 ##
 ##                    SECTION 17.1 PACKAGES INTRODUCTION
 ##                    ##################################
 ##
-## This wiki-format text file is the off-line source of content for the OIC
-## Wiki page found at
-##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.1>.
-## This page is maintained in the OIC SubVersion (SVN) Repository in folder
-##     <http://tools.oasis-open.org/version-control/svn/oic
-##               /SpecAnalysis/1.1/17/17.1/>
+## This page redirects direct references to SpecAnalysis/1.1/17/17.1 to the
+## main Chapter 17 page where the content is provided.
+##
+## The latest wiki page based on this wikiText is at
+##     <http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.1?action=edit>.
+## This page is maintained in the OIC Subversion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.1/>.
+## This page is consistent with redirect template version 0.00 at
+## <http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/templates/redirect-wiki-template.txt>
 ##
 ## WARNING: There is no automatic synchronization between the wiki page,
 ##    which can be edited directly, and the SVN page, which can be edited
 ##    off-line.  The procedure followed to keep the materials in step is
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
-##
-## XXX: This is a redirect page.  Section 17.1 is included in-line in the
-##      body page for section 17 in order to avoid trivial linking.  The
-##      redirect page can not be accessed directly.  The way to edit this
-##      page and eliminate or change the redirect is by using the URL
-##      http://wiki.oasis-open.org/oic/SpecAnalysis/1.1/17/17.1?action=edit
-##
 
 
   ----
-     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.1/wiki.txt|wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.1/|SpecAnalysis/1.1/17/17.1/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.1/1.1-17.1-wiki.txt|1.1-17.1-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.1/|SpecAnalysis/1.1/17/17.1/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.03 2009-11-20-12:50 Introduce latest page footer in the edit view.  Use
+##      the file name using the naming-convention now in use.  Also update
+##      the page prolog to follow the latest template for redirect pages.
 ## 1.02 2009-08-30-14:10 Synchronize with the 1.6 upgrader changes on wiki
 ## 1.01 2009-03-17-17:05 Move to the 17.1 page and reconfirm the redirection
 ##      from that new page location.

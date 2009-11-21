@@ -1,4 +1,4 @@
-# 17.7.txt 1.11                      UTF-8                     dh:2009-08-31
+# 17.7.txt 1.12                      UTF-8                     dh:2009-11-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                           17.7 Manifest File ANALYSIS
@@ -51,18 +51,6 @@ XXX: When making off-line edits to the wiki content via this structure, be
      careful to follow the guidelines found via the SpecAnalysis folder.
 
 TODO:
-   * EMERGENCY MAINTENANCE
-   * Review and Repair Folder 17.7.3 broken 1.6 upgrades
-   * Review and Repair Folder 17.7.4 broken 1.6 upgrades
-   * Review and Repair Folder sample broken upgrades
-   * Repair broken [[self: links in 1.1-17.7-wiki.txt
-   * Review and Repair 1.1-17.7-wiki.txt for any other 1.6 upgrade damage
-   * Repair broken [[self: links in 1.1-17.7.1-wiki.txt
-   * Repair broken [[self: links in 1.1-17.7.2-wiki.txt
-   * Repair broken [[self: links in 1.1-17.7.5-wiki.txt
-   * Repair broken [[self: links in 1.1-17.7.6-wiki.txt
-   * Repair broken [[self: links in 1.1-17.7.7-wiki.txt
-   * END EMERGENCY MAINTENANCE
    * Update the XXX to use the latest language for this precaution
    * Add a discussion.txt page on the model used for 17.2.  Tie it to the
      wiki page.
@@ -77,6 +65,20 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.12 2009-11-20-21:37 Repair 1.6 update breakage and review for other
+     adjustments.
+       In 1.1-17.7-wiki.txt, Make [RNG] a hyperlink and correct the
+     old-style wiki-links that the 1.6 converter did not find after "}}}"
+     line beginnings.
+       Repaired broken [[self: links in 1.1-17.7.1-wiki.txt Redirect page
+       Repair broken [[self: links in 1.1-17.7.2-wiki.txt Redirect page
+       Repair Folder 17.7.3 broken 1.6 upgrades and missed upgrades
+       Repair Folder 17.7.4 broken 1.6 upgrades, missing upgrades, and
+     citations
+       Repair broken [[self: links in 1.1-17.7.5-wiki.txt
+       Repair broken [[self: links in 1.1-17.7.6-wiki.txt
+       Repair broken [[self: links in 1.1-17.7.7-wiki.txt
+       Repair breakage and review the Sample Manifest
 1.11 2009-08-31-15:20 Begin Emergency Maintenance Repairs
      Created TODO Items.
      Synchronized 1.1-17.7-wiki.txt with the 1.6 upgraded content on wiki.

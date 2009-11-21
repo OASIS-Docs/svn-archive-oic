@@ -1,4 +1,4 @@
-## 1.1-17.5-wiki.txt 1.02            UTF-8                     dh:2009-08-31
+## 1.1-17.5-wiki.txt 1.03            UTF-8                     dh:2009-11-20
 ##
 ##              ODF 1.1 SECTION 17.5 USAGE OF IRIS IN PACKAGES
 ##              ##############################################
@@ -17,18 +17,18 @@
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
 
- * [[self:SpecAnalysis|Specification Analysis]]
-   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
-     * [[self:SpecAnalysis/1.1/17|17 Packages]]
-       * [[self:SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
-       * [[self:SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]
-       * [[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
-       * [[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
-       * '''[[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]''' (this section)
-         . ''[[self:/Discussion|Discussion of this Section]]''
-         . [[self:/Errata|Defects & Errata applicable to this section]]
-       * [[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
-       * [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
+ * [[SpecAnalysis|Specification Analysis]]
+   * [[SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * [[SpecAnalysis/1.1/17|17 Packages]]
+       * [[SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
+       * [[SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]
+       * [[SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
+       * [[SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
+       * '''[[SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]''' (this section)
+         . ''[[SpecAnalysis/1.1/17/17.5/Discussion|Discussion of this Section]]''
+         . [[SpecAnalysis/1.1/17/17.5/Errata|Defects & Errata applicable to this section]]
+       * [[SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
+       * [[SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
 
 <<Anchor(a17.5)>>[[#a17.5|§]]
 = 17.5 Usage of IRIs Within Packages =
@@ -43,25 +43,29 @@
 
  . <<Anchor(a17.5-p3i3)>>[[#a17.5-p3i3|●]] sub file of a package can not be referenced from outside the package, for instance from the file system or another package.
 
-<<Anchor(a17.5-p4)>>[[#a17.5-p4|¶]] A relative-path reference (as described in §6.5 of [RFC3987]) that occurs in a file that is contained in a package has to be resolved exactly as it would be resolved if the whole package gets unzipped into a directory at its current location. The base IRI for resolving relative-path references is the one that has to be used to retrieve the (unzipped) file that contains the relative-path reference.
+<<Anchor(a17.5-p4)>>[[#a17.5-p4|¶]] A relative-path reference (as described in §6.5 of [''''''[[SpecAnalysis/1.1/B#rRFC3987|RFC3987]]'''''']) that occurs in a file that is contained in a package has to be resolved exactly as it would be resolved if the whole package gets unzipped into a directory at its current location. The base IRI for resolving relative-path references is the one that has to be used to retrieve the (unzipped) file that contains the relative-path reference.
 
-<<Anchor(a17.5-p5)>>[[#a17.5-p5|¶]] All other kinds of IRI references, namely the ones that start with a protocol (like http:), an authority (i.e., //) or an absolute-path (i.e., /) do not need any special processing. This especially means that absolute-paths do not reference files inside the package, but within the hierarchy the package is contained in, for instance the file system. IRI references inside a package may leave the package, but once they have left the package, they never can return into the package or another one.
+<<Anchor(a17.5-p5)>>[[#a17.5-p5|¶]] All other kinds of IRI references, namely the ones that start with a protocol (like http'''''':), an authority (i.e., //) or an absolute-path (i.e., /) do not need any special processing. This especially means that absolute-paths do not reference files inside the package, but within the hierarchy the package is contained in, for instance the file system. IRI references inside a package may leave the package, but once they have left the package, they never can return into the package or another one.
 
 ----
 Continue to
- . [[self:SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
- . [[self:SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]
- . [[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
- . [[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]  (previous)
- . [[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]  (here)
- . '''[[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]''' (next)
- . [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
+ . [[SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
+ . [[SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]
+ . [[SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
+ . [[SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]  (previous)
+ . [[SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]  (here)
+ . '''[[SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]''' (next)
+ . [[SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
 
 ----
-     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.5/1.1-17.5-wiki.txt|1.1-17.5-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.5/|SpecAnalysis/1.1/17/17.5/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.5/1.1-17.5-wiki.txt|1.1-17.5-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.5/|SpecAnalysis/1.1/17/17.5/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.03 2009-11-20-16:53 Repair 1.6 wiki update breakage, make [RFC3987]
+##      link, and correct the page bottom information and style.  Fix the
+##      "http:" occurrence so it doesn't look like a URI scheme.
 ## 1.02 2009-08-31-14:10 Synchronized with 1.6 upgraded content on the wiki
 ## 1.01 2009-03-20-12:03 Correct the indentation of context list above the
 ##      title of this section

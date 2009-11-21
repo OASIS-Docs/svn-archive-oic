@@ -1,4 +1,4 @@
-## 1.1-17.2-discussion.txt 1.07      UTF-8                     dh:2009-08-30
+## 1.1-17.2-discussion.txt 1.08      UTF-8                     dh:2009-11-20
 ##
 ##             DISCUSSION: ODF 1.1 SECTION 17.2 ZIP FILE STRUCTURE
 ##             ###################################################
@@ -22,47 +22,47 @@
 
 == Context ==
 
- * [[self:SpecAnalysis|Specification Analysis]]
-   * [[self:SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
-     * [[self:SpecAnalysis/1.1/17|17 Packages]] (discussed [[self:SpecAnalysis/1.1/17/Discussion|here]])
-       * [[self:SpecAnalysis/1.1/17/17.1|17.1 Introduction]] (discussed [[self:SpecAnalysis/1.1/17/Discussion|here]])
-       * '''[[self:SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]'''
-         . '''''[[self:SpecAnalysis/1.1/17/17.2/Discussion|Discussion of this section]]''''' (this page)
-       * [[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
-       * [[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
-       * [[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
-       * [[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
-       * [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
+ * [[SpecAnalysis|Specification Analysis]]
+   * [[SpecAnalysis/1.1|OASIS ODF 1.1 Organization]]
+     * [[SpecAnalysis/1.1/17|17 Packages]] (discussed [[SpecAnalysis/1.1/17/Discussion|here]])
+       * [[SpecAnalysis/1.1/17/17.1|17.1 Introduction]] (discussed [[SpecAnalysis/1.1/17/Discussion|here]])
+       * '''[[SpecAnalysis/1.1/17/17.2|17.2 Zip File Structure]]'''
+         . '''''[[SpecAnalysis/1.1/17/17.2/Discussion|Discussion of this section]]''''' (this page)
+       * [[SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
+       * [[SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
+       * [[SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
+       * [[SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
+       * [[SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
 
 <<Anchor(d17.2-depends)>>[[#d17.2-depends|§]]
 == Dependencies ==
 
 Here are other sections that contain material on which analysis of Section 17.2 will depend (and vice versa):
 
- * In section [[self:SpecAnalysis/1.1/1|1, Introduction]]
-   * [[self:SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]]
+ * In section [[SpecAnalysis/1.1/1|1, Introduction]]
+   * [[SpecAnalysis/1.1/1/1.7|1.7 MIME Types and File Name Extensions]]
 
- * In section [[self:SpecAnalysis/1.1/2|2, Document Structure]]
-   * [[self:SpecAnalysis/1.1/2/2.1|2.1 Document Roots]]
-     * [[self:SpecAnalysis/1.1/2/2.1/2.1.1|2.1.1 Document Root Element Content Model]]
+ * In section [[SpecAnalysis/1.1/2|2, Document Structure]]
+   * [[SpecAnalysis/1.1/2/2.1|2.1 Document Roots]]
+     * [[SpecAnalysis/1.1/2/2.1/2.1.1|2.1.1 Document Root Element Content Model]]
        . relationship to required package components is applicable here
-     * [[self:SpecAnalysis/1.1/2/2.1/2.1.2|2.1.2 Document Root Attributes]]
+     * [[SpecAnalysis/1.1/2/2.1/2.1.2|2.1.2 Document Root Attributes]]
        . where determination of version may be significant for package conformance
-   * [[self:SpecAnalysis/1.1/2/2.2|2.2 Document Metadata]]
-   * [[self:SpecAnalysis/1.1/2/2.3|2.3 Body Element and Document Types]]
+   * [[SpecAnalysis/1.1/2/2.2|2.2 Document Metadata]]
+   * [[SpecAnalysis/1.1/2/2.3|2.3 Body Element and Document Types]]
 
- * In section [[self:SpecAnalysis/1.1/17|17, Packages]]
+ * In section [[SpecAnalysis/1.1/17|17, Packages]]
    * The overall section and its discussion including the companion subsections:
-   * [[self:SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
-   * [[self:SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
-   * [[self:SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
-   * [[self:SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
-   * [[self:SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
-   * [[self:SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
+   * [[SpecAnalysis/1.1/17/17.1|17.1 Introduction]]
+   * [[SpecAnalysis/1.1/17/17.3|17.3 Encryption]]
+   * [[SpecAnalysis/1.1/17/17.4|17.4 MIME Type Stream]]
+   * [[SpecAnalysis/1.1/17/17.5|17.5 Usage of IRIs Within Packages]]
+   * [[SpecAnalysis/1.1/17/17.6|17.6 Preview Image]]
+   * [[SpecAnalysis/1.1/17/17.7|17.7 Manifest File]]
 
- * [[self:SpecAnalysis/1.1/B|Appendix B. References]]
+ * [[SpecAnalysis/1.1/B|Appendix B. References]]
 
- * [[self:SpecAnalysis/1.1/C|Appendix C. MIME Types and File Name Extensions (Non Normative)]]
+ * [[SpecAnalysis/1.1/C|Appendix C. MIME Types and File Name Extensions (Non Normative)]]
 
  * Other places in the specification where Zip and packages are mentioned
 
@@ -124,7 +124,7 @@ There are a number of considerations around how Zip files show up in media, what
 <<Anchor(d17.2t5)>>[[#d17.2t5|§]]
 == 5. Headers, Data Descriptors, and Central Directory ==
 
- * The last sentence in the [[self:SpecAnalysis/1.1/17/17.2#a17.2-p1|first paragraph]] makes no sense: "If these details were included, the data descriptor can be skipped."  Skipped ''by whom'' comes to mind.
+ * The last sentence in the [[SpecAnalysis/1.1/17/17.2#a17.2-p1|first paragraph]] makes no sense: "If these details were included, the data descriptor can be skipped."  Skipped ''by whom'' comes to mind.
 
  * It would be useful to leave out these incomplete characterizations and use of different nomenclature than in the Zip format documentation, such as it is.  It would be better to rely on the Zip specification and its terminology, indicating any customization of thta terminology and specification for the ODF package format.
   * The specific placement of the mimetype item is one such specialization
@@ -163,10 +163,13 @@ The image is in a folder of the oic SVN repository that corresponds to this Wiki
 
 
 ----
-     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/1.1-17.2-discussion.txt|1.1-17.2-discussion.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/|SpecAnalysis/1.1/17/17.2/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/1.1-17.2-discussion.txt|1.1-17.2-discussion.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/1.1/17/17.2/|SpecAnalysis/1.1/17/17.2/]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.08 2009-11-20-13:36 Repair 1.6 wiki upgrade defects and update the page
+##      footer to the current style.
 ## 1.07 2009-08-30-14:34 Synchronized with 1.6 upgrader changes on wiki
 ## 1.06 2009-03-20-11:03 Rename discussion.txt to 1.1-17.2-discussion.txt
 ## 1.05 2009-03-19-17:10 Review and adjust while adding to the new section
