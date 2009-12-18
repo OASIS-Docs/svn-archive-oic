@@ -30,7 +30,8 @@
 <ol>
 <li>open a new document</li>
 <li>save the document with password <code>secret</code>, using Blowfish</li>
-<li>check if every encrypted <code>manifest:algorithm</code> has a <code>manifest:algorithm-name</code> with value <code>Blowfish</code> or <code>urn:oasis:names:tc:opendocument:xmlns:manifest:1.0#blowfish</code></li>
+<li>check if every encrypted <code>manifest:algorithm</code> has a <code>manifest:algorithm-name</code> attribute</li>
+<li>check if every encrypted <code>manifest:algorithm</code> has a <code>manifest:initialisation-vector</code> attribute</li>
 <li>check if <code>manifest:algorithm</code> elements don't have any child elements</li>
 </ol>
 
