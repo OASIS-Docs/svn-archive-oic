@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>ODF 1.2 Test Case</title>
+<link rel="stylesheet" type="text/css" href="../../../layout.css"/>
+</head>
+<body>
+<h1>III 3.8.12 manifest:key-derivation</h1>
+
+<h2>Contact</h2>
+<p>Bart Hanssens (bart.hanssens@fedict.be)</p>
+
+<h2>Description</h2>
+<p>This is a test set for <code>manifest:key-derivation</code></p>
+
+<h2>Files</h2>
+<ul>
+<li><a href="../../../../../files/00004-simplepackage-encrypted.odt">00004-simplepackage-encrypted.odt</a></li>
+</ul>
+
+<h2>Scenarios</h2>
+
+<h3>Reading</h3>
+<ol>
+<li>open the test document (password <code>secret</code>)</li>
+</ol>
+
+<h3>Writing</h3>
+<ol>
+<li>open a new document</li>
+<li>save the document with password <code>secret</code></li>
+<li>check if every <code>manifest:key-derivation</code> element has a <code>manifest:salt</code> attribute of type Base64</li>
+</ol>
+
+<h3>Updating</h3>
+<ol>
+<li>open the test document (password <code>secret</code>)</li>
+<li>add a sample string "test" into the document</li>
+<li>save the document with password <code>secret</code></li>
+<li>(same checks as writing)</li>
+</ol>
+
+<hr/>
+$Copyright$<br/>
+$Id$
+</body>
+</html>
+
