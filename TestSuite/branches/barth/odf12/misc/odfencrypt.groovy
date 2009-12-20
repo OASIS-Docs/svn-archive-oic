@@ -7,9 +7,12 @@
  * Using BouncyCastle because Java PBEKeySpec only accepts char[],
  * and we need byte[] for inserting the hashed password
  * 
+ * Usage: odfencrypt.groovy
+ *
  * Required: Groovy, Java 1.6, Bouncycastle, Apache Commons Codec
  *
  * $Id$
+ * $Copyright$
  */
 
 import java.security.SecureRandom;
