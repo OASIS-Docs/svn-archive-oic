@@ -1,4 +1,4 @@
-## SpecAnalysis-discussion.txt 1.12  UTF-8                     dh:2009-06-17
+## SpecAnalysis-discussion.txt 1.15  UTF-8                     dh:2009-12-20
 ##
 ##         DISCUSSION: Specification Analysis on the OIC TC Wiki
 ##         #####################################################
@@ -17,58 +17,60 @@
 ##    described in the Specification Analysis Construction information at
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
-[[Anchor(dSpecAnalysis)]][#dSpecAnalysis §]
+<<Anchor(dSpecAnalysis)>>[[#dSpecAnalysis|§]]
 = Discussion: OIC TC Specification Analysis =
 
 == Context ==
 
-'''[wiki:self:SpecAnalysis Specification Analysis]''' (discussed on this page)
+'''[[SpecAnalysis|Specification Analysis]]''' (discussed on this page)
 
- . [wiki:self:SpecAnalysis/What What Is OIC Specification Analysis?]
+ . [[SpecAnalysis/What|What Is OIC Specification Analysis?]]
 
  . Working with Specification Analysis
-   . [wiki:self:SpecAnalysis/Usage Use the Specification Analysis]
-   . [wiki:self:SpecAnalysis/Commenting Comment on Specification Analysis]
-   . [wiki:self:SpecAnalysis/Standardization Comment on and Contribute to Standards for OpenDocument Format]
-   . [wiki:self:SpecAnalysis/Participation Participate in Specification Analysis Discussions]
-   . [wiki:self:SpecAnalysis/Contribution Contribute Specification Analysis Content]
-   . [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki]
+   . [[SpecAnalysis/Usage|Use the Specification Analysis]]
+   . [[SpecAnalysis/Commenting|Comment on Specification Analysis]]
+   . [[SpecAnalysis/Standardization|Comment on and Contribute to Standards for OpenDocument Format]]
+   . [[SpecAnalysis/Participation|Participate in Specification Analysis Discussions]]
+   . [[SpecAnalysis/Contribution|Contribute Specification Analysis Content]]
+   . [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]]
 
    .
 
- . '''''[wiki:self:SpecAnalysis/Discussion Discussion of Specification Analysis]''''' (this page)
+ . '''''[[SpecAnalysis/Discussion|Discussion of Specification Analysis]]''''' (this page)
 
  .
 
- * [wiki:self:SpecAnalysis/1.1 OASIS ODF 1.1 Specification Analysis]
+ * [[SpecAnalysis/1.1|OASIS ODF 1.1 Specification Analysis]]
 
-[[Anchor(dSpecAnalysis-depends)]][#dSpecAnalysis-depends §]
+<<Anchor(dSpecAnalysis-depends)>>[[#dSpecAnalysis-depends|§]]
 == Dependencies ==
 
- * There are currently no identified dependencies between this material and other activities and materials.  -- ["orcmid"] [[DateTime(2009-03-17T18:23:06Z)]]
+ * There are currently no identified dependencies between this material and other activities and materials.  -- [[orcmid]] <<DateTime(2009-03-17T18:23:06Z)>>
 
-[[Anchor(dSpecAnalysis-topics)]][#dSpecAnalysis-topics §]
+<<Anchor(dSpecAnalysis-topics)>>[[#dSpecAnalysis-topics|§]]
 = Discussion Topics =
 
 
-[[Anchor(dSpecAnalysis-t1)]][#dSpecAnalysis-t1 §]
+<<Anchor(dSpecAnalysis-t1)>>[[#dSpecAnalysis-t1|§]]
 == 1. Experimental Explosion of ODF 1.1 onto the OIC TC Wiki ==
 
 There is now enough experimental content to provide an appraisal of what it takes to build a specification analysis.  There are these main conclusions:
 
- * '''[#dSpecAnalysis-t2 2. Labor-Intensive Creation]'''. Creating the Specification Analysis is necessarily labor intensive.
+ * '''[[#dSpecAnalysis-t2|2. Labor-Intensive Creation]]'''. Creating the Specification Analysis is necessarily labor intensive.
 
- * '''[#dSpecAnalysis-t3 3. Off-line Workflow]'''.  Off-line editing and use of SVN expedite creation and maintenance of the Specification Analysis.
+ * '''[[#dSpecAnalysis-t3|3. Off-line Workflow]]'''.  Off-line editing and use of SVN expedite creation and maintenance of the Specification Analysis.
 
- * '''[#dSpecAnalysis-t4 4. Manual Synchronization]'''.  It requires special care to synchronize and maintain consistent content between the off-line content and the separately-changeable live Wiki content.
+ * '''[[#dSpecAnalysis-t4|4. Manual Synchronization]]'''.  It requires special care to synchronize and maintain consistent content between the off-line content and the separately-changeable live Wiki content.
 
- * '''[#dSpecAnalysis-t5 5. Multi-Level Documentation]'''.  There is need for documentation so that working with the material requires the least amount of expertise appropriate to the situation.
+ * '''[[#dSpecAnalysis-t5|5. Multi-Level Documentation]]'''.  There is need for documentation so that working with the material requires the least amount of expertise appropriate to the situation.
 
- * '''[#dSpecAnalysis-t6 6. Tying-In OIC Content]'''.  The appropriate bridging from specification through discussion to agreed analysis and OIC guidance needs careful attention to ensure that OASIS Technical Committee Procedures are honored.
+ * '''[[#dSpecAnalysis-t6|6. Tying-In OIC Content]]'''.  The appropriate bridging from specification through discussion to agreed analysis and OIC guidance needs careful attention to ensure that OASIS Technical Committee Procedures are honored.
 
-'''RECOMMENDATION: My personal recommendation is that this work be continued with accelerated transcription of more sections of the ODF 1.1 specification.'''  It is also time to start discussion some of the material that is there and seeing how that works. -- ["orcmid"] [[DateTime(2009-06-17T00:34:06Z)]]
+'''RECOMMENDATION: My personal recommendation is that this work be continued with accelerated transcription of more sections of the ODF 1.1 specification.'''  It is also time to start discussion some of the material that is there and seeing how that works. -- [[orcmid]] <<DateTime(2009-06-17T00:34:06Z)>>
 
-[[Anchor(dSpecAnalysis-t2)]][#dSpecAnalysis-t2 §]
+'''MAINTENANCE-IMPOSED DELAYS:  The value of authoring via SVN-managed pages was vindicated in one respect recently.'''  When the wiki was upgraded using an automatic wiki version 1.6 upgrader, considerable breakage occured as the result of incorrect upgrader actions.  The SVN-maintained sources provided a reliable way to synchronize with the changes, analyze the breakage, and introduce manual repairs to restore the content.  On the down side, restoration was a significant manual activity that required great care.  This remains the best way to accomplish the Specification Analysis on an OASIS authorized site, despite the fact that Wiki-based collaborative-authoring may never be very appealing for this material, considering the care required to preserve the structure and style. -- [[orcmid]] <<DateTime(2009-12-20T23:13:44Z)>>
+
+<<Anchor(dSpecAnalysis-t2)>>[[#dSpecAnalysis-t2|§]]
 == 2. Labor-Intensive Creation ==
 
 It is easy to "turn-the-crank" using copy-and-paste to move content of the ODF 1.1 Specification to Wiki pages.  There remains significant manual effort.
@@ -95,7 +97,7 @@ It is easy to "turn-the-crank" using copy-and-paste to move content of the ODF 1
 
  . This approach is unsuitable for use with specification drafts and documents still subject to reorganization, change of section numbers, and so on.  This is an important consideration in any anticipatory OIC work involving new versions of ODF specifications produced in advance of approval as OASIS Standard.
 
-[[Anchor(dSpecAnalysis-t3)]][#dSpecAnalysis-t3 §]
+<<Anchor(dSpecAnalysis-t3)>>[[#dSpecAnalysis-t3|§]]
 == 3. Off-Line Workflow ==
 
  * It is extremely tedious to create wikiText and edit the Specification Analysis Wiki pages using the browser form provided with the Moin''''''Moin wiki implementation.
@@ -108,7 +110,7 @@ It is easy to "turn-the-crank" using copy-and-paste to move content of the ODF 1
 
  . This particular page is being edited with jEdit 4.3pre16, an open-source editor implemented in Java.  Editors used as part of programming Integrated Development Environments (IDEs) and light-weight standalone editors are all usable, so long as the need for arbitrary long lines with no automatic hard line breaks can be satisfied.  (Paragraphs such as this one consist of a single line of wikiText.  It is desirable to have an easy way to create and review such text with shorter lines that do not involve true line breaks.)
 
- * SVN Integration is Natural.  The off-line editing is done in Working Copies of a [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/ section of the OIC Subversion (SVN) repository].  This provides backup preservation of the work and allows for collaborative use of the material.
+ * SVN Integration is Natural.  The off-line editing is done in Working Copies of a [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/|section of the OIC Subversion (SVN) repository]].  This provides backup preservation of the work and allows for collaborative use of the material.
 
  . Copies of the SVN form of the Specification Analysis can be downloaded by anyone who sets up a Subversion client for that purpose.  All of the SVN repository is open for organized download.
 
@@ -128,7 +130,7 @@ It is easy to "turn-the-crank" using copy-and-paste to move content of the ODF 1
 
  . The main impact is on those editors who want to maintain structural information and also keep the wikiText materials synchronized between the SVN repository and the Wiki.
 
-[[Anchor(dSpecAnalysis-t4)]][#dSpecAnalysis-t4 §]
+<<Anchor(dSpecAnalysis-t4)>>[[#dSpecAnalysis-t4|§]]
 == 4. Manual Synchronization ==
 
 An important limitation of the off-line workflow process is that SVN coordination does not extend to the "live" Wiki pages themselves.
@@ -145,33 +147,33 @@ An important limitation of the off-line workflow process is that SVN coordinatio
 
  . There are software tools that help in determining the differences between the Wiki page and the latest SVN-managed page.  These can simplify merging direct Wiki changes back to the SVN-managed page.
 
- . Available procedures and tools for merging pages have not been attempted at this point.  There is a sandbox where this can be done via safe experiments.  That needs to be done before we have the first update collision to deal with.  -- ["orcmid"] [[DateTime(2009-06-17T02:12:10Z)]]
+ . Available procedures and tools for merging pages have not been attempted at this point.  There is a sandbox where this can be done via safe experiments.  That needs to be done before we have the first update collision to deal with.  -- [[orcmid]] <<DateTime(2009-06-17T02:12:10Z)>>
 
  * '''Important Safety Factor'''.  Although it is possible to move SVN-managed content to the Wiki and "paste over" changes that have been made separately, those changes are not lost.
 
  . It is possible to go into the wiki history and find the page with the direct changes.  Those changes can still be integrated with the more-recent SVN-managed addition.
 
-[[Anchor(dSpecAnalysis-t5)]][#dSpecAnalysis-t5 §]
+<<Anchor(dSpecAnalysis-t5)>>[[#dSpecAnalysis-t5|§]]
 == 5. Multi-Level Documentation ==
 
  * There does need to be documentation of how the Wiki and the SVN are used to create and maintain the Specification Analysis.
 
- * The Working with Specification Analysis [#dSpecAnalysis outline] is designed to provide progressive disclosure of increasingly-specialized information.
+ * The Working with Specification Analysis [[#dSpecAnalysis|outline]] is designed to provide progressive disclosure of increasingly-specialized information.
 
- . I propose to complete the first three topics first, so that observers of this work can contribute to it.  -- ["orcmid"] [[DateTime(2009-06-17T02:37:16Z)]]
+ . I propose to complete the first three topics first, so that observers of this work can contribute to it.  -- [[orcmid]] <<DateTime(2009-06-17T02:37:16Z)>>
 
 
  . The first three topics are
 
-   . [wiki:self:SpecAnalysis/Usage Use the Specification Analysis]
-   . [wiki:self:SpecAnalysis/Commenting Comment on Specification Analysis]
-   . [wiki:self:SpecAnalysis/Standardization Comment on and Contribute to Standards for OpenDocument Format]
+   . [[SpecAnalysis/Usage|Use the Specification Analysis]]
+   . [[SpecAnalysis/Commenting|Comment on Specification Analysis]]
+   . [[SpecAnalysis/Standardization|Comment on and Contribute to Standards for OpenDocument Format]]
 
- . The fourth topic, [wiki:self:SpecAnalysis/Participation Participate in Specification Analysis Discussions], is for OIC TC members who want to add discussion directly to the Specification Analysis Wiki.  The remaining topics involve more-specialized contribution.  These can be completed as the main Specification Analysis continues to be populated.
+ . The fourth topic, [[SpecAnalysis/Participation|Participate in Specification Analysis Discussions]], is for OIC TC members who want to add discussion directly to the Specification Analysis Wiki.  The remaining topics involve more-specialized contribution.  These can be completed as the main Specification Analysis continues to be populated.
 
  . The documentation of the most-specialized cases is done so that anyone else could take over the maintenance of the Specification Analysis Wiki.  It is also useful for someone interested in creation of a different Specification Analysis for an OASIS TC or in another setting.  (Implementation Notes can benefit from versions of specification and test-guidance hypertexts, for example.)
 
-[[Anchor(dSpecAnalysis-t6)]][#dSpecAnalysis-t6 §]
+<<Anchor(dSpecAnalysis-t6)>>[[#dSpecAnalysis-t6|§]]
 == 6. Tying-In OIC Content ==
 
 The easiest way to tie the Specification Analysis to OIC-delivered OASIS content is in three tiers: specification, discussion, and analysis/guidance.
@@ -200,15 +202,20 @@ The easiest way to tie the Specification Analysis to OIC-delivered OASIS content
 
  . Ideally, approved analysis/guidance hypertext could be maintained in a read-only state, protecting against inadvertent alteration.  The material could also be versioned, making location of replacements and updates convenient.
 
- . All of this is yet to be worked out.  However it is done, there must be honoring of the OASIS Technical Committee Procedures and other requirements for the official work of the OIC TC.  -- ["orcmid"] [[DateTime(2009-06-17T04:50:52Z)]]
+ . All of this is yet to be worked out.  However it is done, there must be honoring of the OASIS Technical Committee Procedures and other requirements for the official work of the OIC TC.  -- [[orcmid]] <<DateTime(2009-06-17T04:50:52Z)>>
 
 
 ----
-     . ~-This page is maintained as [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/SpecAnalysis-discussion.txt SpecAnalysis-discussion.txt] in the  [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis SpecAnalysis] folder of the  [http://tools.oasis-open.org/version-control/svn/oic OIC SVN] repository.
-       . See also: [wiki:self:SpecAnalysis/Construction Construction of the Specification Analysis Wiki] and [http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm OIC SVN SpecAnalysis Construction Material].-~
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/SpecAnalysis-discussion.txt|SpecAnalysis-discussion.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis|SpecAnalysis]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.15 2009-12-20-15:08 Add Comment about difficulties of maintenance
+##      and problems with the Wiki upgrade.
+## 1.14 2009-12-20-14:45 Correct breakage from the wiki 1.6 upgrade.
+## 1.13 2009-12-20-14:42 Synchronize with the page resulting from the
+##      wiki 1.6 upgraded, so that additional repairs can be made.
 ## 1.12 2009-06-17-08:44 Added emphasis to the recommendation so that it
 ##      stands out.
 ## 1.11 2009-06-16-21:47 Ajust context and dependencies, adding in my

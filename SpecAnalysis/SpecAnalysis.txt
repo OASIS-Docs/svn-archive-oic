@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.26              UTF-8                     dh:2009-12-20
+# SpecAnalysis.txt 1.27              UTF-8                     dh:2009-12-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                            ODF SPECIFICATION ANALYSIS
@@ -86,9 +86,6 @@ XXX: An important case of synchronization involves bringing the expansions
 TODO:
   * EMERGENCY ********** RECOVER FROM DAMAGE DUE TO UPGRADE **************
   * Complete repairs of construction subtree
-  * SpecAnalysis-discussion.txt was touched for some reason.  I don't know
-    why.  This page should be either diffed with the 1.6 upgraded page or
-    it should simply be upgraded by hand.
   * POST EMERGENCY
   * Review construction subtree and everything not in the 1.1 subtree to
     make sure no in-wiki links provoke page-refresh requirements.
@@ -153,6 +150,8 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.27 2009-12-20-15:15 Correct breakage on SpecAnalysis-discussion.txt and
+     add reflections on this experience.
 1.26 2009-12-20-14:29 Reconnect repaired SpecAnalysis pages following
      repairs of wiki 1.6 upgrader breakages.  This is a beta.  It is next
      necessary to review all links and ensure that the repairs are all
