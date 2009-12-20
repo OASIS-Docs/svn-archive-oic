@@ -1,4 +1,4 @@
-## SpecAnalysis-wiki.txt 1.12        UTF-8                     dh:2009-08-25
+## SpecAnalysis-wiki.txt 1.14        UTF-8                     dh:2009-12-20
 ##
 ##                SPECIFICATION ANALYSIS ON THE OIC TC Wiki
 ##                #########################################
@@ -18,6 +18,9 @@
 ##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
 
 = Specification Analysis =
+
+||'''~+The Specification Analysis content has been repaired to compensate for defective updates made during an upgrade of the Wiki software.+~'''||
+||The Specification Analysis pages are now usable and available for further development.  The material is still under review to ensure that there are no missing corrections and that all repairs are in place.  When that is accomplished, this notice will be removed. -- [[orcmid]] <<DateTime(2009-12-20T22:22:14Z)>> ||
 
 == Specification texts expanded into drill-down hypertexts for Interoperability and Conformance annotation ==
 
@@ -56,6 +59,9 @@
 
 ## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ##
+## 1.14 2009-12-20-16:25 Fix bug in the notice @SIG@ usage
+## 1.13 2009-12-20-16:21 Post Provisional Opening-Up of the Full Wiki
+##      with a review-in-progress notice.
 ## 1.12 2009-08-25-15:51 I found the change that needs to be made.  I will
 ##      put that in and then start repaving the site.  It was time I went
 ##      over everything anyhow.

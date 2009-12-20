@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.25              UTF-8                     dh:2009-11-20
+# SpecAnalysis.txt 1.26              UTF-8                     dh:2009-12-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                            ODF SPECIFICATION ANALYSIS
@@ -33,7 +33,11 @@ document is an example of such material.
                    extensions.
 
        mime.types  A file for setting the svn:mime-type properties of new
-                   additions automatically.
+                   additions automatically.  This is part of the working
+                   folder oic/SpecAnalysis and below for honoring on all of
+                   the SpecAnalysis content.  MIME types established in this
+                   way may have parameters, and that is important for the
+                   SpecAnalysis SVN pages.
 
  SpecAnalyis-wiki.txt
                    a copy of the wiki page for off-line editing and
@@ -82,8 +86,6 @@ XXX: An important case of synchronization involves bringing the expansions
 TODO:
   * EMERGENCY ********** RECOVER FROM DAMAGE DUE TO UPGRADE **************
   * Complete repairs of construction subtree
-  * Restore SpecAnalysis-wiki.txt after the levels below have been cleaned
-    up.  This is basically the construction structure and the 1.1 structure.
   * SpecAnalysis-discussion.txt was touched for some reason.  I don't know
     why.  This page should be either diffed with the 1.6 upgraded page or
     it should simply be upgraded by hand.
@@ -151,6 +153,11 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.26 2009-12-20-14:29 Reconnect repaired SpecAnalysis pages following
+     repairs of wiki 1.6 upgrader breakages.  This is a beta.  It is next
+     necessary to review all links and ensure that the repairs are all
+     working. A provisional restoration of the SpecAnalysis-wiki.txt is
+     posted, with small repairs to the notice.
 1.25 2009-11-20-21:41 Repair of 1.1 subtree 1.6 upgrade breakage and other
      adjustments completed
 1.24 2009-11-16-10:18 Add TODO review to make sure in-Wiki links made as
