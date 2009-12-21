@@ -140,28 +140,34 @@ def ArrayList assembleReferences(XMLSignatureFactory fac, File infile, List tran
 }
 
 
-/* assemble the XML-DSIG KeyInfo structure */
+/* assemble the XML-DSIG KeyInfo structure, see xmldsig-core 4.4.4 */
 def KeyInfo assembleKeyInfo(XMLSignatureFactory fac, KeyStore ks, String alias) {
+	KeyInfoFactory keyfact = fac.getKeyInfoFactory();
 	ArrayList x509list = new ArrayList();
 
-	KeyInfoFactory keyfact = fac.getKeyInfoFactory();
-
-	/* mimic OOo by adding the (optional) IssuerSerial, using RFC1779 */
-	
+	/* add the issuer, RFC1779 */
 	X509Certificate cert = ks.getCertificate(alias);
 	String name = 
 		cert.getIssuerX500Principal().getName(X500Principal.RFC1779);
 	BigInteger serial = cert.getSerialNumber();
 	X509IssuerSerial issuer = keyfact.newX509IssuerSerial(name, serial);
-	x509list.add(issuer);
+	X509Data x509issuer = 
+		keyfact.newX509Data(Collections.singletonList(issuer));
+	x509list.add(x509issuer);
+
+	/* add the signer's subject name */
+	String subject = 
+		cert.getSubjectX500Principal().toString();
+	X509Data x509signer =
+		keyfact.newX509Data(Collections.singletonList(subject));
+	x509list.add(x509signer);
 
 	/* add the certificate chain */
 	X509Certificate[] cc = ks.getCertificateChain(alias);
-	x509list.addAll(Arrays.asList(cc));		
-	
-	X509Data x509data = keyfact.newX509Data(x509list);
-	
-	return keyfact.newKeyInfo(Collections.singletonList(x509data));
+	X509Data x509cc = keyfact.newX509Data(Arrays.asList(cc));
+	x509list.add(x509cc);
+
+	return keyfact.newKeyInfo(x509list);
 }
 
 

@@ -1,0 +1,12 @@
+V	121219152219Z		ADFFD347C22E7BD9	unknown	/C=BE/ST=Flanders/O=ODF Dummy CA/OU=OIC/CN=John Doe
+V	101220152443Z		ADFFD347C22E7BDA	unknown	/C=BE/ST=Flanders/L=Halle/O=Internet Widgits Pty Ltd/CN=Miss Daisy
+V	101220164452Z		ADFFD347C22E7BDB	unknown	/C=BE/ST=Flanders/L=Halle/O=Internet Widgits Pty Ltd/CN=Miss Daisy
+V	101220222312Z		ADFFD347C22E7BDC	unknown	/C=BE/ST=Flanders/L=Halle/O=Internet Widgits Pty Ltd/CN=Miss Daisy
+V	101220223448Z		ADFFD347C22E7BDD	unknown	/C=BE/ST=Flanders/L=Halle/O=Internet Widgits Pty Ltd/CN=Miss Daisy
+V	101220230629Z		ADFFD347C22E7BDE	unknown	/C=BE/ST=Flanders/L=Halle/O=Internet Widgits Pty Ltd/CN=Miss Daisy
+V	101220230725Z		ADFFD347C22E7BDF	unknown	/C=BE/ST=Flanders/L=Halle/O=Internet Widgits Pty Ltd/CN=Miss Daisy
+V	101220230843Z		ADFFD347C22E7BE0	unknown	/C=BE/ST=Flanders/L=Halle/O=Internet Widgits Pty Ltd/CN=Jane Smith
+V	101220231320Z		ADFFD347C22E7BE1	unknown	/C=BE/ST=Flanders/L=Halle/O=Internet Widgits Pty Ltd/CN=Jane Smith
+V	101220231418Z		ADFFD347C22E7BE2	unknown	/C=BE/ST=Flanders/L=Halle/O=Internet Widgits Pty Ltd/CN=Jane Smith
+V	101220234048Z		ADFFD347C22E7BE3	unknown	/C=BE/ST=Flanders/L=Halle/O=Internet Widgits Pty Ltd/CN=Jane Smith
+V	101220234132Z		ADFFD347C22E7BE4	unknown	/C=BE/ST=Flanders/L=Halle/O=Internet Widgits Pty Ltd/CN=Jane Smith

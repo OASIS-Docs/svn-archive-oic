@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>ODF 1.2 Test Case</title>
+<link rel="stylesheet" type="text/css" href="../../../layout.css"/>
+</head>
+<body>
+<h1>III 4.3 xmldsig:Signature</h1>
+
+<h2>Contact</h2>
+<p>Bart Hanssens (bart.hanssens@fedict.be)</p>
+
+<h2>Description</h2>
+<p>This is a test set for <code>xmldsig:Signature</code></p>
+<p><em>Note</em> ODF Jira comment suggest to use  ds:Signature, we'll test that one</p>
+
+<h2>Files</h2>
+<ul>
+<li><a href="../../../../files/00008-simplepackage-signed.odt">00008-simplepackage-signed.odt</a></li>
+</ul>
+
+<h2>Scenarios</h2>
+
+<h3>Reading</h3>
+<ol>
+<li>open the signed test document</li>
+<li>check if the implementation indicates that the signature is valid</li>
+<li>check if the implementation displays the certificate chain</li>
+<li>check if the implementation displays the issuer name <code>CN=John Doe</code></li>
+<li>check if the implementation displays the subject name <code>CN=Jane Smith</code></li>
+</ol>
+
+<h3>Writing</h3>
+<ol>
+<li>open a new document</li>
+<li>sign the document</li>
+<li>check if the <code>ds:Signature</code> element has a <code>ds:Reference</code> element with <code>URI</code> attribute set to <code>a file</code> for every file in the package (except the signature file itself)</li>
+</ol>
+
+<h3>Updating</h3>
+<ol>
+<li>open the test document</li>
+<li>add a sample string "test" into the document</li>
+<li>resign the document</li>
+<li>(same checks as writing)</li>
+</ol>
+
+<hr/>
+$Copyright$<br/>
+SVN $Id$
+</body>
+</html>
+

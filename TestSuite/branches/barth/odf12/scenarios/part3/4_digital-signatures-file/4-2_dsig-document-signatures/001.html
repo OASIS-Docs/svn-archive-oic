@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>ODF 1.2 Test Case</title>
+<link rel="stylesheet" type="text/css" href="../../../layout.css"/>
+</head>
+<body>
+<h1>III 4.2 dsig:document-signatures</h1>
+
+<h2>Contact</h2>
+<p>Bart Hanssens (bart.hanssens@fedict.be)</p>
+
+<h2>Description</h2>
+<p>This is a test set for <code>dsig:document-signatures</code></p>
+
+<h2>Files</h2>
+<ul>
+<li><a href="../../../../files/00008-simplepackage-signed.odt">00008-simplepackage-signed.odt</a></li>
+</ul>
+
+<h2>Scenarios</h2>
+
+<h3>Reading</h3>
+<ol>
+<li>open the signed test document</li>
+<li>check if the implementation indicates that the document is signed</li>
+</ol>
+
+<h3>Writing</h3>
+<ol>
+<li>open a new document</li>
+<li>sign the document</li>
+<li>check if the ODF file has a <code>META-INF/documentsignatures.xml</code></li>
+<li>check if this file has a <code>dsig:document-signatures</code> root element</li>
+<li>check if this element contains one <code>ds:Signature</code> element</li>
+</ol>
+
+<h3>Updating</h3>
+<ol>
+<li>open the test document</li>
+<li>add a sample string "test" into the document</li>
+<li>resign the document</li>
+<li>(same checks as writing)</li>
+</ol>
+
+<hr/>
+$Copyright$<br/>
+SVN $Id$
+</body>
+</html>
+
