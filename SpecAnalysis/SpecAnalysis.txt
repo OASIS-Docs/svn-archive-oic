@@ -1,4 +1,4 @@
-# SpecAnalysis.txt 1.27              UTF-8                     dh:2009-12-20
+# SpecAnalysis.txt 1.28              UTF-8                     dh:2009-12-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                            ODF SPECIFICATION ANALYSIS
@@ -84,9 +84,7 @@ XXX: An important case of synchronization involves bringing the expansions
      of svn:keywords back to the wiki page.
 
 TODO:
-  * EMERGENCY ********** RECOVER FROM DAMAGE DUE TO UPGRADE **************
-  * Complete repairs of construction subtree
-  * POST EMERGENCY
+  * POST EMERGENCY ********************************************************
   * Review construction subtree and everything not in the 1.1 subtree to
     make sure no in-wiki links provoke page-refresh requirements.
   * Upgrade the HTML pages of the construction materials to be consistent
@@ -150,6 +148,8 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+1.28 2009-12-20-18:37 Complete review of construction section to verify that
+     all remaining wiki 1.6 upgrader breakage is eliminated.
 1.27 2009-12-20-15:15 Correct breakage on SpecAnalysis-discussion.txt and
      add reflections on this experience.
 1.26 2009-12-20-14:29 Reconnect repaired SpecAnalysis pages following

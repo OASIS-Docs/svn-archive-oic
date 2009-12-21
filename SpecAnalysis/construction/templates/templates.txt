@@ -1,4 +1,4 @@
-# templates.txt 0.20                 UTF-8                     dh:2009-08-28
+# templates.txt 0.21                 UTF-8                     dh:2009-12-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                       OIC SPECIFICATION-ANALYSIS TEMPLATES
@@ -40,6 +40,9 @@ Specification Analysis activities.
 
         index.htm  placeholder web page for the web-based construction
                    structure here
+
+    templates.htm  web page that provides browser-based access to the
+                   material in this section and how it is used.
 
       c000004.htm  web page and related material used as boilerplate and
                    included components for systematic organization of the
@@ -84,14 +87,6 @@ Specification Analysis activities.
 
 
 TODO:
-  * EMERGENCY PROCEDURE ***************************************************
-  * Before SpecAnalysis/Construction is unlocked, review this folder for
-    other changes to the templates, the descriptions, and the HTML pages
-    for use as templates in ongoing work on the OIC Specification Analysis.
-  * END EMERGENCY PROCEDURE ***********************************************
-  * Check the Top level to see if "Working with Specificatioh Analysis" is
-    now a linked topic, and reflect that in the discussion-template as
-    appropriate.
   * Report that @SIG@ may not provide what OASIS wants it to do.
   * Make a SpecAnalysis-analysis.template.txt for the the wiki pages that
     comprise the analysis tied to the specification, the discussions, and
@@ -110,10 +105,13 @@ TODO:
     exemplars and construction guidance on text-structure, permalinks,
     paragraphs, lists, diagrams, tables, schema fragments, and links to
     discussion and other cross-referenced material.
-  * Incorporate templates.htm in the index on this page.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.21 2009-12-20-18:29 Reviewed for additional wiki 1.6 upgrader breakage.
+     Confirmed that there is no breakage here and began other changes.
+     Added templates.htm to the index here.
+     Adjusted templates-wiki.txt to have context follow the prevailing style
 0.20 2009-08-28-16:59 Review TODO, make additions
 0.19 2009-08-27-21:41 Prune TODO of items done or no longer needed.
 0.18 2009-08-26-18:54 Confirm that #Redirect doesn't go to fragments

@@ -1,4 +1,4 @@
-# sandbox.txt 0.03                   UTF-8                     dh:2009-08-27
+# sandbox.txt 0.04                   UTF-8                     dh:2009-12-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
                        OIC SPECIFICATION-ANALYSIS SANDBOX
@@ -21,8 +21,6 @@ XXX: This SVN folder does not have an OIC SpecAnalysis Wiki counterpart.
                    and also confirms automatic property setting.
 
 TODO:
-  * Review this for changes necessitated by the upgraded of wikiText
-    to the 1.6 format.  There don't appear to be any, but let's be sure.
   * Find a way to conform when mime.types works and when it doesn't and
     what it takes to produce a path to one on the Windows platform.
   * Try using mime.types when auto-props are disabled.  See if that will
@@ -40,6 +38,8 @@ TODO:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.04 2009-12-20-18:06 Reviewed for Wiki 1.6 upgrader breakage changes.
+     There are none for the sandbox.
 0.03 2009-08-27-21:44 Update ToDo list with items to check as part of the
      Emergency Maintenance for upgrade of the wiki to 1.6 formats.
 0.02 2009-04-15-20:58 Update ToDo list

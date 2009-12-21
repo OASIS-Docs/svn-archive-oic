@@ -1,4 +1,4 @@
-# construction.txt 0.09              UTF-8                     dh:2009-08-27
+# construction.txt 0.10              UTF-8                     dh:2009-12-20
 #---|----1----|----2----|----3----|----4----|----5----|----6----|----7----|*
 
 #                   OIF SPECIFICATION ANALYSIS CONSTRUCTION
@@ -34,7 +34,8 @@ CONTENT
  construction.txt  this descriptive page for OIC SVN folder
                    SpecAnalysis/construction/
 
- construction.htm  the web hypertext entry for this Construction Material
+ construction.htm  the web hypertext entry point for this Construction
+                   Material
 
  construction-wiki.txt
                    the wiki page for SpecAnalysis/Construction
@@ -58,19 +59,6 @@ XXX: The Subversion Id keyword is usually behind one or more revisions when
      to make the effort.
 
 TODO:
-  * EMERGENCY REPAIRS *****************************************************
-  * Upgrade [[self: items in the synchronized construction-wiki.txt page.
-  * Review the sandbox for any final changes needed.
-  * Review the templates folder for any final changes needed.
-  * Lock down the SpecAnalysis/Construction page before removing the lock-
-    down on the SpecAnalysis Wiki page.
-  * Complete repairs on these pages, the sandbox, and the templates folder
-    after the main content pages are repaired.
-  * Look at construction.htm and see if there is anything that should be
-    done for locking it down or updating it as well.
-  * After the construction folder and its content is put right, restore
-    SpecAnalysis/Construction and, if needed, construction.htm.
-  * END EMERGENCY REPAIRS *************************************************
   * Start shredding the provisional construction page and building topical
     pages for aspects of the construction.
   * Decide how to organize specialized construction material, whether in
@@ -83,14 +71,22 @@ TODO:
   * Add web hypertext structure to the sandbox folder.
   * Consider whether it is appropriate that the SVN sandbox does not have a
     wiki counterpart, or should there be representation of wiki pages.
+    [dh:2009-12-20 I believe the sandbox should be a subordinate page
+    of the construction Wiki page and there should be an appropriate
+    structure to refer those who care to the SVN and web-based view of the
+    sandbox.]
   * After this section wiki pages are updated and the SVN Commits are done
     for this section, update the wiki pages with the post-commitment forms.
-  * Redo Emphasis on this page and down through the section, including
-    templates, to align with Chapter 17 style and the Chapter 17 Discussion
-    style.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+0.10 2009-12-20-18:35 Review/Repair more breakage from wiki 1.6 upgrader
+     The construction-wiki.txt is updated to eliminate breakage.  The
+     context style is changed to match the top page.
+     The sandbox is reviewed; it is confirmed that there was no breakage.
+     The templates folder is reviewed and minor adjustments made.
+     No changes to the construction.htm page are required.
+     The style of context guides is updated to be consistent with the top level and all peer sections.
 0.09 2009-08-27-21:46 Synchronized construction-wiki.txt from the wiki
      Also add TODO items for final touch-up of sandbox and templates folders
 0.08 2009-08-27-21:03 Confirmed Repairs with Templates
