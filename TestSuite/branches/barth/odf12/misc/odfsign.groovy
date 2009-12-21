@@ -79,8 +79,9 @@ def List assembleTransform(XMLSignatureFactory fac) {
 }
 
 
-/* various objects */
+/* various implementation-specific objects */
 /* For example, OOo uses a signature date object */
+/* just an example */
 def ArrayList assembleObjects(XMLSignatureFactory fac) {
 	ArrayList objlist = new ArrayList();
 	
@@ -178,11 +179,14 @@ def DOMSignContext assembleContext(KeyStore ks, String alias, File infile) {
 	ZipFile zip = new ZipFile(infile);
 	
 	node = createDom();
-	
+
 	PrivateKey privkey = ks.getKey(alias, "secret".toCharArray());
 	DOMSignContext domctx = new DOMSignContext(privkey, node);
 	ZipURIDereferencer zderef = new ZipURIDereferencer(zip);
 	domctx.setURIDereferencer(zderef);
+
+	// namespace prefix like xmldsig-core
+	domctx.putNamespacePrefix("http://www.w3.org/2000/09/xmldsig#", "ds");
 	
 	return domctx;
 }
@@ -195,10 +199,15 @@ def Node createDom() {
 	DocumentBuilder builder = docfac.newDocumentBuilder();
 	Document doc = builder.newDocument();
 	
-	Element el = doc.createElementNS(
-		"urn:oasis:names:tc:opendocument:xmlns:digitalsignature:1.0",
-		"document-signatures");
-	
+	String nsoasis = 
+		"urn:oasis:names:tc:opendocument:xmlns:digitalsignature:1.0";
+	String nsdsig = "http://www.w3.org/2000/09/xmldsig#";
+	String xmlns = "http://www.w3.org/2000/xmlns/";
+
+	Element el = doc.createElementNS(nsoasis, "dsig:document-signatures");
+	el.setAttributeNS(xmlns, "xmlns:dsig", nsoasis);
+	el.setAttributeNS(xmlns, "xmlns:ds", nsdsig); 
+
 	return el;
 }
 
@@ -217,6 +226,7 @@ def createKeyStore() {
 	KeyStore ks = KeyStore.getInstance("PKCS12");
 	FileInputStream dummy = new FileInputStream("dummycert.p12");
 	ks.load(dummy, "secret".toCharArray());
+
    	return ks;
 }
 
@@ -233,7 +243,8 @@ XMLSignatureFactory fac = XMLSignatureFactory.getInstance("DOM");
 CanonicalizationMethod canm = assembleC14N(fac);
 List translist = assembleTransform(fac);
 List reflist = assembleReferences(fac, infile, translist);
-List objlist = assembleObjects(fac);
+// List objlist = assembleObjects(fac);
+List objlist = null;
 KeyInfo keyinfo = assembleKeyInfo(fac, ks, alias);
 SignedInfo siginfo = assembleSignInfo(fac, canm, reflist);
 DOMSignContext domctx = assembleContext(ks, alias, infile);
