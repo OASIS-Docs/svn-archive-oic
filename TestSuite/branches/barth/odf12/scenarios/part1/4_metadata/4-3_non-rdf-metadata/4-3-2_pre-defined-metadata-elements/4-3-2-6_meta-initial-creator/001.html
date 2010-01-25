@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>ODF 1.2 Test Case</title>
+<link rel="stylesheet" type="text/css" href="../../../../../layout.css"/>
+</head>
+<body>
+<h1>I 4.3.2.6 meta:initial-creator</h1>
+
+<h2>Contact</h2>
+<p>Bart Hanssens (bart.hanssens@fedict.be)</p>
+
+<h2>Description</h2>
+<p>This is a test set for meta:initial-creator</p>
+
+<h2>Files</h2>
+<ul>
+<li>
+<a href="../../../../../../files/00009-simplepackage-meta.odt">00009-simplepackage-meta.odt</a>
+</li>
+</ul>
+
+<h2>Scenarios</h2>
+
+<h3>Reading</h3>
+<ol>
+<li>open document</li>
+<li>check if initial creator is set to <code>Initial Creator</code></li>
+</ol>
+
+<h3>Writing</h3>
+<ol>
+<li>create a new document</li>
+<li>save the document</li>
+<li>check if <code>meta:initial-creator</code> is present</li>
+<li>check if string value matches the user's name</li>
+</ol>
+
+<h3>Updating</h3>
+<ol>
+<li>open test document</li>
+<li>save the document</li>
+<li>check if <code>meta:initial-creator</code> remains unchanged</li>
+</ol>
+
+<hr/>
+Copyright (C) OASIS Open 2010. All Rights Reserved.<br/>
+SVN $Id$
+</body>
+</html>
+
