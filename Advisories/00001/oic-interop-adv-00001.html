@@ -17,7 +17,7 @@
 <table>
 <tr><th>State:</th><td id="state">Draft</td></tr>
 <tr><th>Original Date:</th><td id="date">2010-06-04</td></tr>
-<tr><th>Last revised:</th><td id="lastdate">2010-06-04</td></tr>
+<tr><th>Last revised:</th><td id="lastdate">2010-06-14</td></tr>
 </table>
 </div>
 
@@ -29,6 +29,15 @@
 <tr><th>Implementations:</th><td id="implementations"></td></tr>
 </table>
 </div>
+
+<div id="references">
+<h3>References</h3>
+<ul>
+<li><a href="http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf">ODF 1.0 section 4.6 - Change tracking</a></li>
+<li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 section 4.6 - Change tracking</a></li>
+</ul>
+</div>
+
 
 <div id="description">
 <h3>Description</h3>
@@ -49,14 +58,14 @@ For example, a GUI-based editor displaying all deleted paragraphs at the very be
 <div id="recommendations">
 
 <div id="producers">
-<h3>Recommendation for Producers</h3>
+<h3>Recommendation(s) for Producers</h3>
 <p>
 N/A
 </p>
 </div>
 
 <div id="consumers">
-<h3>Recommendation for Consumers</h3>
+<h3>Recommendation(s) for Consumers</h3>
 <p>
 Consumers that do not support change tracking, should ignore the content of the <code>&lt;text:tracked-changes&gt;</code> element. 
 </p>
@@ -72,22 +81,11 @@ Specify this behavior in the next version of ODF.
 </div>
 <hr/>
 
-<div id="additional">
-
-<div id="references">
-<h3>References</h3>
-<ul>
-<li><a href="http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf">ODF 1.0 section 4.6 - Change tracking</a></li>
-<li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 section 4.6 - Change tracking</a></li>
-</ul>
-</div>
-
 <div id="extra">
 <h3>Extra material</h3>
 <ul>
 <li><a href="./test-001.odt">Simple test file</a>: opening this file in a Consumer that does not support change tracking, should not show <q>"this text should not be displayed!"</q></li>
 </ul>
-</div>
 </div>
 
 <hr/>
