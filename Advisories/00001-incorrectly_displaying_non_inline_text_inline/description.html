@@ -17,7 +17,7 @@
 <table>
 <tr><th>State:</th><td id="state">Draft</td></tr>
 <tr><th>Original Date:</th><td id="date">2010-06-04</td></tr>
-<tr><th>Last revised:</th><td id="lastdate">2010-06-16</td></tr>
+<tr><th>Last revised:</th><td id="lastdate">2010-06-18</td></tr>
 </table>
 </div>
 
@@ -25,17 +25,17 @@
 <h3>Affects</h3>
 <table>
 <tr><th>ODF version(s):</th><td id="odf">1.0, 1.1, 1.2</td></tr>
-<tr><th>Scope:</th><td id="documents">ODF Consumers displaying ODF documents containing non-empty <code>&lt;text:tracked-changes&gt;</code> (change track info)</td></tr>
-<tr><th>Implementations:</th><td id="implementations"></td></tr>
+<tr><th>Issue:</th><td id="issue">Incorrectly rendering non-inline text inline</td></tr>
+<tr><th>Case(s):</th><td id="case">ODF Consumers displaying ODF documents containing non-empty <code>&lt;text:tracked-changes&gt;</code> (change track info)</td></tr>
 </table>
 </div>
 
 <div id="references">
 <h3>References</h3>
 <ul>
+<li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 section 5.1 - Basic Text Content</a></li>
 <li><a href="http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf">ODF 1.0 section 4.6 - Change Tracking</a></li>
 <li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 section 4.6 - Change Tracking</a></li>
-<li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 section 5.1 - Basic Text Content</a></li>
 <li><a href="http://tools.oasis-open.org/issues/browse/OFFICE-2706">ODF TC JIRA ticket</a></li>
 </ul>
 </div>
@@ -43,15 +43,20 @@
 
 <div id="description">
 <h3>Description</h3>
+<ul>
+<li>
 <p>
 ODF supports change tracking, using the <code>&lt;text:tracked-changes&gt;</code> element as a container for collecting all the deleted content and the original content of changed regions.
 </p>
 <p>
-It has been observed that some Consumers that do not support change tracking, do not ignore the contents of  <code>&lt;text:tracked-changes&gt;</code>, but simply process the descendant elements as if it they were part of the "normal" document flow.
-</p>
-<p>
+It has been observed that some Consumers that do not support change tracking, do not ignore the contents of  <code>&lt;text:tracked-changes&gt;</code>, but simply process the descendant elements as if it they were part of the "normal" document flow.<br/>
 For example, a GUI-based editor displaying all deleted paragraphs at the very beginning of the document, before displaying the rest of the document.
 </p>
+</li>
+<li>
+<p>The ODF 1.0 and 1.1 specifications contain a list of text content elements that do not contain in-line text children. Change tracking is missing from this list.</p>
+</li>
+</ul>
 </div>
 
 </div>
@@ -68,18 +73,17 @@ N/A
 
 <div id="consumers">
 <h3>Recommendation(s) for Consumers</h3>
-<p>
-Consumers that do not support change tracking, should ignore the content of the <code>&lt;text:tracked-changes&gt;</code> element. 
-</p>
+<ul>
+<li>Consumers that do not support change tracking, should ignore the content of the <code>&lt;text:tracked-changes&gt;</code> element.</li> 
+</ul>
 </div>
 
 <div id="tc">
 <h3>Recommendation for ODF TC</h3>
-<p>
-ODF 1.0/1.1: Add change tracking to the list of text content elements that do not contain in-line text children (Section 5.1).
-</p>
-ODF 1.2: Specify this behavior.
-</p>
+<ul>
+<li>ODF 1.0/1.1: Add change tracking to the list of text content elements that do not contain in-line text children (Section 5.1).</li>
+<li>ODF 1.2: Specify the behavior.</li>
+</ul>
 </div>
 
 </div>
@@ -96,7 +100,7 @@ ODF 1.2: Specify this behavior.
 <div id="copyright">
 Copyright (C) OASIS (R) 2010. All Rights Reserved. OASIS trademark, IPR and other policies apply.
 </div>
-<div>
+<div id="scm">
 $Id$
 </div>
 </body>
