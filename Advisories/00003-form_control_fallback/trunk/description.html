@@ -9,7 +9,7 @@
 </head>
 <body>
 <h1>OASIS OIC TC Interop Advisory 00003: <br />
-Fallback when form:control-implementation is missing</h1>
+Fallback when form:control-implementation attribute is missing or its value isn't supported</h1>
 <div id="general">
 
 <h2>General info</h2>
@@ -17,7 +17,7 @@ Fallback when form:control-implementation is missing</h1>
 <table>
 <tr><th>State:</th><td id="state">Draft</td></tr>
 <tr><th>Original Date:</th><td id="date">2010-07-03</td></tr>
-<tr><th>Last revised:</th><td id="lastdate">2010-07-03</td></tr>
+<tr><th>Last revised:</th><td id="lastdate">2010-07-15</td></tr>
 </table>
 </div>
 
@@ -25,8 +25,8 @@ Fallback when form:control-implementation is missing</h1>
 <h3>Affects</h3>
 <table>
 <tr><th>ODF version(s):</th><td id="odf">1.0, 1.1, 1.2</td></tr>
-<tr><th>Issue:</th><td id="issue">No fallback mechanism when rendering a form control without <code>form:control-implementation</code> attribute</td></tr>
-<tr><th>Case(s):</th><td id="case">ODF Consumer supporting <code>form:textarea</code> not rendering a textarea without implementation specific value for <code>form:control-implementation</code></td></tr>
+<tr><th>Issue:</th><td id="issue">No fallback mechanism when rendering a form control without <code>form:control-implementation</code> attribute, or when the value is not supported by the implementation.</td></tr>
+<tr><th>Case(s):</th><td id="case">ODF Consumer supporting <code>form:textarea</code> not rendering a textarea without a (implementation specific) value for <code>form:control-implementation</code></td></tr>
 </table>
 </div>
 
@@ -85,7 +85,7 @@ N/A
 <div id="extra">
 <h3>Extra material</h3>
 <ul>
-<li><a href="./test-0001.odt">Simple test file</a>: opening this document in a Consumer that does support <code>form:textarea</code> should display two forms with one text area each, displaying the value <code>Text Area 1</code> and <code>Text Area 2</code>. The first one uses <code>form:control-implementation</code> values of a well-known ODF implementation, the second form does not use these attributes.</li>
+<li><a href="./test-0001.odt">Simple test file</a>: opening this document in a Consumer that does support <code>form:textarea</code> should display two forms with one text area each, displaying the value <code>Text Area 1</code> and <code>Text Area 2</code>. The first one uses a dummy <code>form:control-implementation</code> attribute value, the second form does not use this attribute.</li>
 </ul>
 </div>
 
