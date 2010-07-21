@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html 
+     PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<title>OASIS OIC TC Interop Advisory 00002</title>
+<link rel="stylesheet" type="text/css" href="style.css"/>
+</head>
+<body>
+<h1>OASIS OIC TC Interop Advisory 00002: <br />
+trailing slash in href to embedded document</h1>
+<div id="general">
+
+<h2>General info</h2>
+<div id="dates">
+<table>
+<tr><th>State:</th><td id="state">Draft</td></tr>
+<tr><th>Original Date:</th><td id="date">2010-07-21</td></tr>
+<tr><th>Last revised:</th><td id="lastdate">2010-07-21</td></tr>
+</table>
+</div>
+
+<div id="affects">
+<h3>Affects</h3>
+<table>
+<tr><th>ODF version(s):</th><td id="odf">1.0, 1.1, 1.2</td></tr>
+<tr><th>Issue:</th><td id="issue">Embedded document not loaded.</td></tr>
+<tr><th>Case(s):</th><td id="case">ODF Consumer supporting spreadsheets and cahsrts not displaying an (embedded) chart.</td></tr>
+</table>
+</div>
+
+<div id="references">
+<h3>References</h3>
+<ul>
+<li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 section 9.3.3 - Objects</a></li>
+<li><a href="http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf">ODF 1.0 section 9.3.3 - Objects</a></li>
+<li><a href="http://tools.oasis-open.org/issues/browse/OIC-5">OIC TC JIRA ticket 5</a></li>
+</ul>
+</div>
+
+
+<div id="description">
+<h3>Description</h3>
+<p>
+An ODF document can contain (embedded) objects, using a <code>&lt;draw:object&gt;</code> or <code>&lt;draw:object-ole&gt;</code> element with a <code>xlink:href</code> attribute to link to the embedded object (stored inside the ODF package).
+</p>
+<p>
+The ODF specification does not specify how exactly this link should look like, resulting in interoperability issues with Consumers not loading supported objects.<br/>
+It has been observed that most (all ?) implementations support one or both of the following patterns: 
+</p>
+<ul>
+<li>path name, followed by a trailing slash (e.g. <code>Chart1/</code>)</li>
+<li>leading dot and slash, followed by path name (e.g. <code>./Chart1</code>)</li>
+</ul>
+<p>
+Combinations or other patterns are possible, but haven't been observed.
+</p>
+</div>
+
+</div>
+<hr />
+
+<div id="recommendations">
+
+<div id="producers">
+<h3>Recommendation(s) for Producers</h3>
+<ul>
+<li>Producers should add a trailing slash.</li>
+</ul>
+</div>
+
+<div id="consumers">
+<h3>Recommendation(s) for Consumers</h3>
+<ul>
+<li>Consumers should at least support the two patterns outlined above.</li> 
+</ul>
+</div>
+
+<div id="tc">
+<h3>Recommendation for ODF TC</h3>
+<ul>
+<li>ODF 1.2 or ODF-Next: specify the exact pattern to be used.</li>
+</ul>
+</div>
+
+</div>
+<hr/>
+
+<div id="extra">
+<h3>Extra material</h3>
+<ul>
+<li><a href="./test-0001.ods">Simple test file</a>: spreadsheet containing two similar embedded ODF charts. The spreadsheet links to the root of the ODF Chart 1 document using <code>xlink:href="Chart1/"</code>, and uses <code>xlink:href="./Chart2"</code> for Chart 2.</li>
+</ul>
+</div>
+
+<hr/>
+<div id="copyright">
+Copyright (C) OASIS (R) 2010. All Rights Reserved. OASIS trademark, IPR and other policies apply.
+</div>
+<div id="scm">
+$Id$
+</div>
+</body>
+</html>
