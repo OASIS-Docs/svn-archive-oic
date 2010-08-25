@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html 
+     PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<title>OASIS OIC TC Interop Advisory 00005</title>
+<link rel="stylesheet" type="text/css" href="style.css"/>
+</head>
+<body>
+<h1>OASIS OIC TC Interop Advisory 00005: <br />
+Line-through style / type interaction unclear</h1>
+<div id="general">
+
+<h2>General info</h2>
+<div id="dates">
+<table>
+<tr><th>State:</th><td id="state">Draft</td></tr>
+<tr><th>Original Date:</th><td id="date">2010-08-25</td></tr>
+<tr><th>Last revised:</th><td id="lastdate">2010-08-25</td></tr>
+</table>
+</div>
+
+<div id="affects">
+<h3>Affects</h3>
+<table>
+<tr><th>ODF version(s):</th><td id="odf">1.0, 1.1</td></tr>
+<tr><th>Issue:</th><td id="issue">The specification provides a style and a type attribute for striked-through text, but is unclear on how they interact.</td></tr>
+<tr><th>Case(s):</th><td id="case">Consumers displaying wrong line-through style</td></tr>
+</table>
+</div>
+
+<div id="references">
+<h3>References</h3>
+<ul>
+<li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 Section 15.4.6 - Line Through Type</a></li>
+<li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 Section 15.4.7 - Line Through Style</a></li>
+<li><a href="http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf">ODF 1.0 Section 15.4.6 - Line Through Type</a></li>
+<li><a href="http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf">ODF 1.0 Section 15.4.7 - Line Through Style</a></li>
+</ul>
+</div>
+
+
+<div id="description">
+<h3>Description</h3>
+<p>
+In ODF 1.0/1.1 <code>&lt;style:text-properties &gt;</code> can have two style attributes to specify if and how a text can be striked through: <code>style:text-line-through-style</code> and <code>style:text-line-through-type</code>.
+However, it is not clear what should be done when one of these attributes is set to <code>none</code> and the other isn't: which one has precedence, and what happens when one of them is omitted (should the default value be <code>none</code> ?) 
+</p>
+</div>
+
+</div>
+<hr />
+
+<div id="recommendations">
+
+<div id="producers">
+<h3>Recommendation(s) for Producers</h3>
+<ul>
+<li>Producers should write out the <code>style:text-line-through-style</code> attribute if the <code>style:text-line-through-type</code> is not <code>none</code>.</li>
+<li>Producers should not write out the <code>style:text-line-through-style</code> attribute if the <code>style:text-line-through-type</code> is <code>none</code>.</li>
+</ul>
+</div>
+
+<div id="consumers">
+<h3>Recommendation(s) for Consumers</h3>
+<ul>
+<li>Consumers should ignore the <code>style:text-line-through-style</code> attribute if the <code>style:text-line-through-type</code> is set to <code>none</code></li> 
+</ul>
+</div>
+
+<div id="tc">
+<h3>Recommendation for ODF TC</h3>
+<ul>
+<li>N/A: this is fixed in ODF 1.2 Section 20.364</li>
+</ul>
+</div>
+
+</div>
+<hr/>
+
+<div id="extra">
+<h3>Extra material</h3>
+<ul>
+<li><a href="./test-xxxx.odt">Simple test file</a>: TODO XXXXXX</li>
+</ul>
+</div>
+
+<hr/>
+<div id="copyright">
+Copyright (C) OASIS (R) 2010. All Rights Reserved. OASIS trademark, IPR and other policies apply.
+</div>
+<div id="scm">
+$Id$
+</div>
+</body>
+</html>
