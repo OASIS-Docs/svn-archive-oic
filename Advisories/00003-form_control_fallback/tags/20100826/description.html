@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html 
+     PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<title>OASIS OIC TC Interop Advisory 00003</title>
+<link rel="stylesheet" type="text/css" href="style.css"/>
+</head>
+<body>
+<h1>OASIS OIC TC Interop Advisory 00003: <br />
+Fallback when form:control-implementation attribute is missing or its value isn't supported</h1>
+<div id="general">
+
+<h2>General info</h2>
+<div id="dates">
+<table>
+<tr><th>State:</th><td id="state">Candidate</td></tr>
+<tr><th>Original Date:</th><td id="date">2010-07-03</td></tr>
+<tr><th>Last revised:</th><td id="lastdate">2010-08-12</td></tr>
+</table>
+</div>
+
+<div id="affects">
+<h3>Affects</h3>
+<table>
+<tr><th>ODF version(s):</th><td id="odf">1.0, 1.1, 1.2</td></tr>
+<tr><th>Issue:</th><td id="issue">No fallback mechanism when rendering a form control without <code>form:control-implementation</code> attribute, or when the value is not supported by the implementation.</td></tr>
+<tr><th>Case(s):</th><td id="case">ODF Consumer supporting <code>form:textarea</code> not rendering a textarea without a (implementation specific) value for <code>form:control-implementation</code></td></tr>
+</table>
+</div>
+
+<div id="references">
+<h3>References</h3>
+<ul>
+<li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 Section 11.4.2 - Control implementation</a></li>
+<li><a href="http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf">ODF 1.0 Section 11.4.2 - Control implementation</a></li>
+<li><a href="http://tools.oasis-open.org/issues/browse/OFFICE-3328">ODF TC JIRA ticket 3328</a></li>
+</ul>
+</div>
+
+
+<div id="description">
+<h3>Description</h3>
+<p>
+A form control element (like <code>form:textarea</code>) may have an <code>form:control-implementation</code> attribute, indicating which concrete implementation the user agent should instantiate. This is of course implementation specific. 
+</p>
+<p>
+It has been observed that some Consumers that do support form controls, do not gracefully fall back when the <code>form:control-implementation</code> attribute is missing or its value is not recognised by the Consumers. Instead, the control is simply ignored and not rendered at all.
+</p>
+<p>
+One might consider removing this attribute from the specification, since there seems to be s little benefit in specifying implementation-specific controls (see also HTML form controls) in an attribute while the element (like <code>form:textarea</code>) already indicates what type of form control should be used.
+</p>
+</div>
+
+</div>
+<hr />
+
+<div id="recommendations">
+
+<div id="producers">
+<h3>Recommendation(s) for Producers</h3>
+<p>
+N/A
+</p>
+</div>
+
+<div id="consumers">
+<h3>Recommendation(s) for Consumers</h3>
+<ul>
+<li>Consumers that support form controls, should gracefully fall back (i.e. use its own control implementation) when a document contains a supported form control element without a <code>form:control-implementation</code> attribute or an empty/unsupported attribute value.</li> 
+</ul>
+</div>
+
+<div id="tc">
+<h3>Recommendation for ODF TC</h3>
+<ul>
+<li>ODF 1.2: specify that consumers must use their own control implementation when the concrete rendition in the <code>form:control-implementation</code> is not supported.</li>
+</ul>
+</div>
+
+</div>
+<hr/>
+
+<div id="extra">
+<h3>Extra material</h3>
+<ul>
+<li><a href="./test-0001.odt">Simple test file</a>: opening this document in a Consumer that does support <code>form:textarea</code> should display two forms with one text area each, displaying the value <code>Text Area 1</code> and <code>Text Area 2</code>. The first one uses a dummy <code>form:control-implementation</code> attribute value, the second form does not use this attribute.</li>
+</ul>
+</div>
+
+<hr/>
+<div id="copyright">
+Copyright (C) OASIS (R) 2010. All Rights Reserved. OASIS trademark, IPR and other policies apply.
+</div>
+<div id="scm">
+$Id$
+</div>
+</body>
+</html>
