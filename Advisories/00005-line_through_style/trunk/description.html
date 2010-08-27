@@ -17,14 +17,14 @@ Line-through style / type interaction unclear</h1>
 <table>
 <tr><th>State:</th><td id="state">Draft</td></tr>
 <tr><th>Original Date:</th><td id="date">2010-08-25</td></tr>
-<tr><th>Last revised:</th><td id="lastdate">2010-08-25</td></tr>
+<tr><th>Last revised:</th><td id="lastdate">2010-08-27</td></tr>
 </table>
 </div>
 
 <div id="affects">
 <h3>Affects</h3>
 <table>
-<tr><th>ODF version(s):</th><td id="odf">1.0, 1.1</td></tr>
+<tr><th>ODF version(s):</th><td id="odf">1.0, 1.1, 1.2</td></tr>
 <tr><th>Issue:</th><td id="issue">The specification provides a style and a type attribute for striked-through text, but is unclear on how they interact.</td></tr>
 <tr><th>Case(s):</th><td id="case">Consumers displaying wrong line-through style</td></tr>
 </table>
@@ -44,7 +44,7 @@ Line-through style / type interaction unclear</h1>
 <div id="description">
 <h3>Description</h3>
 <p>
-In ODF 1.0/1.1 <code>&lt;style:text-properties &gt;</code> can have two style attributes to specify if and how a text can be striked through: <code>style:text-line-through-style</code> and <code>style:text-line-through-type</code>.
+In ODF 1.0/1.1 <code>&lt;style:text-properties&gt;</code> can have two style attributes to specify if and how a text can be striked through: <code>style:text-line-through-style</code> and <code>style:text-line-through-type</code>.
 However, it is not clear what should be done when one of these attributes is set to <code>none</code> and the other isn't: which one has precedence, and what happens when one of them is omitted (should the default value be <code>none</code> ?) 
 </p>
 </div>
@@ -82,7 +82,7 @@ However, it is not clear what should be done when one of these attributes is set
 <div id="extra">
 <h3>Extra material</h3>
 <ul>
-<li><a href="./test-xxxx.odt">Simple test file</a>: TODO XXXXXX</li>
+<li><a href="./test-001.ods">Simple test file</a>: Spreadsheet with four rows, only the text of the first cell should be striked through.</li>
 </ul>
 </div>
 
