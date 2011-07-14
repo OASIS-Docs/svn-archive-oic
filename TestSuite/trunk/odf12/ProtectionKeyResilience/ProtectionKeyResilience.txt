@@ -1,0 +1,22 @@
+ProtectionKeyResilience.txt 1.00      UTF-8                     dh:2011-07-13
+
+                       PROTECTION-KEY RESILIENCE CHECKING
+                       ==================================
+                       
+The documents in this directory are designed to exercise the resilience of
+protection-key implementations among ODF 1.0/1.1/1.2 consumers.  
+
+Each document describes its origins and the nature of the protection-keys that
+are used.
+
+The purpose is to determine whether the default SHA1 produces edge cases for
+down-level implementations and whether any of the implementations can cope
+resiliently with unexpected variations that are not provided for in ODF 1.2, 
+including standard cases allowed in the ODF 1.2 specifications and the 
+possibility of implementation-defined extensions as well.
+
+ 1.00 2011-07-14T04:49Z provide 5 basic spreadsheet cases using LibreOffice
+      3.3.2 Calc with a little manual modification to make baseline and
+      edge cases.
+
+                   *** end of ProtectionKeyResilience.txt ***
