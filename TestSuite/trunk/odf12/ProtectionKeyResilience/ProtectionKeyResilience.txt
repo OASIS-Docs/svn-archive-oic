@@ -1,4 +1,4 @@
-ProtectionKeyResilience.txt 1.00      UTF-8                     dh:2011-07-13
+ProtectionKeyResilience.txt 1.01      UTF-8                     dh:2011-07-14
 
                        PROTECTION-KEY RESILIENCE CHECKING
                        ==================================
@@ -9,12 +9,56 @@ protection-key implementations among ODF 1.0/1.1/1.2 consumers.
 Each document describes its origins and the nature of the protection-keys that
 are used.
 
-The purpose is to determine whether the default SHA1 produces edge cases for
-down-level implementations and whether any of the implementations can cope
-resiliently with unexpected variations that are not provided for in ODF 1.2, 
-including standard cases allowed in the ODF 1.2 specifications and the 
-possibility of implementation-defined extensions as well.
+The purpose is to determine whether the default SHA1 and recommended SHA256
+produces edge cases for ODF .12 and down-level implementations.  These tests
+provide "smoke tests" for whether implementations cope resiliently with
+unexpected variations that are allowed in ODF 1.2, either as conformant or
+implementation-defined extended cases.  This is also important for
+resiliency with respect to up-level cases that may be encountered as part of
+the maintenance and revision of OpenDocument Format specifications.
 
+These specimen cases also account for known variations in released implemen-
+tations that present edge case and deviations to other implementations and for
+which resiliency may be important in terms of user-perceived interoperability.
+
+TODO
+
+ * Add comments to the two Baseline documents concerning the explicit removal
+   of the table:protection-key-digest-algorithm attributes that are not 
+   defined in ODF 1.1.
+ * Confirm whether the the digest-algorithm attribute is also produced for
+   ODF 1.0/1.1 results in the 3.4 series of LibreOffice.
+ * When Apache OpenOffice.org has a bug reporting system, look into how to
+   avoid requiring duplicate bug reports for common-mode issues across all
+   OpenOffice.org=based code bases.
+ * For the readOnly case, explain that this is determined by an implementa-
+   tion dependent setting and need not be recognized by another implementa-
+   tion.  Also, submit bug report to LibreOffice about continued use of an
+   OpenOffice.org namespace for these and wondering how the authoritative
+   coordination can be maintained once the namespace comes under the 
+   authority of Apache.
+ * Link to the OFFICE-3702 issue with regard to the faux256 case and any
+   actual SHA256 protection keys that are produced for testing purposes.
+ * Crack the SHA1 protection-key values and include that in the results.
+ * Add notes to OFFICE-3703 and link to those in the provisional examples
+   for those cases.
+    * explanation of the defaults proposed for ODF 1.3 and consideration of
+      the benefits in terms of resiliency, interoperability, and ease of
+      compromise
+    * comparison of SHA256 and the SHA1-salted in terms of the relative
+      difficulty of compromise
+    * consideration of prospects for variable-length protection-key values
+      and resiliency in consumers when that accompanies provisional up-level
+      and implementation-defined introductions.
+ * Create examples using provisional/trial versions of cases considered for
+   ODF 1.3 and additional implementation-defined prospects.
+ * Set up explanations at namespace URIs for provisional/trial cases and their
+   development.  Can be at trosting.org or nfoWorks.org.
+ 
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+ 1.01 2011-07-14T16:29Z expand the text and add TODO items for further 
+      cleanup and additional cases.
  1.00 2011-07-14T04:49Z provide 5 basic spreadsheet cases using LibreOffice
       3.3.2 Calc with a little manual modification to make baseline and
       edge cases.
