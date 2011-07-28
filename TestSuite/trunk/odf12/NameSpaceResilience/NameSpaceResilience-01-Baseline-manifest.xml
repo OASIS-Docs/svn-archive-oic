@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- NameSpaceResilience-01-Baseline-manifest.xml is the simple manifest
+     produced to establish the correct, unmodified baseline.
+        This version has whitespace added for readability.  The manifest.xml
+     file in the .ODT package has not been touched.
+     -->
+<manifest:manifest
+        xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0">
+    <manifest:file-entry manifest:full-path="/"
+            manifest:media-type="application/vnd.oasis.opendocument.text"/>
+    <manifest:file-entry manifest:full-path="mimetype"
+            manifest:media-type="text/plain"/>
+    <manifest:file-entry manifest:full-path="content.xml"
+            manifest:media-type="text/xml"/>
+    <manifest:file-entry manifest:full-path="settings.xml"
+            manifest:media-type="text/xml"/>
+    <manifest:file-entry manifest:full-path="styles.xml"
+            manifest:media-type="text/xml"/>
+    <manifest:file-entry manifest:full-path="META-INF/manifest.xml"
+            manifest:media-type="text/xml"/>
+    <manifest:file-entry manifest:full-path="meta.xml"
+            manifest:media-type="text/xml"/>
+</manifest:manifest>

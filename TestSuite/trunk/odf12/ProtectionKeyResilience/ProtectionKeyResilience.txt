@@ -1,10 +1,10 @@
-ProtectionKeyResilience.txt 1.01      UTF-8                     dh:2011-07-14
+ProtectionKeyResilience.txt 1.02      UTF-8                     dh:2011-07-27
 
                        PROTECTION-KEY RESILIENCE CHECKING
                        ==================================
-                       
+
 The documents in this directory are designed to exercise the resilience of
-protection-key implementations among ODF 1.0/1.1/1.2 consumers.  
+protection-key implementations among ODF 1.0/1.1/1.2 consumers.
 
 Each document describes its origins and the nature of the protection-keys that
 are used.
@@ -24,7 +24,7 @@ which resiliency may be important in terms of user-perceived interoperability.
 TODO
 
  * Add comments to the two Baseline documents concerning the explicit removal
-   of the table:protection-key-digest-algorithm attributes that are not 
+   of the table:protection-key-digest-algorithm attributes that are not
    defined in ODF 1.1.
  * Confirm whether the the digest-algorithm attribute is also produced for
    ODF 1.0/1.1 results in the 3.4 series of LibreOffice.
@@ -35,7 +35,7 @@ TODO
    tion dependent setting and need not be recognized by another implementa-
    tion.  Also, submit bug report to LibreOffice about continued use of an
    OpenOffice.org namespace for these and wondering how the authoritative
-   coordination can be maintained once the namespace comes under the 
+   coordination can be maintained once the namespace comes under the
    authority of Apache.
  * Link to the OFFICE-3702 issue with regard to the faux256 case and any
    actual SHA256 protection keys that are produced for testing purposes.
@@ -54,10 +54,15 @@ TODO
    ODF 1.3 and additional implementation-defined prospects.
  * Set up explanations at namespace URIs for provisional/trial cases and their
    development.  Can be at trosting.org or nfoWorks.org.
- 
+ * Add a case where the protection-key value is fewer than 20 bytes to see if
+   that raises an edge case or not.
+ * Add a manifest that describes the individual documents and provides a
+   one-liner on what the case is.
+
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
- 1.01 2011-07-14T16:29Z expand the text and add TODO items for further 
+ 1.02 2011-07-28T02:00Z review and add TODO items
+ 1.01 2011-07-14T16:29Z expand the text and add TODO items for further
       cleanup and additional cases.
  1.00 2011-07-14T04:49Z provide 5 basic spreadsheet cases using LibreOffice
       3.3.2 Calc with a little manual modification to make baseline and

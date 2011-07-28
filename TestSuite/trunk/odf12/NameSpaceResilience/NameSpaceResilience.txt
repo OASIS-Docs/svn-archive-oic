@@ -1,0 +1,49 @@
+NameSpaceResilience.txt 1.01         UTF-8                     dh:2011-07-28
+
+                         NAME-SPACE RESILIENCE CHECKING
+                         ==============================
+
+The documents in this directory are designed to exercise the resilience of
+XML Namespace [xml-names] support among ODF 1.0/1.1/1.2 consumers.
+
+Each document describes its origins and the case it can be used to check with
+regard to correct handling of XML Namespaces in the document.  There are also
+incorrect usage cases to determine whether these are dealt with properly.
+
+MANIFEST
+
+        NameSpaceResilience.txt
+            this description and manifest document
+
+        NameSpaceResilience-01-Baseline.odt
+            ODF 1.1 document with a regular META-INF/manifest.xml
+        NameSpaceResilience-01-Baseline-manifest.xml
+            The META-INF/manifest.xml, annotated and indented for readability
+
+        NameSpaceResilience-02-DefaultNS.odt
+            ODF 1.1 document with a modified META-INF/manifest.xml that uses
+            a default namespace for the element names (but not attributes)
+        NameSpaceResilience-02-DefaultNS-manifest.xml
+            The modified META-INF/manifest.xml, annotated and indented for
+            readability
+
+TODO
+
+ * Create a Baseline ODT document using Microsoft Office 2010 as a way of
+   obtaining a minimal manifest.
+ * Make a document that has the the manifest namespace binding be to the
+   default namespace for elements.
+ * Make a document that has a different namespace binding for the manifest
+   elements.
+ * Make a document that has the manifest namespace be the default and no
+   namespace for attributes (an error).
+ * Make a document where the content.xml office prefix is replaced to use
+   the default namespace instead (for elements only, of course).
+ * Make one where the manifest binding is to an incorrect namespace.
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+ 1.01 2011-07-28T06:02Z Add Baseline and DefaultNS versions of simple docu-
+      ment so that correct processing of XML can be checked.
+ 1.00 2011-07-28T03:49Z Create initial placeholder and TODO items.
+
+                   *** end of NaneSpaceResilience.txt ***
