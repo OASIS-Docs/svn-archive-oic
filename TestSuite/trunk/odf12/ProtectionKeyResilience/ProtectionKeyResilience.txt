@@ -1,4 +1,4 @@
-ProtectionKeyResilience.txt 1.02      UTF-8                     dh:2011-07-27
+ProtectionKeyResilience.txt 1.03      UTF-8                     dh:2011-07-30
 
                        PROTECTION-KEY RESILIENCE CHECKING
                        ==================================
@@ -9,25 +9,56 @@ protection-key implementations among ODF 1.0/1.1/1.2 consumers.
 Each document describes its origins and the nature of the protection-keys that
 are used.
 
-The purpose is to determine whether the default SHA1 and recommended SHA256
-produces edge cases for ODF .12 and down-level implementations.  These tests
-provide "smoke tests" for whether implementations cope resiliently with
-unexpected variations that are allowed in ODF 1.2, either as conformant or
-implementation-defined extended cases.  This is also important for
-resiliency with respect to up-level cases that may be encountered as part of
-the maintenance and revision of OpenDocument Format specifications.
+The purpose is to determine whether the default SHA1, recommended SHA256, and
+allowed variations produce edge cases for ODF 1.2 and down-level implementa-
+tions.  These files provide "smoke tests" for whether implementations cope
+resiliently with unexpected variations that are allowed in ODF 1.2, either as
+conformant or implementation-defined extended cases.  These cases are also
+important in establishing resiliency with respect to up-level cases that may
+be encountered when additional versions of the ODF specification are released.
 
-These specimen cases also account for known variations in released implemen-
-tations that present edge case and deviations to other implementations and for
-which resiliency may be important in terms of user-perceived interoperability.
+MANIFEST
+
+    ProtectionKeyResilience.txt
+        This summary, manifest, and work-item list
+
+    ProtectionKeyResilience-01-ODF1.0-1.1-Baseline.ods
+        An ODF 1.1 document that uses sheet protection and document protection
+        using the only (default) ODF 1.1 provisions.
+
+    ProtectionKeyResilience-02-ODF1.0-1.1-Baesline-readOnly.ods
+        An ODF 1.1 document that also uses the OpenOffice.org settings
+        extension for making the entire document read-only
+
+    ProtectionKeyResilience-03-ODF1.2-Baseline.ods
+        An ODF 1.2 document that uses sheet protection and document protection
+        with the default SHA1 usage identfied using the ODF 1.2 attribute,
+        table:protection-key-digest-algorithm.
+
+    ProtectionKeyResilience-04-ODF1.2-faux256.ods
+        An ODF 1.2 document that uses the parameters for an SHA256 protection-
+        key value, although the protection-key is random and no password was
+        used in its creatin
+
+    ProtectionKeyResilience-05-ODF1.2-1.1-offBase.ods
+        An ODF 1.1 document that was produced using the correct default SHA1
+        protection key but incorrectly incluses the non-ODF1.1 attribute
+        table:protection-key-digest-algorithm
+
+    ProtectionKeyResilience-06-ODF1.2-1.1-offBase.ods
+        Similar to the -05-ODF1.2-1.1-offBase.ods document, but produced with
+        LibreOffice 3.4.2rc3 to confirm that the defect occurs in the latest
+        version undergoing QA.
+    ProtectionKeyResilience-06-ODF1.2-1.1-offBase-content.xml
+        Abridged version of the content.xml file demonstrating the attributes
+        used for protection, including the two incorrect occurrences of
+        table:protection-key-digest-algorithm.
 
 TODO
 
  * Add comments to the two Baseline documents concerning the explicit removal
    of the table:protection-key-digest-algorithm attributes that are not
    defined in ODF 1.1.
- * Confirm whether the the digest-algorithm attribute is also produced for
-   ODF 1.0/1.1 results in the 3.4 series of LibreOffice.
  * When Apache OpenOffice.org has a bug reporting system, look into how to
    avoid requiring duplicate bug reports for common-mode issues across all
    OpenOffice.org=based code bases.
@@ -56,11 +87,13 @@ TODO
    development.  Can be at trosting.org or nfoWorks.org.
  * Add a case where the protection-key value is fewer than 20 bytes to see if
    that raises an edge case or not.
- * Add a manifest that describes the individual documents and provides a
-   one-liner on what the case is.
+
 
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+ 1.03 2011-07-30T03:27Z Add ProtectionKeyResilience-06-ODF1.2-1.1-offBase.ods
+      and a content.xml that demonstrates the problem using LO3.4.2rc3.  Make
+      a manifest of all of the files in this set so far.
  1.02 2011-07-28T02:00Z review and add TODO items
  1.01 2011-07-14T16:29Z expand the text and add TODO items for further
       cleanup and additional cases.

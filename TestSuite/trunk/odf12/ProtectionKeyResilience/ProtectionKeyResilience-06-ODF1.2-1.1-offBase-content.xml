@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This extract from ProtectionKeyResilience-06-ODF1.2-offBase.ods
+     has been abrided, with white space added to simplify reading.
+     -->
+<office:document-content
+        xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0"
+        xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0"
+        office:version="1.1">
+    <!-- Attributes of the preceding element and intervening elements that
+         do not matter for reporting this defect have been deleted.
+         -->
+    <office:body>
+        <office:spreadsheet
+                table:structure-protected="true"
+                table:protection-key="lXLopWWo/jI1EacA1tq08ODgIoI="
+                table:protection-key-digest-algorithm="http://www.w3.org/2000/09/xmldsig#sha1">
+              <!-- The table:protection-key-digest-algorithm attribute is not
+                   defined under the ODF 1.1 schema.
+                   -->
+            <table:table
+                    table:name="ODF 1.1 Protected by 1.2 LO"
+                    table:style-name="ta1" table:protected="true"
+                    table:protection-key="lXLopWWo/jI1EacA1tq08ODgIoI="
+                    table:protection-key-digest-algorithm="http://www.w3.org/2000/09/xmldsig#sha1"
+                    table:print="false">
+                  <!-- The preceding protection-key-digest-algorithm attribute
+                       is also not defined under the ODF 1.1 schema.
+                       -->
+                <table:table-protection
+                        table:select-unprotected-cells="true"/>
+                <!-- The content of the sheet is omitted.  All of the key
+                     protection-related information appears above.
+                     -->
+            </table:table>
+        </office:spreadsheet>
+    </office:body>
+</office:document-content>
