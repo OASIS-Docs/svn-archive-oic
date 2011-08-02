@@ -60,7 +60,7 @@ files.each { f ->
 	// SHA1/1K checksum of compressed (unencrypted) file
 	def hash1k = new byte[20];
 	def sha1k = new SHA1Digest();
-	sha1k.update(deflated, 0, dlen);
+	sha1k.update(deflated, 0, dlen > 1024 ? 1024 : dlen);
 	sha1k.doFinal(hash1k, 0);
 
 	// generate random 16 byte salt and 8 byte IV
