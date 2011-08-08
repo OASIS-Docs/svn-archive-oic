@@ -82,11 +82,24 @@ URIs as established in section 5.7 of [xmlenc-core]. </li>
 <div id="tc">
 <h3>Recommendation for ODF TC</h3>
 <ul>
-<li>The URIs will be corrected in ODF 1.3 starting with CSD01.&nbsp; It is also 
+<li>Correction of the URIs in ODF 1.3 starting with CSD01.&nbsp; It is also 
 proposed that the URIs be corrected by ODF 1.2 Errata 01.</li>
 <li>The recommended behaviors will be appropriate before and after the ODF TC 
 adjustments are made, so that there is no change of interoperability in the 
 event that any producers employ the incorrect URIs..</li>
+</ul>
+</div>
+
+<div id="validators">
+<h3>Recommendation(s) for Validators</h3>
+<ul>
+<li>Validators based on the ODF 1.2 schemas will not validate the values of 
+attributes that identify digest algorithms.</li>
+<li>Validators that verify the URIs used to identify digest algorithms should 
+accept all of those URIs specified in section 5.7 of [xmlenc-core] where those 
+are permitted in accordance with the ODF 1.2 specification.</li> 
+<li>Validators that verify the URIs should detect the incorrect SHA256 URI and 
+provide a warning, with preference given to the correct URI.</li> 
 </ul>
 </div>
 
@@ -96,16 +109,15 @@ event that any producers employ the incorrect URIs..</li>
 <div id="extra">
 <h3>Extra material</h3>
 <ul>
-<li>None.</li>
+<li>[tbd: Resilience tests can be used to confirm that consumers that support 
+SHA256 digest algorithms accept either URI.&nbsp; Conformance tests on the 
+production of SHA256 digests can also be prepared.]</li>
 </ul>
 </div>
 
 <hr/>
 <div id="copyright">
-Copyright (C) OASIS (R) 2011. All Rights Reserved. OASIS trademark, IPR and other policies apply.
-</div>
-<div id="scm">
-$Id: description.html 175 2010-08-27 13:42:55Z bart.hanssens $
+Copyright 2011 OASIS. All Rights Reserved. OASIS trademark, IPR and other policies apply.
 </div>
 </body>
 </html>
