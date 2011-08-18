@@ -1,4 +1,4 @@
-NameSpaceResilience.txt 1.01         UTF-8                     dh:2011-07-28
+NameSpaceResilience.txt 1.02         UTF-8                     dh:2011-08-18
 
                          NAME-SPACE RESILIENCE CHECKING
                          ==============================
@@ -27,14 +27,16 @@ MANIFEST
             The modified META-INF/manifest.xml, annotated and indented for
             readability
 
+        NameSpaceResilience-03-DefaultNSpAttr.odt
+            ODF 1.1 document with a modified META-INF/manifest.xml that uses
+            a default namespace and an unusual prefix binding for the manifest
+            attributes (Greek letter pi).  This is a valid package.
+        NameSpaceResilience-03-DefaultNSpAttr-manifest.xml
+            An annotated version of the manifest.xml used in this test case.
+
+
 TODO
 
- * Create a Baseline ODT document using Microsoft Office 2010 as a way of
-   obtaining a minimal manifest.
- * Make a document that has the the manifest namespace binding be to the
-   default namespace for elements.
- * Make a document that has a different namespace binding for the manifest
-   elements.
  * Make a document that has the manifest namespace be the default and no
    namespace for attributes (an error).
  * Make a document where the content.xml office prefix is replaced to use
@@ -42,6 +44,10 @@ TODO
  * Make one where the manifest binding is to an incorrect namespace.
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+ 1.02 2011-08-18T18:14Z Add third case where the attributes have an unusual
+      prefix with a still-valid document.  Update the other documents to have
+      manifests that omit mimetype and META-INF/manifest.xml for greater
+      conformance with ODF 1.1 and 1.2 specifications.
  1.01 2011-07-28T06:02Z Add Baseline and DefaultNS versions of simple docu-
       ment so that correct processing of XML can be checked.
  1.00 2011-07-28T03:49Z Create initial placeholder and TODO items.

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- NameSpaceResilience-03-DefaultNSpAttr-manifest.xml
+     This is the version of the manifest that uses a default namespace
+     for the element names, so no prefix is required.  The prefix on
+     attributes is not the usual one, but the π (Greek letter pi) is bound
+     correctly.
+        Whitespace (and this comment) have been added for readability.
+     The manifest.xml file has only the namespace and element-name
+     changes.
+     -->
+<manifest xmlns="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0"
+        xmlns:π="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0">
+    <file-entry π:full-path="/"
+            π:media-type="application/vnd.oasis.opendocument.text"/>
+    <file-entry π:full-path="content.xml"
+            π:media-type="text/xml"/>
+    <file-entry π:full-path="settings.xml"
+            π:media-type="text/xml"/>
+    <file-entry π:full-path="styles.xml"
+            π:media-type="text/xml"/>
+    <file-entry π:full-path="meta.xml"
+            π:media-type="text/xml"/>
+</manifest>

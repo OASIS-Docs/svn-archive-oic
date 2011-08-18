@@ -4,6 +4,9 @@
      for the element names, so no prefix is required.  A prefix is still
      required for attributes because there is no default namespace for
      attributes.
+        The mimetype and META-INF/manifest.xml file-entry elements produced
+     for the document have been removed for consistency with ODF
+     requirements.
         Whitespace (and this comment) have been added for readability.
      The manifest.xml file has only the namespace and element-name
      changes.
@@ -12,15 +15,11 @@
         xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0">
     <file-entry manifest:full-path="/"
             manifest:media-type="application/vnd.oasis.opendocument.text"/>
-    <file-entry manifest:full-path="mimetype"
-            manifest:media-type="text/plain"/>
     <file-entry manifest:full-path="content.xml"
             manifest:media-type="text/xml"/>
     <file-entry manifest:full-path="settings.xml"
             manifest:media-type="text/xml"/>
     <file-entry manifest:full-path="styles.xml"
-            manifest:media-type="text/xml"/>
-    <file-entry manifest:full-path="META-INF/manifest.xml"
             manifest:media-type="text/xml"/>
     <file-entry manifest:full-path="meta.xml"
             manifest:media-type="text/xml"/>
