@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- NameSpaceResilience-09-WrongNamespaceFAIL-manifest.xml has the appearance
+     of a correct manifest.  However, the namespace binding is incorrect.
+        This version has whitespace added for readability.
+        The manifest has been altered by removal of file-entry elements for
+     mimetype and META-INF/manifest.xml so that there is no deviation from
+     ODF 1.2 conformance requirements for ODF packages.
+     -->
+<manifest:manifest
+        xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:office:1.0">
+    <manifest:file-entry manifest:full-path="/"
+            manifest:media-type="application/vnd.oasis.opendocument.text"/>
+    <manifest:file-entry manifest:full-path="content.xml"
+            manifest:media-type="text/xml"/>
+    <manifest:file-entry manifest:full-path="settings.xml"
+            manifest:media-type="text/xml"/>
+    <manifest:file-entry manifest:full-path="styles.xml"
+            manifest:media-type="text/xml"/>
+    <manifest:file-entry manifest:full-path="meta.xml"
+            manifest:media-type="text/xml"/>
+</manifest:manifest>

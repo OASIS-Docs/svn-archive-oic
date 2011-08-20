@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- NameSpaceResilience-04-DefaultNSAttrFAIL-manifest.xml
+     This version uses the correct default namespace for the elements
+     but incorrectly provides no namespace on attribute names.
+        The mimetype and META-INF/manifest.xml file-entry elements produced
+     for the document have been removed for consistency with ODF
+     requirements.
+        Whitespace (and this comment) have been added for readability.
+     The manifest.xml file has only the namespace and element-name
+     changes.
+        NOTE: THIS IS A FAILURE CASE.  The document is not expected to open.
+     How a consumer fails with it, and whether it is corrected in a resilient
+     manner is the point of this test.
+        PS: Technically, individual '-' occurrences are not permitted in XML
+     comments.  However, most consumers have no difficulty with them.
+     -->
+<manifest xmlns="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0">
+    <file-entry full-path="/"
+            media-type="application/vnd.oasis.opendocument.text"/>
+    <file-entry full-path="content.xml"
+            media-type="text/xml"/>
+    <file-entry full-path="settings.xml"
+            media-type="text/xml"/>
+    <file-entry full-path="styles.xml"
+            media-type="text/xml"/>
+    <file-entry full-path="meta.xml"
+            media-type="text/xml"/>
+</manifest>

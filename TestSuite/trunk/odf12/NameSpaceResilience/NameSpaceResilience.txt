@@ -1,4 +1,4 @@
-NameSpaceResilience.txt 1.02         UTF-8                     dh:2011-08-18
+NameSpaceResilience.txt 1.03         UTF-8                     dh:2011-08-20
 
                          NAME-SPACE RESILIENCE CHECKING
                          ==============================
@@ -8,7 +8,12 @@ XML Namespace [xml-names] support among ODF 1.0/1.1/1.2 consumers.
 
 Each document describes its origins and the case it can be used to check with
 regard to correct handling of XML Namespaces in the document.  There are also
-incorrect usage cases to determine whether these are dealt with properly.
+incorrect usage cases to determine whether these are dealt with resiliently.
+
+WARNING: The *.odt test documents have been altered to provide the variations
+    that are demonstrated.  If the document is opened in an ODF consumer and
+    then saved without changing the name and location, the special formatting
+    will be lost.
 
 MANIFEST
 
@@ -34,16 +39,72 @@ MANIFEST
         NameSpaceResilience-03-DefaultNSpAttr-manifest.xml
             An annotated version of the manifest.xml used in this test case.
 
+        NameSpaceResilience-04-DefaultNSAttrFAIL.odt
+            ODF 1.1 document with a modified META-INF/manfiest.xml that uses
+            a default namespace for the elements and no namespace bindings on
+            prefixes.  This document may be objectionable to a consumer that
+            is implemented as if non-namespace attributes are not defined for
+            these elements.
+        NameSpaceResilience-04-DefaultNSAttrFAIL-manifest.xml
+            An annoted version of the META-INF/manifest.xml used in this case.
+
+        NameSpaceResilience-05-DefaultNSAttrFAIL.odt
+            ODF 1.1 document with a modified META=INF/manifest.xml that uses
+            a default namespace for the elements and uses "manifest" prefixes
+            on the attributes but the prefix is not bound to any namespace.
+            This document should definitely fail for a consumer, although how
+            the failure is reported and whether there is a repair is tested.
+        NameSpaceResilience-05-DefaultNSAttrFAIL-manifest.xml
+            An annoted version of the META-INF/manifest.xml used in this case.
+
+        NameSpaceResilience-06-PrefixNSAttrFAIL.odt
+            ODF 1.1 document with a modified META-INF/manifest.xml that uses
+            an explicit namespace prefix, with correct binding, on each
+            element name.  There is no prefix on attribute names, however.
+            This is similar to NameSpaceResilience-04 except that the element
+            namespaces are determined with explicit prefixes instead of by
+            setting the default namespace.  This case tests whether consumers
+            behavie consistently between these two cases.
+        NameSpaceResilience-06-PrefixNSAttrFAIL-manifest.xml
+            An annoted version of the META-INF/manifest.xml used in this case.
+
+        NameSpaceResilience-07-NoDefaultPrefixAttrFAIL.odt
+            ODF 1.1 document with a modified META-INF/manifest.xml that has
+            no namespace for the elements but provides a prefix and correct
+            bindings for the attribute names.  The absence of any namespace
+            for the elements is expected to be a defect recognized by all
+            consumers in some manner.
+        NameSpaceResilience-07-NoDefaultPrefixAttrFAIL-manifest.xml
+            An annoted version of the META-INF/manifest.xml used in this case.
+
+        NameSpaceResilience-08-NoNamespaceFAIL-manifest.xml
+            ODF 1.1 document with a modified META-INF/manifest.xml that has
+            no namespace and no prefixes.  This should be considered defec-
+            tive by all consumers.  How the defect is reported, whether it is
+            repaired, and the resiliency of the consumer are being tested.
+        NameSpaceResilience-08-NoNamespaceFAIL-manifest.xml
+            An annoted version of the META-INF/manifest.xml used in this case.
+
+        NameSpaceResilience-09-WrongNamespaceFAIL.odt
+            ODF 1.1 document with what looks like the NameSpaceResilience-01-
+            Baseline.odt manifest except that the name space is incorrect.
+            This is an invalid manifest although it appears to be correct but
+            for the incorrect namespace binding.
+        NameSpaceResilience-09-WrongNamespaceFAIL-manifest.xml
+            An annoted version of the META-INF/manifest.xml used in this case.
 
 TODO
 
- * Make a document that has the manifest namespace be the default and no
-   namespace for attributes (an error).
- * Make a document where the content.xml office prefix is replaced to use
-   the default namespace instead (for elements only, of course).
- * Make one where the manifest binding is to an incorrect namespace.
+ * See if any of the document files (e.g., meta.xml, content.xml) have
+   similar variations in how deviations from correct XML are dealt with.
+ * Capture the cases that have been noticed around namespace bindings with
+   META-INF/documentsignatures.xml.
+ * See how metadata.rdf works with variations of this kind and in the RDF.
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+ 1.03 2011-08-20T04:54Z Add six cases that provide potential/certain failures
+      and reveal where a consumer might not be resilient in cases when it
+      fails to accept the document directly.
  1.02 2011-08-18T18:14Z Add third case where the attributes have an unusual
       prefix with a still-valid document.  Update the other documents to have
       manifests that omit mimetype and META-INF/manifest.xml for greater
