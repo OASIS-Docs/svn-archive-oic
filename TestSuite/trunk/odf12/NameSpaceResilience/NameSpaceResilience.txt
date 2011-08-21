@@ -1,4 +1,4 @@
-NameSpaceResilience.txt 1.03         UTF-8                     dh:2011-08-20
+NameSpaceResilience.txt 1.04         UTF-8                     dh:2011-08-21
 
                          NAME-SPACE RESILIENCE CHECKING
                          ==============================
@@ -19,6 +19,12 @@ MANIFEST
 
         NameSpaceResilience.txt
             this description and manifest document
+
+        NameSpaceResilience-Results.htm
+            HTML page providing a tabulation of results obtained with nine
+            different ODF consumers.  The variability indicates how resilience
+            testing is indispensible for determination of resilient inter-
+            operability among ODF consumer implementations.
 
         NameSpaceResilience-01-Baseline.odt
             ODF 1.1 document with a regular META-INF/manifest.xml
@@ -102,6 +108,8 @@ TODO
  * See how metadata.rdf works with variations of this kind and in the RDF.
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+ 1.04 2011-08-21T07:19Z Provide NameSpaceResilience-Results.htm as simple
+      demonstration of the variation found among ODF consumers.
  1.03 2011-08-20T04:54Z Add six cases that provide potential/certain failures
       and reveal where a consumer might not be resilient in cases when it
       fails to accept the document directly.
