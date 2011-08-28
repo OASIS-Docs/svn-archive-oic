@@ -5,6 +5,9 @@
      file in the .ODT package has been modified to remove the file-entry
      elements for mimetype and META-INF/manifest.xml so that there is no
      deviation form ODF 1.2 conformance requirements for ODF packages.
+       NOTE: Since this and the other manifests for ODF 1.1 documents, the
+       manifests doo not have <manifest:manifest> manifest.version="1.2"
+       attributes.
      -->
 <manifest:manifest
         xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0">

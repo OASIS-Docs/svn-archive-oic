@@ -1,4 +1,4 @@
-NameSpaceResilience.txt 1.04         UTF-8                     dh:2011-08-21
+NameSpaceResilience.txt 1.05         UTF-8                     dh:2011-08-28
 
                          NAME-SPACE RESILIENCE CHECKING
                          ==============================
@@ -22,18 +22,23 @@ MANIFEST
 
         NameSpaceResilience-Results.htm
             HTML page providing a tabulation of results obtained with nine
-            different ODF consumers.  The variability indicates how resilience
-            testing is indispensible for determination of resilient inter-
-            operability among ODF consumer implementations.
+            different ODF consumers and the jing RNG validator.  The variation
+            in results indicates that resilience testing is indispensible in
+            encouraging resilient interoperability among ODF consumers and
+            producers.  In all of the manifest.xml cases, there is no
+            <manifest:manifest> manifest:version attribute and that is not
+            tested for with these ODF 1.1-compatible manifests.
 
         NameSpaceResilience-01-Baseline.odt
-            ODF 1.1 document with a regular META-INF/manifest.xml
+            ODF 1.1 document with a regular META-INF/manifest.xml.  The
+            manifest is valid.
         NameSpaceResilience-01-Baseline-manifest.xml
             The META-INF/manifest.xml, annotated and indented for readability
 
         NameSpaceResilience-02-DefaultNS.odt
             ODF 1.1 document with a modified META-INF/manifest.xml that uses
-            a default namespace for the element names (but not attributes)
+            a default namespace for the element names (but not attributes).
+            The manifest is valid.
         NameSpaceResilience-02-DefaultNS-manifest.xml
             The modified META-INF/manifest.xml, annotated and indented for
             readability
@@ -48,9 +53,7 @@ MANIFEST
         NameSpaceResilience-04-DefaultNSAttrFAIL.odt
             ODF 1.1 document with a modified META-INF/manfiest.xml that uses
             a default namespace for the elements and no namespace bindings on
-            prefixes.  This document may be objectionable to a consumer that
-            is implemented as if non-namespace attributes are not defined for
-            these elements.
+            prefixes.  The manifest is invalid.
         NameSpaceResilience-04-DefaultNSAttrFAIL-manifest.xml
             An annoted version of the META-INF/manifest.xml used in this case.
 
@@ -58,8 +61,7 @@ MANIFEST
             ODF 1.1 document with a modified META=INF/manifest.xml that uses
             a default namespace for the elements and uses "manifest" prefixes
             on the attributes but the prefix is not bound to any namespace.
-            This document should definitely fail for a consumer, although how
-            the failure is reported and whether there is a repair is tested.
+            The manifest is invalid.
         NameSpaceResilience-05-DefaultNSAttrFAIL-manifest.xml
             An annoted version of the META-INF/manifest.xml used in this case.
 
@@ -67,35 +69,30 @@ MANIFEST
             ODF 1.1 document with a modified META-INF/manifest.xml that uses
             an explicit namespace prefix, with correct binding, on each
             element name.  There is no prefix on attribute names, however.
-            This is similar to NameSpaceResilience-04 except that the element
-            namespaces are determined with explicit prefixes instead of by
-            setting the default namespace.  This case tests whether consumers
-            behavie consistently between these two cases.
+            The manifest is invalid.
         NameSpaceResilience-06-PrefixNSAttrFAIL-manifest.xml
             An annoted version of the META-INF/manifest.xml used in this case.
 
         NameSpaceResilience-07-NoDefaultPrefixAttrFAIL.odt
             ODF 1.1 document with a modified META-INF/manifest.xml that has
             no namespace for the elements but provides a prefix and correct
-            bindings for the attribute names.  The absence of any namespace
-            for the elements is expected to be a defect recognized by all
-            consumers in some manner.
+            bindings for the attribute names.  The manifest is invalid.
         NameSpaceResilience-07-NoDefaultPrefixAttrFAIL-manifest.xml
             An annoted version of the META-INF/manifest.xml used in this case.
 
         NameSpaceResilience-08-NoNamespaceFAIL-manifest.xml
             ODF 1.1 document with a modified META-INF/manifest.xml that has
-            no namespace and no prefixes.  This should be considered defec-
-            tive by all consumers.  How the defect is reported, whether it is
-            repaired, and the resiliency of the consumer are being tested.
+            no namespace and no prefixes.  This manifest is invalid.  How the
+            defect is reported, whether it is repaired, and the resiliency of
+            the consumer are being tested, the same as for all of the invalid
+            manifests.
         NameSpaceResilience-08-NoNamespaceFAIL-manifest.xml
             An annoted version of the META-INF/manifest.xml used in this case.
 
         NameSpaceResilience-09-WrongNamespaceFAIL.odt
             ODF 1.1 document with what looks like the NameSpaceResilience-01-
             Baseline.odt manifest except that the name space is incorrect.
-            This is an invalid manifest although it appears to be correct but
-            for the incorrect namespace binding.
+            The manifest is invalid.
         NameSpaceResilience-09-WrongNamespaceFAIL-manifest.xml
             An annoted version of the META-INF/manifest.xml used in this case.
 
@@ -106,8 +103,16 @@ TODO
  * Capture the cases that have been noticed around namespace bindings with
    META-INF/documentsignatures.xml.
  * See how metadata.rdf works with variations of this kind and in the RDF.
+ * Add references to the Results page for ODF 1.2 Package, the manifest RNG,
+   and the ring RNG validator.
+ * In Results page 1.50 correct 4th sentence "a the" and check for other typos
+   and grammar cases.
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+ 1.05 2011-08-28T03:03Z Revise NameSpaceResilience-Results.htm to reflect use
+      of the jing RNG validator, clarifying the ratings and rankings.  Update
+      this manifest accordingly and redo a couple of the documents to reflect
+      the fact that the manifest used with them is invalid.
  1.04 2011-08-21T07:19Z Provide NameSpaceResilience-Results.htm as simple
       demonstration of the variation found among ODF consumers.
  1.03 2011-08-20T04:54Z Add six cases that provide potential/certain failures
