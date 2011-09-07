@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html 
+     PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<title>OASIS OIC TC Interop Advisory 00007</title>
+<link rel="stylesheet" type="text/css" href="style.css"/>
+</head>
+<body>
+<h1>OASIS OIC TC Interop Advisory 00007: <br />
+Table-rows / table-columns interoperability</h1>
+<div id="general">
+
+<h2>General info</h2>
+<div id="dates">
+<table>
+<tr><th>State:</th><td id="state">Draft</td></tr>
+<tr><th>Original Date:</th><td id="date">2011-09-07</td></tr>
+<tr><th>Last revised:</th><td id="lastdate">2011-09-07</td></tr>
+</table>
+</div>
+
+<div id="affects">
+<h3>Affects</h3>
+<table>
+<tr><th>ODF version(s):</th><td id="odf">1.0, 1.1, 1.2</td></tr>
+<tr><th>Issue:</th><td id="issue">Some implementations do not parse <code>table:table-rows</code> and <code>table:table-cols</code> correctly</td></tr>
+<tr><th>Case(s):</th><td id="case">Consumers not displaying content of enclosed rows / columns</td></tr>
+</table>
+</div>
+
+<div id="references">
+<h3>References</h3>
+<ul>
+<li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 8.2.2 Header Columns</a></li>
+<li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 8.2.4 Header Rows</a></li>
+<li><a href="http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf">ODF 1.0 8.2.2 Header Columns</a></li>
+<li><a href="http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf">ODF 1.0 8.2.4 Header Rows</a></li>
+</ul>
+</div>
+
+
+<div id="description">
+<h3>Description</h3>
+<p>
+Implementations supporting tables can optionally enclose <code>&lt;table:table-row&gt;</code> or 
+<code>&lt;table:table-column&gt;</code> within a wrapper element (<code>&lt;table:table-rows&gt;</code> or 
+<code>&lt;table:table-columns&gt;</code>), similar to HTML 4's <code>&lt;tbody&gt;</code>.
+Some consumers do not support these wrapper elements, or parse them incorrectly.
+</p>
+</div>
+
+</div>
+<hr />
+
+<div id="recommendations">
+
+<div id="producers">
+<h3>Recommendation(s) for Producers</h3>
+<ul>
+<li>Producers should not write out <code>&lt;table:table-rows&gt;</code> or <code>&lt;table:table-columns&gt;</code> elements.</li> 
+</ul>
+</div>
+
+<div id="consumers">
+<h3>Recommendation(s) for Consumers</h3>
+<ul>
+<li>Consumers supporting tables should consume <code>&lt;table:table-row&gt;</code> and <code>&lt;table:table-column&gt;</code> elements, 
+regardless if these elements are enclosed within a <code>&lt;table:table-rows&gt;</code> / <code>&lt;table:table-columns&gt;</code> or not</li> 
+</ul>
+</div>
+
+<div id="tc">
+<h3>Recommendation for ODF TC</h3>
+<ul>
+<li>N/A: this is an implementation issue</li>
+</ul>
+</div>
+
+</div>
+<hr/>
+
+<div id="extra">
+<h3>Extra material</h3>
+<ul>
+<li><a href="./test-xxxx.odt">Simple test file</a>: XXXXXX</li>
+</ul>
+</div>
+
+<hr/>
+<div id="copyright">
+Copyright (C) OASIS (R) 2011. All Rights Reserved. OASIS trademark, IPR and other policies apply.
+</div>
+<div id="scm">
+$Id: description.html 189 2011-09-07 07:27:36Z bart.hanssens $
+</div>
+</body>
+</html>
