@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<!DOCTYPE html 
+     PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> 
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en"> 
+<head> 
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="GENERATOR" content="Microsoft FrontPage 5.0">
+<meta name="ProgId" content="FrontPage.Editor.Document">
+ 
+<title>OASIS OIC TC Interop Advisory 00008: Digital Signature Namespace</title> 
+<link rel="stylesheet" type="text/css" href="../../template/trunk/style.css"/> 
+</head> 
+<body> 
+<h1>OASIS OIC TC Interop Advisory 00008: <br /> 
+Digital Signature Namespace</h1> 
+<div id="general"> 
+ 
+<h2>General info</h2> 
+<div id="dates"> 
+<table> 
+<tr><th>State:</th><td id="state">Draft</td></tr> 
+<tr><th>Original Date:</th><td id="date">2011-09-20</td></tr> 
+<tr><th>Last revised:</th><td id="lastdate">2011-09-20</td></tr> 
+</table> 
+</div> 
+ 
+<div id="affects"> 
+<h3>Affects</h3> 
+<table> 
+<tr><th>ODF version(s):</th><td id="odf">1.2</td></tr> 
+<tr><th>Issue:</th><td id="issue">Some Consumers Require Default Signature 
+  Namespace</td></tr> 
+<tr><th>Case(s):</th><td id="case">None</td></tr> 
+</table> 
+</div> 
+ 
+<div id="references"> 
+<h3>References</h3> 
+<ul> 
+<li><a href="http://tools.oasis-open.org/issues/OFFICE-3712">OFFICE-3712 ODF 1.2 
+part 3: Namespace Binding Clarification</a></li> 
+<li><a href="http://lists.oasis-open.org/archives/oic/201108/msg00009.html">
+[oic] 2011-08-22, Bart Hanssens, Re: FW: [ODFPlugtest] ODF 1.2 Signatures&nbsp;
+</a></li> 
+<li>[xmldsig-core] Donald Eastlake, Joseph Reagle, David Solo, Frederick Hirsch, 
+Thomas Roessler, <i>XML Signature Syntax and Processing (Second Edition)</i>,
+<a href="http://www.w3.org/TR/2008/REC-xmldsig-core-20080610/">
+http://www.w3.org/TR/2008/REC-xmldsig-core-20080610/</a>, W3C, 2008</li> 
+<li>OASIS Open Document Format for Office Applications (OpenDocument) Version 
+1.2, Part 3: Packages, Committee Specification 01, 17 March 2011.&nbsp; 
+Available for download at <a href="http://docs.oasis-open.org/offive/v1.2/cs01/">
+http://docs.oasis-open.org/offive/v1.2/cs01/</a> </li> 
+<li>Open Document Format for Office Applications (OpenDocument) Version 1.2 
+Committee Specification (CS) 01, 17 March 2011, Digital Signatures Relax-NG 
+Schema (XML).&nbsp; Available at
+<a href="http://docs.oasis-open/office/v1.2/cs01/OpenDocument-v1.2-cs01-dsig-schema.rng">
+http://docs.oasis-open/office/v1.2/cs01/OpenDocument-v1.2-cs01-dsig-schema.rng</a></li> 
+<li>&nbsp;</li> 
+</ul> 
+</div> 
+ 
+ 
+<div id="description"> 
+<h3>Description</h3> 
+<p> 
+Some consumers of the ODF 1.2 Digital Signature <font face="Courier New">
+META-INF/digitalsignatures.xml</font> file fail to recognize the presence of a 
+signature when the <font face="Courier New">&lt;Signature&gt;</font> element namespace 
+is established by anything but a default namespace:</p> 
+<blockquote>
+<p> 
+<font face="Courier New">&lt;Signature xmlns=&quot;http://www.w3.org/2000/09/xmldsig#&quot;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+Id=&quot;dsig-0103-76895-4121&quot;&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;SignedInfo&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ...<br>
+&nbsp;&nbsp;&nbsp; &lt;/SignedInfo&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ...<br>
+&lt;/Signature&gt;</font></p> 
+</blockquote>
+<p> 
+<font face="Times New Roman">is acceptable.&nbsp; The presence of a signature is 
+not recognized when there is a prefix-qualified element name, as with</font></p> 
+<blockquote>
+<p> 
+<font face="Courier New">&lt;ds:Signature xmlns:ds=&quot;http://www.w3.org/2000/09/xmldsig#&quot;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+Id=&quot;dsig-0103-76895-4121&quot;&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;ds:SignedInfo&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ...<br>
+&nbsp;&nbsp;&nbsp; &lt;/ds:SignedInfo&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ...<br>
+&lt;/ds:Signature&gt;</font></p> 
+</blockquote>
+<p> 
+This is equally acceptable, however.</p> 
+<p> 
+The ODF 1.2 specification, the XML Digital Signature specification, and the XML 
+Schema specification all provide for the general implementation of [xml-names].&nbsp; 
+The consumption of XML Digital Signature elements should accept whatever method 
+for binding namespaces and choice of prefixes that a producer employs.</p> 
+</div> 
+ 
+</div> 
+<hr /> 
+ 
+<div id="recommendations"> 
+ 
+<div id="producers"> 
+<h3>Recommendation(s) for Producers</h3> 
+<!-- Validators and Users added to the list.  Any of these items 
+     that are inapplicable should be deleted when not needed.
+     If other categories are needed, consider revising the
+     template, not just the local usage.
+     -->
+<ul> 
+<li>Use only the default namespace binding for XML Digital Signature
+<font face="Courier New">&lt;Signature&gt;</font> elements.</li> 
+</ul> 
+</div> 
+ 
+<div id="consumers"> 
+<h3>Recommendation(s) for Consumers</h3> 
+<ul> 
+<li>Accept any XML Schema valid XML Digital Signature <font face="Courier New">
+&lt;Signature&gt;</font> (namespace <font face="Courier New">
+http://www.w3.org/2000/09/xmldsig#)</font>elements and correctly implement 
+[xml-names] in the acceptance of those elements.</li> 
+</ul> 
+</div> 
+ 
+<div id="tc"> 
+<h3>Recommendation(s) for ODF TC</h3> 
+<ul> 
+<li>Clarify, in the definition of XML prefixes used for exposition of the 
+specification, that all [xml-names] provided variations are permitted.</li> 
+<li>Implement OFFICE-3712 or an equivalent.</li> 
+</ul> 
+</div> 
+ 
+<div id="validators"> 
+<h3>Recommendation(s) for Validators</h3> 
+<ul> 
+<li>Correctly validate the syntax of all permissible XML Digital Signature 
+expressions in accordance with the schema and the specification requirements of 
+ODF 1.2 Part 3 Section 5.3.</li> 
+</ul> 
+</div> 
+
+<div id="users"> 
+<h3>Recommendation(s) for Users</h3> 
+<ul> 
+<li>[none]</li> 
+</ul> 
+</div> 
+ 
+</div> 
+<hr/> 
+ 
+<div id="extra"> 
+<h3>Extra material</h3> 
+<ul> 
+<li>[tbd] Resilience confirmation cases for confirming that namespace binding 
+variations are properly tolerated by ODF consumers.</li> 
+</ul> 
+</div> 
+ 
+<hr/> 
+<div id="copyright"> 
+Copyright 2011 OASIS. All Rights Reserved. OASIS trademark, IPR and other policies apply.
+</div> 
+<!-- 2011-09-20 SCM version information removed because it is only visible in checked-out working
+     copies, not on pages viewed in the repository directly, the place where they will
+     usually be found.
+     -->
+</body> 
+</html>
