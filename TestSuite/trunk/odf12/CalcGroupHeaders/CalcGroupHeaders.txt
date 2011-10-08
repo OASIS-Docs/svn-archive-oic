@@ -1,4 +1,4 @@
-CalcGroupHeaders.txt 0.00             UTF-8                      dh:2011-10-07
+CalcGroupHeaders.txt 0.01             UTF-8                      dh:2011-10-08
 
                         ODF SPREADSHEET GROUP HEADERS
                         =============================
@@ -42,8 +42,16 @@ break.
         header from being defined all the way between the header rows in the
         file, including the intervening non-header <table:table-row> rows.
 
+    GroupHeaders-2011-10-07-1136-LaggingHeaders.ods is the same as the
+        FirstTry except that three non-header rows are added before the
+        first headers.  In this case, the location of the headers is
+        adjusted correctly in the Print Area and the headers don't appear
+        at the tops of pages until the headers have been shown embedded on
+        the first page.  This model should work for headers in groups too.
+
 Revision History:
 
+  0.01 2011-10-08-11:41 Add GroupHeaders-2011-10-08-1136-LaggingHeaders
   0.00 2011-10-07-19:50 Uploaded the three basic files and two content.xml
        files to show what was done to attempt to have multiple groups,
        each starting with their own header.
