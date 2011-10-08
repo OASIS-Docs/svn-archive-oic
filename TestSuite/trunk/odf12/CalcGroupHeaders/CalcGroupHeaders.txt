@@ -1,0 +1,51 @@
+CalcGroupHeaders.txt 0.00             UTF-8                      dh:2011-10-07
+
+                        ODF SPREADSHEET GROUP HEADERS
+                        =============================
+
+This set of test cases exercise Spreadsheet tables where there are
+<table:table-header-rows> elements and <table:table-row-group> elements that
+have header rows at their beginnings.
+
+The basic idea is that there are two header rows, followed by two groups,
+followed by enough rows not in a group to provide at least one more page
+break.
+
+    GroupHeaders-2011-10-07-1805-FirstTry.ods
+        This was made using LibreOffice 3.3.2 Calc with no modifications.
+        The two groups are defined and the first three rows of the
+        spreadsheet ($1:$3) were marked as row headers in the Format |
+        Print Ranges ... | Edit | Rows to repeat | use-defined selection.
+           This includes the first line of the first group.
+           It has those three lines be the headers on every page.  Changing
+        groups has no effect.
+
+    GroupHeaders-2011-10-07-1806-Customize.ods
+        Is the FirstTry file with the content.xml modified to have another
+        <table:table-header-rows> that includes the first row of the second
+        group.
+           This produces an odd result in LO 3.3.2.  Basically all lines
+        from the first <table:table-header-rows> <table:table-row> through
+        the last <table:table-header-rows> <table:table-row> in the file
+        are treated as headers and preserved from page to page (which is
+        why this document's Page Preview has 254 pages).
+    GroupHeaders-2011-10-07-1813-content.xml is the content.xml file that
+        was inserted into the Customize spreadsheet.
+
+    GroupHeaders-2011-10-07-1917-UnspanTest.ods is the same as the Customize
+        test case except that all of the non-<table:table-header-rows>
+        <tabletable-:row> elements are included in a single <table:table-rows>
+        wrapper element.  There is no impact and the Page Preview is the same
+        as for the Customize element.
+    GroupHeaders-2011-10-07-1919-UnspanTest-content.xml shows the content.xml
+        used in the UnspanTest created on the hope that it would prevent the
+        header from being defined all the way between the header rows in the
+        file, including the intervening non-header <table:table-row> rows.
+
+Revision History:
+
+  0.00 2011-10-07-19:50 Uploaded the three basic files and two content.xml
+       files to show what was done to attempt to have multiple groups,
+       each starting with their own header.
+
+                   *** end of CalcGroupHeaders.txt ***
