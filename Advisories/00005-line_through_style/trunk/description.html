@@ -57,22 +57,22 @@ However, it is not clear what should be done when one of these attributes is set
 <div id="producers">
 <h3>Recommendation(s) for Producers</h3>
 <ul>
-<li>Producers should write out the <code>style:text-line-through-style</code> attribute if the <code>style:text-line-through-type</code> is not <code>none</code>.</li>
-<li>Producers should not write out the <code>style:text-line-through-style</code> attribute if the <code>style:text-line-through-type</code> is <code>none</code>.</li>
+<li>Producers writing out the <code>style:text-line-through-type</code> attribute should also write out the <code>style:text-line-through-style</code> attribute on the same element.</li>
+<li>Producers should not write out the <code>style:text-line-through-type</code> attribute if the <code>style:text-line-through-style</code> is <code>none</code>.</li>
 </ul>
 </div>
 
 <div id="consumers">
 <h3>Recommendation(s) for Consumers</h3>
 <ul>
-<li> Consumers that do not support line-through with text should ignore the attribute, and should use the line style specified by the <code>style:text-line-through-style</code> attribute.</li> 
+<li>Consumers should ignore the <code>style:text-line-through-type</code> attribute if the value of <code>style:text-line-through-style</code> is <code>none</code>.</li> 
 </ul>
 </div>
 
 <div id="tc">
 <h3>Recommendation for ODF TC</h3>
 <ul>
-<li>N/A: this is fixed in ODF 1.2 Section 20.364</li>
+<li>N/A: this is fixed in ODF 1.2 Section 20.366</li>
 </ul>
 </div>
 
