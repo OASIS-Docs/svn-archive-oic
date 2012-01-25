@@ -17,15 +17,15 @@ Defining cell ranges for chart series</h1>
 <table>
 <tr><th>State:</th><td id="state">Draft</td></tr>
 <tr><th>Original Date:</th><td id="date">2010-08-11</td></tr>
-<tr><th>Last revised:</th><td id="lastdate">2010-08-11</td></tr>
+<tr><th>Last revised:</th><td id="lastdate">2012-01-24</td></tr>
 </table>
 </div>
 
 <div id="affects">
 <h3>Affects</h3>
 <table>
-<tr><th>ODF version(s):</th><td id="odf">1.0, 1.1, (partly) 1.2</td></tr>
-<tr><th>Issue:</th><td id="issue">There are multiple ways to define the cell-range(s) providing the data for charts: using <code>&lt;chart:plot-area table:cell-range-address&gt;</code>, <code>&lt;chart:series chart:values-cell-range-address&gt;</code> or both. The specification isn't clear when to use what.</td></tr>
+<tr><th>ODF version(s):</th><td id="odf">1.0, 1.1, 1.2</td></tr>
+<tr><th>Issue:</th><td id="issue">There are multiple ways to define the cell-range(s) providing the data for charts: using <code>&lt;chart:plot-area table:cell-range-address&gt;</code>, <code>&lt;chart:series chart:values-cell-range-address&gt;</code> or both. The specification isn't clear when to use what, although in ODF 1.2 the <code>table:cell-range-address</code> attribute of the <code>&lt;chart:plot-area&gt;</code> element is deprecated.</td></tr>
 <tr><th>Case(s):</th><td id="case">ODF Consumer supporting charts not rendering charts correctly</td></tr>
 </table>
 </div>
@@ -33,6 +33,8 @@ Defining cell ranges for chart series</h1>
 <div id="references">
 <h3>References</h3>
 <ul>
+<li><a href="http://docs.oasis-open.org/office/v1.2/OpenDocument-v1.2-part1.html">ODF 1.2 Section 19.28 chart:values-cell-range-address</a></li>
+<li><a href="http://docs.oasis-open.org/office/v1.2/OpenDocument-v1.2-part1.html">ODF 1.2 Section 19.593.6 table:cell-range-address within chart:plot-area</a></li>
 <li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 Section 10.5 - Plot Area / Plot Area Data Attributes</a></li>
 <li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 Section 10.9 - Series / Cell Range</a></li>
 <li><a href="http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf">ODF 1.0 Section 10.5 - Plot Area / Plot Area Data Attributes</a></li>
@@ -51,7 +53,10 @@ The specification doesn't explicitly mention if <code>&lt;chart:series chart:val
 The specification also doesn't mention if <code>&lt;chart:series chart:values-cell-range-address&gt;</code>'s takes precedence over <code>&lt;chart:plot-area table:cell-range-address&gt;</code> when both are present.
 </p>
 <p>
-It has been observed that some Producers do not write out <code>&lt;chart:series chart:values-cell-range-address&gt;</code>'s if the series are consecutive (so the range can be expressed in one single <code>&lt;chart:plot-area table:cell-range-address&gt;</code>). On the other hand, some implementations seem to requireeither one or a combination of both range parameters to render the chart correctly.
+It has been observed that some Producers do not write out <code>&lt;chart:series chart:values-cell-range-address&gt;</code>'s if the series are consecutive (so the range can be expressed in one single <code>&lt;chart:plot-area table:cell-range-address&gt;</code>). On the other hand, some implementations seem to require either one or a combination of both range parameters to render the chart correctly.
+</p>
+<p>
+In ODF 1.2 the <code>table:cell-range-address</code> attribute within the <code>&lt;chart:plot-area&gt;</code> element is marked as deprecated and so should not be used. This implies that at least in ODF 1.2 files <code>&lt;chart:series chart:values-cell-range-address&gt;</code> is the primary specification of the data to be used.
 </p>
 </div>
 
@@ -63,7 +68,7 @@ It has been observed that some Producers do not write out <code>&lt;chart:series
 <div id="producers">
 <h3>Recommendation(s) for Producers</h3>
 <ul>
-<li>Producers should always write out <code>&lt;chart:series chart:values-cell-range-address&gt;</code>'s, even if the series are consecutive and can be expressed in one single<code>&lt;chart:plot-area table:cell-range-address&gt;</code>.</li> 
+<li>Producers should always write out <code>&lt;chart:series chart:values-cell-range-address&gt;</code>'s, even if the series are consecutive and can be expressed in one single <code>&lt;chart:plot-area table:cell-range-address&gt;</code>.</li> 
 </ul>
 </div>
 
@@ -71,14 +76,14 @@ It has been observed that some Producers do not write out <code>&lt;chart:series
 <h3>Recommendation(s) for Consumers</h3>
 <ul>
 <li>Consumers that support charts should ignore the cell range of <code>&lt;chart:plot-area table:cell-range-address&gt;</code> if at least one <code>&lt;chart:series chart:values-cell-range-address&gt;</code> containing a valid range is present.</li>
-<li>Consumers that support charts should use the cell range of <code>&lt;chart:plot-area table:cell-range-address&gt;</code> if no <code>&lt;chart:series chart:values-cell-range-address&gt;</code> is present. The data is to be interpreted as consecutive series.</li> 
+<li>Consumers that support charts should use the cell range of <code>&lt;chart:plot-area table:cell-range-address&gt;</code> only if no <code>&lt;chart:series chart:values-cell-range-address&gt;</code> is present. The data is to be interpreted as consecutive series.</li> 
 </ul>
 </div>
 
 <div id="tc">
 <h3>Recommendation for ODF TC</h3>
 <ul>
-<li>ODF 1.2 or ODF-Next: clarify the relation between <code>&lt;chart:plot-area table:cell-range-address&gt;</code> and <code>&lt;chart:series chart:values-cell-range-address&gt;</code> (perhaps <code>&lt;chart:plot-area table:cell-range-address&gt;</code> can be removed altogether) .</li>
+<li>ODF 1.3: delete the in ODF 1.2 deprecated <code>table:cell-range-address</code> attribute of the <code>&lt;chart:plot-area&gt;</code> element.</li>
 </ul>
 </div>
 
