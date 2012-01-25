@@ -4,12 +4,8 @@
     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> 
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en"> 
 <head> 
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-<meta name="GENERATOR" content="Microsoft FrontPage 5.0">
-<meta name="ProgId" content="FrontPage.Editor.Document">
- 
 <title>OASIS OIC TC Interop Advisory 00008: Digital Signature Namespace</title> 
-<link rel="stylesheet" type="text/css" href="../../template/trunk/style.css"/> 
+<link rel="stylesheet" type="text/css" href="style.css"/> 
 </head> 
 <body> 
 <h1>OASIS OIC TC Interop Advisory 00008: <br /> 
@@ -21,7 +17,7 @@ Digital Signature Namespace</h1>
 <table> 
 <tr><th>State:</th><td id="state">Draft</td></tr> 
 <tr><th>Original Date:</th><td id="date">2011-09-20</td></tr> 
-<tr><th>Last revised:</th><td id="lastdate">2011-09-21</td></tr> 
+<tr><th>Last revised:</th><td id="lastdate">2012-01-25</td></tr> 
 </table> 
 </div> 
  
@@ -61,40 +57,35 @@ OpenDocument-v1.2-cs01-dsig-schema.rng Has Incorrect Reference to ODF 1.2</li>
 <div id="description"> 
 <h3>Description</h3> 
 <p> 
-Some consumers of the ODF 1.2 Digital Signature <font face="Courier New">
-META-INF/digitalsignatures.xml</font> file fail to recognize the presence of a 
-signature when the <font face="Courier New">&lt;Signature&gt;</font> element namespace 
-is established by anything but a default namespace:</p> 
-<blockquote>
+Some consumers of the ODF 1.2 Digital Signature <code>META-INF/digitalsignatures.xml</code>
+file fail to recognize the presence of a  signature when the <code>&lt;Signature&gt;</code>
+element namespace is established by anything but a default namespace:
+</p>
+<pre>
+&lt;Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="dsig-0103-76895-4121"&gt;
+   &lt;SignedInfo&gt;
+   ...
+   &lt;/SignedInfo&gt;
+   ...
+&lt;/Signature&gt;
+</pre>
 <p> 
-<font face="Courier New">&lt;Signature xmlns=&quot;http://www.w3.org/2000/09/xmldsig#&quot;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
-Id=&quot;dsig-0103-76895-4121&quot;&gt;<br>
-&nbsp;&nbsp;&nbsp; &lt;SignedInfo&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ...<br>
-&nbsp;&nbsp;&nbsp; &lt;/SignedInfo&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ...<br>
-&lt;/Signature&gt;</font></p> 
-</blockquote>
-<p> 
-<font face="Times New Roman">is acceptable.&nbsp; The presence of a signature is 
-not recognized when there is a prefix-qualified element name, as with</font></p> 
-<blockquote>
-<p> 
-<font face="Courier New">&lt;ds:Signature xmlns:ds=&quot;http://www.w3.org/2000/09/xmldsig#&quot;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
-Id=&quot;dsig-0103-76895-4121&quot;&gt;<br>
-&nbsp;&nbsp;&nbsp; &lt;ds:SignedInfo&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ...<br>
-&nbsp;&nbsp;&nbsp; &lt;/ds:SignedInfo&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ...<br>
-&lt;/ds:Signature&gt;</font></p> 
-</blockquote>
+is acceptable.&nbsp; The presence of a signature is 
+not recognized when there is a prefix-qualified element name, as with
+</p> 
+<pre>
+&lt;ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="dsig-0103-76895-4121"&gt;
+    &lt;ds:SignedInfo&gt;
+    ...
+    &lt;/ds:SignedInfo&gt;
+    ...
+&lt;/ds:Signature&gt;
+</pre>
 <p> 
 This is equally acceptable, however.</p> 
 <p> 
 The ODF 1.2 specification, the XML Digital Signature specification, and the XML 
-Schema specification all provide for the general implementation of [xml-names].&nbsp; 
+Schema specification all provide for the general implementation of [xml-names].
 The consumption of XML Digital Signature elements should accept whatever method 
 for binding namespaces and choice of prefixes that a producer employs.</p> 
 </div> 
@@ -112,17 +103,15 @@ for binding namespaces and choice of prefixes that a producer employs.</p>
      template, not just the local usage.
      -->
 <ul> 
-<li>Use only the default namespace binding for XML Digital Signature
-<font face="Courier New">&lt;Signature&gt;</font> elements.</li> 
+<li>Use only the default namespace binding for XML Digital Signature <code>&lt;Signature&gt;</code> elements.</li> 
 </ul> 
 </div> 
  
 <div id="consumers"> 
 <h3>Recommendation(s) for Consumers</h3> 
 <ul> 
-<li>Accept any XML Schema valid XML Digital Signature <font face="Courier New">
-&lt;Signature&gt;</font> (namespace <font face="Courier New">
-http://www.w3.org/2000/09/xmldsig#)</font>elements and correctly implement 
+<li>Accept any XML Schema valid XML Digital Signature <code>&lt;Signature&gt;</code>
+(namespace <code>http://www.w3.org/2000/09/xmldsig#)</code> elements and correctly implement 
 [xml-names] in the acceptance of those elements.</li> 
 </ul> 
 </div> 
@@ -132,7 +121,7 @@ http://www.w3.org/2000/09/xmldsig#)</font>elements and correctly implement
 <ul> 
 <li>Clarify, in the definition of XML prefixes used for exposition of the 
 specification, that all [xml-names] provided variations are permitted.</li> 
-<li>Implement OFFICE-3712 or an equivalent.</li> 
+<li>Implement <a href="http://tools.oasis-open.org/issues/browse/OFFICE-3712">OFFICE-3712</a> or an equivalent.</li> 
 </ul> 
 </div> 
  
@@ -162,9 +151,9 @@ ODF 1.2 Part 3 Section 5.3.</li>
 http://tools.oasis-open.org/version-control/svn/oic/Advisories/00008-DSig_Namespaces/trunk/description.html</a></li> 
 <li>To submit comments on this advisory, visit
 <a href="http://www.oasis-open.org/committees/oic">
-http://www.oasis-open.org/committees/oic</a> and click the &quot;Send A Comment&quot; to 
+http://www.oasis-open.org/committees/oic</a> and click the "Send A Comment" to 
 subscribe and post on oic-comments@lists.oasis-open.org.</li> 
-<li>Please begin the subject line with &quot;Advisory 00008:&quot;</li> 
+<li>Please begin the subject line with "Advisory 00008:"</li> 
 <li>All comments to the OIC TC are archived at 
 <a href="http://lists.oasis-open.org/archives/oic-comment/">http://lists.oasis-open.org/archives/oic-comment/</a></li> 
 </ul> 
@@ -174,8 +163,10 @@ subscribe and post on oic-comments@lists.oasis-open.org.</li>
 <div id="extra"> 
 <h3>Extra material</h3> 
 <ul> 
-<li>[tbd] Resilience confirmation cases for confirming that namespace binding 
-variations are properly tolerated by ODF consumers.</li> 
+<li><a href="test-001.odt">Unsigned test document</a></li>
+<li><a href="test-002.odt">Signed test document</a> without prefixes</li>
+<li><a href="test-002.odt">Signed test document</a> with <code>dsig</code> and <code>ds</code> prefixes</li>
+<li><a href="groovy-signature.zip">Signing script</a> in Groovy (test version) + dummy certs</li>
 </ul> 
 </div> 
  
