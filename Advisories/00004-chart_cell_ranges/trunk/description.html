@@ -25,7 +25,7 @@ Defining cell ranges for chart series</h1>
 <h3>Affects</h3>
 <table>
 <tr><th>ODF version(s):</th><td id="odf">1.0, 1.1, 1.2</td></tr>
-<tr><th>Issue:</th><td id="issue">There are multiple ways to define the cell-range(s) providing the data for charts: using <code>&lt;chart:plot-area table:cell-range-address&gt;</code>, <code>&lt;chart:series chart:values-cell-range-address&gt;</code> or both. The specification isn't clear when to use what, although in ODF 1.2 the <code>table:cell-range-address</code> attribute of the <code>&lt;chart:plot-area&gt;</code> element is deprecated.</td></tr>
+<tr><th>Issue:</th><td id="issue">There are multiple ways to define the cell-range(s) providing the data for charts: using <code>&lt;chart:plot-area table:cell-range-address&gt;</code>, <code>&lt;chart:series chart:values-cell-range-address&gt;</code> or both.</td></tr>
 <tr><th>Case(s):</th><td id="case">ODF Consumer supporting charts not rendering charts correctly</td></tr>
 </table>
 </div>
@@ -56,7 +56,7 @@ The specification also doesn't mention if <code>&lt;chart:series chart:values-ce
 It has been observed that some Producers do not write out <code>&lt;chart:series chart:values-cell-range-address&gt;</code>'s if the series are consecutive (so the range can be expressed in one single <code>&lt;chart:plot-area table:cell-range-address&gt;</code>). On the other hand, some implementations seem to require either one or a combination of both range parameters to render the chart correctly.
 </p>
 <p>
-In ODF 1.2 the <code>table:cell-range-address</code> attribute within the <code>&lt;chart:plot-area&gt;</code> element is marked as deprecated and so should not be used. This implies that at least in ODF 1.2 files <code>&lt;chart:series chart:values-cell-range-address&gt;</code> is the primary specification of the data to be used.
+In ODF 1.2 the <code>table:cell-range-address</code> attribute within the <code>&lt;chart:plot-area&gt;</code> element is marked as deprecated and so should not be used. The <code>table:cell-range-address</code> attribute of the <code>&lt;chart:plot-area&gt;</code> element has no effect in case the data is assigned to the <code>&lt;chart:series&gt;</code> elements directly by <code>chart:values-cell-range-address</code> attributes.
 </p>
 </div>
 
