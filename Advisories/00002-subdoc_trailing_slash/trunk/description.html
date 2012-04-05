@@ -9,7 +9,7 @@
 </head>
 <body>
 <h1>OASIS OIC TC Interop Advisory 00002: <br />
-Referencing Embedded Package Parts</h1>
+URI/IRI-References Among Package Parts</h1>
 <div id="general">
 
 <h2>General info</h2>
@@ -17,7 +17,7 @@ Referencing Embedded Package Parts</h1>
 <table>
 <tr><th>State:</th><td id="state">Draft</td></tr>
 <tr><th>Original Date:</th><td id="date">2010-07-21</td></tr>
-<tr><th>Last revised:</th><td id="lastdate">2012-04-03 IN-PROGRESS DRAFT</td></tr>
+<tr><th>Last revised:</th><td id="lastdate">2012-04-05 IN-PROGRESS DRAFT</td></tr>
 </table>
 </div>
 
@@ -74,6 +74,63 @@ http://www.ietf.org/rfc/rfc3986.txt</a></font></b></li>
 <div id="recommendations">
 
 <div id="producers">
+<h3>General Approach:</h3>
+<blockquote>
+  <p>This is a sketch of how this can end up.&nbsp; Some of the additional 
+  considerations can be factored out into companion advisories around the 
+  manifest and the relationship between the manifest and package files in the 
+  Zip format.&nbsp; The full span of coverage needs to be considered and then it 
+  can be decomposed into manageable parts.&nbsp; </p>
+  <ul>
+    <li>The resolution of IRIs and URIs that are cross references to other 
+    package files and to subdocuments of the package is determined by the 
+    manifest:full-path of the origin of the reference, the manifest:full-path of 
+    the target of the reference, and the rules for transforming relative URI/IRI 
+    references to target URIs.</li>
+    <li>Since the manifest:full-paths are known at the time an internal package 
+    cross-reference is created, producers can be expected to have produced 
+    references that are accurately resolvable.&nbsp; </li>
+    <li>Consumers can depend on the fact that the manifest:full-path of the 
+    reference source and an IRI/URI relative reference within the package will 
+    be resolvable to exactly one &lt;manifest:file-entry&gt; via its manifest:full-path 
+    entry for a properly-formed package and its manifest.&nbsp; To establish a 
+    match, it may be necessary to effectively normalize the path segments in the 
+    reference URI/IRI and in the manifest:full-path of the origin package file 
+    and in candidate &lt;manifest:file-entry&gt; elements of the manifest.</li>
+    <li>Consumers can determine what the nature target of the reference is by 
+    the form of the manifest:full-path entry and by the manifest:media-type in 
+    the &lt;manifest:file-entry&gt;.</li>
+    <li>Note that manifest:full-path values are absolute relative to the package 
+    itself.&nbsp; There are no &quot;.&quot; and &quot;..&quot; path segments, and no manifest:full-path 
+    that corresponds to a package file begins or ends with &quot;/&quot;.</li>
+    <li>The only manifest:full-path entry beginning with &quot;/&quot; is manifest:full-path=&quot;/&quot; 
+    identifying the entirety of the package files as a collective whole.</li>
+    <li>Any &lt;manifest:file-entry&gt; whose manifest:full-path entry ends with &quot;/&quot; 
+    but is not &quot;/&quot; represents a subdocument.&nbsp; The nature of the subdocument 
+    is established by the manifest:media-type and (for ODF 1.2) manifest:version 
+    attributes of that entry.&nbsp; The parts of the document that comprise the 
+    subdocument are those whose &lt;manifest:file-entry&gt; manifest:full-path 
+    attribute value begins with the subdocument manifest:full-path value.</li>
+    <li>Examples to be provided 
+    <ul>
+      <li>Single package file that will be making references to other files</li>
+      <li>A template.ott file that is a single part of the package and how that 
+      can be referenced</li>
+      <li>A diagram file that is in flat XML format in the package and how that 
+      can be referenced</li>
+      <li>A spreadsheet that is embedded as a subdocument (that is, its 
+      content.xml, styles.xml, and meta.xml parts are in a subdocument) that is 
+      referenced in its entirety as an embedded object.&nbsp; [Note that an ODF 
+      document embedded in this way does not have a separate manifest.&nbsp; In 
+      contrast, an ODF package that is embedded as a single package file is 
+      entirely independent, is not a sub-document, and may be encrypted and/or 
+      digitally signed.&nbsp; There is no provision by which a ODF package, 
+      embedded or not, can refer to parts or be referenced from parts of a the 
+      containing package or any other package.]</li>
+    </ul>
+    </li>
+  </ul>
+</blockquote>
 <h3>Recommendation(s) for Producers</h3>
 <ul>
 <li>Producers should have &lt;file:entry&gt; and manifest:full-path values for each 
