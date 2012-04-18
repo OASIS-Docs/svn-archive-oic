@@ -5,7 +5,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en"> 
 <head> 
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-<meta name="GENERATOR" content="Microsoft FrontPage 5.0">
+<meta name="GENERATOR" content="Microsoft FrontPage 6.0">
 <meta name="ProgId" content="FrontPage.Editor.Document">
  
 <title>OASIS OIC TC Interop Advisory XXXXX</title> 
@@ -21,7 +21,7 @@ Protection-Key Safety</h1>
 <table> 
 <tr><th>State:</th><td id="state">Draft</td></tr> 
 <tr><th>Original Date:</th><td id="date">2011-10-04</td></tr> 
-<tr><th>Last revised:</th><td id="lastdate">2011-10-04</td></tr> 
+<tr><th>Last revised:</th><td id="lastdate">2012-04-18 draft</td></tr> 
 </table> 
 </div> 
  
@@ -37,17 +37,14 @@ Protection-Key Safety</h1>
 <div id="references"> 
 <h3>References</h3> 
 <ul> 
+<li>ODF 1.2 XXXXXX</li>
 <li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 XXXXXX</a></li> 
-<li><a href="http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf">ODF 1.0 XXXXXX</a></li> 
+<li><a href="http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf">ODF 1.0 XXXXXX</a></li>
 <li><a href="http://tools.oasis-open.org/issues/browse/OFFICE-3703">ODF TC JIRA ticket 
-OFFICE-3703 Proposal ODF 1.3 Protection-Key Enhancements</a></li> 
+OFFICE-3703 Proposal ODF 1.3 Protection-Key Enhancements</a></li>
 <li>
-<a href="http://www.oasis-open.org/committees/document.php?document_id=43652">
-ProtectionKey-Enhancements-v1.04.txt Document Details</a> (2011-09-24)</li> 
-<li><a href="http://en.wikipedia.org/wiki/Cryptographic_hash_function">
-Cryptographic Hash Function</a> (Wikipedia Article, 2011-09-19 version accessed)<br>
-<br>
-&nbsp;</li> 
+<a href="http://www.oasis-open.org/committees/document.php?document_id=43652">ProtectionKey-Enhancements-v1.04.txt Document Details</a> (2011-09-24)</li>
+<li><a href="http://en.wikipedia.org/wiki/Cryptographic_hash_function">Cryptographic Hash Function</a> (Wikipedia Article, 2011-09-19 version accessed)</li> 
 </ul> 
 </div> 
  
@@ -55,8 +52,46 @@ Cryptographic Hash Function</a> (Wikipedia Article, 2011-09-19 version accessed)
 <div id="description"> 
 <h3>Description</h3> 
 <p> 
-XXXXXX
-</p> 
+ODF documents use password hashes as settings for protection-keys.&nbsp; When a 
+protection is activated, the document author enters a password that serves as a 
+key to the locking of protection.&nbsp; The protection can be removed or reset 
+at a future time by presenting the password again.&nbsp;
+</p>
+<p> 
+The ODF document does not retain the password.&nbsp; Instead, a digital hash of 
+the password is recorded in the document.&nbsp; A future password entry is 
+accepted if its digital hash matches the one stored in the document.&nbsp; There 
+is no security around the digital hash values.&nbsp; It can be extracted and 
+also replaced without difficulty.&nbsp; It lends no integrity to the lock 
+itself.&nbsp; The digital hash it intended solely to impede discovery of the 
+actual password.&nbsp; It is a moderate password-confidentiality measure.</p>
+<p> 
+It is important to understand that protection settings are not document-security 
+provisions.&nbsp; Circumvention of document-protection locks is trivial.&nbsp; 
+Furthermore, the ODF hash methodology is weak enough that the original password 
+is often easy to discover by well-known attacks.&nbsp; Consequently, a password 
+that has a serious security usage must be considered compromised if it is ever 
+used to set document-protection locks.&nbsp; The simple digital hashes used 
+provide an opening to discovery of the password.</p>
+<p> 
+The digital hash values that are recorded are also means to forgery of protected 
+material.&nbsp; The protection-lock can be removed, protected material can be 
+altered, and the protection-lock and its digital-hash key restored.&nbsp; The 
+digital-hash can also be used to forge protection settings on entirely different 
+documents.&nbsp; No improvement in password confidentiality is of any use in 
+these cases; misappropriation of the digital-hash and alteration of the 
+protection do not depend on knowing the password at all.&nbsp;
+</p>
+<p> 
+The&nbsp; &quot;Save with Password&quot; feature of ODF applications<i> is</i> a 
+document-security provision.&nbsp; However, if the same password is used to also 
+set a protection, the digital hash from that protection can be used to decrypt 
+the same-password-saved document without ever knowing the password.&nbsp; That 
+digital hash can also be used directly in forging encrypted documents (as if 
+they were encrypted by someone knowing the protection password) .&nbsp; The 
+encryption methodology (Blowfish, AES, or anything else) has no bearing.&nbsp; 
+The attack is at a point where a password&#39;s digital hash is taken as the secret 
+key on which all further stages of the encryption depend.</p> 
 </div> 
  
 </div> 
