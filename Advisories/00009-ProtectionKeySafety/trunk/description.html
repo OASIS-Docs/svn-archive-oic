@@ -21,7 +21,7 @@ Protection-Key Safety</h1>
 <table> 
 <tr><th>State:</th><td id="state">Draft</td></tr> 
 <tr><th>Original Date:</th><td id="date">2011-10-04</td></tr> 
-<tr><th>Last revised:</th><td id="lastdate">2012-04-19 working draft 2</td></tr> 
+<tr><th>Last revised:</th><td id="lastdate">2012-04-19 working draft 3</td></tr> 
 </table> 
 </div> 
  
@@ -54,7 +54,7 @@ OFFICE-3703 Proposal ODF 1.3 Protection-Key Enhancements</a></li>
 <p> 
 <b>Summary:</b> <i>Password-associated protection locks on ODF documents are 
 insecure.&nbsp; There is assurance neither of password confidentiality nor of 
-integrity of the protected material.&nbsp; Furthermore, the password protection 
+integrity for the protected material.&nbsp; Furthermore, the password protection 
 is amenable to forgery and misuse with the same or other documents.&nbsp; This 
 advisory provides means by which users can avoid risky use of passwords while 
 also being able to use protection settings safely.</i></p>
@@ -70,8 +70,9 @@ the password is recorded in the document.&nbsp; A future password entry is
 accepted if its digital hash matches the one stored in the document.&nbsp; There 
 is no security around the digital hash values.&nbsp; It can be extracted and 
 also replaced without difficulty.&nbsp; It lends no integrity to the lock 
-itself.&nbsp; The digital hash it intended solely to impede discovery of the 
-actual password.&nbsp; It is a moderate password-confidentiality measure.</p>
+itself.&nbsp; The digital hash is intended solely to impede discovery of the 
+actual password.&nbsp; It is a moderate password-confidentiality measure with 
+inadequate security.</p>
 <p> 
 It is important to understand that protection settings are not document-security 
 provisions.&nbsp; Circumvention of document-protection locks is trivial.&nbsp; 
@@ -81,11 +82,12 @@ that has a serious security usage must be considered compromised if it is ever
 used to set document-protection locks.&nbsp; The simple digital hashes used 
 provide an opening to discovery of the valuable password.</p>
 <p> 
-The digital hash values that are recorded are also usable in forgery of protected 
-material.&nbsp; The protection-lock can be removed, protected material can be 
-altered, and the protection-lock and its digital-hash key restored.&nbsp; The 
-digital-hash can also be used to forge protection settings on entirely different 
-documents.&nbsp; No improvement in password confidentiality is of any use in 
+The digital hash values that are recorded are also usable in forgery of 
+protected material.&nbsp; The protection-lock can be removed, protected material 
+can be altered, and the protection-lock and its digital-hash key restored.&nbsp; 
+The digital-hash can also be used to forge protection locks on entirely 
+different documents.&nbsp; No improvement in password confidentiality is of any 
+value in 
 these cases; misappropriation of the digital-hash and alteration of the 
 protection do not depend on knowing the password at all.&nbsp;
 </p>
@@ -159,8 +161,8 @@ purpose at any other time.&nbsp; Then forget the password:</p>
   <br>
   <b>Important:</b> This does not apply to the &quot;Save with Password&quot; feature 
   available with many ODF implementations.&nbsp; That uses encryption of the 
-  entire document.&nbsp; If that password is forgotten, the document will not be 
-  decryptable by any ordinary means.</li>
+  entire document.&nbsp; If that password is forgotten, the document cannot be 
+  opened by any ordinary means.</li>
 </ol>
 <h4>Creating Useless, Forgettable Passwords</h4>
 <p>If the software will create a random protection lock, use that feature.&nbsp; 
@@ -180,46 +182,61 @@ aspect of a memorable password known to you.&nbsp; Once you have enough, use
 copy-and-paste to set the protection-feature password.&nbsp; You can also copy a 
 lengthy passage of text or a formula from existing material, so long as it is 
 easy to avoid ever using the same selection again.&nbsp; </p>
+<p>It is probably not worthwhile to invest any more effort in creating a lock 
+than it takes someone to bypass it completely (below).&nbsp; In that case, use a 
+trivial password for which compromise is not an issue because it is never worthy 
+as a true password.&nbsp; Something like &quot;***.&quot;&nbsp; Be creative and not so 
+predictable though.</p>
 <h4>Overcoming Protection Locks</h4>
 <p>If a document has protections and the password has been lost or was never 
 known, it is possible to remove the protections on the document a number of 
 ways.</p>
 <p>First, save the document in an alternative format.&nbsp; Then bring it back.&nbsp; 
-In many cases of conversion (such as from .ods to .xls and back, .odt to .rtf 
-and back), the protection locks are simply removed</p>
+In many cases of conversion (such as from <font face="Courier New">.ods</font> to 
+<font face="Courier New">.xls</font> and back, <font face="Courier New">.odt</font> to 
+<font face="Courier New">.rtf</font> 
+and back), the protection locks are simply removed.&nbsp; This is expedient 
+because the digital hashes used in these separate formats are created by 
+incompatible means; they are not translatable.</p>
 <p>If the first technique is unreliable for preserving essential aspects of the 
 document, it is possible to remove locks directly by manipulating the ODF 
-document.&nbsp; If you are not comfortable with this level of manipulation, find 
+document format.&nbsp; If you are not comfortable with this level of manipulation, find 
 a colleague or family member who has the expertise.&nbsp; They will need</p>
 <ul>
-  <li>A Zip-format utility that can be used to unzip and rezip the document.&nbsp; 
+  <li>A Zip-format utility that can be used to unzip and re-zip the document.&nbsp; 
   On current versions of Windows, that capability is built into the operating 
   system.</li>
   <li>A text editor that can be used to open XML files and perform 
   search-replace operations automatically.&nbsp; It is not necessary to 
   understand the XML, but the text editor must not fail when opening XML 
   documents that appear to be extremely long lines of strangely-formatted 
-  Unicode text.</li>
+  Unicode text.&nbsp; The text editor must be able to search on phrases that 
+  include special characters.</li>
 </ul>
-<p>In this procedure, the content.xml file within the Zip is searched and all of 
-the protection-key attributes are simply renamed.&nbsp; They must be renamed to 
-something that does not invalidate the document.&nbsp; For example, change 
-&quot;:protection-key=&quot; to &quot;protection-key-xyz=&quot;.&nbsp; This will remove the locks in 
+<p>In this procedure, the <font face="Courier New">content.xml</font> file within the Zip is searched and the protection-key attributes are simply renamed.&nbsp; They must be renamed to 
+something that preserves the XML structure.&nbsp; For example, change 
+&quot;<font face="Courier New">:protection-key=</font>&quot; to &quot;<font face="Courier New">:protection-key-xyz=</font>&quot;; 
+the &#39;<font face="Courier New">:</font>&#39; and &#39;<font face="Courier New">=</font>&#39; 
+characters are important here.&nbsp; This will remove the locks in 
 all of the places where they are set..&nbsp; (Note: If the document has text of 
 that form, it may be changed also.)&nbsp; </p>
 <p>It is generally safe to do a search-replace-all operation.&nbsp; Although the 
 result is not a strictly-valid ODF document, most software will ignore the 
-occurrence of unknown attributes having local name protection-key-xyz.&nbsp; If 
+occurrence of unknown attributes having local name <font face="Courier New">protection-key-xyz</font>.&nbsp; If 
 the substitution fails, it will be necessary to remove all protection-key 
 attributes and their attribute values.&nbsp; That requires more expertise or a 
 utility program designed for this specific purpose.</p>
-<p>When the content.xml is modified in this manner, the document can then be 
-opened and the locks will not be set.&nbsp; To set the locks again, just do so 
-the same as with a document that was created with no locks set.</p>
-<p><b>Note:</b> Some products implement additional protections, such as &quot;Save as 
-Read-Only.&quot;&nbsp; These protections are beyond those offered in the ODF format.&nbsp; 
-They are implemented with protection keys in the config.xml file.&nbsp; Simply 
-delete that file in the Zip access to the document.</p>
+<p>When the <font face="Courier New">content.xml</font> is modified in this 
+manner, the document can then be opened and the locks will not be set.&nbsp; 
+After making any necessary modifications, the protection can be re-established 
+by by setting the locks again using the same procedure recommended for 
+first-time protection; use a new throw-away password..</p>
+<p><b>Note:</b> Some products implement additional protections beyond those 
+offered in the ODF format itself.&nbsp; Examples include &quot;Save as 
+Read-Only&quot; options and locking tracked-changes settings.&nbsp;  
+These are generally implemented with protection keys in <font face="Courier New">
+settings.xml</font>.&nbsp; To bypass those protections, simply delete
+<font face="Courier New">settings.xml</font> in the Zip packaging of the document.</p>
 <p>&nbsp;</div> 
  
 </div> 
