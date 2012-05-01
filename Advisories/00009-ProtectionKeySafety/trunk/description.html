@@ -21,7 +21,7 @@ Protection-Key Safety</h1>
 <table> 
 <tr><th>State:</th><td id="state">Draft</td></tr> 
 <tr><th>Original Date:</th><td id="date">2011-10-04</td></tr> 
-<tr><th>Last revised:</th><td id="lastdate">2012-04-19 working draft 3</td></tr> 
+<tr><th>Last revised:</th><td id="lastdate">2012-05-01 working draft 4</td></tr> 
 </table> 
 </div> 
  
@@ -68,11 +68,10 @@ at a future time by presenting the password again.&nbsp;
 The ODF document does not retain the password.&nbsp; Instead, a digital hash of 
 the password is recorded in the document.&nbsp; A future password entry is 
 accepted if its digital hash matches the one stored in the document.&nbsp; There 
-is no security around the digital hash values.&nbsp; It can be extracted and 
-also replaced without difficulty.&nbsp; It lends no integrity to the lock 
-itself.&nbsp; The digital hash is intended solely to impede discovery of the 
-actual password.&nbsp; It is a moderate password-confidentiality measure with 
-inadequate security.</p>
+is no security around the digital hash values.&nbsp; The hashes can be extracted 
+and also replaced without difficulty.&nbsp; The hash lends no integrity to the 
+lock itself.&nbsp; The digital hash is intended solely to impede discovery of 
+the actual password. </p>
 <p> 
 It is important to understand that protection settings are not document-security 
 provisions.&nbsp; Circumvention of document-protection locks is trivial.&nbsp; 
@@ -110,7 +109,7 @@ key on which all further stages of the encryption depend.</p>
 <div id="recommendations"> 
  
 <div id="producers"> 
-<h3>Recommendation(s) for Producers</h3> 
+<h3>Recommendation(s) for ODF Producers</h3> 
 <!-- Validators and Users added to the list.  Any of these items 
      that are inapplicable should be deleted when not needed.
      If other categories are needed, consider revising the
@@ -122,9 +121,26 @@ key on which all further stages of the encryption depend.</p>
 </div> 
  
 <div id="consumers"> 
-<h3>Recommendation(s) for Consumers</h3> 
+<h3>Recommendation(s) for ODF Consumers</h3> 
 <ul> 
-<li>XXXXXX</li> 
+<li>If protection keys are ignored and the locks are not enforced, make this 
+explicit in the specifications of the consumer&#39;s support for ODF.<br>
+&nbsp;&nbsp;&nbsp; </li>
+<li>If protection keys are ignored when importing documents in non-ODF formats, 
+make this explicit in the specifications of the consumer&#39;s support for ODF.<br>
+&nbsp;&nbsp; </li>
+<li>If protection keys are recognized, support the locking function even when 
+there is no provision for removing the protections.&nbsp; Make this explicit in 
+the specifications of the consumer&#39;s support for ODF.&nbsp;&nbsp; In addition, 
+when blocking of alteration to protected material, indicate that the consumer 
+cannot remove the protection.<br>
+&nbsp; </li>
+<li>If protection keys are recognized in ODF documents, honor the protection-key 
+counterparts when importing documents in non-ODF formats also.&nbsp; If it is 
+possible to preserve an original digital hash, even if produced by a non-ODF 
+method, attempt to do so.&nbsp; If users are allowed to submit passwords to 
+unlock protections, warn that a protection set in a foreign-format document 
+might not be in a form that can be unlocked using the ODF Consumer .</li> 
 </ul> 
 </div> 
  
@@ -136,16 +152,12 @@ key on which all further stages of the encryption depend.</p>
 </div> 
  
 <div id="validators"> 
-<h3>Recommendation(s) for Validators</h3> 
-<ul> 
-<li>XXXXXX</li> 
-</ul> 
-</div> 
+&nbsp;</div> 
 
 <div id="users"> 
 <h3>Recommendations for Users</h3> 
 <p>When creating documents in which protection features are applied, avoid 
-password compromise by not using a password that is ever used for any other 
+password compromise: do not use a password that is ever used for any other 
 purpose at any other time.&nbsp; Then forget the password:</p>
 <ol>
   <li>Save a copy of the document in which the protections have not been locked.</li>
@@ -155,8 +167,8 @@ purpose at any other time.&nbsp; Then forget the password:</p>
   version, (1), that has been preserved.</li>
   <li>If necessary, bypass the lock on a locked document if it there is no 
   unlocked version available or if the added content in a locked version is 
-  important to retain.&nbsp; (Note that anyone else can do this too, whether 
-  there is an useful password or not.&nbsp; That is the inherent limitation of 
+  important to retain.&nbsp; (Note that anyone else can do this, whether there 
+  is an useful password or not.&nbsp; That is an inherent limitation of 
   the protection mechanism.)<br>
   <br>
   <b>Important:</b> This does not apply to the &quot;Save with Password&quot; feature 
@@ -174,14 +186,13 @@ break the lock without using a password.</p>
 password (20 characters or more) and the complete range of keyboard-enterable 
 characters should be allowed.&nbsp;&nbsp; Paste a newly-generated password into 
 the password form for setting the lock.&nbsp; Paste again to confirm, if 
-necessary.&nbsp; Then forget it.</p>
+necessary.&nbsp; Then forget.</p>
 <p>Alternatively, generate a long password by typing erratically into a 
 plain-text note.&nbsp; Use numbers and special characters.&nbsp; Use something 
 that you are unlikely to type the same way ever again.&nbsp; Don&#39;t include any 
-aspect of a memorable password known to you.&nbsp; Once you have enough, use 
-copy-and-paste to set the protection-feature password.&nbsp; You can also copy a 
-lengthy passage of text or a formula from existing material, so long as it is 
-easy to avoid ever using the same selection again.&nbsp; </p>
+aspect of a memorable password known to you.&nbsp; To avoid inadvertent patterns 
+in the choice of passwords, copy text, such as randomly-chosen text from a web 
+page or book, even a dictionary.</p>
 <p>It is probably not worthwhile to invest any more effort in creating a lock 
 than it takes someone to bypass it completely (below).&nbsp; In that case, use a 
 trivial password for which compromise is not an issue because it is never worthy 
@@ -220,7 +231,7 @@ the &#39;<font face="Courier New">:</font>&#39; and &#39;<font face="Courier New
 characters are important here.&nbsp; This will remove the locks in 
 all of the places where they are set..&nbsp; (Note: If the document has text of 
 that form, it may be changed also.)&nbsp; </p>
-<p>It is generally safe to do a search-replace-all operation.&nbsp; Although the 
+<p>It is generally safe to perform a search-replace-all operation.&nbsp; Although the 
 result is not a strictly-valid ODF document, most software will ignore the 
 occurrence of unknown attributes having local name <font face="Courier New">protection-key-xyz</font>.&nbsp; If 
 the substitution fails, it will be necessary to remove all protection-key 
@@ -229,11 +240,11 @@ utility program designed for this specific purpose.</p>
 <p>When the <font face="Courier New">content.xml</font> is modified in this 
 manner, the document can then be opened and the locks will not be set.&nbsp; 
 After making any necessary modifications, the protection can be re-established 
-by by setting the locks again using the same procedure recommended for 
+by setting the locks again using the same procedure recommended for 
 first-time protection; use a new throw-away password..</p>
 <p><b>Note:</b> Some products implement additional protections beyond those 
 offered in the ODF format itself.&nbsp; Examples include &quot;Save as 
-Read-Only&quot; options and locking tracked-changes settings.&nbsp;  
+Read-Only&quot; options and locking of tracked-changes settings.&nbsp;  
 These are generally implemented with protection keys in <font face="Courier New">
 settings.xml</font>.&nbsp; To bypass those protections, simply delete
 <font face="Courier New">settings.xml</font> in the Zip packaging of the document.</p>
@@ -251,7 +262,7 @@ settings.xml</font>.&nbsp; To bypass those protections, simply delete
  
 <hr/> 
 <div id="copyright"> 
-Copyright 2011 OASIS. All Rights Reserved. OASIS trademark, IPR and other policies apply.
+Copyright 2012 OASIS. All Rights Reserved. OASIS trademark, IPR and other policies apply.
 </div> 
 <!-- 2011-09-20 SCM version information removed because it is only visible in checked-out working
      copies, not on pages viewed in the repository directly, the place where they will
