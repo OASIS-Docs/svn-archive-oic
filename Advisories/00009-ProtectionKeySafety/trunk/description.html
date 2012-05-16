@@ -21,7 +21,7 @@ Protection-Key Safety</h1>
 <table> 
 <tr><th>State:</th><td id="state">Draft</td></tr> 
 <tr><th>Original Date:</th><td id="date">2011-10-04</td></tr> 
-<tr><th>Last revised:</th><td id="lastdate">2012-05-01 working draft 4</td></tr> 
+<tr><th>Last revised:</th><td id="lastdate">2012-05-16 working draft 5</td></tr> 
 </table> 
 </div> 
  
@@ -109,19 +109,40 @@ key on which all further stages of the encryption depend.</p>
 <div id="recommendations"> 
  
 <div id="producers"> 
-<h3>Recommendation(s) for ODF Producers</h3> 
+<h3>Recommendations for ODF Producers</h3> 
 <!-- Validators and Users added to the list.  Any of these items 
      that are inapplicable should be deleted when not needed.
      If other categories are needed, consider revising the
      template, not just the local usage.
      -->
 <ul> 
-<li>XXXXXX</li> 
+<li>Do not at any time identify protection features as security provisions.&nbsp; 
+To avoid confusion with digital signature and encryption features, protection 
+options should not be offered to users in proximity with those authenticity, 
+integrity, and privacy provisions.&nbsp; NOTE: In some jurisdictions, there is 
+liability for failure of a claimed security function.<br>
+&nbsp;&nbsp;&nbsp;&nbsp; </li>
+<li>Provide an option for &quot;fire-and-forget&quot; setting of protection locks using 
+randomly-generated protection-key digest values for which it is extremely 
+unlikely that there is a known associated password.&nbsp;&nbsp; NOTE: These can 
+still be the correct size for default interpretation as SHA1 digests; it is 
+simply that there was no known password used to create the digest value.<br>
+&nbsp;&nbsp;&nbsp; </li>
+<li>Provide warnings concerning the use of memorable passwords, with available 
+information that the protection lock is not an assurance of document integrity, 
+authenticity, or password secrecy.<br>
+&nbsp;&nbsp;&nbsp; </li>
+<li>When exporting documents to a format where the protections cannot be 
+preserved, provide user-understandable warnings of the loss of protection.<br>
+&nbsp;&nbsp; </li>
+<li>When exporting a modified document that was imported with protection locks 
+in a foreign format, preserve the original foreign-format protection settings 
+where possible.</li> 
 </ul> 
 </div> 
  
 <div id="consumers"> 
-<h3>Recommendation(s) for ODF Consumers</h3> 
+<h3>Recommendations for ODF Consumers</h3> 
 <ul> 
 <li>If protection keys are ignored and the locks are not enforced, make this 
 explicit in the specifications of the consumer&#39;s support for ODF.<br>
@@ -131,7 +152,8 @@ make this explicit in the specifications of the consumer&#39;s support for ODF.<
 &nbsp;&nbsp; </li>
 <li>If protection keys are recognized, support the locking function even when 
 there is no provision for removing the protections.&nbsp; Make this explicit in 
-the specifications of the consumer&#39;s support for ODF.&nbsp;&nbsp; In addition, 
+the specifications of the consumer&#39;s support for ODF and for any imported 
+formats having protections.&nbsp;&nbsp; In addition, 
 when blocking of alteration to protected material, indicate that the consumer 
 cannot remove the protection.<br>
 &nbsp; </li>
@@ -140,20 +162,39 @@ counterparts when importing documents in non-ODF formats also.&nbsp; If it is
 possible to preserve an original digital hash, even if produced by a non-ODF 
 method, attempt to do so.&nbsp; If users are allowed to submit passwords to 
 unlock protections, warn that a protection set in a foreign-format document 
-might not be in a form that can be unlocked using the ODF Consumer .</li> 
+might not be in a form that can be unlocked using the ODF Consumer.<br>
+&nbsp;&nbsp; </li>
+<li>When protection-key attribute-value formats and digest-method names deviate 
+from those which are supported, do not fail; proceed the same as in the handling 
+of documents with protections for which there is no removal support.</li> 
 </ul> 
 </div> 
  
 <div id="tc"> 
-<h3>Recommendation(s) for ODF TC</h3> 
+<h3>Recommendations for the ODF TC</h3> 
 <ul> 
-<li>XXXXXX</li> 
+<li>Deprecate the use of unsalted digital hash values of any form; introduce 
+cryptographically random salts that are unlikely to ever be repeated.&nbsp; <br>
+&nbsp;&nbsp;&nbsp; </li>
+<li>Encourage support for use of random protection-key values that have no 
+association with a known or memorable password of the user who requests setting 
+of the lock.<br>
+&nbsp;&nbsp; </li>
+<li>Establish equivalents of protection-key digest algorithms that are used in 
+other office-productivity software, such as those defined in IS 29500.<br>
+&nbsp;&nbsp; </li>
+<li>Specifically indicated that protection-key provisions of the specification 
+are not security functions.<br>
+&nbsp;&nbsp;&nbsp; </li>
+<li>Add Security Considerations as an explicit section of the specification 
+documents.<br>
+&nbsp; </li>
+<li>Develop a form of protection that preserves the integrity of the document 
+(e.g., by digital signature) in a way that only permitted entries/modifications 
+preserve the integrity of that document and the protection cannot be forged.</li> 
 </ul> 
 </div> 
  
-<div id="validators"> 
-&nbsp;</div> 
-
 <div id="users"> 
 <h3>Recommendations for Users</h3> 
 <p>When creating documents in which protection features are applied, avoid 
