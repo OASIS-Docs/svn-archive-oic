@@ -21,7 +21,7 @@ Protection-Key Safety</h1>
 <table> 
 <tr><th>State:</th><td id="state">Draft</td></tr> 
 <tr><th>Original Date:</th><td id="date">2011-10-04</td></tr> 
-<tr><th>Last revised:</th><td id="lastdate">2012-05-16 working draft 5</td></tr> 
+<tr><th>Last revised:</th><td id="lastdate">2012-06-02 working draft 6</td></tr> 
 </table> 
 </div> 
  
@@ -70,13 +70,23 @@ the password is recorded in the document.&nbsp; A future password entry is
 accepted if its digital hash matches the one stored in the document.&nbsp; There 
 is no security around the digital hash values.&nbsp; The hashes can be extracted 
 and also replaced without difficulty.&nbsp; The hash lends no integrity to the 
-lock itself.&nbsp; The digital hash is intended solely to impede discovery of 
-the actual password. </p>
+lock itself.&nbsp; </p>
+<p> 
+The appeal of digital hashes is that the cryptographically-based ones are very 
+difficult to use to discover the original text the hash is produced from.&nbsp; 
+It is also extremely unlikely that two texts that have the same digital hash are 
+discoverable by practical means.&nbsp; The digital hash is intended solely to 
+impede discovery of the actual password by some sort of decryption.&nbsp; 
+However, the password used for a protection key is vulnerable to discovery 
+because the hash is not itself kept secret and an attacker can use a variety of 
+schemes involving dictionaries of known password+hash combinations and 
+brute-force and often-successful schemes for guessing the password.&nbsp; Since 
+the digital hash is in plain sight, it can be attacked repeatedly without 
+interruption using high-performance tools that are crafted for that purpose.</p>
 <p> 
 It is important to understand that protection settings are not document-security 
 provisions.&nbsp; Circumvention of document-protection locks is trivial.&nbsp; 
-Furthermore, the digital-hash methods are weak enough that the original password 
-is often easy to discover by well-known attacks.&nbsp; Consequently, a password 
+Furthermore, a password 
 that has a serious security usage must be considered compromised if it is ever 
 used to set document-protection locks.&nbsp; The simple digital hashes used 
 provide an opening to discovery of the valuable password.</p>
@@ -148,7 +158,8 @@ where possible.</li>
 explicit in the specifications of the consumer&#39;s support for ODF.<br>
 &nbsp;&nbsp;&nbsp; </li>
 <li>If protection keys are ignored when importing documents in non-ODF formats, 
-make this explicit in the specifications of the consumer&#39;s support for ODF.<br>
+make this explicit in the specifications of the consumer&#39;s support for the 
+conversion to and saving as ODF.<br>
 &nbsp;&nbsp; </li>
 <li>If protection keys are recognized, support the locking function even when 
 there is no provision for removing the protections.&nbsp; Make this explicit in 
@@ -183,8 +194,8 @@ of the lock.<br>
 <li>Establish equivalents of protection-key digest algorithms that are used in 
 other office-productivity software, such as those defined in IS 29500.<br>
 &nbsp;&nbsp; </li>
-<li>Specifically indicated that protection-key provisions of the specification 
-are not security functions.<br>
+<li>Specifically identify protection-key provisions of the specification as not 
+providing security for the locks nor for the passwords.<br>
 &nbsp;&nbsp;&nbsp; </li>
 <li>Add Security Considerations as an explicit section of the specification 
 documents.<br>
