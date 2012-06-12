@@ -21,7 +21,7 @@ Protection-Key Safety</h1>
 <table> 
 <tr><th>State:</th><td id="state">Draft</td></tr> 
 <tr><th>Original Date:</th><td id="date">2011-10-04</td></tr> 
-<tr><th>Last revised:</th><td id="lastdate">2012-06-02 working draft 6</td></tr> 
+<tr><th>Last revised:</th><td id="lastdate">2012-06-12 working draft 7</td></tr> 
 </table> 
 </div> 
  
@@ -41,9 +41,14 @@ Protection-Key Safety</h1>
 <li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 XXXXXX</a></li> 
 <li><a href="http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf">ODF 1.0 XXXXXX</a></li>
 <li><a href="http://tools.oasis-open.org/issues/browse/OFFICE-3703">ODF TC JIRA ticket 
-OFFICE-3703 Proposal ODF 1.3 Protection-Key Enhancements</a></li>
+OFFICE-3703: Proposal ODF 1.3 Protection-Key Enhancements</a></li>
 <li>
-<a href="http://www.oasis-open.org/committees/document.php?document_id=43652">ProtectionKey-Enhancements-v1.04.txt Document Details</a> (2011-09-24)</li>
+<a href="http://www.oasis-open.org/committees/document.php?document_id=43652">ProtectionKey-Enhancements-v1.04.txt Document Details</a> (2011-09-24)<br>
+<font color="#800080"><b>NOTE: This proposal is out of date.&nbsp; The recent 
+flurry of SHA1 password hacks requires a more-aggressive change to the support 
+for protection in ODF documents.&nbsp; This Advisory Working Draft is consistent 
+with the latest proposed direction but has not be scrubbed to ensure full 
+agreement yet.&nbsp; </b></font></li>
 <li><a href="http://en.wikipedia.org/wiki/Cryptographic_hash_function">Cryptographic Hash Function</a> (Wikipedia Article, 2011-09-19 version accessed)</li> 
 </ul> 
 </div> 
@@ -54,14 +59,14 @@ OFFICE-3703 Proposal ODF 1.3 Protection-Key Enhancements</a></li>
 <p> 
 <b>Summary:</b> <i>Password-associated protection locks on ODF documents are 
 insecure.&nbsp; There is assurance neither of password confidentiality nor of 
-integrity for the protected material.&nbsp; Furthermore, the password protection 
-is amenable to forgery and misuse with the same or other documents.&nbsp; This 
+integrity for the protected material.&nbsp; Furthermore, the the digital hash 
+used to authenticate the password is usable in forgery and misuse with the same or other documents.&nbsp; This 
 advisory provides means by which users can avoid risky use of passwords while 
 also being able to use protection settings safely.</i></p>
 <p> 
 ODF documents use password hashes as settings for protection-keys.&nbsp; When a 
-protection is activated, the document author enters a password that serves as a 
-key to the locking of protection.&nbsp; The protection can be removed or reset 
+protection is activated, the document author specifies a password that is used 
+to discourage removal of the protection.&nbsp; The protection can be removed or reset 
 at a future time by presenting the password again.&nbsp;
 </p>
 <p> 
@@ -72,15 +77,18 @@ is no security around the digital hash values.&nbsp; The hashes can be extracted
 and also replaced without difficulty.&nbsp; The hash lends no integrity to the 
 lock itself.&nbsp; </p>
 <p> 
-The appeal of digital hashes is that the cryptographically-based ones are very 
-difficult to use to discover the original text the hash is produced from.&nbsp; 
+The appeal of digital hashes is that the cryptographically-based ones make it 
+difficult to determine the original text the hash is produced from by 
+cryptographic means.&nbsp; 
 It is also extremely unlikely that two texts that have the same digital hash are 
 discoverable by practical means.&nbsp; The digital hash is intended solely to 
 impede discovery of the actual password by some sort of decryption.&nbsp; 
+</p>
+<p> 
 However, the password used for a protection key is vulnerable to discovery 
 because the hash is not itself kept secret and an attacker can use a variety of 
-schemes involving dictionaries of known password+hash combinations and 
-brute-force and often-successful schemes for guessing the password.&nbsp; Since 
+schemes involving dictionaries of known password+hash, brute-force guessing, and 
+other often-successful schemes for discovering the password.&nbsp; Since 
 the digital hash is in plain sight, it can be attacked repeatedly without 
 interruption using high-performance tools that are crafted for that purpose.</p>
 <p> 
