@@ -21,7 +21,7 @@ Protection-Key Safety</h1>
 <table> 
 <tr><th>State:</th><td id="state">Draft</td></tr> 
 <tr><th>Original Date:</th><td id="date">2011-10-04</td></tr> 
-<tr><th>Last revised:</th><td id="lastdate">2012-06-12 working draft 7</td></tr> 
+<tr><th>Last revised:</th><td id="lastdate">2012-06-12 working draft 8</td></tr> 
 </table> 
 </div> 
  
@@ -37,18 +37,26 @@ Protection-Key Safety</h1>
 <div id="references"> 
 <h3>References</h3> 
 <ul> 
-<li>ODF 1.2 XXXXXX</li>
-<li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 XXXXXX</a></li> 
-<li><a href="http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf">ODF 1.0 XXXXXX</a></li>
-<li><a href="http://tools.oasis-open.org/issues/browse/OFFICE-3703">ODF TC JIRA ticket 
+<li>[<a name="r1">1</a>] <a href="http://docs.oasis-open.org/office/v1.2/os/">
+Open Document Format for Office Applications (OpenDocument) Version 1.2, OASIS 
+Standard, 29 September 2011</a></li>
+<li>[<a name="r2">2</a>] <a href="http://docs.oasis-open.org/office/v1.1/OS/">Open 
+Document Format for Office Applications (OpenDocument) v1.1, OASIS Standard, 1 
+Feb 2007</a></li> 
+<li>[<a name="r3">3</a>] <a href="http://docs.oasis-open.org/office/v1.0/">Open 
+Document Format for Office Applications (OpenDocument) v1.0, OASIS Standard, 1 
+May 2005</a></li>
+<li>[<a name="r4">4</a>] <a href="http://tools.oasis-open.org/issues/browse/OFFICE-3703">ODF TC JIRA ticket 
 OFFICE-3703: Proposal ODF 1.3 Protection-Key Enhancements</a></li>
 <li>
-<a href="http://www.oasis-open.org/committees/document.php?document_id=43652">ProtectionKey-Enhancements-v1.04.txt Document Details</a> (2011-09-24)<br>
-<font color="#800080"><b>NOTE: This proposal is out of date.&nbsp; The recent 
-flurry of SHA1 password hacks requires a more-aggressive change to the support 
-for protection in ODF documents.&nbsp; This Advisory Working Draft is consistent 
-with the latest proposed direction but has not be scrubbed to ensure full 
-agreement yet.&nbsp; </b></font></li>
+[<a name="r5">5</a>]
+<a href="http://www.oasis-open.org/committees/document.php?document_id=46218">
+ODF TC EnhancedProtectionKey-v1.05.odt Document Details</a> (2012-06-12,
+<a href="http://www.oasis-open.org/committees/document.php?document_id=46219">
+PDF</a>,
+<a href="http://www.oasis-open.org/committees/document.php?document_id=46220">
+HTML</a>)<br>
+&nbsp;</li>
 <li><a href="http://en.wikipedia.org/wiki/Cryptographic_hash_function">Cryptographic Hash Function</a> (Wikipedia Article, 2011-09-19 version accessed)</li> 
 </ul> 
 </div> 
@@ -65,14 +73,14 @@ advisory provides means by which users can avoid risky use of passwords while
 also being able to use protection settings safely.</i></p>
 <p> 
 ODF documents use password hashes as settings for protection-keys.&nbsp; When a 
-protection is activated, the document author specifies a password that is used 
-to discourage removal of the protection.&nbsp; The protection can be removed or reset 
+protection is locked, the document author specifies a password that is used 
+to discourage removal of the lock.&nbsp; The protection can be removed or reset 
 at a future time by presenting the password again.&nbsp;
 </p>
 <p> 
 The ODF document does not retain the password.&nbsp; Instead, a digital hash of 
-the password is recorded in the document.&nbsp; A future password entry is 
-accepted if its digital hash matches the one stored in the document.&nbsp; There 
+the password is recorded in the document as a protection-key value.&nbsp; A future password entry is 
+accepted if its digital hash matches the one stored as the protection-key value.&nbsp; There 
 is no security around the digital hash values.&nbsp; The hashes can be extracted 
 and also replaced without difficulty.&nbsp; The hash lends no integrity to the 
 lock itself.&nbsp; </p>
@@ -85,9 +93,10 @@ discoverable by practical means.&nbsp; The digital hash is intended solely to
 impede discovery of the actual password by some sort of decryption.&nbsp; 
 </p>
 <p> 
-However, the password used for a protection key is vulnerable to discovery 
-because the hash is not itself kept secret and an attacker can use a variety of 
-schemes involving dictionaries of known password+hash, brute-force guessing, and 
+However, the password used in creation of an ODF protection-key digital-hash 
+value is vulnerable to discovery 
+because the hash is not itself kept secret. An attacker can use a variety of 
+schemes involving dictionaries of known password+hash combinations, brute-force guessing, and 
 other often-successful schemes for discovering the password.&nbsp; Since 
 the digital hash is in plain sight, it can be attacked repeatedly without 
 interruption using high-performance tools that are crafted for that purpose.</p>
@@ -100,8 +109,8 @@ used to set document-protection locks.&nbsp; The simple digital hashes used
 provide an opening to discovery of the valuable password.</p>
 <p> 
 The digital hash values that are recorded are also usable in forgery of 
-protected material.&nbsp; The protection-lock can be removed, protected material 
-can be altered, and the protection-lock and its digital-hash key restored.&nbsp; 
+protected material.&nbsp; The protection-key can be removed, protected material 
+can be altered, and the protection-key and its digital-hash value restored.&nbsp; 
 The digital-hash can also be used to forge protection locks on entirely 
 different documents.&nbsp; No improvement in password confidentiality is of any 
 value in 
@@ -144,17 +153,24 @@ liability for failure of a claimed security function.<br>
 randomly-generated protection-key digest values for which it is extremely 
 unlikely that there is a known associated password.&nbsp;&nbsp; NOTE: These can 
 still be the correct size for default interpretation as SHA1 digests; it is 
-simply that there was no known password used to create the digest value.<br>
+simply that there was no known password used to create the digest value.&nbsp; 
+The <a href="#r5">proposed</a> AUTHZ160 default method for ODF 1.3 is usable in 
+this manner without restriction for ODF <a href="#r3">1.0</a>/<a href="#r2">1.1</a> 
+documents and for default protections in <a href="#r1">ODF 1.2</a> extended 
+documents.&nbsp; <br>
+&nbsp;</li>
+<li>Consider provisional use of proposed protection-key enhancements in 
+accordance with the <a href="#r5">Enhanced Protection-Key Proposal</a> 
+Deployment Considerations section.<br>
 &nbsp;&nbsp;&nbsp; </li>
-<li>Provide warnings concerning the use of memorable passwords, with available 
-information that the protection lock is not an assurance of document integrity, 
+<li>Provide warnings concerning the use of memorable passwords, emphasizing that the protection lock is not an assurance of document integrity, 
 authenticity, or password secrecy.<br>
 &nbsp;&nbsp;&nbsp; </li>
 <li>When exporting documents to a format where the protections cannot be 
 preserved, provide user-understandable warnings of the loss of protection.<br>
 &nbsp;&nbsp; </li>
-<li>When exporting a modified document that was imported with protection locks 
-in a foreign format, preserve the original foreign-format protection settings 
+<li>When exporting a modified document that is derived from a foreign-format 
+document having protection locks, preserve the original foreign-format protection settings 
 where possible.</li> 
 </ul> 
 </div> 
@@ -167,7 +183,7 @@ explicit in the specifications of the consumer&#39;s support for ODF.<br>
 &nbsp;&nbsp;&nbsp; </li>
 <li>If protection keys are ignored when importing documents in non-ODF formats, 
 make this explicit in the specifications of the consumer&#39;s support for the 
-conversion to and saving as ODF.<br>
+conversion to ODF.<br>
 &nbsp;&nbsp; </li>
 <li>If protection keys are recognized, support the locking function even when 
 there is no provision for removing the protections.&nbsp; Make this explicit in 
@@ -193,14 +209,18 @@ of documents with protections for which there is no removal support.</li>
 <h3>Recommendations for the ODF TC</h3> 
 <ul> 
 <li>Deprecate the use of unsalted digital hash values of any form; introduce 
-cryptographically random salts that are unlikely to ever be repeated.&nbsp; <br>
+cryptographically random salts and iterated protection-key that are unlikely to ever be repeated, 
+such as the SHA1DK procedure of the <a href="#r5">Enhanced Protection-Key 
+Proposal.</a>&nbsp; <br>
 &nbsp;&nbsp;&nbsp; </li>
 <li>Encourage support for use of random protection-key values that have no 
 association with a known or memorable password of the user who requests setting 
-of the lock.<br>
+of the lock, such as that AUTHZ160 procedure of the <a href="#r5">Enhanced 
+Protection-Key Proposal</a>.<br>
 &nbsp;&nbsp; </li>
 <li>Establish equivalents of protection-key digest algorithms that are used in 
-other office-productivity software, such as those defined in IS 29500.<br>
+other office-productivity software, such as those defined in IS 29500 for use in 
+interoperable consumption of those formats.<br>
 &nbsp;&nbsp; </li>
 <li>Specifically identify protection-key provisions of the specification as not 
 providing security for the locks nor for the passwords.<br>
@@ -233,7 +253,7 @@ purpose at any other time.&nbsp; Then forget the password:</p>
   <br>
   <b>Important:</b> This does not apply to the &quot;Save with Password&quot; feature 
   available with many ODF implementations.&nbsp; That uses encryption of the 
-  entire document.&nbsp; If that password is forgotten, the document cannot be 
+  entire document.&nbsp; If that password is forgotten or lost, the document cannot be 
   opened by any ordinary means.</li>
 </ol>
 <h4>Creating Useless, Forgettable Passwords</h4>
@@ -251,8 +271,8 @@ necessary.&nbsp; Then forget.</p>
 plain-text note.&nbsp; Use numbers and special characters.&nbsp; Use something 
 that you are unlikely to type the same way ever again.&nbsp; Don&#39;t include any 
 aspect of a memorable password known to you.&nbsp; To avoid inadvertent patterns 
-in the choice of passwords, copy text, such as randomly-chosen text from a web 
-page or book, even a dictionary.</p>
+in the choice of passwords, copy text from a randomly-chosen source, such as a 
+place on a web page or in a book, even a dictionary.</p>
 <p>It is probably not worthwhile to invest any more effort in creating a lock 
 than it takes someone to bypass it completely (below).&nbsp; In that case, use a 
 trivial password for which compromise is not an issue because it is never worthy 
@@ -290,7 +310,8 @@ something that preserves the XML structure.&nbsp; For example, change
 the &#39;<font face="Courier New">:</font>&#39; and &#39;<font face="Courier New">=</font>&#39; 
 characters are important here.&nbsp; This will remove the locks in 
 all of the places where they are set..&nbsp; (Note: If the document has text of 
-that form, it may be changed also.)&nbsp; </p>
+that form, it may be changed as well, although this is very unlikely, except in 
+a document such as this one represented in ODF.)&nbsp; </p>
 <p>It is generally safe to perform a search-replace-all operation.&nbsp; Although the 
 result is not a strictly-valid ODF document, most software will ignore the 
 occurrence of unknown attributes having local name <font face="Courier New">protection-key-xyz</font>.&nbsp; If 
