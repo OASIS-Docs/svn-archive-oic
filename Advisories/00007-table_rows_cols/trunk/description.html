@@ -17,7 +17,7 @@ Table-rows / table-columns interoperability</h1>
 <table>
 <tr><th>State:</th><td id="state">Draft</td></tr>
 <tr><th>Original Date:</th><td id="date">2011-09-07</td></tr>
-<tr><th>Last revised:</th><td id="lastdate">2011-09-07</td></tr>
+<tr><th>Last revised:</th><td id="lastdate">2013-05-05 working draft 2</td></tr>
 </table>
 </div>
 
@@ -25,7 +25,8 @@ Table-rows / table-columns interoperability</h1>
 <h3>Affects</h3>
 <table>
 <tr><th>ODF version(s):</th><td id="odf">1.0, 1.1, 1.2</td></tr>
-<tr><th>Issue:</th><td id="issue">Some implementations do not parse <code>table:table-rows</code> and <code>table:table-cols</code> correctly</td></tr>
+<tr><th>Issue:</th><td id="issue">Some implementations do not consume <code>&lt;table:table-rows&gt;</code> and <code>
+  &lt;table:table-columns&gt; elements</code> correctly</td></tr>
 <tr><th>Case(s):</th><td id="case">Consumers not displaying content of enclosed rows / columns</td></tr>
 </table>
 </div>
@@ -33,49 +34,94 @@ Table-rows / table-columns interoperability</h1>
 <div id="references">
 <h3>References</h3>
 <ul>
-<li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 8.2.2 Header Columns</a></li>
-<li><a href="http://docs.oasis-open.org/office/v1.1/OpenDocument-v1.1.html">ODF 1.1 8.2.4 Header Rows</a></li>
-<li><a href="http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf">ODF 1.0 8.2.2 Header Columns</a></li>
-<li><a href="http://www.oasis-open.org/committees/download.php/12572/OpenDocument-v1.0-os.pdf">ODF 1.0 8.2.4 Header Rows</a></li>
+<li>[<a name="ODF_1.2">ODF 1.2</a>] <i>Open Document Format for Office Applications 
+(OpenDocument) v1.2</i>.&nbsp; 29 September 2011.&nbsp; OASIS Standard.&nbsp; All 
+formats available at
+&lt;<font face="Courier New"><a href="http://docs.oasis-open.org/office/v1.2/os/"><code>http://docs.oasis-open.org/office/v1.2/os/</code></a></font>&gt;</li>
+<li>[<a name="ODF_1.1">ODF 1.1</a>] <i>Open Document Format for Office 
+Applications (OpenDocument) v1.1</i>.&nbsp; 01 February 2007.&nbsp; OASIS 
+Standard.&nbsp; All formats available at 
+&lt;<font face="Courier New"><a href="http://docs.oasis-open.org/office/v1.1/OS/"><code>http://docs.oasis-open.org/office/v1.1/OS/</code></a></font>&gt;</li>
+<li>[<a name="ODF_1.0">ODF 1.0</a>] Open Document Format for Office Applications 
+(OpenDocument) v1.0.&nbsp; 01 May 2005.&nbsp; OASIS Standard.&nbsp; Available at 
+&lt;<a href="http://docs.oasis-open.org/officel/v1.0"><code>http://docs.oasis-open.org/officel/v1.0</code></a>&gt;</li>
 </ul>
-</div>
-
-
-<div id="description">
-<h3>Description</h3>
 <p>
-Implementations supporting tables can optionally enclose <code>&lt;table:table-row&gt;</code> or 
-<code>&lt;table:table-column&gt;</code> within a wrapper element (<code>&lt;table:table-rows&gt;</code> or 
-<code>&lt;table:table-columns&gt;</code>), similar to HTML 4's <code>&lt;tbody&gt;</code>.
-Some consumers do not support these wrapper elements, or parse them incorrectly.
-</p>
 </div>
-
-</div>
-<hr />
-
-<div id="recommendations">
-
-<div id="producers">
-<h3>Recommendation(s) for Producers</h3>
-<ul>
-<li>Producers should not write out <code>&lt;table:table-rows&gt;</code> or <code>&lt;table:table-columns&gt;</code> elements.</li> 
-</ul>
-</div>
-
 <div id="consumers">
-<h3>Recommendation(s) for Consumers</h3>
-<ul>
-<li>Consumers supporting tables should consume <code>&lt;table:table-row&gt;</code> and <code>&lt;table:table-column&gt;</code> elements, 
-regardless if these elements are enclosed within a <code>&lt;table:table-rows&gt;</code> / <code>&lt;table:table-columns&gt;</code> or not</li> 
-</ul>
+  <h3>Recommendation(s) for Producers</h3>
+  <ul>
+    <li>It's best if producers that have no user-controlled significance for groupings into 
+    <code>&lt;table:table-rows&gt;</code> and <code>&lt;table:table-columns&gt;</code> 
+    elements do not introduce <code>&lt;table:table-rows&gt;</code> and <code>&lt;table:table-columns&gt;</code> 
+    elements.<br>
+&nbsp;&nbsp; </li>
+    <li>It is valuable to identify whether and under what conditions <code>&lt;table:table-rows&gt;</code> 
+    and <code>&lt;table:table-columns&gt;</code> are retained or removed.&nbsp; Any special 
+    significance given to these elements in the presentation of documents is 
+    best implementation-defined.</li>
+  </ul>
+  <h3>Recommendation(s) for Consumers</h3>
+  <ul>
+    <li>Consumers that do not support <code>&lt;table:table-rows&gt;</code> 
+elements are expected to accept the enclosed <code>&lt;table:table-row&gt;</code> 
+elements as if the <code>&lt;table:table-rows&gt;</code> start tag 
+and <code>&lt;/table:table-rows&gt;</code> end tag are not present.<br>&nbsp;&nbsp; 
+    </li>
+    <li>Consumers that do not support <code>&lt;table:table-columns&gt;</code> 
+elements are expected to accept the enclosed <code>&lt;table:table-column&gt;</code> elements as if the 
+    <code>&lt;table:table-columns&gt;</code> 
+start tag and <code>&lt;/table:table-columns&gt;</code> end tag are 
+not present.<br>
+&nbsp;&nbsp; </li>
+    <li>Meaningful special effects of groupings and 
+    headings in <code>&lt;table:table&gt;</code> elements depend on where the elements occur 
+    (e.g., not as a spreadsheet page or within a <code>&lt;table:table-cell&gt;</code> element).&nbsp; 
+    In those cases, consumer behavior is best as if all <code>&lt;table:row&gt;</code> and <code>&lt;table:column&gt;</code> 
+    elements are treated as normal occurences.</li>
+  </ul>
 </div>
-
 <div id="tc">
-<h3>Recommendation for ODF TC</h3>
-<ul>
-<li>N/A: this is an implementation issue</li>
-</ul>
+  <h3>Recommendation for ODF TC</h3>
+  <ul>
+    <li>In [<a href="#ODF_1.2">ODF 1.2</a>] part 1 section 9.1.8, replace the 
+    description of <code>&lt;table:table-rows&gt;</code>.&nbsp; It is the case that neither <code>&lt;table:table-row-group&gt</code>; 
+    elements nor <code>&lt;table:table-header-rows&gt;</code> elements may occur among the <code>&lt;table:table-row&gt;</code> 
+    elements of a <code>&lt;table:table-rows&gt;</code>.&nbsp; However, <code>&lt;table:table-rows&gt;</code> is not 
+    necessary in order for a <code>&lt;table:table-row&gt;</code> element to not be under a <code>&lt;table:table-header-rows&gt;</code> 
+    element.&nbsp; It is appropriate to indicate that the significance of the 
+    enclosed <code>&lt;table:table-row&gt;</code> elements for the table is the same as if the <code>&lt;table:table-rows&gt;</code> 
+    start and end tags were absent.</li>
+    <li>In [<a href="#ODF_1.1">ODF 1.1</a>][<a href="#ODF_1.0">ODF 1.0</a>] section 8.2.4, remove the paragraph 
+    that mentions <code>&lt;table:table-rows&gt;</code> in comparison with [HTML4] elements.&nbsp; 
+    In the first paragraph of section 8.2.4, remove the text &quot;, and a <code>&lt;table:table-rows&gt;</code> 
+    must not follow another <code>&lt;table:table-rows&gt;</code> element&quot; 
+    since this is not a schema requirement and interpretation of the spreadsheet 
+    does not depend on any such condition.<br>
+&nbsp;&nbsp;&nbsp; </li>
+    <li>In [<a href="#ODF_1.2">ODF 1.2</a>] part 1 section 9.1.12, replace the 
+    description of <code>&lt;table:table-columns&gt;</code>.&nbsp; The rationale is the same as for 
+    <code>&lt;table:table-rows&gt;</code>.&nbsp; It is sufficient to indicate that the significance 
+    of the enclosed <code>&lt;table:table-column&gt;</code> elements is the same as if the <code>&lt;table:table-columns&gt;</code> 
+    start and end tags were absent.</li>
+    <li>In [<a href="#ODF_1.1">ODF 1.1</a>][<a href="#ODF_1.0">ODF 1.0</a>] section 8.2.2, remove the paragraph that mentions 
+    <code>&lt;table:table-columns&gt;</code> in comparison with [HTML4] elements.&nbsp; In the 
+    first paragraph of section 8.2.2, remove the text &quot;, and a <code>&lt;table:table-columns&gt;</code> 
+    must not follow another <code>&lt;table:table-columns&gt;</code> element&quot;<br>
+&nbsp;</li>
+  </ul>
+  <h3>Recommendation for Users</h3>
+  <ul>
+    <li>If applications provide special operations around groupings of table 
+    rows and columns, there is no assurance that such features are preserved 
+    across different implementations of ODF consumers and producers.<br>
+&nbsp;&nbsp; </li>
+    <li>Operations that can rely on identified groupings included the ability to 
+    expand and collapse from view all rows/columns of a selected group, 
+    independent of the presence of hidden rows and columns.&nbsp; Grouping 
+    provisions under user control are implementation-defined, possibly involving 
+    ODF extensions.&nbsp; </li>
+  </ul>
 </div>
 
 </div>
@@ -84,13 +130,13 @@ regardless if these elements are enclosed within a <code>&lt;table:table-rows&gt
 <div id="extra">
 <h3>Extra material</h3>
 <ul>
-<li><a href="./test-xxxx.odt">Simple test file</a>: XXXXXX</li>
+<li><a href="./test-xxxx.odt">Simple test file</a>: TBD</li>
 </ul>
 </div>
 
 <hr/>
 <div id="copyright">
-Copyright (C) OASIS (R) 2011. All Rights Reserved. OASIS trademark, IPR and other policies apply.
+Copyright OASIS 2011, 2013. All Rights Reserved.&nbsp; OASIS trademark, IPR and other policies apply.
 </div>
 <div id="scm">
 $Id: description.html 189 2011-09-07 07:27:36Z bart.hanssens $
