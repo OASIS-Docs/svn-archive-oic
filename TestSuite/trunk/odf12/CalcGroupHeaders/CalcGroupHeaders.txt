@@ -1,7 +1,9 @@
-CalcGroupHeaders.txt 0.01             UTF-8                      dh:2011-10-08
+CalcGroupHeaders.txt 0.02             UTF-8                      dh:2013-05-09
 
-                        ODF SPREADSHEET GROUP HEADERS
-                        =============================
+                  ODF TABLE/SHEET GROUPING AND HEADING FUNCTIONS
+                  ==============================================
+
+NOTE: This folder is being curated.  See the TODO items and Revision History.
 
 This set of test cases exercise Spreadsheet tables where there are
 <table:table-header-rows> elements and <table:table-row-group> elements that
@@ -49,8 +51,24 @@ break.
         at the tops of pages until the headers have been shown embedded on
         the first page.  This model should work for headers in groups too.
 
+TODO:
+  * Characterize the scope of table groupings and headers and where they
+    apply or do not.
+  * Choose cases for resiliency testing of group headers and also explaining
+    how they are used.
+  * Include resiliency cases for <table:table-rows> and <table:table-columns>.
+  * Split out the GroupHeaders test cases into something easier to handle
+    with less detail in the manifest on this page.
+  * "Calc" was used, but that is the name of an ODF Spreadsheet implementa-
+    tion. I think it should be TableGroupHeaders.  If the SVN is easy to
+    rename, that can be done.  Otherwise, it may be necessary to move to a
+    different folder and place a tombstone in CalcGroupHeaders.
+
 Revision History:
 
+  0.02 2013-05-09-11:33 Modify to handle grouping and headers generally for
+       tables and sheets.  These are interdependent and it seems unnecessary
+       to be very fine-grained at this point.
   0.01 2011-10-08-11:41 Add GroupHeaders-2011-10-08-1136-LaggingHeaders
   0.00 2011-10-07-19:50 Uploaded the three basic files and two content.xml
        files to show what was done to attempt to have multiple groups,
