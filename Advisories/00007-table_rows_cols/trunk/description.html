@@ -17,7 +17,7 @@ Table-rows / table-columns interoperability</h1>
 <table>
 <tr><th>State:</th><td id="state">Draft</td></tr>
 <tr><th>Original Date:</th><td id="date">2011-09-07</td></tr>
-<tr><th>Last revised:</th><td id="lastdate">2013-05-05 working draft 2</td></tr>
+<tr><th>Last revised:</th><td id="lastdate">2013-05-09 working draft 3</td></tr>
 </table>
 </div>
 
@@ -59,7 +59,11 @@ Standard.&nbsp; All formats available at
     <li>It is valuable to identify whether and under what conditions <code>&lt;table:table-rows&gt;</code> 
     and <code>&lt;table:table-columns&gt;</code> are retained or removed.&nbsp; Any special 
     significance given to these elements in the presentation of documents is 
-    best implementation-defined.</li>
+    best implementation-defined.<br>
+&nbsp;&nbsp; </li>
+    <li>If there are settings-related controls on the members of <code>&lt;table:table-rows&gt;</code> and <code>&lt;table:table-columns&gt;</code> 
+    elements, it may be necessary to introduce 
+    foreign attributes (possibly including <code>xml:id</code>) as well as implementation-defined <code>&lt;office:settings&gt;</code> elements.</li>
   </ul>
   <h3>Recommendation(s) for Consumers</h3>
   <ul>
@@ -72,13 +76,7 @@ and <code>&lt;/table:table-rows&gt;</code> end tag are not present.<br>&nbsp;&nb
 elements are expected to accept the enclosed <code>&lt;table:table-column&gt;</code> elements as if the 
     <code>&lt;table:table-columns&gt;</code> 
 start tag and <code>&lt;/table:table-columns&gt;</code> end tag are 
-not present.<br>
-&nbsp;&nbsp; </li>
-    <li>Meaningful special effects of groupings and 
-    headings in <code>&lt;table:table&gt;</code> elements depend on where the elements occur 
-    (e.g., not as a spreadsheet page or within a <code>&lt;table:table-cell&gt;</code> element).&nbsp; 
-    In those cases, consumer behavior is best as if all <code>&lt;table:row&gt;</code> and <code>&lt;table:column&gt;</code> 
-    elements are treated as normal occurences.</li>
+not present.</li>
   </ul>
 </div>
 <div id="tc">
@@ -120,7 +118,7 @@ not present.<br>
     expand and collapse from view all rows/columns of a selected group, 
     independent of the presence of hidden rows and columns.&nbsp; Grouping 
     provisions under user control are implementation-defined, possibly involving 
-    ODF extensions.&nbsp; </li>
+    ODF Extended Documents.&nbsp; </li>
   </ul>
 </div>
 
@@ -128,18 +126,18 @@ not present.<br>
 <hr/>
 
 <div id="extra">
-<h3>Extra material</h3>
+<h3>Additional material</h3>
 <ul>
-<li><a href="./test-xxxx.odt">Simple test file</a>: TBD</li>
+<li>
+<a href="https://tools.oasis-open.org/version-control/svn/oic/TestSuite/trunk/odf12/CalcGroupHeaders/">
+TableGroupHeaders</a>: Resiliency Tests on grouping and heading control in table 
+elements</li>
 </ul>
 </div>
 
 <hr/>
 <div id="copyright">
-Copyright OASIS 2011, 2013. All Rights Reserved.&nbsp; OASIS trademark, IPR and other policies apply.
-</div>
-<div id="scm">
-$Id: description.html 189 2011-09-07 07:27:36Z bart.hanssens $
+Copyright OASIS 2011, 2013. All Rights Reserved.&nbsp; OASIS trademark, IPR and other policies apply.&nbsp;
 </div>
 </body>
 </html>
