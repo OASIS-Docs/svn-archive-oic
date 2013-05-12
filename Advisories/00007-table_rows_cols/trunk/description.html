@@ -17,7 +17,7 @@ Table-rows / table-columns interoperability</h1>
 <table>
 <tr><th>State:</th><td id="state">Draft</td></tr>
 <tr><th>Original Date:</th><td id="date">2011-09-07</td></tr>
-<tr><th>Last revised:</th><td id="lastdate">2013-05-09 working draft 3</td></tr>
+<tr><th>Last revised:</th><td id="lastdate">2013-05-12 working draft 4</td></tr>
 </table>
 </div>
 
@@ -57,13 +57,11 @@ Standard.&nbsp; All formats available at
     elements.<br>
 &nbsp;&nbsp; </li>
     <li>It is valuable to identify whether and under what conditions <code>&lt;table:table-rows&gt;</code> 
-    and <code>&lt;table:table-columns&gt;</code> are retained or removed.&nbsp; Any special 
-    significance given to these elements in the presentation of documents is 
-    best implementation-defined.<br>
-&nbsp;&nbsp; </li>
-    <li>If there are settings-related controls on the members of <code>&lt;table:table-rows&gt;</code> and <code>&lt;table:table-columns&gt;</code> 
-    elements, it may be necessary to introduce 
-    foreign attributes (possibly including <code>xml:id</code>) as well as implementation-defined <code>&lt;office:settings&gt;</code> elements.</li>
+    and <code>&lt;table:table-columns&gt;</code> are retained or removed.<br>&nbsp;&nbsp; </li>
+    <li>If implementation-defined settings apply to <code>&lt;table:table-rows&gt;</code> and <code>&lt;table:table-columns&gt;</code> 
+    elements, there should be no loss of document interoperability when such 
+    settings have no effect and/or the <code>&lt;table:table-rows&gt;</code> and <code>&lt;table:table-columns&gt;</code> 
+    start and end tags are ignored/removed.</li>
   </ul>
   <h3>Recommendation(s) for Consumers</h3>
   <ul>
@@ -110,15 +108,9 @@ not present.</li>
   </ul>
   <h3>Recommendation for Users</h3>
   <ul>
-    <li>If applications provide special operations around groupings of table 
-    rows and columns, there is no assurance that such features are preserved 
-    across different implementations of ODF consumers and producers.<br>
+    <li>The ODF specification provides no user-perceivable function for 
+    <code>&lt;table:table-rows&gt;</code> and <code>&lt;table:table-columns&gt;</code>.<br>
 &nbsp;&nbsp; </li>
-    <li>Operations that can rely on identified groupings included the ability to 
-    expand and collapse from view all rows/columns of a selected group, 
-    independent of the presence of hidden rows and columns.&nbsp; Grouping 
-    provisions under user control are implementation-defined, possibly involving 
-    ODF Extended Documents.&nbsp; </li>
   </ul>
 </div>
 
