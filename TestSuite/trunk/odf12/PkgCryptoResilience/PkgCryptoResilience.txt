@@ -1,7 +1,7 @@
-PkgCryptoResilience.txt 0.00         UTF-8                      dh:2013-05-12
+PkgCryptoResilience.txt 0.01         UTF-8                      dh:2013-05-12
 
-                  ODF TABLE/SHEET GROUPING AND HEADING FUNCTIONS
-                  ==============================================
+                      ODF 1.2 PACKAGE CRYPTOGRAPHY RESILIENCY
+                      =======================================
 
 NOTE: This folder is being curated.  See the TODO items and Revision History.
 
@@ -32,21 +32,20 @@ There are four categories of resiliency to consider:
     not exist.
 
   * An additional manifest:checksum-type that uses a message-authentication
-    code to confirm the integrity of the ciphertext in a manner that also 
+    code to confirm the integrity of the plaintext in a manner that also 
     fails if the correct password has not been provided.  The resiliency
     checks are used to verify whether extension-unaware ODF 1.2 software is
     able to fail softly.  The document should not be decryptable because 
     other interpretations of the manifest:checksum value will fail to verify.
     The advantage of the additional method is that it does not reveal any-
-    thing about the plaintext and complicates determination that a known-
-    plaintext file has been encrypted.  This method is always usable with
+    thing usable about the plaintext.  This method is always usable with
     new encryption methods, except ones that don't require a valid manifest:
     checksum value.
 
   * Additional encryption algorithms may be named.  At the moment, the only
     likely candidate is a form of AES-GCM authenticated encryption.  This 
     form of encryption makes manifest:checksum unnecessary, since verification
-    of the ciphertext integrity is by other means.  Since manifest:checksum
+    of the encryption integrity is by other means.  Since manifest:checksum
     is a mandatory attribute, it can be filled by a cryptographically random
     value of default checksum type and be ignored by those implementations
     that recognize the use of an authenticated encryption.  The resiliency
@@ -71,8 +70,11 @@ TODO:
 
 Revision History:
 
-
-  0.00 2013-05-12Z23:57Z Create initial placeholder folder for documents to be 
+  0.01 2013-05-13T01:06Z Correction. The integrity check is on the plaintext,
+       not the ciphertext.  This forces decryption to be attempted in order to
+       verify the encryption, increasing the work factor of password-based 
+       attacks.  Correct the title too.
+  0.00 2013-05-12T23:57Z Create initial placeholder folder for documents to be 
        introduced.
 
                   *** end of PkgCryptoResilience.txt ***
