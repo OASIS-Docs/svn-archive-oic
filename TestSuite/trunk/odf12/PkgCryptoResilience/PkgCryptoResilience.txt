@@ -1,0 +1,78 @@
+PkgCryptoResilience.txt 0.00         UTF-8                      dh:2013-05-12
+
+                  ODF TABLE/SHEET GROUPING AND HEADING FUNCTIONS
+                  ==============================================
+
+NOTE: This folder is being curated.  See the TODO items and Revision History.
+
+This folder is for collection of resilience checks in the use of cryptographic
+features of ODF 1.2 Packages.  There is also consideration for resilience with
+respect to extensions that anticipate new provisions for ODF 1.3 Packages.
+
+There are four categories of resiliency to consider:
+
+  * The use of incorrect URIs for some W3C-identified digest algorithms.
+    These arise in the manifest:start-key-generation-name attribute.  The
+    resiliency concern is how implementations using the incorrect URIs 
+    defined in ODF 1.2 react to packages that use the correct URIs.  The
+    migration strategy involves accepting both identifiers but, by ODF 1.3,
+    only producing the correct one.  This will only apply to interchange of
+    encrypted documents.
+
+  * An additional URI for deriving unique start keys for each encryption in a
+    manner that avoids pass-the-hash attacks.  The resiliency concern is how 
+    implementations that do not recognize the extension respond to its usage. 
+    The document should not be decryptable.  The resiliency checks are used
+    to verify whether extension-unaware ODF 1.2 software fails softly.  
+    ODF 1.2 (and 1.3) producers using the Implementations of the extension can 
+    warn users that the document might not be decrypted by other, especially-
+    older software in exchange for the benefit of increased difficulty in 
+    attacking the encryption.  This method can always be used with new 
+    encryption methods, since existing documents encrypted any other way will 
+    not exist.
+
+  * An additional manifest:checksum-type that uses a message-authentication
+    code to confirm the integrity of the ciphertext in a manner that also 
+    fails if the correct password has not been provided.  The resiliency
+    checks are used to verify whether extension-unaware ODF 1.2 software is
+    able to fail softly.  The document should not be decryptable because 
+    other interpretations of the manifest:checksum value will fail to verify.
+    The advantage of the additional method is that it does not reveal any-
+    thing about the plaintext and complicates determination that a known-
+    plaintext file has been encrypted.  This method is always usable with
+    new encryption methods, except ones that don't require a valid manifest:
+    checksum value.
+
+  * Additional encryption algorithms may be named.  At the moment, the only
+    likely candidate is a form of AES-GCM authenticated encryption.  This 
+    form of encryption makes manifest:checksum unnecessary, since verification
+    of the ciphertext integrity is by other means.  Since manifest:checksum
+    is a mandatory attribute, it can be filled by a cryptographically random
+    value of default checksum type and be ignored by those implementations
+    that recognize the use of an authenticated encryption.  The resiliency
+    case is with regard to the handling of such documents by implementations
+    that do not recognize the new encryption method.
+    
+In addition, there are edge cases to check to ensure that implementations 
+cannot be attacked using intentionally-damaged or incorrect structures for
+encrypted packages.  These will not duplicate other package-integrity checks,
+but address encrypted packages only.
+
+This topic is independent of any prospective whole-package encryption 
+methodology.  Those resiliency cases would be entirely different.
+
+TODO:
+  * Tie this folder to the OFFICE-3709 proposal for pkgCryptoExtensions.
+  * There are many resiliency-check documents to create.  For the encrypted
+    ones, the fun will be in figuring out how to have them be correct as well
+    as check resiliency.
+  * There should be web pages here that identify the various cases, rather
+    than attempt to provide everything in this .txt cover.  
+
+Revision History:
+
+
+  0.00 2013-05-12Z23:57Z Create initial placeholder folder for documents to be 
+       introduced.
+
+                  *** end of PkgCryptoResilience.txt ***
