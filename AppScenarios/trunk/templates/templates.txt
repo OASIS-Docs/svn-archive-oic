@@ -9,6 +9,12 @@ This folder is for collection of materials for application scenarios around
 the use of ODF template documents.  
 
 TODO:
+  * Whether a template can over-ride defaults in an implementation for fresh
+    documents is another useful and interesting case.
+  * If a template document contains change-tracking, that change-tracking will
+    appear in the derived document.  This should be confirmed but it is the
+    obvious way that it would work.  This impacts digital signing of the 
+    derived document also.
   * At some point, the interaction of template documents and master documents
     and master-document components comes into play.  That may or may not be
     pretty.
@@ -45,8 +51,7 @@ TODO:
 
 Revision History:
 
-
-  0.00 2013-05-14T17:46Z Create initial placeholder folder for documents to be 
+  0.00 2013-05-14T17:53Z Create initial placeholder folder for documents to be 
        introduced and how template scenarios will be developed.
 
                           *** end of template.txt ***
