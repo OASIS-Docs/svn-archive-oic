@@ -1,0 +1,52 @@
+templates.txt 0.00                   UTF-8                      dh:2013-05-14
+
+                      ODF TEMPLATE APPLICATION SCENARIOS
+                      ==================================
+
+NOTE: This folder is being curated.  See the TODO items and Revision History.
+
+This folder is for collection of materials for application scenarios around
+the use of ODF template documents.  
+
+TODO:
+  * At some point, the interaction of template documents and master documents
+    and master-document components comes into play.  That may or may not be
+    pretty.
+  * Exclude the HTML template from this case.  This document is not covered
+    in the ODF specification even though the HTML template MIME type is
+    specified.
+  * After exploring the base cases, determine what is to be made of template
+    date and an accessible template having a different date.
+  * After exploring the simplest, basic cases, determine what is to be made
+    of updated templates and also substitution of other templates for an 
+    existing document (including a template document).
+  * Determine what the file extensions and MIME types are and how they also 
+    apply to flat XML cases.  
+  * orcmid: review notebooks for previous materials on templates, including
+    possible diagrams.
+  * Consider flat XML documents as template documents, including when present
+    in the same package that depends on it.
+  * There's a resiliency case where a template package has that flat template
+    in its content.
+  * There's a resiliency case in having either form of template internal to
+    the document.
+  * Address the purpose and possible value of the <meta:template> element.
+    and whether the xlink is resolvable, in-package and out-of-package.
+  * Address the constraints on the attributes of <meta:template> and their
+    interpretation(s).  Create resiliency cases.  [Note: there is a general
+    issue around XLink in the ODF schemas.]
+  * Start with the simplest case where a template is just a document of the
+    corresponding type that, when loaded, is treated as an unsaved and 
+    unnamed document.
+  * There may be a wiki folder for this already.  See if this folder should be
+    entirely for supporting material, examples and test cases.
+  * If the wiki is used for presenting the scenario, determine where the
+    wikiText should be curated.
+
+Revision History:
+
+
+  0.00 2013-05-14T17:46Z Create initial placeholder folder for documents to be 
+       introduced and how template scenarios will be developed.
+
+                          *** end of template.txt ***
