@@ -1,0 +1,26 @@
+Common.txt 0.00                      UTF-8                      dh:2013-05-15
+
+                    COMMON-ELEMENT APPLICATION SCENARIOS
+                    ====================================
+
+NOTE: This folder is being curated.  See the TODO items and Revision History.
+
+This folder is for collection of content and materials that apply to common
+elements of the OpenDocument Format.  These elements are generic with regard
+to the different specializations of ODF documents.  Examples include security,
+templates, and the use of packages.
+
+In many cases, the common elements bring users closer to awareness or usage of
+internal features of ODF Documents.
+
+TODO:
+  * Stitch the template subfolder into the wiki structure.
+  * Create a placeholder wiki page for the Common Elements.
+  * Move the trunk/template folder here so the trunk folder can be removed.
+
+Revision History:
+
+  0.00 2013-05-15:13:11 Create placeholder description for the SVN folder
+       corresponding to the Wiki AppScenarios/Common folder.
+
+                          *** end of Common.txt ***

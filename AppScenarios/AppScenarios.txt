@@ -1,4 +1,4 @@
-AppScenarios.txt 0.00                UTF-8                      dh:2013-05-14
+AppScenarios.txt 0.01                UTF-8                      dh:2013-05-15
 
                    APPLICATION SCENARIOS WIKI SVN "MIRROR"
                    =======================================
@@ -14,15 +14,18 @@ TODO:
   * When the document creation and management or other meta-level structure
     is defined, copy the template substructure to it.  Then delete the trunk
     from the SVN tree.
-  * Remove the branches and tags level of the SVN at this point in
-    the SVN structure.  The folder structure will be identical to that of the
-    wiki pages.
-  * Capture the AppScenarios wiki page and cross-mirror with the Wiki folder.
   * Move some of the meta-content in the original AppScenarios wiki page to
     here.
 
 Revision History:
 
+  0.01 2013-05-15-13:17 Capture and Restructure
+       The AppScenarios wiki page is cross-mirrored, with addition of template
+       material reflecting the authoring and maintenance approach.  The tag
+       and branch level are removed and the Common subfolder is added for
+       use in scenarious applicable to common elements across document types,
+       such as digital signatures, templates, encryption, and similar general
+       provisions.
   0.00 2013-05-14:17:23 Create placeholder description for the SVN folder
        corresponding to the Wiki AppScenarios folder.
 
