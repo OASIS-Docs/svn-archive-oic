@@ -1,0 +1,29 @@
+AppScenarios.txt 0.00                UTF-8                      dh:2013-05-14
+
+                   APPLICATION SCENARIOS WIKI SVN "MIRROR"
+                   =======================================
+
+NOTE: This folder is being curated.  See the TODO items and Revision History.
+
+This folder is for collection of materials for ODF TC Application Scenarios.
+
+TODO:
+  * Creata a category of common situation with respect to ODF scenarios.
+    Templates will belong under that structure.  It needs a comprehensible
+    name.
+  * When the document creation and management or other meta-level structure
+    is defined, copy the template substructure to it.  Then delete the trunk
+    from the SVN tree.
+  * Remove the branches and tags level of the SVN at this point in
+    the SVN structure.  The folder structure will be identical to that of the
+    wiki pages.
+  * Capture the AppScenarios wiki page and cross-mirror with the Wiki folder.
+  * Move some of the meta-content in the original AppScenarios wiki page to
+    here.
+
+Revision History:
+
+  0.00 2013-05-14:17:23 Create placeholder description for the SVN folder
+       corresponding to the Wiki AppScenarios folder.
+
+                          *** end of AppScenarios.txt ***

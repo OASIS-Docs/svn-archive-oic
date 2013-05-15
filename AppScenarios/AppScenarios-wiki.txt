@@ -1,0 +1,224 @@
+## AppScenarios-wiki.txt 1.11        UTF-8                     dh:2013-05-14
+##
+##                 APPLICATION SCENARIOS ON THE OIC TC Wiki
+##                 ########################################
+##
+## This wiki-format text file is the off-line source of content for the OIC
+## Wiki page found at
+##     <http://wiki.oasis-open.org/oic/AppScenarios>.
+## This page is maintained in the OIC SubVersion (SVN) Repository in folder
+##     <http://tools.oasis-open.org/version-control/svn/oic/AppScenarios/>
+##
+## WARNING: There is no automatic synchronization between the wiki page,
+##    which can be edited directly, and the SVN page, which can be edited
+##    off-line.  The procedure followed to keep the materials in step is
+##    described in the Specification Analysis Construction information at
+##        <http://wiki.oasis-open.org/oic/SpecAnalysis/Construction>.
+
+
+
+= Application Scenarios =
+
+== Common scenarios in the useful application of ODF-supporting software ==
+
+ . This level of scenario is about operations and progressions that users engage in to accomplish their work.  There may be types of documents and families of documents that apply, or the scenario may be more general than that.  They can also be thought of as patterns that arise in a variety of uses of office-document software as part of working with electronic office documents.
+
+ * '''[[AppScenarios/ScenarioPatterns|Scenario Patterns]]'''
+   . '''Catalog of Application Scenarios based on Particular Patterns'''
+
+ * [[AppScenariosDiscussion|Discussion]]
+ * [[AppScenarios/Contributing|Contributing Application Scenarios]]
+   . how to use and contribute to these scenarios
+ * [[AppScenarios/Construction|Construction]]
+   . on how this material is constructed and maintained
+
+== Real-World Document Cases ==
+
+ . [tbd: Explanation of what these are and how they are tied to downloads in the OIC SVN Structure -- [[orcmid]] <<DateTime(2009-02-17T21:34:06Z)>>
+
+=== Presentations ===
+
+ * ~+'''[[AppScenarios/Presentations|Presentations]]'''+~
+ . This subpage will be a better place for the list of different archetypical presentation categories
+ . The list below can move there and this can be a summary about it, perhaps.  -- [[orcmid]] <<DateTime(2009-02-17T21:34:06Z)>>
+
+==== Conference Presentations ====
+
+ . Presentations that are highly customized, well polished and represent something larger than the particular individual.
+
+==== Informal Presentations ====
+
+ . Presentations that are either oriented around informal meetings such as internal team meetings ( e.g., a simple agenda slide to team status ).
+
+==== Note Taking ====
+
+Presentations that are created on the fly and used to capture meeting minutes or brainstorming results.
+
+==== Photo Books ====
+
+Presentations that are photo-heavy and provide simple slide shows with photos as the primary content.
+
+==== Pitch Books ====
+
+Presentations that are very information dense and often used in the financial services sector.
+
+==== Sales Presentations ====
+
+Presentations that are designed to be given to a potential customer with the goal of distinguishing the presenter/presenter’s organization from the competition.
+
+==== Self-Running ====
+
+Presentations that are generally used as kiosks ( both interactive and not ) as well as self-paced training and education.
+
+==== Signage ====
+
+Single-slide presentations generally used for creating certificates, posters and signs.
+
+=== Spreadsheet ===
+
+==== Application Add-ins ====
+
+Spreadsheets that contain code which provides custom functions, macros (to automate tasks), or UI to make the user more efficient when working with the spreadsheet.
+
+==== Budgeting ====
+
+Spreadsheets that are information dense, usually rolling up a company’s financial situation through many formulas and relationships.
+
+==== Data Analysis ====
+
+Spreadsheets that contain copious amounts of information (often from another application, external data sources, or copy/paste) and are then used to summarize the information, turning it into data.
+
+==== Data Interchange ====
+
+Spreadsheets that are used to convey information from one application to another - usually in the form of CSV/TSV.
+
+==== Data Manipulation ====
+
+Spreadsheets that consolidate information from various data sources (or manual entry) and then clean the data through a series of macros or user interaction in order to make it more reliable for consumption by other LOB applications
+
+==== Financial Statements / Balance Sheets ====
+
+Spreadsheets that contain an income statement, balance sheet, and cash flow statement.  Relatively simple in that they contain Text, numbers, formatting, and a few formulas.
+
+==== Forms and Calculators ====
+
+Spreadsheets that are used to input data that is later used for other LOB systems or for a calculator in the same workbook.  These spreadsheets often have very locked down sheets, where the user can only select certain options or enter data in certain cells.
+
+==== Misc ====
+
+Spreadsheets that are used as a 2 dimensional layout surface (for the structure of the grid) in order to build a well laid out document.
+
+==== Pitch Books ====
+
+Spreadsheets that are used like a Presentation, generally with one "slide" per sheet.
+
+==== Scheduling ====
+
+Spreadsheets that are used to track resources and work items for a project, often including a Gantt chart of the project timeline using a grid.
+
+==== Stochastic Modeling / Simulation ====
+
+Spreadsheets that are used to perform iterative analysis of/prediction of an event taking place in order predict the outcome of said event. These spreadsheets that contain information that models a real-life system (oil production, factory floor, financial vehicles, etc.) to which inputs can be inserted and the results analyzed in order to find efficiencies.
+
+==== Tracking Lists ====
+
+Spreadsheets consisting of a list (or lists) of data, usually manually entered into the spreadsheet.
+
+=== Text ===
+
+==== Articles ====
+
+Documents that contain carefully formatted content intended for publication in a magazine/journal.
+
+==== Books ====
+
+Documents that are used to compile the manuscript of a book in a format ready for publication.
+
+==== Essays ====
+
+Documents containing several pages of basic, unformatted text, without specific formatting requirements.
+
+==== Flyers ====
+
+Documents used as marketing materials – single page, designed for 6+ foot readability.
+
+==== Labels ====
+
+Documents that contain a page of label templates, which are merged with addresses and printed.
+
+==== Legal Documents ====
+
+Documents used in legal proceedings – must conform to a specific layout/form, and are typically built over many revisions by many authors.
+
+==== Letters ====
+
+Documents containing plain, unformatted text, intended for personal communication.
+
+==== Meeting Notes ====
+
+Documents used to capture the results of a meeting– often informal, created ad-hoc during the meeting itself.
+
+==== Memos ====
+
+Documents used to formally present a small amount of information (e.g. an initiative or concept).
+
+==== Newsletters ====
+
+Documents containing multiple streams of specially laid out content (typically a fixed layout making use of 2D aspects of the page).
+
+==== Notes / Lists ====
+
+Documents that are created on demand to store informal information (e.g. brainstorming data).
+
+==== Outlines ====
+
+Documents that contain an outline of a larger document, but little/none of the actual contents.
+
+==== Proposals ====
+
+Documents containing a customer proposal, compiled from several authors and many sources (spreadsheets, presentations, etc.).
+
+==== Research Papers / Reports ====
+
+Documents that are highly technical and conform to a specific layout – common usage of academic features like equations/bibliography.
+
+==== Resumes ====
+
+Short, highly structured documents intended to convey information in a single page. Formatting is used to customize the structured base.
+
+==== Structured Documents / Forms ====
+
+Documents that contain structured content intended to be populated from data sources (e.g. a database) or form input from the user.
+
+
+
+
+
+
+----
+ * I have manually corrected this page to not use obsolete wiki''''''Link forms that were broken by the Wiki 1.6 upgrader.  This has me think that the use of off-line page editing and backup on SVN is a good idea for expansion of this structure too, so long as it is housed on these OASIS fixtures. -- [[orcmid]] <<DateTime(2009-12-21T05:31:14Z)>>
+ * I am using the Specification Analysis structure as a model in finding a way to house these patterns and scenarios.
+ * I think of these as higher-level and rather diagrammatic, in contrast to specific atomic tests.
+ * The nomenclature is not stable.  I don't want to confuse these scenarios with testing scenarios, even if there is some similarity.
+ * There might be a connection to particular exercises and explorations of different products.  The scenario is about typical patterns of use less than in how a particular product is directed to support the scenario.
+ * I think of this as rather experimental for now.  The organization might not work, and the level of abstraction might not work either.  -- [[orcmid]] <<DateTime(2009-01-22T05:56:26Z)>>
+
+ * Indeed, the scenario should be high level ("create a box with solid black border" instead of "push F7 and click Coal on tab 'borderthemes'") -- [[bart.hanssens]] <<DateTime(2009-01-22T16:06:11Z)>>
+   * I was thinking even higher-level than that, although we certainly can't get lower than "create a box with solid black border" because we have nothing to say about GUI familiarity and conventions.  That is going to be an interesting challenge.  This is going to be fun to explore.  -- [[orcmid]] <<DateTime(2009-02-19T04:45:58Z)>>
+
+----
+     . ~-This page is maintained as [[http://tools.oasis-open.org/version-control/svn/oic/AppScenarios-wiki.txt|AppScenarios-wiki.txt]] in the  [[http://tools.oasis-open.org/version-control/svn/oic/AppScenarios/|AppScenarios]] folder of the  [[http://tools.oasis-open.org/version-control/svn/oic|OIC SVN]] repository.
+       . See also: [[SpecAnalysis/Construction|Construction of the Specification Analysis Wiki]] and [[http://tools.oasis-open.org/version-control/svn/oic/SpecAnalysis/construction/construction.htm|OIC SVN SpecAnalysis Construction Material]].-~
+
+## - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+##
+## 1.11 2013-05-14-17:08 Setup of the Wiki Text page under SVN in a
+##      version-controlled quasi-markDown style.  The page is brought under
+##      the maintenance model employed for SpecAnalysis.
+## 1.10 2009-12-21-05:32 Revision History #10 that was captured for bringing
+##      into maintenance under the OIC SVN.
+##
+##      $Id: SpecAnalysis-wiki.txt 133 2009-12-20 22:35:44Z orcmid $
+##
+##                  ### end of AppScenarios-wiki.txt ###
+
