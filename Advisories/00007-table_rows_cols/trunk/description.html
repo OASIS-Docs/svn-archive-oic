@@ -17,7 +17,7 @@ Table-rows / table-columns interoperability</h1>
 <table>
 <tr><th>State:</th><td id="state">Draft</td></tr>
 <tr><th>Original Date:</th><td id="date">2011-09-07</td></tr>
-<tr><th>Last revised:</th><td id="lastdate">2013-05-12 working draft 4</td></tr>
+<tr><th>Last revised:</th><td id="lastdate">2013-05-17 working draft 5</td></tr>
 </table>
 </div>
 
@@ -26,7 +26,7 @@ Table-rows / table-columns interoperability</h1>
 <table>
 <tr><th>ODF version(s):</th><td id="odf">1.0, 1.1, 1.2</td></tr>
 <tr><th>Issue:</th><td id="issue">Some implementations do not consume <code>&lt;table:table-rows&gt;</code> and <code>
-  &lt;table:table-columns&gt; elements</code> correctly</td></tr>
+  &lt;table:table-columns&gt; elements</code> correctly.</td></tr>
 <tr><th>Case(s):</th><td id="case">Consumers not displaying content of enclosed rows / columns</td></tr>
 </table>
 </div>
@@ -45,10 +45,31 @@ Standard.&nbsp; All formats available at
 <li>[<a name="ODF_1.0">ODF 1.0</a>] Open Document Format for Office Applications 
 (OpenDocument) v1.0.&nbsp; 01 May 2005.&nbsp; OASIS Standard.&nbsp; Available at 
 &lt;<a href="http://docs.oasis-open.org/officel/v1.0"><code>http://docs.oasis-open.org/officel/v1.0</code></a>&gt;</li>
+<li>ODF TC JIRA ticket OFFICE-3836: ODF 1.1 Section 8.2.4 Misleading &lt;table:table-rows&gt; 
+Description, &lt;<code><a href="https://tools.oasis-open.org/issues/browse/OFFICE-3836">https://tools.oasis-open.org/issues/browse/OFFICE-3836</a></code>&gt;</li>
+<li>ODF TC JIRA ticket OFFICE-3837: ODF 1.1 Section 8.2.2 Misleading &lt;table:table-columns&gt; 
+Description, &lt;<code><a href="https://tools.oasis-open.org/issues/browse/OFFICE-3837">https://tools.oasis-open.org/issues/browse/OFFICE-3837</a></code>&gt;</li>
+<li>ODF TC JIRA ticket OFFICE-3838: ODF 1.2-1 section 9.1.8 &lt;table:table-rows&gt; 
+Description Not Meaningful &lt;<code><a href="https://tools.oasis-open.org/issues/browse/OFFICE-3838">https://tools.oasis-open.org/issues/browse/OFFICE-3838</a></code>&gt;</li>
+<li>ODF TC JIRA ticket OFFICE-3839: ODF 1.2-1 section 9.1.12 &lt;table:table-columns&gt; 
+Description not Meaningful &lt;<code><a href="https://tools.oasis-open.org/issues/browse/OFFICE-3839">https://tools.oasis-open.org/issues/browse/OFFICE-3839</a></code>&gt;</li>
 </ul>
 <p>
 </div>
 <div id="consumers">
+  <h3>Description</h3>
+  <p>There is no semantics provided in the OpenDocument Format for the 
+  collection of <code>&lt;table:table-row&gt;</code> elements under <code>&lt;table:table-rows&gt;</code> elements 
+  and of <code>&lt;table:table-column&gt;</code> elements under <code>&lt;table:table-columns&gt; 
+  elements</code>.&nbsp;&nbsp; 
+  The use of the groupings have no significance in any conformance clauses of 
+  the ODF 1.0/1.1/1.2 specifications beyond the schema provision for them.</p>
+  <p>If the <code>&lt;table:table-rows&gt;</code> and <code>&lt;table:table-columns&gt;</code> elements are ignored in 
+  their entirety by a consumer, the enclosed corresponding <code>&lt;table:table-row&gt;</code> and 
+  <code>&lt;table:table-column&gt;</code> elements will be lost.&nbsp; That is inappropriate.</p>
+  <p>An appropriate interoperable interpretation of <code>&lt;table:table-rows&gt;</code> and <code>&lt;table:table-columns&gt;</code> 
+  is by treating those elements as if the start and end tags are simply not present, with the 
+  subordinate elements interpreted as if not included in the element.</p>
   <h3>Recommendation(s) for Producers</h3>
   <ul>
     <li>It's best if producers that have no user-controlled significance for groupings into 
@@ -56,7 +77,7 @@ Standard.&nbsp; All formats available at
     elements do not introduce <code>&lt;table:table-rows&gt;</code> and <code>&lt;table:table-columns&gt;</code> 
     elements.<br>
 &nbsp;&nbsp; </li>
-    <li>It is valuable to identify whether and under what conditions <code>&lt;table:table-rows&gt;</code> 
+    <li>It is valuable for producers to define whether and under what conditions <code>&lt;table:table-rows&gt;</code> 
     and <code>&lt;table:table-columns&gt;</code> are retained or removed.<br>&nbsp;&nbsp; </li>
     <li>If implementation-defined settings apply to <code>&lt;table:table-rows&gt;</code> and <code>&lt;table:table-columns&gt;</code> 
     elements, there should be no loss of document interoperability when such 
@@ -90,7 +111,7 @@ not present.</li>
     start and end tags were absent.</li>
     <li>In [<a href="#ODF_1.1">ODF 1.1</a>][<a href="#ODF_1.0">ODF 1.0</a>] section 8.2.4, remove the paragraph 
     that mentions <code>&lt;table:table-rows&gt;</code> in comparison with [HTML4] elements.&nbsp; 
-    In the first paragraph of section 8.2.4, remove the text &quot;, and a <code>&lt;table:table-rows&gt;</code> 
+    In the first paragraph of [<a href="#ODF_1.0">ODF 1.0</a>] section 8.2.4, remove the text &quot;, and a <code>&lt;table:table-rows&gt;</code> 
     must not follow another <code>&lt;table:table-rows&gt;</code> element&quot; 
     since this is not a schema requirement and interpretation of the spreadsheet 
     does not depend on any such condition.<br>
@@ -102,7 +123,7 @@ not present.</li>
     start and end tags were absent.</li>
     <li>In [<a href="#ODF_1.1">ODF 1.1</a>][<a href="#ODF_1.0">ODF 1.0</a>] section 8.2.2, remove the paragraph that mentions 
     <code>&lt;table:table-columns&gt;</code> in comparison with [HTML4] elements.&nbsp; In the 
-    first paragraph of section 8.2.2, remove the text &quot;, and a <code>&lt;table:table-columns&gt;</code> 
+    first paragraph of [<a href="#ODF_1.0">ODF 1.0</a>] section 8.2.2, remove the text &quot;, and a <code>&lt;table:table-columns&gt;</code> 
     must not follow another <code>&lt;table:table-columns&gt;</code> element&quot;<br>
 &nbsp;</li>
   </ul>
