@@ -9,15 +9,15 @@
 </head>
 <body>
 <h1>OASIS OIC TC Interop Advisory 00002: <br />
-URI/IRI-References Among Package Parts</h1>
+Considerations on in-package IRI References</h1>
 <div id="general">
 
 <h2>General info</h2>
 <div id="dates">
 <table>
 <tr><th>State:</th><td id="state">Draft</td></tr>
-<tr><th>Original Date:</th><td id="date">2010-07-21</td></tr>
-<tr><th>Last revised:</th><td id="lastdate">2012-04-05 IN-PROGRESS DRAFT</td></tr>
+<tr><th>Original Date:</th><td id="date">2012-04-05</td></tr>
+<tr><th>Last revised:</th><td id="lastdate">2013-08-13 Separate Working Note</td></tr>
 </table>
 </div>
 
@@ -25,10 +25,10 @@ URI/IRI-References Among Package Parts</h1>
 <h3>Affects</h3>
 <table>
 <tr><th>ODF version(s):</th><td id="odf">1.0, 1.1, 1.2</td></tr>
-<tr><th>Issue:</th><td id="issue">Unsuccessful references from package files to 
-  other files of the same package</td></tr>
-<tr><th>Case(s):</th><td id="case">Failure of references to find parts of the 
-  document</td></tr>
+<tr><th>Issue:</th><td id="issue">General considerations on the relationship 
+  between Zip names, full-path attributes, and IRI references in packages</td></tr>
+<tr><th>Case(s):</th><td id="case">General complexity of the resolution of 
+  references among package parts</td></tr>
 </table>
 </div>
 
@@ -74,13 +74,12 @@ http://www.ietf.org/rfc/rfc3986.txt</a></font></b></li>
 <div id="recommendations">
 
 <div id="producers">
-<h3>General Approach:</h3>
+<h3>General Considerations:</h3>
 <blockquote>
-  <p>This is a sketch of how this can end up.&nbsp; Some of the additional 
-  considerations can be factored out into companion advisories around the 
-  manifest and the relationship between the manifest and package files in the 
-  Zip format.&nbsp; The full span of coverage needs to be considered and then it 
-  can be decomposed into manageable parts.&nbsp; </p>
+  <p>These considerations apply around the 
+  manifest, the relationship between the manifest and package files in the 
+  Zip format, and the resolution of IRIs from one package file to another file 
+  in the same package.&nbsp; </p>
   <ul>
     <li>The resolution of IRIs and URIs that are cross references to other 
     package files and to subdocuments of the package is determined by the 
@@ -188,34 +187,14 @@ full-path entries and package file full-path entries so there is not question
 how sub-document full-path entries are never confused with package full-path 
 entries and there is never more than one of each with the same path entries.</li>
 </ul>
-<h3>Original Incident</h3>
-<p>
-An ODF document can contain (embedded) objects, using a <code>&lt;draw:object&gt;</code> or <code>&lt;draw:object-ole&gt;</code> element with a <code>xlink:href</code> attribute to link to the embedded object (stored inside the ODF package).
-</p>
-<p>
-The ODF specification does not specify how exactly this link should look like, resulting in interoperability issues with Consumers not loading supported objects.<br/>
-It has been observed that most (all ?) implementations support one or both of the following patterns: 
-</p>
-<ul>
-<li>path name, followed by a trailing slash (e.g. <code>Chart1/</code>)</li>
-<li>leading dot and slash, followed by path name (e.g. <code>./Chart1</code>)</li>
-</ul>
-<p>
-Combinations or other patterns are possible, but haven't been observed.
-</p>
 <p>&nbsp;</div>
 
 </div>
 <hr/>
 
 <div id="extra">
-<h3>Extra material</h3>
-<ul>
-<li><a href="./test-0001.ods">Simple test file</a>: spreadsheet containing two similar embedded ODF charts. The spreadsheet links to the root of the ODF Chart 1 document using <code>xlink:href="Chart1/"</code>, and uses <code>xlink:href="./Chart2"</code> for Chart 2.</li>
-</ul>
-</div>
+&nbsp;</div>
 
-<hr/>
 <div id="copyright">
 Copyright (C) OASIS (R) 2010. All Rights Reserved. OASIS trademark, IPR and other policies apply.
 </div>

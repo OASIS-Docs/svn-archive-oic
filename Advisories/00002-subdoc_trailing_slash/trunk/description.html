@@ -17,7 +17,7 @@ URI/IRI-References Among Package Parts</h1>
 <table>
 <tr><th>State:</th><td id="state">Draft</td></tr>
 <tr><th>Original Date:</th><td id="date">2010-07-21</td></tr>
-<tr><th>Last revised:</th><td id="lastdate">2012-04-05 IN-PROGRESS DRAFT</td></tr>
+<tr><th>Last revised:</th><td id="lastdate">2013-08-13 Working Draft 3</td></tr>
 </table>
 </div>
 
@@ -41,26 +41,6 @@ URI/IRI-References Among Package Parts</h1>
 <li>ODF 1.0/1.1 section 16.1 Data Types,<font face="Courier New"> <b>anyURI</b></font></li>
 <li>ODF 1.0 section 17.5 Usage of URIs Within Packages</li>
 <li>ODF 1.1 section 17.5 Usage of IRIs Within Packages</li>
-<li>ODF 1.0/1.1 section 17.7.3 File Entry with <b><font face="Courier New">
-manifest:full-path</font></b> and <b><font face="Courier New">manifest:media-type</font></b> 
-attributes</li>
-<li>ODF 1.0 reference [xmlschema-2] for anyURI in <b><font face="Courier New">
-<a href="http://www.w3.org/TR/2001/REC-xmlschema2-20010502/">
-http://www.w3.org/TR/2001/REC-xmlschema-2-20010502/</a></font></b></li>
-<li>ODF 1.1 reference [xmlschema-2] for anyURI in <b><font face="Courier New">
-<a href="http://www.w3.org/TR/2004/REC-xmlschema-2-20041028/">
-http://www.w3.org/TR/2004/REC-xmlschema-2-20041028/</a></font></b></li>
-<li>ODF 1.0 reference [RFC2396] to <b><font face="Courier New">
-<a href="http://www.ietf.org/rfc/rfc2396.txt">
-http://www.ietf.org/rfc/rfc2396.txt</a></font></b></li>
-<li><font face="Default">ODF 1.1 reference [RFC3987] to </font>
-<font face="Courier New"><b><a href="http://www.ietf.org/rfc/3987.txt">
-http://www.ietf.org/rfc/3987.txt</a></b></font></li>
-<li>ODF 1.0 Errata 02, section 17.5 errata items and replacement of [RFC2396] 
-with reference [RFC3986] to <b><font face="Courier New">
-<a href="http://www.ietf.org/rfc/rfc3986.txt">
-http://www.ietf.org/rfc/rfc3986.txt</a></font></b></li>
-<li></li>
 </ul>
 </div>
 
@@ -74,84 +54,45 @@ http://www.ietf.org/rfc/rfc3986.txt</a></font></b></li>
 <div id="recommendations">
 
 <div id="producers">
-<h3>General Approach:</h3>
+<h3>The Question</h3>
 <blockquote>
-  <p>This is a sketch of how this can end up.&nbsp; Some of the additional 
-  considerations can be factored out into companion advisories around the 
-  manifest and the relationship between the manifest and package files in the 
-  Zip format.&nbsp; The full span of coverage needs to be considered and then it 
-  can be decomposed into manageable parts.&nbsp; </p>
-  <ul>
-    <li>The resolution of IRIs and URIs that are cross references to other 
-    package files and to subdocuments of the package is determined by the 
-    manifest:full-path of the origin of the reference, the manifest:full-path of 
-    the target of the reference, and the rules for transforming relative URI/IRI 
-    references to target URIs.</li>
-    <li>Since the manifest:full-paths are known at the time an internal package 
-    cross-reference is created, producers can be expected to have produced 
-    references that are accurately resolvable.&nbsp; </li>
-    <li>Consumers can depend on the fact that the manifest:full-path of the 
-    reference source and an IRI/URI relative reference within the package will 
-    be resolvable to exactly one &lt;manifest:file-entry&gt; via its manifest:full-path 
-    entry for a properly-formed package and its manifest.&nbsp; To establish a 
-    match, it may be necessary to effectively normalize the path segments in the 
-    reference URI/IRI and in the manifest:full-path of the origin package file 
-    and in candidate &lt;manifest:file-entry&gt; elements of the manifest.</li>
-    <li>Consumers can determine what the nature target of the reference is by 
-    the form of the manifest:full-path entry and by the manifest:media-type in 
-    the &lt;manifest:file-entry&gt;.</li>
-    <li>Note that manifest:full-path values are absolute relative to the package 
-    itself.&nbsp; There are no &quot;.&quot; and &quot;..&quot; path segments, and no manifest:full-path 
-    that corresponds to a package file begins or ends with &quot;/&quot;.</li>
-    <li>The only manifest:full-path entry beginning with &quot;/&quot; is manifest:full-path=&quot;/&quot; 
-    identifying the entirety of the package files as a collective whole.</li>
-    <li>Any &lt;manifest:file-entry&gt; whose manifest:full-path entry ends with &quot;/&quot; 
-    but is not &quot;/&quot; represents a subdocument.&nbsp; The nature of the subdocument 
-    is established by the manifest:media-type and (for ODF 1.2) manifest:version 
-    attributes of that entry.&nbsp; The parts of the document that comprise the 
-    subdocument are those whose &lt;manifest:file-entry&gt; manifest:full-path 
-    attribute value begins with the subdocument manifest:full-path value.</li>
-    <li>Examples to be provided 
-    <ul>
-      <li>Single package file that will be making references to other files</li>
-      <li>A template.ott file that is a single part of the package and how that 
-      can be referenced</li>
-      <li>A diagram file that is in flat XML format in the package and how that 
-      can be referenced</li>
-      <li>A spreadsheet that is embedded as a subdocument (that is, its 
-      content.xml, styles.xml, and meta.xml parts are in a subdocument) that is 
-      referenced in its entirety as an embedded object.&nbsp; [Note that an ODF 
-      document embedded in this way does not have a separate manifest.&nbsp; In 
-      contrast, an ODF package that is embedded as a single package file is 
-      entirely independent, is not a sub-document, and may be encrypted and/or 
-      digitally signed.&nbsp; There is no provision by which a ODF package, 
-      embedded or not, can refer to parts or be referenced from parts of a the 
-      containing package or any other package.]</li>
-    </ul>
-    </li>
-  </ul>
+  <p>When a relative reference from an XML file in an ODF package is to a 
+  subdocument in that package, does the URI in the reference end in a &quot;/&quot; or 
+  not?</p>
+</blockquote>
+<h3>Response</h3>
+<blockquote>
+  <p>The URI/IRI references from a package file to another package file or a 
+  subdocument depend on the <font face="Courier New">&lt;manifest:file-entry&gt;</font>
+  <font face="Courier New">manifest:full-path</font> attribute for the target 
+  package file or subdocument.&nbsp; If the <font face="Courier New">
+  manifest:full-path</font> attribute value ends with a &quot;<font face="Courier New">/</font>&quot;, 
+  so should the URI/IRI reference.</p>
+  <p>In general, subdocuments are distinguished by their
+  <font face="Courier New">manifest:full-path</font> attribute value ending with 
+  a &quot;<font face="Courier New">/</font>&quot;.&nbsp;&nbsp; The
+  <font face="Courier New">manifest:media-type</font> attribute for the same
+  <font face="Courier New">&lt;manifest:file-entry&gt;</font> element will determine 
+  the nature of the subdocument.</p>
 </blockquote>
 <h3>Recommendation(s) for Producers</h3>
 <ul>
-<li>Producers should have &lt;file:entry&gt; and manifest:full-path values for each 
-individual package file that can be referenced as a part of the document.&nbsp; 
-No such entry should end with a &quot;/&quot;.</li>
-<li>Producers should have a &lt;file:entry&gt; and manifest:full-path value for every 
-subdocument which is meant to be referenced as an entity.&nbsp; The 
-manifest:full-path value should always end with a single &quot;/&quot; and that entire 
-manifest:full-path value will be a prefix on the complete names of those package 
-files and subordinate subdocuments that are parts of the identified subdocument.&nbsp; 
-There is no package file whose identification is the same as the manifest:full-path 
-value for the subdocument, with or without the &quot;/&quot; on the end.&nbsp; The 
-manifest:media-type value for a subdocument &lt;manifest:file-entry&gt; is the MIME 
+<li>ODF Packages should have a <font face="Courier New">&lt;manifest:file-entry&gt;</font> 
+with correct <font face="Courier New">manifest:full-path</font> attribute for each
+<i>individual package file</i> that can be referenced as a part of the document.&nbsp; 
+No such attribute value should end with a &quot;<font face="Courier New">/</font>&quot;.&nbsp; 
+There must be a corresponding file with that name in the Zip package.</li>
+<li>ODF Packages should have a <font face="Courier New">&lt;manifest:file-entry&gt;</font> 
+with <font face="Courier New">manifest:full-path</font> attribute value for every 
+<i>subdocument</i> which is meant to be referenced as an entity.&nbsp; The
+<font face="Courier New">manifest:full-path</font> attribute value should always end with a single &quot;<font face="Courier New">/</font>&quot;.&nbsp; 
+That that entire <font face="Courier New">manifest:full-path</font> attribute 
+value will appear as the initial text of the <font face="Courier New">
+manifest:full-path</font> values for those package files and subordinate 
+subdocuments that are parts of the identified subdocument.&nbsp; The
+<font face="Courier New">manifest:media-type</font> value for a subdocument 
+<font face="Courier New">&lt;manifest:file-entry&gt;</font> is the MIME 
 type which determines the interpretation of the subdocument as a whole.</li>
-<li>manifest:full-path values of all kinds should always be IRI-normalized.&nbsp; 
-When the file entry is for a package file, the identification of the file in the 
-Zip should be identical.</li>
-<li>It is never required to identify common prefixes (leading manifest:full-path 
-value portions ending in &quot;/&quot; but not the complete value) as subdocuments if 
-there is no MIME type and no intended use of the prefix itself as the target of 
-an IRI reference from file within the package.</li>
 </ul>
 </div>
 
@@ -161,28 +102,20 @@ an IRI reference from file within the package.</li>
 <li>Consumers must carry out the resolution of references by URI/IRI to other 
 components of a package via relative references.&nbsp; Those relative 
 references, when remaining within the package, are resolved by employment of the 
-manifest:full-path value of the file containing the reference and the 
-manifest:full-path value that is the resolution.</li>
-<li>If relative references are IRIs that are not normalized to URI references 
-for the in-package navigation, it may be necessary to normalize the reference 
-and also manifest:full-path values in order to successfully locate a target &lt;manifest:file-entry&gt; 
-element by its manifest:full-path value.</li>
-<li>Although manifest:full-path values should already be normalized, consumers 
-should be prepared to deal with situations where that is not the case.</li> 
+<font face="Courier New">manifest:full-path</font> attribute value of the file containing the reference and the
+<font face="Courier New">manifest:full-path</font> value that is the destination 
+for the reference.</li>
 </ul>
 </div>
 
 <div id="tc">
 <h3>Recommendation for ODF TC</h3>
 <ul>
-<li>Establish clearly that (1) it is the manifest:full-path value that 
+<li>Establish clearly that (1) it is the <font face="Courier New">manifest:full-path</font> value that 
 determines the exact form by which package files are identified and retrieved 
-and (2) that sub-document manifest:full-path is always a prefix and never the 
+and (2) that sub-document <font face="Courier New">manifest:full-path</font> is always a prefix and never the 
 identification of a package file, even if the sub-document has only one 
 component.</li>
-<li>Recommend&nbsp; how IRI references are to be normalized for matching to 
-manifest:full-path values and do not require any normalization to match 
-manifest:full-path entries to the corresponding package file names.</li>
 <li>ODF 1.2 Errata and ODF 1.3: Recover the distinction between sub-document 
 full-path entries and package file full-path entries so there is not question 
 how sub-document full-path entries are never confused with package full-path 
